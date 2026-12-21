@@ -1,0 +1,16 @@
+items:
+  - name: "4 Layers of 9"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Ross Manning"
+  - name: "4ZZZ Hot 100 2005"
+    properties:
+      - key: "Chart-Band"
+        value: "4 Layers of 9"
+        extra: "41"

@@ -1,0 +1,20 @@
+items:
+  - name: "Kafka"
+    extra: "BMG catalogue credit: Kafka"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Kafka"
+  - name: "¿Cuánto Vale?"
+    properties:
+      - key: "Band"
+        value: "Kafka"
+  - name: "4ZZZ Market Day (7 October 2000)"
+    properties:
+      - key: "Band"
+        value: "Kafka"

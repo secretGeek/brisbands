@@ -1,0 +1,12 @@
+items:
+  - name: "The Daze Of Epileptic Elegance [EP]"
+    extra: "BMG catalogue credit: Marco Sanchez Brain Instrusion"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Marco Sanchez Brain Instrusion"

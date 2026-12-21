@@ -1,0 +1,28 @@
+items:
+  - name: "The Mystics recollection 2431"
+    extra: |-
+      THE MYSTICS 
+       Popular Brisbane 60's band.
+       Played The 64 Club , Coconut Grove, Hullabaloo and many  surf clubs. Popular dance band.
+      .
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=2431"
+      - key: "Band"
+        value: "The Mystics"
+      - key: "Venue"
+        value: "brisbane clubs,64 club,Coconut Grove;Hullabaloo"
+      - key: "Year"
+        value: "1966"
+      - key: "Verified"
+        value: "probable"
+      - key: "Keywords"
+        value: "brisbane band"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=2431"

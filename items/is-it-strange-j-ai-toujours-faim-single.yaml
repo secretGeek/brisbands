@@ -1,0 +1,12 @@
+items:
+  - name: "Is It Strange / J'ai Toujours Faim [Single]"
+    extra: "BMG catalogue credit: Thanks For The Fish"
+    properties:
+      - key: "Category"
+        value: "Single"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Thanks For The Fish"

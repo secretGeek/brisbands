@@ -1,0 +1,59 @@
+items:
+  - name: "Music is crap (website)"
+    properties:
+      - key: "url"
+        value: "https://www.musiciscrap.com/"
+      - key: "myspace-url"
+        value: "https://myspace.com/musiciscrap"
+        extra: "(see `archive-myspace-url`)"
+      - key: "archive-myspace-url"
+        value: "https://web.archive.org/web/20160422150647/https://myspace.com/musiciscrap"
+        extra: "2016-04-22"
+      - key: "Category"
+        value: "Source"
+  - name: "Biro/Small Fantasy"
+    properties:
+      - key: "Attachment-source-site"
+        value: "Music is crap (website)"
+  - name: "Cunningham"
+    properties:
+      - key: "Attachment-source-site"
+        value: "Music is crap (website)"
+        extra: "cunningham-photo.jpg"
+  - name: "Custard Gun"
+    properties:
+      - key: "Attachment-source-site"
+        value: "Music is crap (website)"
+  - name: "Cuszine"
+    properties:
+      - key: "Attachment-source-site"
+        value: "Music is crap (website)"
+        extra: "cuszine1.pdf"
+  - name: "People of Earth"
+    properties:
+      - key: "Attachment-source-site"
+        value: "Music is crap (website)"
+  - name: "Roshambo"
+    properties:
+      - key: "Attachment-source-site"
+        value: "Music is crap (website)"
+  - name: "Skippy/The Lookalikes"
+    properties:
+      - key: "Attachment-source-site"
+        value: "Music is crap (website)"
+  - name: "Special Branch"
+    properties:
+      - key: "Attachment-source-site"
+        value: "Music is crap (website)"
+  - name: "Standing 8 Counts"
+    properties:
+      - key: "Attachment-source-site"
+        value: "Music is crap (website)"
+  - name: "The Melniks"
+    properties:
+      - key: "Attachment-source-site"
+        value: "Music is crap (website)"
+  - name: "Van Lustbader"
+    properties:
+      - key: "Attachment-source-site"
+        value: "Music is crap (website)"

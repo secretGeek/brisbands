@@ -1,0 +1,12 @@
+items:
+  - name: "Jimmy Rogers [Single]"
+    extra: "BMG catalogue credit: Fur"
+    properties:
+      - key: "Category"
+        value: "Single"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Fur"

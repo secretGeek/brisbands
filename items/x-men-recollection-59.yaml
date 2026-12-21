@@ -1,0 +1,29 @@
+items:
+  - name: "X- Men recollection 59"
+    extra: |-
+      I was playing in the X Men (with John Hoey) at this gig. We were a new band and were headlining. I have forgotten the support band's name however they were friends at the time.  After they finished, we started playing.  
+
+      The lead singer from the support band was getting progressively drunk to the point where he jumped up on stage and started yelling into the microphones.  It didn't matter what mic he used and we kept removing the mics until there were none left. We didn't have a clue what he weas on about!
+
+      That didn't stop him so he just yelled without the P.A.  Next thing other people start jumping up and yelling and in a short space of time the whole stage was overrun by people.   People were pissing behind the amps and it looked like they were going to trash the place. We stopped playing, packed up and left.  One of the widlest gigs I have ever played.
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=59"
+      - key: "Band"
+        value: "X- Men"
+      - key: "Venue"
+        value: "Blind Hall at West End"
+      - key: "Year"
+        value: "1977"
+      - key: "Verified"
+        value: "Unverified"
+      - key: "Keywords"
+        value: "Chaos at West End"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=59"

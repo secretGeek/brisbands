@@ -1,0 +1,12 @@
+items:
+  - name: "Drawing A Cat With The Aid Of Two Coins [EP]"
+    extra: "BMG catalogue credit: Marlinchen"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Marlinchen"

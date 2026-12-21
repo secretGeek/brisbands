@@ -1,0 +1,23 @@
+items:
+  - name: "Arbuckle"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Corey Harrison"
+      - key: "Member"
+        value: "Jason Pickering"
+      - key: "Member"
+        value: "Matthew Lobb"
+      - key: "Member"
+        value: "Luke Renouf"
+      - key: "Member"
+        value: "Trevor Ludlow"
+  - name: "Arbuckle at The Hanger (2011-02-26)"
+    properties:
+      - key: "Band"
+        value: "Arbuckle"

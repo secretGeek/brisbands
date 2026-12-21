@@ -1,0 +1,24 @@
+items:
+  - name: "Blind Lemon"
+    extra: "BMG catalogue credit: Blind Lemon"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Blind Lemon"
+  - name: "Bit O' Juice"
+    properties:
+      - key: "Band"
+        value: "Blind Lemon"
+  - name: "Drinkers' Lament"
+    properties:
+      - key: "Band"
+        value: "Blind Lemon"
+  - name: "Squeezin The Lemon"
+    properties:
+      - key: "Band"
+        value: "Blind Lemon"

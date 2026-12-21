@@ -1,0 +1,12 @@
+items:
+  - name: "I Foreign I"
+    extra: "BMG catalogue credit: Alien Virus"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Alien Virus"

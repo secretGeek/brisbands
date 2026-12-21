@@ -1,0 +1,68 @@
+items:
+  - name: "The Troubadour"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2010/11/undead-apes-vinyl-launch.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2009/04/return-of-giants-of-science.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2008/10/busy-weekend.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2008/09/light-entertainment.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2008/08/this-weekend-i-went-to.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2008/06/junes-bounty.html"
+        extra: "a gig post naming this venue"
+  - name: "Gentle Ben & His Sensitive Side at The Troubadour and Ric’s (flyer)"
+    properties:
+      - key: "venue"
+        value: "The Troubadour"
+        extra: "2006-07-21"
+  - name: "Giants of Science at The Troubadour (2009-04-17)"
+    properties:
+      - key: "Venue"
+        value: "The Troubadour"
+  - name: "Granite Lakes at The Troubadour (gig photo)"
+    properties:
+      - key: "venue"
+        value: "The Troubadour"
+  - name: "Marty O’Brien of Small Mercies at The Troubadour (gig photo)"
+    properties:
+      - key: "venue"
+        value: "The Troubadour"
+  - name: "Texas Tea at The Troubadour (2008-10-17)"
+    properties:
+      - key: "Venue"
+        value: "The Troubadour"
+  - name: "The Grates at The Troubadour (2008-06-24)"
+    properties:
+      - key: "Venue"
+        value: "The Troubadour"
+  - name: "The Rational Academy at The Troubadour (2008-08-23)"
+    properties:
+      - key: "Venue"
+        value: "The Troubadour"
+  - name: "The Sips at The Troubadour (2010-11-20)"
+    properties:
+      - key: "Venue"
+        value: "The Troubadour"
+  - name: "Vegas Kings at The Troubadour (2008-09-05)"
+    properties:
+      - key: "Venue"
+        value: "The Troubadour"
+  - name: "Veya at The Troubadour (gig photo)"
+    properties:
+      - key: "venue"
+        value: "The Troubadour"

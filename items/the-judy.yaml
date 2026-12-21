@@ -1,0 +1,16 @@
+items:
+  - name: "The Judy"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2008/09/lastish-rational-academy-show.html"
+        extra: "a gig post naming this venue"
+  - name: "The Rational Academy at The Judy (2008-09-11)"
+    properties:
+      - key: "Venue"
+        value: "The Judy"

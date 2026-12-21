@@ -1,0 +1,78 @@
+items:
+  - name: "Chucknee"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Phill Wilson"
+      - key: "Bandcamp-url"
+        value: "https://chucknee.bandcamp.com/"
+        extra: "Source: MusicBrainz https://musicbrainz.org/artist/9f38c89c-b3e4-49bf-95cc-acdd2fa7c04a (matched: Brisbane/Queensland area)"
+  - name: "(re)pulse (Chucknee album)"
+    properties:
+      - key: "Band"
+        value: "Chucknee"
+  - name: "ashiato (Chucknee album)"
+    properties:
+      - key: "Band"
+        value: "Chucknee"
+  - name: "danpen (Chucknee single)"
+    properties:
+      - key: "Band"
+        value: "Chucknee"
+  - name: "demos (2005 - 2019) (Chucknee album)"
+    properties:
+      - key: "Band"
+        value: "Chucknee"
+  - name: "disks are inserted into the drive thus: (Chucknee EP)"
+    properties:
+      - key: "Band"
+        value: "Chucknee"
+  - name: "dolls of doom (Chucknee album)"
+    properties:
+      - key: "Band"
+        value: "Chucknee"
+  - name: "drunkle (Chucknee album)"
+    properties:
+      - key: "Band"
+        value: "Chucknee"
+  - name: "ep 5 (Chucknee album)"
+    properties:
+      - key: "Band"
+        value: "Chucknee"
+  - name: "in your car (Chucknee single)"
+    properties:
+      - key: "Band"
+        value: "Chucknee"
+  - name: "live at the tivoli (Chucknee EP)"
+    properties:
+      - key: "Band"
+        value: "Chucknee"
+  - name: "piano/key/mechanism (Chucknee EP)"
+    properties:
+      - key: "Band"
+        value: "Chucknee"
+  - name: "pulse (Chucknee album)"
+    properties:
+      - key: "Band"
+        value: "Chucknee"
+  - name: "six rounds of joy (Chucknee album)"
+    properties:
+      - key: "Band"
+        value: "Chucknee"
+  - name: "strange tale from east of the river (Chucknee album)"
+    properties:
+      - key: "Band"
+        value: "Chucknee"
+  - name: "the beast of yucca flats (Chucknee album)"
+    properties:
+      - key: "Band"
+        value: "Chucknee"
+  - name: "the iddy biddy big time polka band polka (Chucknee album)"
+    properties:
+      - key: "Band"
+        value: "Chucknee"

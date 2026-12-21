@@ -1,0 +1,33 @@
+items:
+  - name: "Blue Wine"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Michael Brackenridge"
+      - key: "Member"
+        value: "Thomas Madden"
+      - key: "Member"
+        value: "Ben Tolliday"
+      - key: "Member"
+        value: "Kahl Monticone"
+      - key: "Member"
+        value: "Arom Bleeker"
+  - name: "4ZZZ Hot 100 1999"
+    properties:
+      - key: "Chart-Band"
+        value: "Blue Wine"
+        extra: "66"
+  - name: "4ZZZ Hot 100 2000"
+    properties:
+      - key: "Chart-Band"
+        value: "Blue Wine"
+        extra: "87"
+  - name: "4ZZZ Market Day (23 October 1999)"
+    properties:
+      - key: "Band"
+        value: "Blue Wine"

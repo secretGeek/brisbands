@@ -1,0 +1,12 @@
+items:
+  - name: "The Unreleased Demos: 1989"
+    extra: "BMG catalogue credit: Purple Avengers"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Purple Avengers"

@@ -1,0 +1,19 @@
+items:
+  - name: "Sump"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Paul Newsome"
+      - key: "Member"
+        value: "Michael Isen"
+      - key: "Member"
+        value: "Deb Cavallero"
+  - name: "4ZZZ Market Day (18 February 1995)"
+    properties:
+      - key: "Band"
+        value: "Sump"

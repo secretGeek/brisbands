@@ -1,0 +1,34 @@
+items:
+  - name: "Nigel Bennet Burns guitars recollection 2450"
+    extra: |-
+      I too am a child of the Sixties, and played in bands in the UK, from 1961 to 1965
+      My reason for this message is that because of my love of Music, and guitars i have recently become the Sole Australian Distributor for Burns Guitars.
+      Although we have retailers in Western Australia, i do not have any in the Eastern States.
+      If anyone out there is interested in these Iconic Guitars, they can contact me direct for a super deal.
+
+      Kind Regards
+
+      Nigel Bennett
+      Bennett Musical Industries
+      Perth,  WA
+      0428 020 628
+      bennettmn@bigpond.com
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Author"
+        value: "Nigel Bennett"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=2450"
+      - key: "Band"
+        value: "Nigel Bennet Burns guitars"
+      - key: "Verified"
+        value: "fact"
+      - key: "Keywords"
+        value: "Burns Guitars distributor"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=2450"

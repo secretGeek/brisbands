@@ -1,0 +1,17 @@
+items:
+  - name: "Frank'n'Stein"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "David McCormack"
+      - key: "Member"
+        value: "Ian Wadley"
+      - key: "Member"
+        value: "Dylan McCormack"
+      - key: "Member"
+        value: "Robert Moore"

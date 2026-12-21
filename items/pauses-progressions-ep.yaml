@@ -1,0 +1,12 @@
+items:
+  - name: "Pauses & Progressions [EP]"
+    extra: "BMG catalogue credit: The Cool Calm Collective"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "The Cool Calm Collective"

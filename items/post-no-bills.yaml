@@ -1,0 +1,34 @@
+items:
+  - name: "Post No Bills"
+    extra: "BMG catalogue credit: Post No Bills"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Post No Bills"
+  - name: "4ZZZ Hot 100 1986"
+    properties:
+      - key: "Chart-Band"
+        value: "Post No Bills"
+        extra: "64"
+      - key: "Chart-Band"
+        value: "Post No Bills"
+        extra: "90"
+  - name: "4ZZZ Hot 100 1987"
+    properties:
+      - key: "Chart-Band"
+        value: "Post No Bills"
+        extra: "93"
+  - name: "4ZZZ Hot 100 1988"
+    properties:
+      - key: "Chart-Band"
+        value: "Post No Bills"
+        extra: "15"
+  - name: "Rare / Unreleased"
+    properties:
+      - key: "Band"
+        value: "Post No Bills"

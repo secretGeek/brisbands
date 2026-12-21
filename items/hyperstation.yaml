@@ -1,0 +1,17 @@
+items:
+  - name: "Hyperstation"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Andrew Tuttle"
+      - key: "Member"
+        value: "Steve Jarman"
+      - key: "Member"
+        value: "Gene Kimlin"
+      - key: "Member"
+        value: "Mark Perry"

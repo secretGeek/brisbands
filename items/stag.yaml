@@ -1,0 +1,19 @@
+items:
+  - name: "Stag"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Dan Baebler"
+      - key: "Member"
+        value: "Jason Cassidy"
+      - key: "Member"
+        value: "Tony Giacca"
+  - name: "Stag at Woodland (2011-11-11)"
+    properties:
+      - key: "Band"
+        value: "Stag"

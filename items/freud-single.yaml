@@ -1,0 +1,12 @@
+items:
+  - name: "Freud [Single]"
+    extra: "BMG catalogue credit: The Sharks"
+    properties:
+      - key: "Category"
+        value: "Single"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "The Sharks"

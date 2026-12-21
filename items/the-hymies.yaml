@@ -1,0 +1,21 @@
+items:
+  - name: "The Hymies"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Otto"
+  - name: "4ZZZ Hot 100 2002"
+    properties:
+      - key: "Chart-Band"
+        value: "The Hymies"
+        extra: "73"
+  - name: "4ZZZ Hot 100 2006"
+    properties:
+      - key: "Chart-Band"
+        value: "The Hymies"
+        extra: "17"

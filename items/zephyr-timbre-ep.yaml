@@ -1,0 +1,12 @@
+items:
+  - name: "Zephyr Timbre [EP]"
+    extra: "BMG catalogue credit: Zephyr Timbre"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Zephyr Timbre"

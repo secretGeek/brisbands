@@ -1,0 +1,61 @@
+items:
+  - name: "The Rational Academy"
+    properties:
+      - key: "attachment"
+        value: "the-rational-academy-photo.jpg"
+      - key: "Attachment-source-url"
+        value: "https://therationalacademy.bandcamp.com/"
+      - key: "Attachment-source-site"
+        value: "https://therationalacademy.bandcamp.com"
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Meredith McHugh"
+      - key: "Member"
+        value: "Ben Thompson"
+      - key: "Member"
+        value: "Nicola Pheonix"
+      - key: "Wikidata"
+        value: "Q7759473"
+        extra: "Source: MusicBrainz https://musicbrainz.org/artist/65621f5c-8204-4827-a3d1-2dbe0c743e5b (matched: Australian)"
+  - name: "4ZZZ Hot 100 2009"
+    properties:
+      - key: "Chart-Band"
+        value: "The Rational Academy"
+        extra: "80"
+  - name: "The Rational Academy at Island Ct Lane (2010-06-18)"
+    properties:
+      - key: "Band"
+        value: "The Rational Academy"
+  - name: "The Rational Academy at The Clubhouse (2009-12-18)"
+    properties:
+      - key: "Band"
+        value: "The Rational Academy"
+  - name: "The Rational Academy at The Judy (2008-09-11)"
+    properties:
+      - key: "Band"
+        value: "The Rational Academy"
+  - name: "The Rational Academy at The Step Inn (2009-11-27)"
+    properties:
+      - key: "Band"
+        value: "The Rational Academy"
+  - name: "The Rational Academy at The Step Inn (2010-04-01)"
+    properties:
+      - key: "Band"
+        value: "The Rational Academy"
+  - name: "The Rational Academy at The Troubadour (2008-08-23)"
+    properties:
+      - key: "Band"
+        value: "The Rational Academy"
+  - name: "The Rational Academy at The Waiting Room (2011-10-22)"
+    properties:
+      - key: "Band"
+        value: "The Rational Academy"
+  - name: "The Rational Academy at The Zoo (2008-08-15)"
+    properties:
+      - key: "Band"
+        value: "The Rational Academy"

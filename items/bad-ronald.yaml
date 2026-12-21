@@ -1,0 +1,21 @@
+items:
+  - name: "Bad Ronald"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Rollo"
+      - key: "Member"
+        value: "Scott Melville"
+  - name: "Bad Ronald recollection 40"
+    properties:
+      - key: "Band"
+        value: "Bad Ronald"
+  - name: "Burning the Story Bridge"
+    properties:
+      - key: "Band"
+        value: "Bad Ronald"

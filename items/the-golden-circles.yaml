@@ -1,0 +1,19 @@
+items:
+  - name: "The Golden Circles"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Deb Cavallero"
+      - key: "Member"
+        value: "Leon Dufficy"
+      - key: "Member"
+        value: "Ben Tolliday"
+  - name: "4ZZZ Market Day (17 December 2005)"
+    properties:
+      - key: "Band"
+        value: "The Golden Circles"

@@ -1,0 +1,12 @@
+items:
+  - name: "All Fall Down"
+    extra: "Queensland police corruption history."
+    properties:
+      - key: "Category"
+        value: "Book"
+      - key: "author"
+        value: "Matthew Condon"
+      - key: "first-published"
+        value: "2015"
+      - key: "topic"
+        value: "Brisbane cultural history"

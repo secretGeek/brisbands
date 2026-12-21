@@ -1,0 +1,70 @@
+items:
+  - name: "David McCormack"
+    extra: "> Bandit's voice, singer in CuStard, Roidz and TRS80. Music, videos and more."
+    properties:
+      - key: "Bandcamp-url"
+        value: "https://davidmccormack.bandcamp.com"
+      - key: "Linktree-url"
+        value: "https://linktr.ee/davidmccormack55"
+      - key: "Instagram-url"
+        value: "https://www.instagram.com/davidmccormackofficial"
+      - key: "TikTok-url"
+        value: "https://www.tiktok.com/@david.mccormack.55"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/@daskong"
+      - key: "Category"
+        value: "Musician"
+  - name: "4ZZZ Hot 100 2008"
+    properties:
+      - key: "Chart-Band"
+        value: "David McCormack"
+        extra: "77"
+  - name: "Clag"
+    properties:
+      - key: "Member"
+        value: "David McCormack"
+  - name: "Computor"
+    properties:
+      - key: "Member"
+        value: "David McCormack"
+  - name: "Cow"
+    properties:
+      - key: "Member"
+        value: "David McCormack"
+  - name: "Custard"
+    properties:
+      - key: "Member"
+        value: "David McCormack"
+        extra: "lead vocals, guitar"
+  - name: "Custard Gun"
+    properties:
+      - key: "Member"
+        value: "David McCormack"
+  - name: "Frank'n'Stein"
+    properties:
+      - key: "Member"
+        value: "David McCormack"
+  - name: "Miami"
+    properties:
+      - key: "Member"
+        value: "David McCormack"
+  - name: "Pig City at the University of Queensland (ticket)"
+    properties:
+      - key: "Band"
+        value: "David McCormack"
+  - name: "The Poloroids"
+    properties:
+      - key: "Member"
+        value: "David McCormack"
+  - name: "The Titanics"
+    properties:
+      - key: "Member"
+        value: "David McCormack"
+  - name: "Warm Nights"
+    properties:
+      - key: "Member"
+        value: "David McCormack"
+  - name: "Who's Gerald?"
+    properties:
+      - key: "Member"
+        value: "David McCormack"

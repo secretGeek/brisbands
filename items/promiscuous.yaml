@@ -1,0 +1,39 @@
+items:
+  - name: "Promiscuous"
+    properties:
+      - key: "attachment"
+        value: "promiscuous-artwork.jpg"
+        extra: "Release artwork for Symbiosis"
+      - key: "Attachment-source-url"
+        value: "https://thebmg.bandcamp.com/album/symbiosis"
+      - key: "Attachment-source-site"
+        value: "https://thebmg.bandcamp.com"
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Tony Garret"
+  - name: "¿Cuánto Vale?"
+    properties:
+      - key: "Band"
+        value: "Promiscuous"
+  - name: "4ZZZ Hot 100 2002"
+    properties:
+      - key: "Chart-Band"
+        value: "Promiscuous"
+        extra: "55"
+  - name: "4ZZZ Market Day (26 October 2002)"
+    properties:
+      - key: "Band"
+        value: "Promiscuous"
+  - name: "Livid (2003)"
+    properties:
+      - key: "Band"
+        value: "Promiscuous"
+  - name: "Symbiosis"
+    properties:
+      - key: "Band"
+        value: "Promiscuous"

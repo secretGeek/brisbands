@@ -1,0 +1,12 @@
+items:
+  - name: "The Reveels LP"
+    extra: "BMG catalogue credit: The Reveels"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "The Reveels"

@@ -1,0 +1,20 @@
+items:
+  - name: "The Clouds"
+    properties:
+      - key: "attachment"
+        value: "the-clouds-photo.jpg"
+      - key: "Attachment-source-url"
+        value: "https://au.rollingstone.com/music/music-news/the-clouds-penny-century-30th-anniversary-tour-38825/"
+      - key: "Attachment-source-site"
+        value: "https://au.rollingstone.com"
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Member"
+        value: "Jody"
+  - name: "Discrespective"
+    properties:
+      - key: "Band"
+        value: "The Clouds"
+        extra: "Disc 2, track 12"

@@ -1,0 +1,15 @@
+items:
+  - name: "The B-Sides"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "John Swingle"
+      - key: "Member"
+        value: "Trevor Ludlow"
+      - key: "Member"
+        value: "Jason Cassidy"

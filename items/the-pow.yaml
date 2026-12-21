@@ -1,0 +1,16 @@
+items:
+  - name: "The POW"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2015/01/some-prince-of-wales-sets.html"
+        extra: "a gig post naming this venue"
+  - name: "Giants of Science at The POW (2015-01-17)"
+    properties:
+      - key: "Venue"
+        value: "The POW"

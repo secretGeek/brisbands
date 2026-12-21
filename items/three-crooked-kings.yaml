@@ -1,0 +1,12 @@
+items:
+  - name: "Three Crooked Kings"
+    extra: "Queensland police corruption history."
+    properties:
+      - key: "Category"
+        value: "Book"
+      - key: "author"
+        value: "Matthew Condon"
+      - key: "first-published"
+        value: "2013"
+      - key: "topic"
+        value: "Brisbane cultural history"

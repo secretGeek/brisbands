@@ -1,0 +1,31 @@
+items:
+  - name: "Heinz recollection 71"
+    extra: |-
+      Teen City at Red Hill was originally a picture theatre, and later turned into the Red Hill Skating Arena.  But for a while, it rivalled TC's as the place to head for.  It was big in size, and it had some good acts.  One I remember seeing was Heinz, who had something of a sosl career although he really didn't have a strong singing voice.  He was from the UK, and had been a member of the Tornadoes, who had a huge hit with the instrumental "Telstar".  Heinz' own hits included "Just Like Eddie" (a tribute to rocker Eddie Cochran), "Country Boy Love", and "Long Tall Jack".
+
+      One top Australian group to play often at Teen City was the Bowery Boys, who became Mike Furber and the Boys.
+
+      Teen City was also famous for a huge but reasonably mild bouncer there, known to all as "Tiny".
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=71"
+      - key: "Band"
+        value: "Heinz"
+      - key: "Band"
+        value: "The Bowery Boys"
+      - key: "Venue"
+        value: "Teen City"
+      - key: "Decade"
+        value: "1960s"
+      - key: "Verified"
+        value: "possible"
+      - key: "Keywords"
+        value: "The Tornadoes, Teen City,Red Hill Skating Rink"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=71"

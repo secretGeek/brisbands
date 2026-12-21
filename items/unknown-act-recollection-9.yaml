@@ -1,0 +1,27 @@
+items:
+  - name: "Unknown Act recollection 9"
+    extra: |-
+      I was doing my first ever review for a Uni paper, you know, you write 400 words and you get in for free (well supposedly).  I was supposed to review this band at Amyls Nitespace, which was in the National Hotel, 502 Queen Street, don't go looking for it,.. it was pulled down years ago to make way for a culturally neccessary office building.
+
+      Anyway the band was great, fucking excellent infact,.. but they never got their review, 'cause to this day, I haven't got a clue as to who they were.......
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=9"
+      - key: "Band"
+        value: "Unknown Act"
+      - key: "Venue"
+        value: "Amyls Nitespace"
+      - key: "Year"
+        value: "1985"
+      - key: "Verified"
+        value: "Unverified"
+      - key: "Keywords"
+        value: "4zzz amyls nitespace national hotel queen st uni paper journalist"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=9"

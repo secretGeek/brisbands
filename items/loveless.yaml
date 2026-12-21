@@ -1,0 +1,21 @@
+items:
+  - name: "Loveless"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Quentin Brown"
+      - key: "Member"
+        value: "Gillian Bright"
+  - name: "BNE - The Definitive Archive (Compilation)"
+    properties:
+      - key: "Band"
+        value: "Loveless"
+  - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
+    properties:
+      - key: "Band"
+        value: "Loveless"

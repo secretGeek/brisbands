@@ -1,0 +1,12 @@
+items:
+  - name: "I Know You Are But What Am I?"
+    extra: "BMG catalogue credit: The Melniks"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "The Melniks"

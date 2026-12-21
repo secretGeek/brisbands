@@ -1,0 +1,28 @@
+items:
+  - name: "black night recollection 2430"
+    extra: |-
+      BLACK NIGHT- a top Brisbane band 1973-74
+      Did shows with Johnny O'Keefe, John Farnham, Gerry and The Pacemakers, Ronnie Burns and many top acts from that era.
+       Venues--Jet Club,Bonny View Hotel, major football clubs.
+       A top backing and dance band.
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=2430"
+      - key: "Band"
+        value: "black night"
+      - key: "Venue"
+        value: "jet club the valley;Bonney View Hotel"
+      - key: "Year"
+        value: "1973"
+      - key: "Verified"
+        value: "probable"
+      - key: "Keywords"
+        value: "Brisbane band"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=2430"

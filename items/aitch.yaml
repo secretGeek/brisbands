@@ -1,0 +1,17 @@
+items:
+  - name: "Aitch"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Mark Brown"
+      - key: "Member"
+        value: "Ian Sheward"
+      - key: "Member"
+        value: "Hugh Thomson"
+      - key: "Member"
+        value: "Patrick Thomson"

@@ -1,0 +1,29 @@
+items:
+  - name: "X-Men recollection 61"
+    extra: |-
+      The X-Men were booked to play a series of gigs at the Caxton St hall behind the restaurents.   There was another band on first and then us.  Grant McClennan and Robert Foster were there and wanted to play.  They arranged to play between the bands and borrowed our drummer.  This happened on a couple of ocassions.  
+
+      I got told later thats how they ngot the name "The Go Betweens".  I don't know if this is true or not but its an interesting story.
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=61"
+      - key: "Band"
+        value: "X-Men"
+      - key: "Venue"
+        value: "Caxton St"
+      - key: "Year"
+        value: "1977"
+      - key: "Verified"
+        value: "Unverified"
+      - key: "Keywords"
+        value: "Caxton Street Gigs"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=61"
+      - key: "Band"
+        value: "The Go-Betweens"

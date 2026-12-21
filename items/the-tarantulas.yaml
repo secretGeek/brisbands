@@ -1,0 +1,18 @@
+items:
+  - name: "The Tarantulas"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Stephen Parker"
+      - key: "Member"
+        value: "Heinz"
+        extra: "(Not From There/Nightstick)"
+      - key: "Member"
+        value: "Adam Scott"
+      - key: "Member"
+        value: "Xavier Poropat"

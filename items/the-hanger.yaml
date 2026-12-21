@@ -1,0 +1,16 @@
+items:
+  - name: "The Hanger"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2011/03/nova-scotia-lp-launch.html"
+        extra: "a gig post naming this venue"
+  - name: "Arbuckle at The Hanger (2011-02-26)"
+    properties:
+      - key: "Venue"
+        value: "The Hanger"

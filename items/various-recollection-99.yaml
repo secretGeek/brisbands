@@ -1,0 +1,81 @@
+items:
+  - name: "Various recollection 99"
+    extra: |-
+      Page from Musicians' Union Queensland Golden Jubilee Magazine in 1961, reproduced in Jim Burke's Wobbly Boots
+
+      WHERE THE BANDS WERE PLAYING:
+
+      Cloudland Ballroom: Tich. Ray;
+      Ritz Ballroom: Johnny Ungerer;
+      Lennons (Brisbane): Bert Waller;
+      Bellevue Hotel: Lou Meacham;
+      Hotel Cecil: Percy Garner;
+      Library Hall South Brisbane: Edna Bettaway and Alf Burnam;
+      Lands Office Hotel: George Lawrence;
+      Pelican Tavern: Varsity Five plus;
+      Two &mdash; Aheppa Hall: The Planets; 
+      Police Boys Club City: Jim Purdie;
+      Police Boys Club Gabba: The Corvettes;
+      Capalaba Hotel: Jean Wallace;
+      Bonny View Hotel: Jim Burke;
+      Country Club Hotel: Horrie Ridley;
+      National Hotel Brisbane: Nev Jones;
+      Railway Hotel Gabba: Ev. Axelby;
+      Camp Hill Hotel: Bernie Kempster;
+      Kedron Memorial Hall: Harry Symes;
+      Milton Tennis Court: Dai. McLean;
+      29 Murray Street: Milicent Greeves;
+      Fairview Lounge: Cyril Witham;
+      Wanganui Gardens: Rene Baker;
+      Waterside Workers Union: Jan Price;
+      Blind Institute: Norm Barns;
+      Channel Nine: Joe Allen and Wilbur Kentwell;
+      Channel Seven: Maurice Dowden and Clyde Collins;
+      Tommy's Restaurant: Stan Walker;
+      La Boheme: Billie Blackmore;
+      Treasury Hotel: Joe Altoff;
+      Manhattan: Graham Fitzpatrick;
+      Boyceland Hotel: Mike Tyler;
+      Agricultural Hall Ipswich: Ken Malloy;
+      Stones Corner Hotel: Chas. Winning;
+      Surfers Paradise Hotel: Stan Bourne;
+      Danceland Coolangatta: Billo Smith:
+      Chevron: Maori High Quins;
+      Nosh Bar: Eris Veneske;
+      Queensland Hotel Coolangatta: Alan Keleher;
+      Hotel Grande Labrador: Jeff Smith;
+      Beachcomer: Don Bennett;
+      Hayman Island: Duo Morenos;
+      Trocadero Cairns: R Donnelly;
+      Queens Hotel Townsville: Bernie Henry;
+      Hotel Allen Townsville: Chas. Lees;
+      Strand Hotel Cairns:Len Davis;
+      AWU Hall Townsville: Grace Newman;
+      Lennons Toowoomba: Col. Weimers;
+      RSL Hall Toowoomba: Erin O'Loughlin;
+      Magnetic Island: R.Stokes;
+      Rowes Caf': Bill Maher;
+      Edinburgh Castle Hotel: Marie Cusack;
+      Sands Hotel Cleverland: Ray Sparkes;
+      Osborne Hotel Sandgate: Henry Seymour.
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=99"
+      - key: "Band"
+        value: "Various"
+      - key: "Venue"
+        value: "Queensland venues"
+      - key: "Year"
+        value: "1961"
+      - key: "Verified"
+        value: "probable"
+      - key: "Keywords"
+        value: "1961"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=99"

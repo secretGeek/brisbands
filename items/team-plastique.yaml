@@ -1,0 +1,48 @@
+items:
+  - name: "Team Plastique"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Spotify-url"
+        value: "https://open.spotify.com/artist/2TUWWQhugeSsTvLgNS5WQt"
+        extra: "Source: MusicBrainz https://musicbrainz.org/artist/d2aaba0d-8270-4b49-ba87-bca32a2d880c (matched: Australian)"
+      - key: "Apple-Music-url"
+        value: "https://music.apple.com/au/artist/213833936"
+        extra: "Source: MusicBrainz https://musicbrainz.org/artist/d2aaba0d-8270-4b49-ba87-bca32a2d880c (matched: Australian)"
+      - key: "SoundCloud-url"
+        value: "https://soundcloud.com/teamplastiqueremixes"
+        extra: "Source: MusicBrainz https://musicbrainz.org/artist/d2aaba0d-8270-4b49-ba87-bca32a2d880c (matched: Australian)"
+  - name: "4ZZZ Hot 100 2002"
+    properties:
+      - key: "Chart-Band"
+        value: "Team Plastique"
+        extra: "91"
+  - name: "4ZZZ Hot 100 2003"
+    properties:
+      - key: "Chart-Band"
+        value: "Team Plastique"
+        extra: "42"
+      - key: "Chart-Band"
+        value: "Team Plastique"
+        extra: "78"
+  - name: "4ZZZ Hot 100 2004"
+    properties:
+      - key: "Chart-Band"
+        value: "Team Plastique"
+        extra: "71"
+  - name: "4ZZZ Market Day (26 October 2002)"
+    properties:
+      - key: "Band"
+        value: "Team Plastique"
+  - name: "BNE - The Definitive Archive (Compilation)"
+    properties:
+      - key: "Band"
+        value: "Team Plastique"
+  - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
+    properties:
+      - key: "Band"
+        value: "Team Plastique"

@@ -1,0 +1,12 @@
+items:
+  - name: "Collapse Into Autumn"
+    extra: "BMG catalogue credit: I Am Vertical"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "I Am Vertical"

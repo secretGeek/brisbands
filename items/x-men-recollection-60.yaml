@@ -1,0 +1,29 @@
+items:
+  - name: "X-Men recollection 60"
+    extra: |-
+      I was playing with the X-Men living in Auchenflower.  In the house next to me lived Lindy Morrison who went onto to join the Go Betweens.  Lindy and I used to get together and jam from time to time.  A lot of actors and people active in civil liberties at the time used to drop by Lindy's place, eg, Geoffery Rush and David Gittins.  
+
+      David Gittins (an Englishman who later became Red Stripe in the Flying Picketts) was an organiser for a dance to raise money for civil liberties.  This was the time of the demonstration bans and heavy police tactics so it was moiuch more serious in those days.
+
+      Anyhow he booked us on the bill at the uni.  I can't remeber who the other bands were but they were pretty boring and not punk.  We came on for a short set and played Ramones style r'n'r.  David got a group of people together and started marching and before you knew it, everyone was holding a "street march" around the hall while we played.  It was a lot of fun.
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=60"
+      - key: "Band"
+        value: "X-Men"
+      - key: "Venue"
+        value: "U 0f Q"
+      - key: "Year"
+        value: "1977"
+      - key: "Verified"
+        value: "Unverified"
+      - key: "Keywords"
+        value: "Civil Liberties Gig"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=60"

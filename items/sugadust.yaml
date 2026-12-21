@@ -1,0 +1,14 @@
+items:
+  - name: "Sugadust"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Evelyn Golding"
+      - key: "Member"
+        value: "Mirko"
+        extra: "(Sekiden)"

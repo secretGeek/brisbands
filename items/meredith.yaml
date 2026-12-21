@@ -1,0 +1,16 @@
+items:
+  - name: "Meredith"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2011/01/meredith-music-festival-2010.html"
+        extra: "a gig post naming this venue"
+  - name: "Custard at Meredith (2010-12-11)"
+    properties:
+      - key: "Venue"
+        value: "Meredith"

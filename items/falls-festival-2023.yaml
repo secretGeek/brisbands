@@ -1,0 +1,16 @@
+items:
+  - name: "Falls Festival 2023"
+    properties:
+      - key: "Category"
+        value: "Festival"
+      - key: "Festival-series"
+        value: "Falls Festival"
+      - key: "Year"
+        value: "2023"
+      - key: "Source"
+        value: "Wikipedia"
+      - key: "Source-site"
+        value: "https://en.wikipedia.org"
+      - key: "Source-url"
+        value: "https://en.wikipedia.org/wiki/Falls_Festival"
+        extra: "line-up in section “2023”"

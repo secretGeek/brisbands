@@ -1,0 +1,26 @@
+items:
+  - name: "DJ Bill Gates recollection 2436"
+    extra: |-
+      This was the precursor of the discoteque - no flashing lights or booze - just the best rock dance discs played through big speakers at high volume on the banks of the Brisbane River every Wednesday and Friday night.  Refreshments exclusively Coca Cola.  The Boathouse burned down on a Saturday night in 1968.   The disc jockey Bill Gates was told the news as he stepped out of a Lotus race car at Surfer's Paradise on a Sunday morning.
+      Many rock stars made a non performing appearance at the Boathouse over the years including Johnny O'Keefe, Dig Richards, the Bee Gees, Tommy Steele, Robbie Porter etc.
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=2436"
+      - key: "Band"
+        value: "DJ Bill Gates"
+      - key: "Venue"
+        value: "O'Connor Boathouse"
+      - key: "Decade"
+        value: "1960s"
+      - key: "Verified"
+        value: "probable"
+      - key: "Keywords"
+        value: "Rock'n'Roll Record hop for teens"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=2436"

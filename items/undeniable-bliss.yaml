@@ -1,0 +1,12 @@
+items:
+  - name: "Undeniable Bliss"
+    extra: "BMG catalogue credit: Frank's Fishbowl"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Frank's Fishbowl"

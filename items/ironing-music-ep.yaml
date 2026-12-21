@@ -1,0 +1,12 @@
+items:
+  - name: "Ironing Music [EP]"
+    extra: "BMG catalogue credit: Ironing Music"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Ironing Music"

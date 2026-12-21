@@ -1,0 +1,12 @@
+items:
+  - name: "Spare Parts For Broken Hearts [EP]"
+    extra: "BMG catalogue credit: Biro"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Biro"

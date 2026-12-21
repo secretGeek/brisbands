@@ -1,0 +1,31 @@
+items:
+  - name: "Amber recollection 2387"
+    extra: |-
+      Amber a 5 piece contep rock/blues band played the surf clubhouse with a band called Vision in late 69.Lyn Field did a few guest songs before going on to bigger and better things with a new band.
+
+      Vision was Clive Dunham, Dave Aust, Bruce Fraser, Mike Preston, John Hansen.
+      Amber was Paul Carroll, Paul Carroll, Mick Mostratos, Dave Cook, Chris Reid.
+      Two guys named Paul Carroll in the same band was a bit novel.
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=2387"
+      - key: "Band"
+        value: "Amber"
+      - key: "Band"
+        value: "Vision"
+      - key: "Venue"
+        value: "Alexandra Headlands Surf Lfe saving Club"
+      - key: "Year"
+        value: "1969"
+      - key: "Verified"
+        value: "probable"
+      - key: "Keywords"
+        value: "Paul Carroll,Lyn Field"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=2387"

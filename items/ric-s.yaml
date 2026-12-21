@@ -1,0 +1,37 @@
+items:
+  - name: "Ric's"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2011/04/giants-of-science.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2010/06/mardi-lumsden-rising-seas.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2009/09/little-lovers-extra-foxx.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2008/11/nintynine.html"
+        extra: "a gig post naming this venue"
+  - name: "Extrafoxx at Ric's (2009-08-29)"
+    properties:
+      - key: "Venue"
+        value: "Ric's"
+  - name: "Giants of Science at Ric's (2011-03-25)"
+    properties:
+      - key: "Venue"
+        value: "Ric's"
+  - name: "Ninety-Nine at Ric's (2008-11-16)"
+    properties:
+      - key: "Venue"
+        value: "Ric's"
+  - name: "Texas Tea at Ric's (2010-05-29)"
+    properties:
+      - key: "Venue"
+        value: "Ric's"

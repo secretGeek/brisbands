@@ -1,0 +1,17 @@
+items:
+  - name: "Clone"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Maureen Hansen"
+      - key: "Member"
+        value: "Suzi Hansen"
+      - key: "Member"
+        value: "John Lowery"
+      - key: "Member"
+        value: "Mark Lowery"

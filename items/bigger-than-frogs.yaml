@@ -1,0 +1,12 @@
+items:
+  - name: "Bigger Than Frogs"
+    extra: "BMG catalogue credit: Every Man And His Llama"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Every Man And His Llama"

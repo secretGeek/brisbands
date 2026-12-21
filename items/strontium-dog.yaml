@@ -1,0 +1,19 @@
+items:
+  - name: "Strontium Dog"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Greg Hilliard"
+  - name: "4ZZZ Market Day (10 March 1990)"
+    properties:
+      - key: "Band"
+        value: "Strontium Dog"
+  - name: "Fuck The White Race"
+    properties:
+      - key: "Band"
+        value: "Strontium Dog"

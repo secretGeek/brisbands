@@ -1,0 +1,28 @@
+items:
+  - name: "The Five recollection 69"
+    extra: |-
+      Probably Brisbanes top group of the sixties.........but too hard to get along with.....ego problems.......band was full of children.........(not seriously) the band did not know the business at all
+      Band Members.........Barry Pearson Ron Williams Ian Jacobs Peter Thompson Andrew Paradise Stan Lenz
+
+      Barry Pearson
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Author"
+        value: "Barry Pearson"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=69"
+      - key: "Band"
+        value: "The Five"
+      - key: "Venue"
+        value: "The De Brazil (DBs)"
+      - key: "Verified"
+        value: "possible"
+      - key: "Keywords"
+        value: "The Five"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=69"

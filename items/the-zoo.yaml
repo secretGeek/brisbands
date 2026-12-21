@@ -1,0 +1,84 @@
+items:
+  - name: "The Zoo"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2023/11/there-is-always-past.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2010/06/blank.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2009/01/i-have-been-naughty-boy.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2008/10/drones.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2008/08/stranded-cd-launch-at-zoo.html"
+        extra: "a gig post naming this venue"
+  - name: "2005-10-20 - King Mungi - The Zoo"
+    properties:
+      - key: "Venue"
+        value: "The Zoo"
+  - name: "2006-02-24 - King Mungi - The Zoo"
+    properties:
+      - key: "Venue"
+        value: "The Zoo"
+  - name: "Audience for The Go-Betweens at The Zoo (gig photo)"
+    properties:
+      - key: "venue"
+        value: "The Zoo"
+  - name: "Chopper Division at The Zoo (2010-06-19)"
+    properties:
+      - key: "Venue"
+        value: "The Zoo"
+  - name: "Gin Club at The Zoo (2008-10-25)"
+    properties:
+      - key: "Venue"
+        value: "The Zoo"
+  - name: "Hateman, Daisygrinders and The Melniks at The Zoo (flyer)"
+    properties:
+      - key: "venue"
+        value: "The Zoo"
+  - name: "Indie Brisbane"
+    properties:
+      - key: "Venue"
+        value: "The Zoo"
+  - name: "Kate Miller-Heidke at The Zoo (gig photo)"
+    properties:
+      - key: "venue"
+        value: "The Zoo"
+  - name: "RÜFÜS audience at The Zoo (gig photo)"
+    properties:
+      - key: "venue"
+        value: "The Zoo"
+  - name: "Sekiden at The Zoo (2008-12-20)"
+    properties:
+      - key: "Venue"
+        value: "The Zoo"
+  - name: "Strange nightclub at The Zoo (flyer)"
+    properties:
+      - key: "venue"
+        value: "The Zoo"
+  - name: "The Go-Betweens onstage at The Zoo (gig photo)"
+    properties:
+      - key: "venue"
+        value: "The Zoo"
+  - name: "The Grates at The Zoo (2007-12-11)"
+    properties:
+      - key: "Venue"
+        value: "The Zoo"
+  - name: "The Rational Academy at The Zoo (2008-08-15)"
+    properties:
+      - key: "Venue"
+        value: "The Zoo"
+  - name: "The Rooftops at The Zoo (gig photo)"
+    properties:
+      - key: "venue"
+        value: "The Zoo"

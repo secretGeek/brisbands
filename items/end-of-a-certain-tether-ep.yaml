@@ -1,0 +1,12 @@
+items:
+  - name: "End Of A Certain Tether [EP]"
+    extra: "BMG catalogue credit: Broken Puzzle"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Broken Puzzle"

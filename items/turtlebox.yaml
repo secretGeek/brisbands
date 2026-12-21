@@ -1,0 +1,61 @@
+items:
+  - name: "Turtlebox"
+    properties:
+      - key: "attachment"
+        value: "turtlebox-artwork.jpg"
+        extra: "Release artwork for UFO Jesus Returns [EP]"
+      - key: "Attachment-source-url"
+        value: "https://thebmg.bandcamp.com/album/ufo-jesus-returns-ep"
+      - key: "Attachment-source-site"
+        value: "https://thebmg.bandcamp.com"
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Roland Bisshop"
+      - key: "Wikidata"
+        value: "Q113967633"
+        extra: "Source: MusicBrainz https://musicbrainz.org/artist/c19bd324-9cf7-49df-b464-086dbde126a0 (matched: Brisbane/Queensland area; shared member roland bisshop)"
+  - name: "4ZZZ Hot 100 1995"
+    properties:
+      - key: "Chart-Band"
+        value: "Turtlebox"
+        extra: "59"
+  - name: "4ZZZ Market Day (19 October 1996)"
+    properties:
+      - key: "Band"
+        value: "Turtlebox"
+  - name: "4ZZZ Market Day (28–29 October 1995)"
+    properties:
+      - key: "Band"
+        value: "Turtlebox"
+        extra: "Saturday 28 October"
+  - name: "4ZZZ Market Day (29 October 1994)"
+    properties:
+      - key: "Band"
+        value: "Turtlebox"
+  - name: "Big Day Out (Gold Coast, 1996)"
+    properties:
+      - key: "Band"
+        value: "Turtlebox"
+        extra: "Listed by Wikipedia for this city. Performance unconfirmed."
+  - name: "Good Night Good Bye [EP]"
+    properties:
+      - key: "Band"
+        value: "Turtlebox"
+  - name: "Livid (1996)"
+    properties:
+      - key: "Band"
+        value: "Turtlebox"
+        extra: "Wikipedia line-up only. Performance unconfirmed."
+  - name: "Shameless Pop Songs [EP]"
+    properties:
+      - key: "Band"
+        value: "Turtlebox"
+  - name: "UFO Jesus Returns [EP]"
+    properties:
+      - key: "Band"
+        value: "Turtlebox"

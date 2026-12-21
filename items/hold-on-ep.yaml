@@ -1,0 +1,17 @@
+items:
+  - name: "Hold On [EP]"
+    extra: "BMG catalogue credit: Presidents Eleven"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Band"
+        value: "Presidents Eleven"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/album/hold-on-ep"
+      - key: "release-date"
+        value: "1986-01-01"
+        extra: "BMG listed date"
+      - key: "recording-studio"
+        value: "Suite Sixteen - The White House, Brisbane"

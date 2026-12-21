@@ -1,0 +1,14 @@
+items:
+  - name: "Bjelke-Petersen Youth / Headless Horsemen [Split]"
+    extra: "BMG catalogue credit: Bjelke-Petersen Youth;Headless Horsemen"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Bjelke-Petersen Youth"
+      - key: "Band"
+        value: "Headless Horsemen"

@@ -1,0 +1,12 @@
+items:
+  - name: "Take Me Home"
+    extra: "BMG catalogue credit: Miguel"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Miguel"

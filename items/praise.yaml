@@ -1,0 +1,12 @@
+items:
+  - name: "Praise"
+    extra: "Brisbane counterculture fiction."
+    properties:
+      - key: "Category"
+        value: "Book"
+      - key: "author"
+        value: "Andrew McGahan"
+      - key: "first-published"
+        value: "1992"
+      - key: "topic"
+        value: "Brisbane cultural history"

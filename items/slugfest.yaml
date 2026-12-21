@@ -1,0 +1,17 @@
+items:
+  - name: "Slugfest"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Jon Morris"
+      - key: "Member"
+        value: "Kellie Lloyd"
+      - key: "Member"
+        value: "Tim Steward"
+      - key: "Member"
+        value: "Jeremy Finlayson"

@@ -1,0 +1,12 @@
+items:
+  - name: "Mermaids of Tahiti"
+    extra: "BMG catalogue credit: The Swamplords"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "The Swamplords"

@@ -1,0 +1,12 @@
+items:
+  - name: "Inna Rubba Dub Manor"
+    extra: "BMG catalogue credit: Hot Rubber Glove meets Mad Professor"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Hot Rubber Glove meets Mad Professor"

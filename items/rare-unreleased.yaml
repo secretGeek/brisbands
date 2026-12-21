@@ -1,0 +1,12 @@
+items:
+  - name: "Rare / Unreleased"
+    extra: "BMG catalogue credit: Post No Bills"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Post No Bills"

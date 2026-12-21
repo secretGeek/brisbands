@@ -1,0 +1,48 @@
+items:
+  - name: "The Disables"
+    properties:
+      - key: "Category"
+        value: "Band"
+  - name: "4ZZZ Hot 100 2001"
+    properties:
+      - key: "Chart-Band"
+        value: "The Disables"
+        extra: "48"
+  - name: "4ZZZ Hot 100 2003"
+    properties:
+      - key: "Chart-Band"
+        value: "The Disables"
+        extra: "9"
+      - key: "Chart-Band"
+        value: "The Disables"
+        extra: "33"
+  - name: "4ZZZ Hot 100 2005"
+    properties:
+      - key: "Chart-Band"
+        value: "The Disables"
+        extra: "1"
+      - key: "Chart-Band"
+        value: "The Disables"
+        extra: "30"
+  - name: "4ZZZ Market Day (17 December 2005)"
+    properties:
+      - key: "Band"
+        value: "The Disables"
+  - name: "4ZZZ Market Day (21 October 2006)"
+    properties:
+      - key: "Band"
+        value: "The Disables"
+  - name: "4ZZZ Market Day (26 October 2002)"
+    properties:
+      - key: "Band"
+        value: "The Disables"
+  - name: "Livid (2002, Sydney)"
+    properties:
+      - key: "Band"
+        value: "The Disables"
+        extra: "Hordern Pavilion · scheduled 12:50 pm"
+  - name: "Livid (2002)"
+    properties:
+      - key: "Band"
+        value: "The Disables"
+        extra: "Loudmouth Stage · scheduled 12:00 pm"

@@ -1,0 +1,22 @@
+items:
+  - name: "Star Sludge"
+    extra: "BMG catalogue credit: Star Sludge"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Star Sludge"
+  - name: "4ZZZ Hot 100 2007"
+    properties:
+      - key: "Chart-Band"
+        value: "Star Sludge"
+        extra: "98"
+  - name: "4ZZZ Hot 100 2009"
+    properties:
+      - key: "Chart-Band"
+        value: "Star Sludge"
+        extra: "21"

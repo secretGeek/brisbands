@@ -1,0 +1,14 @@
+items:
+  - name: "Blood Idols/Bantha Fodder"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Angus Chapman"
+      - key: "Member"
+        value: "Paul Coleman"
+        extra: "(Van Lustbader)"

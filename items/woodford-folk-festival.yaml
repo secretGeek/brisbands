@@ -1,0 +1,13 @@
+items:
+  - name: "Woodford Folk Festival"
+    properties:
+      - key: "Category"
+        value: "Festival"
+      - key: "Wikipedia-url"
+        value: "https://en.wikipedia.org/wiki/Woodford_Folk_Festival"
+      - key: "Source"
+        value: "Wikipedia"
+      - key: "Source-site"
+        value: "https://en.wikipedia.org"
+      - key: "Source-url"
+        value: "https://en.wikipedia.org/wiki/Woodford_Folk_Festival"

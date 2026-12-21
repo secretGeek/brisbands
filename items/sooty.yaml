@@ -1,0 +1,20 @@
+items:
+  - name: "Sooty"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "James Kritzler"
+      - key: "Member"
+        value: "Adam Scott"
+      - key: "Member"
+        value: "Sarah"
+  - name: "4ZZZ Hot 100 2003"
+    properties:
+      - key: "Chart-Song"
+        value: "Sooty"
+        extra: "94"

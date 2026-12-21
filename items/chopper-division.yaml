@@ -1,0 +1,75 @@
+items:
+  - name: "Chopper Division"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Cedric Ingray"
+      - key: "Member"
+        value: "Andrew Davidson"
+      - key: "Member"
+        value: "Brad"
+  - name: "4ZZZ Hot 100 1991"
+    properties:
+      - key: "Chart-Band"
+        value: "Chopper Division"
+        extra: "1"
+      - key: "Chart-Band"
+        value: "Chopper Division"
+        extra: "11"
+  - name: "4ZZZ Hot 100 1992"
+    properties:
+      - key: "Chart-Band"
+        value: "Chopper Division"
+        extra: "80"
+  - name: "4ZZZ Hot 100 1993"
+    properties:
+      - key: "Chart-Band"
+        value: "Chopper Division"
+        extra: "37"
+  - name: "4ZZZ Hot 100 1995"
+    properties:
+      - key: "Chart-Band"
+        value: "Chopper Division"
+        extra: "38"
+  - name: "4ZZZ Market Day (13 March 1993)"
+    properties:
+      - key: "Band"
+        value: "Chopper Division"
+  - name: "4ZZZ Market Day (14 March 1992)"
+    properties:
+      - key: "Band"
+        value: "Chopper Division"
+  - name: "4ZZZ Market Day (23 March 1991)"
+    properties:
+      - key: "Band"
+        value: "Chopper Division"
+  - name: "4ZZZ Market Day (23 March 1996)"
+    properties:
+      - key: "Band"
+        value: "Chopper Division"
+  - name: "4ZZZ Market Day (28–29 October 1995)"
+    properties:
+      - key: "Band"
+        value: "Chopper Division"
+        extra: "Saturday 28 October"
+  - name: "4ZZZ Market Day (29 October 1994)"
+    properties:
+      - key: "Band"
+        value: "Chopper Division"
+  - name: "Big Day Out (Gold Coast, 1996)"
+    properties:
+      - key: "Band"
+        value: "Chopper Division"
+  - name: "Chopper Division at The Zoo (2010-06-19)"
+    properties:
+      - key: "Band"
+        value: "Chopper Division"
+  - name: "Livid (1993)"
+    properties:
+      - key: "Band"
+        value: "Chopper Division"

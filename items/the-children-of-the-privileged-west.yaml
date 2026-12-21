@@ -1,0 +1,12 @@
+items:
+  - name: "The Children Of The Privileged West"
+    extra: "BMG catalogue credit: Acid World"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Acid World"

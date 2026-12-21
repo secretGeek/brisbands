@@ -1,0 +1,24 @@
+items:
+  - name: "Dreamkillers recollection 85"
+    extra: |-
+      Man what can i say the best fucken band of their time
+      no bullshit hard,fast and in your face mucic.They ruled where ever they played,no one came close.
+      We will always remember! Bribie Boyz!
+      Obey your dreams!
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=85"
+      - key: "Band"
+        value: "Dreamkillers"
+      - key: "Venue"
+        value: "Roxy"
+      - key: "Verified"
+        value: "Unverified"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=85"

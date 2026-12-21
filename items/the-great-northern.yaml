@@ -1,0 +1,16 @@
+items:
+  - name: "The Great Northern"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2008/08/grates-and-tokyo-police-club-great.html"
+        extra: "a gig post naming this venue"
+  - name: "The Grates at The Great Northern (2008-08-01)"
+    properties:
+      - key: "Venue"
+        value: "The Great Northern"

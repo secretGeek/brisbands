@@ -1,0 +1,29 @@
+items:
+  - name: "Coloured Balls recollection 74"
+    extra: |-
+      Foco was a very trendy establishment that operated for a few years in Brisbane's Trades Hall (true!)  It was a younger person's "nightclub"  for want of a better word, and the predominant colour of clothes worn there was black.  This was up on Wickham Terrace, in a building now demolished.
+
+      Editors note- Mick Hadley informs the editor that it was very political place and the location was the old trades hall building.FOCO was in 1968 and lasted only about a year.
+
+      You may care to read about FOCO in Ray Evans and Carol Ferriers book "RADICAL BRISBANE" published in 2004. FOCO the name has a link to a revolutionary club for with a seditious
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=74"
+      - key: "Band"
+        value: "Coloured Balls"
+      - key: "Venue"
+        value: "Foco"
+      - key: "Year"
+        value: "1968"
+      - key: "Verified"
+        value: "probable"
+      - key: "Keywords"
+        value: "Trades Hall"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=74"

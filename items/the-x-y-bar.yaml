@@ -1,0 +1,30 @@
+items:
+  - name: "The X & Y Bar"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2012/06/texas-tea-and-stress-of-leisure-at-x.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2011/01/gentle-ben-at-x-bar.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2010/08/young-liberals-and-dollarbar-at-x-y-bar.html"
+        extra: "a gig post naming this venue"
+  - name: "Dollar Bar at The X & Y Bar (2010-08-05)"
+    properties:
+      - key: "Venue"
+        value: "The X & Y Bar"
+  - name: "Gentle Ben & His Sensitive Side at The X & Y Bar (2010-12-22)"
+    properties:
+      - key: "Venue"
+        value: "The X & Y Bar"
+  - name: "Texas Tea at The X & Y Bar (2012-06-15)"
+    properties:
+      - key: "Venue"
+        value: "The X & Y Bar"

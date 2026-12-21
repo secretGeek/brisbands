@@ -1,0 +1,12 @@
+items:
+  - name: "Live At The Troubadour"
+    extra: "BMG catalogue credit: Le Fricken Hecks"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Le Fricken Hecks"

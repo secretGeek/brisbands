@@ -1,0 +1,9 @@
+items:
+  - name: "The Sirloin Sisters"
+    properties:
+      - key: "Member"
+        value: "Suzi Hansen"
+      - key: "Member"
+        value: "Maureen Hansen"
+      - key: "Category"
+        value: "band"

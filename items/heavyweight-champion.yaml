@@ -1,0 +1,20 @@
+items:
+  - name: "Heavyweight Champion"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Greg Hilliard"
+  - name: "4ZZZ Hot 100 2007"
+    properties:
+      - key: "Chart-Band"
+        value: "Heavyweight Champion"
+        extra: "55"
+  - name: "4ZZZ Market Day (21 October 2006)"
+    properties:
+      - key: "Band"
+        value: "Heavyweight Champion"

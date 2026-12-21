@@ -1,0 +1,145 @@
+items:
+  - name: "4ZZZ Market Day"
+    properties:
+      - key: "Category"
+        value: "Festival-Series"
+  - name: "4ZZZ Market Day (10 March 1984)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (10 March 1990)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (11 March 1989)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (13 March 1993)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (14 March 1987)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (14 March 1988)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (14 March 1992)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (17 December 2005)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (17 October 1998)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (18 February 1995)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (18 October 1997)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (19 March 1994)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (19 October 1985)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (19 October 1991)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (19 October 1996)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (21 October 2006)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (23 March 1991)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (23 March 1996)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (23 October 1982)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (23 October 1999)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (24 October 1987)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (24 October 2026) ZED51"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (25 October 2025) ZED50"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (26 October 2002)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (27 October 1990)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (28–29 October 1995)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (29 April 1995)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (29 October 1988)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (29 October 1994)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (30 October 1993)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (31 October 1992)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "4ZZZ Market Day (7 October 2000)"
+    properties:
+      - key: "Festival-series"
+        value: "4ZZZ Market Day"
+  - name: "Indie Brisbane"
+    properties:
+      - key: "Festival-Series"
+        value: "4ZZZ Market Day"
+  - name: "Sekiden at 4ZZZ Market Day 2005 (gig photo)"
+    properties:
+      - key: "event"
+        value: "4ZZZ Market Day"
+  - name: "The Bird at 4ZZZ Market Day 2006 (gig photo)"
+    properties:
+      - key: "event"
+        value: "4ZZZ Market Day"

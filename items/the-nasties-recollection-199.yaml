@@ -1,0 +1,26 @@
+items:
+  - name: "The Nasties recollection 199"
+    extra: |-
+      I used to play bass in the Nasties (they used to be 11:11 and before that The Colours).  The venue we played the most was the Love Inn.  I think it used to be the Pink Pussycat.  We got a few support slots with 'real' bands from the south.  Back in '85 the Valley was dead apart from diehard(t) indie fans (pun intended).
+      One news year's eve some plain clothes detectives visited the club asking to see the liqour licence.  They then took the licence away to be verified.  An hour later another couple of cops arrived asking for the licence.  When the Love Inn management couldn't produce the licence, the cops started confiscating alcohol.  Apparently the grog ended up at the Belfast which was a club on Queen street.
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=199"
+      - key: "Band"
+        value: "The Nasties"
+      - key: "Venue"
+        value: "The Love Inn"
+      - key: "Year"
+        value: "1985"
+      - key: "Verified"
+        value: "Unverified"
+      - key: "Keywords"
+        value: "pre-Fitzgerald Inquiry"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=199"

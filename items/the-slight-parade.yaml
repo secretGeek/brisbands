@@ -1,0 +1,15 @@
+items:
+  - name: "The Slight Parade"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Alana Skyring"
+      - key: "Member"
+        value: "Ed Henty"
+      - key: "Member"
+        value: "Robert Lukins"

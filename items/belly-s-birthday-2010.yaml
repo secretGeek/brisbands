@@ -1,0 +1,16 @@
+items:
+  - name: "Belly's Birthday (2010)"
+    properties:
+      - key: "Category"
+        value: "Event"
+      - key: "Source"
+        value: "Turn It Up To 10"
+        extra: "a gig post naming this event"
+  - name: "Dollar Bar at Belly's Birthday (2010-02-26)"
+    properties:
+      - key: "Event"
+        value: "Belly's Birthday (2010)"
+  - name: "Giants of Science at Belly's Birthday (2010-02-26)"
+    properties:
+      - key: "Event"
+        value: "Belly's Birthday (2010)"

@@ -1,0 +1,22 @@
+items:
+  - name: "Friends of the Iguana"
+    properties:
+      - key: "attachment"
+        value: "friends-of-the-iguana-photo.jpg"
+        extra: "Friends of the Iguana in 1996. Photo by Andrew Hodges."
+      - key: "Attachment-source-url"
+        value: "https://lifeinthelongtail.wordpress.com/2013/03/21/friends-of-the-iguana-part-2/"
+      - key: "Attachment-source-site"
+        value: "https://lifeinthelongtail.wordpress.com"
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "David Megarrity"
+  - name: "Collected Recordings 1994-1996"
+    properties:
+      - key: "Band"
+        value: "Friends Of The Iguana"

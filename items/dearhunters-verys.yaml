@@ -1,0 +1,11 @@
+items:
+  - name: "Dearhunters, Verys"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Member"
+        value: "Tim Oxley"
+      - key: "Member"
+        value: "Greg Hitchcock"

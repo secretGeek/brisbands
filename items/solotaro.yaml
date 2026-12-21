@@ -1,0 +1,25 @@
+items:
+  - name: "Solotaro"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Michael Patterson"
+      - key: "Member"
+        value: "Alicia"
+      - key: "Member"
+        value: "Yuinhuzami"
+  - name: "4ZZZ Hot 100 2002"
+    properties:
+      - key: "Chart-Band"
+        value: "Solotaro"
+        extra: "99"
+  - name: "4ZZZ Hot 100 2004"
+    properties:
+      - key: "Chart-Band"
+        value: "Solotaro"
+        extra: "81"

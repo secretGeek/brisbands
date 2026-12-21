@@ -1,0 +1,9 @@
+items:
+  - name: "Violeteen"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Member"
+        value: "Glenn Lewis"

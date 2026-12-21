@@ -1,0 +1,12 @@
+items:
+  - name: "Chance And Uncertainty [EP]"
+    extra: "BMG catalogue credit: 7 Form"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "7 Form"

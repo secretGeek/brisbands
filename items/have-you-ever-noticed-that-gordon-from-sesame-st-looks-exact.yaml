@@ -1,0 +1,12 @@
+items:
+  - name: "Have You Ever Noticed That Gordon From Sesame St Looks Exactly Like Errol From Hot Chocolate?"
+    extra: "BMG catalogue credit: The Melniks"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "The Melniks"

@@ -1,0 +1,17 @@
+items:
+  - name: "The Devereaux"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Steven Smith"
+      - key: "Member"
+        value: "Damien Gray"
+      - key: "Member"
+        value: "Georgina Staines"
+      - key: "Member"
+        value: "Angela McLintock"

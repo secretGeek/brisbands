@@ -1,0 +1,16 @@
+items:
+  - name: "Yellow Music"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Matt Jonas"
+      - key: "Member"
+        value: "Leon Dufficy"
+        extra: "(Coda)"
+      - key: "Member"
+        value: "Ross Manning"

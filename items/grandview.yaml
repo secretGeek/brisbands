@@ -1,0 +1,18 @@
+items:
+  - name: "Grandview"
+    properties:
+      - key: "attachment"
+        value: "grandview-artwork.jpg"
+        extra: "Release artwork for Room 15"
+      - key: "Attachment-source-url"
+        value: "https://halfacow.bandcamp.com/album/room-15"
+      - key: "Attachment-source-site"
+        value: "https://halfacow.bandcamp.com"
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Member"
+        value: "Trent McNamara"
+      - key: "Member"
+        value: "Tim Oxley"

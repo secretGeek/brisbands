@@ -1,0 +1,17 @@
+items:
+  - name: "WordArt"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Jessica Sichter"
+      - key: "Member"
+        value: "Grace Nye"
+      - key: "Member"
+        value: "Brett Bevege"
+      - key: "Member"
+        value: "Harriet Hudson"

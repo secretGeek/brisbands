@@ -1,0 +1,18 @@
+items:
+  - name: "Death:Wolf"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "James Kritzler"
+      - key: "Member"
+        value: "Louis Harris"
+      - key: "Member"
+        value: "Jean Nicotine"
+        extra: "(Jo)"
+      - key: "Member"
+        value: "Stephen Parker"

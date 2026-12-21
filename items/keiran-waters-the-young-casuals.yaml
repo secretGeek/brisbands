@@ -1,0 +1,13 @@
+items:
+  - name: "Keiran WAters & the young casuals"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Keiran Waters"
+      - key: "Member"
+        value: "Leigh Nelson"

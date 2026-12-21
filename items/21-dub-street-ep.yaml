@@ -1,0 +1,12 @@
+items:
+  - name: "21 Dub Street [EP]"
+    extra: "BMG catalogue credit: 21 Dub Street"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "21 Dub Street"

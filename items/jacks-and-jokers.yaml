@@ -1,0 +1,12 @@
+items:
+  - name: "Jacks and Jokers"
+    extra: "Queensland police corruption history."
+    properties:
+      - key: "Category"
+        value: "Book"
+      - key: "author"
+        value: "Matthew Condon"
+      - key: "first-published"
+        value: "2014"
+      - key: "topic"
+        value: "Brisbane cultural history"

@@ -1,0 +1,17 @@
+items:
+  - name: "Kiosk"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Member"
+        value: "Jack Mannix"
+      - key: "website"
+        value: "http://users.livejournal.com/_kiosk_/"
+        extra: "Source: MusicBrainz https://musicbrainz.org/artist/66766688-19d2-459e-85de-666c9ed78dec (matched: Australian; shared member jack mannix)"
+  - name: "Big Day Out (Sydney, 2006)"
+    properties:
+      - key: "Band"
+        value: "Kiosk"
+        extra: "Local Produce, scheduled 11:00 am"

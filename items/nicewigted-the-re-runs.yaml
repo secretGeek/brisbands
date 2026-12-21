@@ -1,0 +1,17 @@
+items:
+  - name: "Nicewigted/The Re-Runs"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Patrick McCabe"
+      - key: "Member"
+        value: "Chris Yates"
+      - key: "Member"
+        value: "Warren Samuel"
+      - key: "Member"
+        value: "Steve Boyle"

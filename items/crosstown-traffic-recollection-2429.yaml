@@ -1,0 +1,27 @@
+items:
+  - name: "Crosstown Traffic recollection 2429"
+    extra: |-
+      Jeez, too much acid in the 60's man! 
+      No, seriously, it really is hard to remember much about those great days, but I DO remember the very wild haired singer of "Crosstown Traffic" giving it his best - not a great singer, more of a screamer, but boy, what Attitude.
+      Halcyon days, and who remembers "The Open Door" any more???
+      The place was WAY ahead of its time.
+      And all this scene happening right under Joh's nose - he couldn't smell the grass!!!
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=2429"
+      - key: "Band"
+        value: "Crosstown Traffic"
+      - key: "Venue"
+        value: "The Open Door"
+      - key: "Verified"
+        value: "probable"
+      - key: "Keywords"
+        value: "Crosstown Traffic, The Open Door"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=2429"

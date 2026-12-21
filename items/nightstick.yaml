@@ -1,0 +1,28 @@
+items:
+  - name: "Nightstick"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Heinz Reigler"
+      - key: "Member"
+        value: "Martin Lee"
+      - key: "Member"
+        value: "Tam Patton"
+  - name: "4ZZZ Hot 100 2004"
+    properties:
+      - key: "Chart-Band"
+        value: "Nightstick"
+        extra: "11"
+      - key: "Chart-Band"
+        value: "Nightstick"
+        extra: "15"
+  - name: "Big Day Out (Gold Coast, 2004)"
+    properties:
+      - key: "Band"
+        value: "Nightstick"
+        extra: "Green Stage, scheduled 12:30 pm"

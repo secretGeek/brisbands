@@ -1,0 +1,23 @@
+items:
+  - name: "Letraset"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Member"
+        value: "Nicole"
+      - key: "Member"
+        value: "Julian"
+      - key: "Spotify-url"
+        value: "https://open.spotify.com/artist/2GpYB7ZazCTygov1WX9ix0"
+        extra: "Source: MusicBrainz https://musicbrainz.org/artist/0efe3d68-0f56-4839-84cf-9fdfb112e820 (matched: Australian)"
+      - key: "Apple-Music-url"
+        value: "https://music.apple.com/gb/artist/185288120"
+        extra: "Source: MusicBrainz https://musicbrainz.org/artist/0efe3d68-0f56-4839-84cf-9fdfb112e820 (matched: Australian)"
+      - key: "Album"
+        value: "Snowy Room"
+  - name: "Snowy Room"
+    properties:
+      - key: "Artist"
+        value: "Letraset"

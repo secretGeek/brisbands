@@ -1,0 +1,17 @@
+items:
+  - name: "Too Green For Summer"
+    extra: "BMG catalogue credit: Too Green For Summer"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Too Green For Summer"
+  - name: "4ZZZ Hot 100 1990"
+    properties:
+      - key: "Chart-Band"
+        value: "Too Green For Summer"
+        extra: "50"

@@ -1,0 +1,12 @@
+items:
+  - name: "...So It Begins [EP]"
+    extra: "BMG catalogue credit: Apex Null"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Apex Null"

@@ -1,0 +1,12 @@
+items:
+  - name: "Footprints"
+    extra: "Powderfinger biography."
+    properties:
+      - key: "Category"
+        value: "Book"
+      - key: "author"
+        value: "Dino Scatena"
+      - key: "first-published"
+        value: "2011"
+      - key: "topic"
+        value: "Brisbane cultural history"

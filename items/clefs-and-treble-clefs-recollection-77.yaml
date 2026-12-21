@@ -1,0 +1,24 @@
+items:
+  - name: "Clefs and Treble clefs recollection 77"
+    extra: |-
+      The Clefs were one of the many bands to play at TC's Nightclub in Elizabeth Street in the early to mid 1960's.
+      editors note The treble clefs where also a Brisbane Band who toured nationaly with Jimmy Barnes in the mid 198os and they played with Joe ely at Festival hall and played to 13.000 people at the Horden Pavillion in Sydney
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=77"
+      - key: "Band"
+        value: "Clefs and Treble clefs"
+      - key: "Venue"
+        value: "TC's/Festival Hall"
+      - key: "Verified"
+        value: "fact"
+      - key: "Keywords"
+        value: "Artists"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=77"

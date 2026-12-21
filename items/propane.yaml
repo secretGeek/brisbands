@@ -1,0 +1,15 @@
+items:
+  - name: "Propane"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Phil Slade"
+      - key: "Member"
+        value: "Brendan Watson"
+      - key: "Member"
+        value: "Luka Watson"

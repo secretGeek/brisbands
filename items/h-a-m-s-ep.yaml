@@ -1,0 +1,12 @@
+items:
+  - name: "H*A*M*S [EP]"
+    extra: "BMG catalogue credit: Cunningham"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Band"
+        value: "Cunningham"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/album/h-a-m-s-ep"

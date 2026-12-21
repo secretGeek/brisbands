@@ -1,0 +1,21 @@
+items:
+  - name: "Jupiter 2"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Edwina Ewins"
+      - key: "Member"
+        value: "Dale Peachey"
+      - key: "Member"
+        value: "John Mestric"
+      - key: "Member"
+        value: "Mark"
+  - name: "4ZZZ Market Day (29 April 1995)"
+    properties:
+      - key: "Band"
+        value: "Jupiter 2"

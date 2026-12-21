@@ -1,0 +1,702 @@
+items:
+  - name: "Wikipedia"
+    extra: |-
+      This article [Wikipedia - Category: Musicians from Brisbane](https://en.wikipedia.org/wiki/Category:Musicians_from_Brisbane) has been a particularly useful starting point for finding information. As has the related subcategory [Wikipedia - Category: Musical groups from Brisbane](https://en.wikipedia.org/wiki/Category:Musical_groups_from_Brisbane).
+
+      The related group [Wikipedia - Category: Musical groups from Queensland](https://en.wikipedia.org/wiki/Category:Musical_groups_from_Queensland) is also worth exploring.
+
+      It's particularly helpful that Wikipedia is clear about the rights associated with images that it hosts.
+  - name: "Big Day Out"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 1993)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 1994)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 1995)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 1996)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 1997)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 1999)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 2000)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 2001)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 2002)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 2003)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 2004)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 2005)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 2006)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 2007)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 2008)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 2009)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 2010)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 2011)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 2012)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 2013)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Adelaide, 2014)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 1994)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 1995)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 1996)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 1997)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 1999)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 2000)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 2001)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 2002)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 2003)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 2004)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 2005)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 2006)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 2007)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 2008)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 2009)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 2010)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 2011)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 2012)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Auckland, 2014)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 1994)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 1995)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 1996)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 1997)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 1999)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 2000)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 2001)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 2002)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 2003)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 2004)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 2005)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 2006)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 2007)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 2008)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 2009)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 2010)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 2011)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 2012)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 2013)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Gold Coast, 2014)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 1993)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 1994)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 1995)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 1996)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 1997)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 1999)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 2000)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 2001)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 2002)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 2003)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 2004)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 2005)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 2006)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 2007)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 2008)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 2009)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 2010)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 2011)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 2012)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 2013)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Melbourne, 2014)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 1993)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 1994)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 1995)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 1996)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 1997)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 1999)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 2000)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 2001)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 2002)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 2003)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 2004)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 2005)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 2006)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 2007)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 2008)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 2009)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 2010)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 2011)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 2012)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 2013)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Perth, 2014)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 1992)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 1993)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 1994)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 1995)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 1996)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 1997)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 1999)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 2000)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 2001)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 2002)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 2003)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 2004)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 2005)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 2006)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 2007)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 2008)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 2009)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 2010)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 2011)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 2012)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 2013)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Big Day Out (Sydney, 2014)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Discrespective"
+    properties:
+      - key: "Attachment-source-site"
+        value: "Wikipedia"
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 1996"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 1997"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 1998"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 1999"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2000"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2001"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2002"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2003"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2004"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2005"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2006"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2007"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2008"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2009"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2010"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2011"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2012"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2013"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2014"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2015"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2016"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2017"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2018"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2019"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Falls Festival 2023"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (1990, Sydney)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (1990)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (1991)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (1992)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (1993)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (1994)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (1995)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (1996)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (1997)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (1998)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (1999)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (2000)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (2001)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (2002)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (2003)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (December 1989)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Livid (January 1989)"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Out of the Unknown: Brisbane Bands 1976–1988"
+    properties:
+      - key: "Source-site"
+        value: "Wikipedia"
+  - name: "Splendour in the Grass"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Woodford Folk Festival"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"

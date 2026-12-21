@@ -1,0 +1,29 @@
+items:
+  - name: "Molliger"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Andrew Tuttle"
+      - key: "Member"
+        value: "Gwen Griffen"
+  - name: "4ZZZ Hot 100 2005"
+    properties:
+      - key: "Chart-Band"
+        value: "Molliger"
+        extra: "32"
+      - key: "Chart-Band"
+        value: "Molliger"
+        extra: "56"
+  - name: "BNE - The Definitive Archive (Compilation)"
+    properties:
+      - key: "Band"
+        value: "Molliger"
+  - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
+    properties:
+      - key: "Band"
+        value: "Molliger"

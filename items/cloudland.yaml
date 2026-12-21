@@ -1,0 +1,33 @@
+items:
+  - name: "Cloudland"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Yance Jones"
+      - key: "Member"
+        value: "Jess Seitz"
+  - name: "Clash recollection 46"
+    properties:
+      - key: "Venue"
+        value: "Cloudland"
+  - name: "Harry Lebler recollection 79"
+    properties:
+      - key: "Venue"
+        value: "Cloudland"
+  - name: "Indie Brisbane"
+    properties:
+      - key: "Venue"
+        value: "Cloudland"
+  - name: "Madness recollection 198"
+    properties:
+      - key: "Venue"
+        value: "Cloudland"
+  - name: "Rail Road Gin recollection 2389"
+    properties:
+      - key: "Venue"
+        value: "cloudland"

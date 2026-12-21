@@ -1,0 +1,15 @@
+items:
+  - name: "Palimpsest"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Tyrone Noonan"
+      - key: "Member"
+        value: "Matthew Coleman"
+      - key: "Member"
+        value: "Eugene"

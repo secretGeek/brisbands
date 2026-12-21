@@ -1,0 +1,24 @@
+items:
+  - name: "Pug Butterfly"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Jon Ryan"
+  - name: "4ZZZ Hot 100 1996"
+    properties:
+      - key: "Chart-Band"
+        value: "Pug Butterfly"
+        extra: "81"
+  - name: "4ZZZ Market Day (18 October 1997)"
+    properties:
+      - key: "Band"
+        value: "Pug Butterfly"
+  - name: "4ZZZ Market Day (23 March 1996)"
+    properties:
+      - key: "Band"
+        value: "Pug Butterfly"

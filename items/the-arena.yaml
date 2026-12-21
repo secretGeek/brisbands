@@ -1,0 +1,32 @@
+items:
+  - name: "The Arena"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2008/10/grates-at-arena.html"
+        extra: "a gig post naming this venue"
+  - name: "Butterfingers at The Arena (gig photo)"
+    properties:
+      - key: "venue"
+        value: "The Arena"
+  - name: "Gig posters on the wall outside The Arena (street photo)"
+    properties:
+      - key: "venue"
+        value: "The Arena"
+  - name: "The Arena frontage and sign (street photo)"
+    properties:
+      - key: "venue"
+        value: "The Arena"
+  - name: "The Grates at The Arena (2008-10-03)"
+    properties:
+      - key: "Venue"
+        value: "The Arena"
+  - name: "VNV Nation Formation Tour at The Arena (poster)"
+    properties:
+      - key: "venue"
+        value: "The Arena"

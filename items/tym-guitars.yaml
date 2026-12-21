@@ -1,0 +1,16 @@
+items:
+  - name: "Tym Guitars"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2011/09/bunch-of-tym-guitars.html"
+        extra: "a gig post naming this venue"
+  - name: "Dick Nasty at Tym Guitars (2011-07-03)"
+    properties:
+      - key: "Venue"
+        value: "Tym Guitars"

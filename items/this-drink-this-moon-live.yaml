@@ -1,0 +1,12 @@
+items:
+  - name: "This Drink, This Moon [Live]"
+    extra: "BMG catalogue credit: Doch"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Doch"

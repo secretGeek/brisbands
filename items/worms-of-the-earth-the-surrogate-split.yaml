@@ -1,0 +1,14 @@
+items:
+  - name: "Worms of the Earth / The Surrogate [Split]"
+    extra: "BMG catalogue credit: Worms of the Earth;The Surrogate"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Worms of the Earth"
+      - key: "Band"
+        value: "The Surrogate"

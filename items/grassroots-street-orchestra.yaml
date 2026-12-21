@@ -1,0 +1,30 @@
+items:
+  - name: "Grassroots Street Orchestra"
+    extra: "BMG catalogue credit: Grassroots Street Orchestra"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Grassroots Street Orchestra"
+  - name: "4ZZZ Hot 100 2006"
+    properties:
+      - key: "Chart-Band"
+        value: "Grassroots Street Orchestra"
+        extra: "55"
+  - name: "Big Day Out (Gold Coast, 2008)"
+    properties:
+      - key: "Band"
+        value: "Grassroots Street Orchestra"
+        extra: "Hot House, scheduled 11:00 am"
+  - name: "Constellations / Fourth World War [Single]"
+    properties:
+      - key: "Band"
+        value: "Grassroots Street Orchestra"
+  - name: "Live at Roots, Rap, Reggae Festival [EP]"
+    properties:
+      - key: "Band"
+        value: "Grassroots Street Orchestra"

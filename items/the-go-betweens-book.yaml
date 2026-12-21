@@ -1,0 +1,15 @@
+items:
+  - name: "The Go-Betweens (book)"
+    properties:
+      - key: "Band"
+        value: "The Go-Betweens"
+      - key: "Category"
+        value: "book"
+      - key: "Author"
+        value: "David Nichols"
+      - key: "first-published"
+        value: "1997"
+  - name: "The Go-Betweens"
+    properties:
+      - key: "book"
+        value: "The Go-Betweens (book)"

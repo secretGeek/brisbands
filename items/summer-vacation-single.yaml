@@ -1,0 +1,12 @@
+items:
+  - name: "Summer Vacation [Single]"
+    extra: "BMG catalogue credit: Presidents Eleven"
+    properties:
+      - key: "Category"
+        value: "Single"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Presidents Eleven"

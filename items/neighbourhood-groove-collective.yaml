@@ -1,0 +1,30 @@
+items:
+  - name: "Neighbourhood Groove Collective"
+    properties:
+      - key: "attachment"
+        value: "neighbourhood-groove-collective-artwork.jpg"
+        extra: "Release artwork for Volume 1"
+      - key: "Attachment-source-url"
+        value: "https://thebmg.bandcamp.com/album/volume-1"
+      - key: "Attachment-source-site"
+        value: "https://thebmg.bandcamp.com"
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Paul Bromley"
+  - name: "Brisneyland"
+    properties:
+      - key: "Band"
+        value: "Neighbourhood Groove Collective"
+  - name: "Volume 1"
+    properties:
+      - key: "Band"
+        value: "Neighbourhood Groove Collective"
+  - name: "Volume 2: Pieces"
+    properties:
+      - key: "Band"
+        value: "Neighbourhood Groove Collective"

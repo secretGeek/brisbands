@@ -1,0 +1,12 @@
+items:
+  - name: "Monaco Street Crime Syndicate [EP]"
+    extra: "BMG catalogue credit: Dr. Octopus"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Dr. Octopus"

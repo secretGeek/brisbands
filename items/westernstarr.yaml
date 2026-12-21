@@ -1,0 +1,17 @@
+items:
+  - name: "Westernstarr"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Jason Cassidy"
+      - key: "Member"
+        value: "Will Fowles"
+      - key: "Member"
+        value: "Bre O'Neil"
+      - key: "Member"
+        value: "Brook Kelly"

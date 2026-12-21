@@ -1,0 +1,12 @@
+items:
+  - name: "Sojourn"
+    extra: "BMG catalogue credit: Sol Terra"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Sol Terra"

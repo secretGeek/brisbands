@@ -1,0 +1,18 @@
+items:
+  - name: "Tullipan"
+    properties:
+      - key: "attachment"
+        value: "tullipan-artwork.jpg"
+        extra: "Release artwork for Manic Celeste, credited to Tulipan"
+      - key: "Attachment-source-url"
+        value: "https://thebmg.bandcamp.com/album/manic-celeste"
+      - key: "Attachment-source-site"
+        value: "https://thebmg.bandcamp.com"
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Jackie Marshal"

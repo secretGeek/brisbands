@@ -1,0 +1,74 @@
+items:
+  - name: "Front End Loader"
+    properties:
+      - key: "attachment"
+        value: "front-end-loader-photo.jpg"
+      - key: "Attachment-source-url"
+        value: "https://www.greatsouthernnights.com.au/front-end-loader"
+      - key: "Attachment-source-site"
+        value: "https://www.greatsouthernnights.com.au"
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Member"
+        value: "Peter Kostic"
+  - name: "4ZZZ Hot 100 1997"
+    properties:
+      - key: "Chart-Band"
+        value: "Front End Loader"
+        extra: "49"
+  - name: "Big Day Out (Adelaide, 1996)"
+    properties:
+      - key: "Band"
+        value: "Front End Loader"
+        extra: "Listed by Wikipedia for this city. Performance unconfirmed."
+  - name: "Big Day Out (Gold Coast, 1995)"
+    properties:
+      - key: "Band"
+        value: "Front End Loader"
+        extra: "Skate Stage, scheduled 7:30 pm"
+  - name: "Big Day Out (Melbourne, 1995)"
+    properties:
+      - key: "Band"
+        value: "Front End Loader"
+        extra: "Stage 4, scheduled 8:30 pm"
+  - name: "Big Day Out (Perth, 1995)"
+    properties:
+      - key: "Band"
+        value: "Front End Loader"
+        extra: "Stage 3, scheduled 6:45 pm"
+  - name: "Big Day Out (Sydney, 1993)"
+    properties:
+      - key: "Band"
+        value: "Front End Loader"
+        extra: "Stage 3, scheduled 1:45 pm"
+  - name: "Big Day Out (Sydney, 1994)"
+    properties:
+      - key: "Band"
+        value: "Front End Loader"
+        extra: "Listed by Wikipedia for this city. Performance unconfirmed."
+  - name: "Big Day Out (Sydney, 1995)"
+    properties:
+      - key: "Band"
+        value: "Front End Loader"
+        extra: "Stage 1, scheduled 1:50 pm"
+  - name: "Big Day Out (Sydney, 1999)"
+    properties:
+      - key: "Band"
+        value: "Front End Loader"
+        extra: "scheduled 1:00 pm"
+  - name: "Falls Festival 1997"
+    properties:
+      - key: "Played"
+        value: "Front End Loader"
+        extra: "Source: https://en.wikipedia.org/wiki/Falls_Festival"
+  - name: "Livid (1993)"
+    properties:
+      - key: "Band"
+        value: "Front End Loader"
+  - name: "Livid (1995)"
+    properties:
+      - key: "Band"
+        value: "Front End Loader"
+        extra: "Stage 3 · scheduled 5:15 pm"

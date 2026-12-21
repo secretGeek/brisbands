@@ -1,0 +1,61 @@
+items:
+  - name: "Sleater-Kinney"
+    properties:
+      - key: "attachment"
+        value: "sleater-kinney-photo.jpg"
+      - key: "Attachment-source-url"
+        value: "https://www.bostonglobe.com/2024/03/13/arts/sleater-kinney-carrie-brownstein-its-been-30-years-change/"
+      - key: "Attachment-source-site"
+        value: "https://www.bostonglobe.com"
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Member"
+        value: "Laura McFarlane"
+  - name: "4ZZZ Hot 100 2002"
+    properties:
+      - key: "Chart-Band"
+        value: "Sleater-Kinney"
+        extra: "5"
+  - name: "4ZZZ Hot 100 2005"
+    properties:
+      - key: "Chart-Band"
+        value: "Sleater-Kinney"
+        extra: "60"
+      - key: "Chart-Band"
+        value: "Sleater-Kinney"
+        extra: "96"
+  - name: "4ZZZ Hot 100 2015"
+    properties:
+      - key: "Chart-Band"
+        value: "Sleater-Kinney"
+        extra: "61"
+  - name: "Big Day Out (Adelaide, 2006)"
+    properties:
+      - key: "Band"
+        value: "Sleater-Kinney"
+  - name: "Big Day Out (Auckland, 2006)"
+    properties:
+      - key: "Band"
+        value: "Sleater-Kinney"
+        extra: "Green Stage, scheduled 2:40 pm"
+  - name: "Big Day Out (Gold Coast, 2006)"
+    properties:
+      - key: "Band"
+        value: "Sleater-Kinney"
+        extra: "Green Stage, scheduled 2:15 pm"
+  - name: "Big Day Out (Melbourne, 2006)"
+    properties:
+      - key: "Band"
+        value: "Sleater-Kinney"
+        extra: "RRR Green Stage, scheduled 2:30 pm"
+  - name: "Big Day Out (Perth, 2006)"
+    properties:
+      - key: "Band"
+        value: "Sleater-Kinney"
+  - name: "Big Day Out (Sydney, 2006)"
+    properties:
+      - key: "Band"
+        value: "Sleater-Kinney"
+        extra: "Green Stage, scheduled 2:30 pm"

@@ -1,0 +1,16 @@
+items:
+  - name: "The Clubhouse"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2009/12/vampillia-and-turnpike.html"
+        extra: "a gig post naming this venue"
+  - name: "The Rational Academy at The Clubhouse (2009-12-18)"
+    properties:
+      - key: "Venue"
+        value: "The Clubhouse"

@@ -1,0 +1,17 @@
+items:
+  - name: "Conscience Quartet"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Bryan Bird"
+      - key: "Member"
+        value: "Peter Gogic"
+      - key: "Member"
+        value: "Scott Rogers"
+      - key: "Member"
+        value: "Alan Nguyen"

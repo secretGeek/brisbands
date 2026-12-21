@@ -1,0 +1,25 @@
+items:
+  - name: "Carol Lloyd recollection 42"
+    extra: |-
+      Those interested in the history of Railroad Gin and the Carol Lloyd Band might like to check out my web site tribute to them at [http://railroadgin.tripod.com](https://web.archive.org/web/20130421183705/http://railroadgin.tripod.com/)
+
+      Debra Mayes
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Author"
+        value: "Debra Mayes"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=42"
+      - key: "Band"
+        value: "Carol Lloyd"
+      - key: "Verified"
+        value: "probable"
+      - key: "Keywords"
+        value: "Railroad Gin, Carol Lloyd, Carol Lloyd Band"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=42"

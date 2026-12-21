@@ -1,0 +1,17 @@
+items:
+  - name: "Indigohusk"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Andrew Petersen"
+      - key: "Member"
+        value: "Frank Roveta"
+      - key: "Member"
+        value: "James Kapt"
+      - key: "Member"
+        value: "Robert Maynard"

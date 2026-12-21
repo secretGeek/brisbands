@@ -1,0 +1,28 @@
+items:
+  - name: "The Visitors"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Nick Aggs"
+  - name: "4ZZZ Hot 100 2000"
+    properties:
+      - key: "Chart-Band"
+        value: "The Visitors"
+        extra: "57"
+      - key: "Chart-Band"
+        value: "The Visitors"
+        extra: "80"
+  - name: "4ZZZ Market Day (7 October 2000)"
+    properties:
+      - key: "Band"
+        value: "The Visitors"
+  - name: "Livid (2000)"
+    properties:
+      - key: "Band"
+        value: "The Visitors"
+        extra: "Annex · scheduled 12:15 pm"

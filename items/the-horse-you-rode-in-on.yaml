@@ -1,0 +1,17 @@
+items:
+  - name: "The Horse You Rode In On"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Chris Pickering"
+      - key: "Member"
+        value: "John Turnbull"
+      - key: "Member"
+        value: "Jose McLaughlin"
+      - key: "Member"
+        value: "Nathan Moore"

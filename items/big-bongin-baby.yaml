@@ -1,0 +1,21 @@
+items:
+  - name: "Big Bongin' Baby"
+    properties:
+      - key: "attachment"
+        value: "big-bongin-baby-photo.jpg"
+      - key: "Attachment-source-url"
+        value: "https://stripedsunlight.blogspot.com/2011/08/big-bongin-baby-2-weeks-of-decadence.html?showComment=1652397472304"
+      - key: "Attachment-source-site"
+        value: "https://stripedsunlight.blogspot.com"
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Pete Boring"
+  - name: "4ZZZ Market Day (18 February 1995)"
+    properties:
+      - key: "Band"
+        value: "Big Bongin' Baby"

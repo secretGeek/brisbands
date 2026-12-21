@@ -1,0 +1,33 @@
+items:
+  - name: "Taiyo"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Rob Lennox"
+      - key: "Member"
+        value: "Andrew Peake"
+      - key: "Member"
+        value: "Mike Cheng"
+      - key: "Member"
+        value: "Shannon Jessop"
+      - key: "Member"
+        value: "Anna Petrie"
+      - key: "Member"
+        value: "Brendan Peek"
+  - name: "4ZZZ Market Day (7 October 2000)"
+    properties:
+      - key: "Band"
+        value: "Taiyo"
+  - name: "BNE - The Definitive Archive (Compilation)"
+    properties:
+      - key: "Band"
+        value: "Taiyo"
+  - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
+    properties:
+      - key: "Band"
+        value: "Taiyo"

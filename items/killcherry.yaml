@@ -1,0 +1,15 @@
+items:
+  - name: "Killcherry"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Kate Cooper"
+      - key: "Member"
+        value: "Anna Young"
+      - key: "Member"
+        value: "Doma"

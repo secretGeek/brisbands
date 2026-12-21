@@ -1,0 +1,27 @@
+items:
+  - name: "Presidents 11 recollection 76"
+    extra: |-
+      The usual story - no venue would touch the band, apart from Hollywoods in the valley, full of pimps, sailors, cops and hookers.
+
+      It was a blast, my mate pete got his nose broken. Im pretty sure he barely noticed.
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=76"
+      - key: "Band"
+        value: "Presidents 11"
+      - key: "Venue"
+        value: "Taringa Hall"
+      - key: "Year"
+        value: "1979"
+      - key: "Verified"
+        value: "Unverified"
+      - key: "Keywords"
+        value: "punk, presidents 11, police harrassment"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=76"

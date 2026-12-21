@@ -1,0 +1,17 @@
+items:
+  - name: "The Meadows"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Greg Cathcart"
+      - key: "Member"
+        value: "Lewy"
+      - key: "Member"
+        value: "Andrew Doonican"
+      - key: "Member"
+        value: "Darryl Pynn"

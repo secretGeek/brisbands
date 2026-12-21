@@ -1,0 +1,14 @@
+items:
+  - name: "Kt26ers"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Turbo Nicko"
+      - key: "Member"
+        value: "Xavier Poropat"
+        extra: "(Parkertron/Eat Laser Scumbag et al)"

@@ -1,0 +1,12 @@
+items:
+  - name: "Feel the Seed of Miami"
+    extra: "BMG catalogue credit: Miami"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Miami"

@@ -1,0 +1,18 @@
+items:
+  - name: "Lucy Beegle"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Helen Tuton"
+      - key: "Member"
+        value: "Alyson Locke"
+  - name: "4ZZZ Hot 100 1998"
+    properties:
+      - key: "Chart-Band"
+        value: "Lucy Beegle"
+        extra: "68"

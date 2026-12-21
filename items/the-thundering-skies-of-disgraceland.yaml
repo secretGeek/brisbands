@@ -1,0 +1,16 @@
+items:
+  - name: "The Thundering Skies Of Disgraceland"
+    extra: "BMG catalogue credit: Disgraceland"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Band"
+        value: "Disgraceland"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/album/the-thundering-skies-of-disgraceland"
+      - key: "producer"
+        value: "John Willsteed"
+      - key: "producer"
+        value: "Michael Hiron"

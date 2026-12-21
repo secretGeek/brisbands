@@ -1,0 +1,959 @@
+items:
+  - name: "Brisbane Music Graveyard (Bandcamp)"
+    extra: |-
+      > A passionate posterity project aiming to resurrect some of the great releases to come out of Brisbane
+
+      Brisbane Music Graveyard is a South East Queensland music archive that restores and shares out-of-print, obscure, or previously unreleased recordings from local Brisbane bands and artists. Founded around 2015 and run as an initiative of 4000 Records, the project helps keep local releases from disappearing into old hard drives and storage boxes.
+    properties:
+      - key: "Category"
+        value: "source"
+      - key: "Bandcamp-url"
+        value: "https://thebmg.bandcamp.com/"
+      - key: "Facebook-url"
+        value: "https://www.facebook.com/brisbanemusicgraveyard/"
+      - key: "Merch-url"
+        value: "https://thebmg.bandcamp.com/merch"
+  - name: "¿Cuánto Vale?"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "...So It Begins [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "'81 Demos"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "#1 [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "#1: 1981 - 1991"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "21 Dub Street [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "7th Cycle [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "A Horse By Any Other Name"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "AA [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Accelerator"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Ali Baba"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Are We There Yet?"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Art Of Mind Control [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Awakenings [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Babylon Hot"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Barrels Of Abyss [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Base To Rudie [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Beginnings [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Better Believe [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Better Music Through Mathematics [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Bigger Than Frogs"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Bit O' Juice"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Bjelke-Petersen Youth [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Bjelke-Petersen Youth / Headless Horsemen [Split]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Black [Demo]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Blind Lemon"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Blue Horizon [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Brainiac [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Breads Factory"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Bride In A Red Dress [Live]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Brisbane Bands Of The Early 80s"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Brisneyland"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Brunswick Street 3.31am [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Burning the Story Bridge"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Caroma"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Chance And Uncertainty [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Chasing Grasshoppers"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Chunky Doh / Anna [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Cichlids [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Collapse Into Autumn"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Collected Recordings 1994-1996"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Collected Works"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Common Thing [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Conception Of Deceit [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Constellations / Fourth World War [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Cool In America [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Costa's Cake House / Biceptasaurus [Split]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Costume of Sand"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Cottage Cheese [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Darling It's Wonderful"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Dead At Amyl's Nightspace"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Demos & Rarities 1985-88"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Denvar"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Disgust / Intrigue + Nux Vomica"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Dogmachine [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Don't Go [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Drawing A Cat With The Aid Of Two Coins [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Drew Romance [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Drinkers' Lament"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Dynamic Dub [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Elevator Music [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "End Of A Certain Tether [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Endlost"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Eternal Urban Megacide"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Exhibit B [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Exhumed"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Exhumed: Live At The ABC"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Fairway To Seven [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Falling From A Cliff [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Fat ’n’ Chubby"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Feel the Seed of Miami"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Felicia's Window [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Felon [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Fighting With Fire"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Filth"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Freud [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Fuck The White Race"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Good Night Good Bye [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Grassroots Street Orchestra"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Gravité"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "H*A*M*S [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Happy Little Criminal [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Harold And Maude [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Have You Ever Noticed That Gordon From Sesame St Looks Exactly Like Errol From Hot Chocolate?"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Haze [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Heartsucker [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "His 'n' Hers [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Hold On [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Hold The Meat!? [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Hope You'll Be There [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Horizon [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "How To Confuse The Media"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "I Foreign I"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "I Know You Are But What Am I?"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "I Was A Cartoon Pornstar [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Ilk [Demo]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Inna Rubba Dub Manor"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Inside Without [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Ironing Music [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Is It Strange / J'ai Toujours Faim [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Is This Love / Bury Me"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Jimmy Rogers [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Junior Fiction"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Kafka"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Kapow [Demo]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Kindling [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Kingtide"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Listen Listen [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Live At Ric's"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Live at Roots, Rap, Reggae Festival [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Live At The Metronome"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Live At The Press Club"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Live At The Troubadour"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Live Remixes [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Love Songs For Robots [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Mad Dave [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Mañana"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Manic"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Manic Celeste"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Mass Cuts"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Melniks Are Uncool! [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Melodophobia [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Melodyssey [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Men and Women [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Mermaids of Tahiti"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Miss Transit [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Monaco Street Crime Syndicate [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Monuments"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Music From the State of Corruption"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Northern [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Ohh... The Humanity [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Ordinary Community"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Out Of The Bedroom"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Patheticism"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Pauses & Progressions [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Petty Hate Scene [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Piece of Dirt [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Pig City [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Pits For Premiers"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Pleasurable Decay [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Pockets Of Resistance"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Polaroid"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Poncho [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Pop From the Dark Side"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Post No Bills"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Prefix [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Pussycat / Feelings Gone [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Queensland in Quarantine"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Rare / Unreleased"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Reality Mayhem"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Red Letter"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Refugee [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Repeat [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Rockin' In The Big Smoke [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Rough As Lizzards Gizzards"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Ruby Blue [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "SauerKraut [Live]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Schmelniks"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "See-saw [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Semper in Sound"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Serpent Fire"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Shameless Pop Songs [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Shocker"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Small Fantasy"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Sojourn"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Solar Playground [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Sold [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Sometimes I Feel / Circles [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Spare Parts For Broken Hearts [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Spark"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Spirit Level [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Squeezin The Lemon"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Stacked It On The Dancefloor [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Star Sludge"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Stare Inside My Mind [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Strauss Thump"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Subconscious Paths [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Submarine [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Summer Vacation [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Sunshine And Scenery"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Symbiosis"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Take Me Home"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Taxi Live!"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Teach Yourself To Think [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Teenage Tiger: 1985-1989"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Basement Studio Session"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Beginning: The Demo Collection"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Best Of..."
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Catacomb Suits [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Children Of The Privileged West"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Daze Of Epileptic Elegance [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Grand Royale [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Great Christian Death Snow [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Hollowing [+ Demos]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The House On Soul Hill [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Lowdown / Scrimmage [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Marriage Of Porcelain And Nightmares"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Opener"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "the pink demo"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Quickening"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Reveels LP"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Sound Of Bedlam"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Teapot Dome Scandal [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Thundering Skies Of Disgraceland"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Trouble EP"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Unreleased Demos: 1989"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "The Vatican Method [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Things [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "This Drink, This Moon [Live]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Too Green For Summer"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Too Long [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Too Many Days [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Traffic Jam"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Triple Forte"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Truth Serum [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Tweedle-E-Dee [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "UFO Jesus Returns [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Undeniable Bliss"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Veronica [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Very Cunningham [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Vibe [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Voices [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Volume 1"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Volume 2: Pieces"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Volven [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Wages Of Sin"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Weel You Wank Me?"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Welcome to Wonderland"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Who? [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Work It Out / Afraid of the Dark"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Worms of the Earth / The Surrogate [Split]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Wrestle, Wrestle [Single]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "You Ruined My Revolution"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Yuri [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Z Seka Neurosis"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Zephyr Timbre [EP]"
+    properties:
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"

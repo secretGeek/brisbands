@@ -1,0 +1,12 @@
+items:
+  - name: "Northern [EP]"
+    extra: "BMG catalogue credit: Charles Foster Kane"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Charles Foster Kane"

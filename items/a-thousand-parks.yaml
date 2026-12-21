@@ -1,0 +1,17 @@
+items:
+  - name: "A Thousand Parks"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Ashley Timms"
+      - key: "Member"
+        value: "Alex Tann"
+      - key: "Member"
+        value: "Helen Carrington"
+      - key: "Member"
+        value: "Cameron Scott"

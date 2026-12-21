@@ -1,0 +1,17 @@
+items:
+  - name: "Buzzeadie Family"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Ryan Booker"
+      - key: "Member"
+        value: "Dave Brand"
+      - key: "Member"
+        value: "Russell Davidson"
+      - key: "Member"
+        value: "Sam Hemphill"

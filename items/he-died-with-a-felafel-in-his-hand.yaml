@@ -1,0 +1,12 @@
+items:
+  - name: "He Died with a Felafel in His Hand"
+    extra: "Share-house culture."
+    properties:
+      - key: "Category"
+        value: "Book"
+      - key: "author"
+        value: "John Birmingham"
+      - key: "first-published"
+        value: "1994"
+      - key: "topic"
+        value: "Brisbane cultural history"

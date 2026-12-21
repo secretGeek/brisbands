@@ -1,0 +1,17 @@
+items:
+  - name: "Galleon's Lap"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "James O'Brien"
+      - key: "Member"
+        value: "Adam Campbell"
+      - key: "Member"
+        value: "Luke Foran"
+      - key: "Member"
+        value: "Andrew White"

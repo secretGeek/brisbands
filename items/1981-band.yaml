@@ -1,0 +1,17 @@
+items:
+  - name: "1981 (band)"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "James Kritzler"
+      - key: "Member"
+        value: "James"
+      - key: "Member"
+        value: "Daniel Callaghan"
+      - key: "Member"
+        value: "Cuffy"

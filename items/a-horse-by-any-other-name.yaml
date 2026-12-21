@@ -1,0 +1,12 @@
+items:
+  - name: "A Horse By Any Other Name"
+    extra: "BMG catalogue credit: Four Horse Town"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Four Horse Town"

@@ -1,0 +1,17 @@
+items:
+  - name: "Dirty Mathematics"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Mike Cheng"
+      - key: "Member"
+        value: "Alexis"
+      - key: "Member"
+        value: "Gavin"
+      - key: "Member"
+        value: "Ben"

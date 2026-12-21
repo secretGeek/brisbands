@@ -1,0 +1,18 @@
+items:
+  - name: "Aamperillas"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Doma"
+      - key: "Member"
+        value: "Trixie"
+      - key: "Member"
+        value: "Evil Dick"
+        extra: "(Richard)"
+      - key: "Member"
+        value: "Otto Hymie"

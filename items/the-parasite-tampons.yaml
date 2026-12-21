@@ -1,0 +1,17 @@
+items:
+  - name: "The Parasite Tampons"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Cheryl Sieker"
+      - key: "Member"
+        value: "Kate Lomax"
+      - key: "Member"
+        value: "Libby Crane"
+      - key: "Member"
+        value: "Miss N"

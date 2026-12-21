@@ -1,0 +1,20 @@
+items:
+  - name: "Island Ct Lane"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2010/06/sounds-like-brisbane.html"
+        extra: "a gig post naming this venue"
+  - name: "Halfway at Island Ct Lane (2010-06-18)"
+    properties:
+      - key: "Venue"
+        value: "Island Ct Lane"
+  - name: "The Rational Academy at Island Ct Lane (2010-06-18)"
+    properties:
+      - key: "Venue"
+        value: "Island Ct Lane"

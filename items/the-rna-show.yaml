@@ -1,0 +1,16 @@
+items:
+  - name: "The RNA Show"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2010/08/grates-go-to-ekka.html"
+        extra: "a gig post naming this venue"
+  - name: "The Grates at The RNA Show (2010-08-06)"
+    properties:
+      - key: "Venue"
+        value: "The RNA Show"

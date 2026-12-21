@@ -1,0 +1,17 @@
+items:
+  - name: "Small Fantasy"
+    extra: "BMG catalogue credit: Small Fantasy"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Small Fantasy"
+  - name: "4ZZZ Hot 100 1996"
+    properties:
+      - key: "Chart-Band"
+        value: "Small Fantasy"
+        extra: "5"

@@ -1,0 +1,20 @@
+items:
+  - name: "Tampon"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Bryce Moorehead"
+      - key: "Member"
+        value: "Jullian Patterson"
+        extra: "(Minimum Chips)"
+      - key: "Member"
+        value: "Deanne Moorhead"
+  - name: "4ZZZ Market Day (23 March 1996)"
+    properties:
+      - key: "Band"
+        value: "Tampon"

@@ -1,0 +1,83 @@
+items:
+  - name: "Sandpit"
+    properties:
+      - key: "attachment"
+        value: "sandpit-photo.jpg"
+      - key: "Attachment-source-url"
+        value: "https://idioteq.com/australian-90s-alt-indie-rock-act-sandpit-re-release-first-2-eps-unveil-signature-pedals/"
+      - key: "Attachment-source-site"
+        value: "https://idioteq.com"
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Member"
+        value: "Greg Wales"
+        extra: "(The Verys)"
+      - key: "Bandcamp-url"
+        value: "https://sandpit.bandcamp.com/"
+        extra: "Source: MusicBrainz https://musicbrainz.org/artist/f02675e0-af8a-48bb-8534-6debf5cd1d5d (matched: shared member greg wales)"
+      - key: "Member"
+        value: "Brendan Webb"
+        extra: "Guitar/Vocal"
+      - key: "Member"
+        value: "Stephanie Ashworth"
+        extra: "bass"
+      - key: "Member"
+        value: "Scott Pridham"
+        extra: "Drums (early demos)"
+      - key: "Member"
+        value: "Paul Sciacca"
+        extra: "Drums (first two EPs)"
+  - name: "'Lessons In Posture' Guitar Tab eBook (Sandpit single)"
+    properties:
+      - key: "Band"
+        value: "Sandpit"
+  - name: "'On Second Thought' Guitar Tab eBook (Sandpit single)"
+    properties:
+      - key: "Band"
+        value: "Sandpit"
+  - name: "'The Tyranny Of Creeps' Guitar Tab eBook (Sandpit single)"
+    properties:
+      - key: "Band"
+        value: "Sandpit"
+  - name: "Along The Moors (Sandpit EP)"
+    properties:
+      - key: "Band"
+        value: "Sandpit"
+  - name: "Early Demos (Pre-Fellaheen) (Sandpit EP)"
+    properties:
+      - key: "Band"
+        value: "Sandpit"
+  - name: "Greater Expectations (Sandpit EP)"
+    properties:
+      - key: "Band"
+        value: "Sandpit"
+  - name: "InvisiBL (Sandpit album)"
+    properties:
+      - key: "Band"
+        value: "Sandpit"
+  - name: "Lessons In Posture (Sandpit album)"
+    properties:
+      - key: "Band"
+        value: "Sandpit"
+  - name: "On Second Thought (Sandpit album)"
+    properties:
+      - key: "Band"
+        value: "Sandpit"
+  - name: "The Hunting Picture (Sandpit album)"
+    properties:
+      - key: "Band"
+        value: "Sandpit"
+  - name: "The Hunting Picture V1 (Sandpit album)"
+    properties:
+      - key: "Band"
+        value: "Sandpit"
+  - name: "The Tyranny Of Creeps (Sandpit album)"
+    properties:
+      - key: "Band"
+        value: "Sandpit"
+  - name: "They Say The Owl (Sandpit album)"
+    properties:
+      - key: "Band"
+        value: "Sandpit"

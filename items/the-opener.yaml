@@ -1,0 +1,17 @@
+items:
+  - name: "The Opener"
+    extra: "BMG catalogue credit: Miguel"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Miguel"
+  - name: "4ZZZ Hot 100 2018"
+    properties:
+      - key: "Chart-Song"
+        value: "The Opener"
+        extra: "17"

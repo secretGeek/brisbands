@@ -1,0 +1,12 @@
+items:
+  - name: "Last Drinks"
+    extra: "Fiction about the aftermath of the Fitzgerald Inquiry."
+    properties:
+      - key: "Category"
+        value: "Book"
+      - key: "author"
+        value: "Andrew McGahan"
+      - key: "first-published"
+        value: "2000"
+      - key: "topic"
+        value: "Brisbane cultural history"

@@ -1,0 +1,21 @@
+items:
+  - name: "Kingtide"
+    extra: "BMG catalogue credit: Kingtide"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Kingtide"
+  - name: "2003-06-28 - Rapid Festival"
+    properties:
+      - key: "Band"
+        value: "Kingtide"
+  - name: "4ZZZ Hot 100 2004"
+    properties:
+      - key: "Chart-Band"
+        value: "Kingtide"
+        extra: "45"

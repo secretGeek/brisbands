@@ -1,0 +1,15 @@
+items:
+  - name: "Noose"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Lance Sinclair"
+  - name: "4ZZZ Market Day (14 March 1992)"
+    properties:
+      - key: "Band"
+        value: "Noose"

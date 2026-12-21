@@ -1,0 +1,23 @@
+items:
+  - name: "Polyvinyl"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "William Botting"
+      - key: "Member"
+        value: "Alex Caffrey"
+      - key: "Member"
+        value: "Liam Moore"
+      - key: "Member"
+        value: "Michael Pringle"
+      - key: "Member"
+        value: "Robin Waters"
+  - name: "4ZZZ Market Day (7 October 2000)"
+    properties:
+      - key: "Band"
+        value: "Polyvinyl"

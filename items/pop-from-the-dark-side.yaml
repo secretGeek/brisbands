@@ -1,0 +1,12 @@
+items:
+  - name: "Pop From the Dark Side"
+    extra: "BMG catalogue credit: The Wishing Chair"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "The Wishing Chair"

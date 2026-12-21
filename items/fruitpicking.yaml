@@ -1,0 +1,13 @@
+items:
+  - name: "Fruitpicking"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Bryce Moorehead"
+      - key: "Member"
+        value: "Dave Cowie"

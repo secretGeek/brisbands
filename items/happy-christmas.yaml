@@ -1,0 +1,15 @@
+items:
+  - name: "Happy Christmas"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Harriet Hudson"
+      - key: "Member"
+        value: "Jack Mannix"
+      - key: "Member"
+        value: "Brett Bevege"

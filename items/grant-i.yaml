@@ -1,0 +1,12 @@
+items:
+  - name: "Grant & I"
+    extra: "Memoir of The Go-Betweens."
+    properties:
+      - key: "Category"
+        value: "Book"
+      - key: "author"
+        value: "Robert Forster"
+      - key: "first-published"
+        value: "2016"
+      - key: "topic"
+        value: "Brisbane cultural history"

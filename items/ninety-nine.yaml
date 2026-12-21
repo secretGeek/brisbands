@@ -1,0 +1,21 @@
+items:
+  - name: "Ninety-Nine"
+    properties:
+      - key: "attachment"
+        value: "ninety-nine-photo.jpg"
+      - key: "Attachment-source-url"
+        value: "https://historyofaussiemusic.blogspot.com/2013/12/ninetynine.html"
+      - key: "Attachment-source-site"
+        value: "https://historyofaussiemusic.blogspot.com"
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Member"
+        value: "McFarlane"
+      - key: "Member"
+        value: "McEntire"
+  - name: "Ninety-Nine at Ric's (2008-11-16)"
+    properties:
+      - key: "Band"
+        value: "Ninety-Nine"

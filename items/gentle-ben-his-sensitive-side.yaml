@@ -1,0 +1,55 @@
+items:
+  - name: "Gentle Ben & His Sensitive Side"
+    properties:
+      - key: "attachment"
+        value: "gentle-ben-his-sensitive-side-photo.jpg"
+      - key: "Attachment-source-url"
+        value: "https://4zzzlivedelay.wordpress.com/2016/05/15/ep-162-gentle-ben-his-sensitive-side-mexico-city/"
+      - key: "Attachment-source-site"
+        value: "https://4zzzlivedelay.wordpress.com"
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Ben Corbett"
+      - key: "Member"
+        value: "Trevor Ludlow"
+      - key: "Member"
+        value: "Dylan McCormack"
+      - key: "Member"
+        value: "Nick Naughton"
+  - name: "Gentle Ben & His Sensitive Side at The Hi-Fi (2009-10-10)"
+    properties:
+      - key: "Band"
+        value: "Gentle Ben & His Sensitive Side"
+  - name: "Gentle Ben & His Sensitive Side at The Hi-Fi (2009-12-26)"
+    properties:
+      - key: "Band"
+        value: "Gentle Ben & His Sensitive Side"
+  - name: "Gentle Ben & His Sensitive Side at The Hi-Fi (2011-02-06)"
+    properties:
+      - key: "Band"
+        value: "Gentle Ben & His Sensitive Side"
+  - name: "Gentle Ben & His Sensitive Side at The Powerhouse (2009-02-15)"
+    properties:
+      - key: "Band"
+        value: "Gentle Ben & His Sensitive Side"
+  - name: "Gentle Ben & His Sensitive Side at The Step Inn (2008-09-12)"
+    properties:
+      - key: "Band"
+        value: "Gentle Ben & His Sensitive Side"
+  - name: "Gentle Ben & His Sensitive Side at The Troubadour and Ric’s (flyer)"
+    properties:
+      - key: "Band"
+        value: "Gentle Ben & His Sensitive Side"
+  - name: "Gentle Ben & His Sensitive Side at The X & Y Bar (2010-12-22)"
+    properties:
+      - key: "Band"
+        value: "Gentle Ben & His Sensitive Side"
+  - name: "Gentle Ben & His Sensitive Side with Spencer P. Jones at Ric’s (flyer)"
+    properties:
+      - key: "Band"
+        value: "Gentle Ben & His Sensitive Side"

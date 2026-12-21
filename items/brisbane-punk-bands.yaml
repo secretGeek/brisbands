@@ -1,0 +1,18 @@
+items:
+  - name: "Brisbane Punk Bands"
+    extra: "Photo negatives, a reel-to-reel tape and handbills from Brisbane punk shows, mostly at the Australian National Hotel, East Brisbane."
+    properties:
+      - key: "Category"
+        value: "Archive"
+      - key: "Held by"
+        value: "State Library of Queensland"
+      - key: "SLQ-url"
+        value: "https://collections.slq.qld.gov.au/guide/28624/overview"
+      - key: "Years"
+        value: "1982-1984"
+      - key: "Source"
+        value: "SLQ"
+      - key: "Source-site"
+        value: "https://collections.slq.qld.gov.au"
+      - key: "Source-url"
+        value: "https://collections.slq.qld.gov.au/guide/28624/overview"

@@ -1,0 +1,1498 @@
+items:
+  - name: "Brisbane"
+    extra: "History and personal reflections on Brisbane. A $properties.category by $properties.author, first published in $properties.\"first-published\"."
+    properties:
+      - key: "Category"
+        value: "Book"
+      - key: "author"
+        value: "Matthew Condon"
+      - key: "first-published"
+        value: "2010"
+      - key: "topic"
+        value: "Brisbane cultural history"
+  - name: "1981 (band)"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "4 Horse Town"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "4 Layers of 9"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "4ZZZ Hot 100 2013"
+    properties:
+      - key: "Chart-Song"
+        value: "Brisbane"
+        extra: "67"
+  - name: "4ZZZ Market Day (10 March 1984)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (10 March 1990)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (11 March 1989)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (13 March 1993)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (14 March 1987)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (14 March 1988)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (14 March 1992)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (17 December 2005)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (17 October 1998)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (18 February 1995)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (18 October 1997)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (19 March 1994)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (19 October 1985)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (19 October 1991)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (19 October 1996)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (21 October 2006)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (23 March 1991)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (23 March 1996)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (23 October 1982)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (23 October 1999)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (24 October 1987)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (24 October 2026) ZED51"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (25 October 2025) ZED50"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (26 October 2002)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (27 October 1990)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (28–29 October 1995)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (29 April 1995)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (29 October 1988)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (29 October 1994)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (30 October 1993)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (31 October 1992)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "4ZZZ Market Day (7 October 2000)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "A Thousand Parks"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Aamperillas"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Adalita of Magic Dirt at Livid 2001 (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Adults Today at Ric’s Bar (flyer)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Afro-Dizzi-Act"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Aitch"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Alpen Glow"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Anger in Motion (AIM)"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Arbuckle"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Audience for The Go-Betweens at The Zoo (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Bad Ronald"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Badreams Again"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Beatend Profilers"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Beck’s Lockin Bar staff at the GPO Hotel (nightlife photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Bewilderbomb"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Big Bongin' Baby"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Biro/Small Fantasy"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Blonde Cobra"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Blood Idols/Bantha Fodder"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Blowhard"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Blue Wine"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "BNE - The Definitive Archive (Compilation)"
+    properties:
+      - key: "track"
+        value: "Brisbane"
+        extra: "249; Andrew Tuttle; 1:50"
+  - name: "Bowlsclub"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Brad Eastman’s 4ZZZ building mural (street photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Brindle"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Brokenhead"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Brunswick Street Mall"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Budd"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Burnside"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Butterfingers at The Arena (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Buzzeadie Family"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Canvas"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Carton"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Cherry Cherry & the Export Data"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Chopper Division"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Chucknee"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Clag"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Clifton"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Clone"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Cloudland"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Coda"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Community Cervix"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Computor"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Conscience Quartet"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Cow"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Crowd at Livid 2000 (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Crowd outside the Brisbane Hotel (street photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Crowd outside the Exchange Hotel, Edward Street (street photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Ctrl+Alt+Del"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Cuban Car Parts"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Cunningham"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Custard"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Custard at Livid Festival (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Custard Gun"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Custard, The Melniks and Biro at Van Gogh’s Earlobe and Babble-On (flyer)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Custard’s Alone CD launch at Crash & Burn (flyer)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "D-KO"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Das Kaput"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Das Rumpas"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Daybridges"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Dead of Winter Festival at the Jubilee Hotel (poster)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Death:Wolf"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Delpino"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Denvar"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Dick Nasty"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Dirt Catchers"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Dirty Mathematics"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Doch"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Dollar Bar"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Drag"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Dragster"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Dreaded Rear Admiral"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Dream Poppies"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Dreamkillers"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Eat Laser Scumbag"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Elixir"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Elsewhere"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Empire Hotel and Valley Tabernacle, 1947 (street photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Extrafoxx"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Faber Castell"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Fad (Brisbane zine)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Fairmuses"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Far Out Corporation"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Fatal 4"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Feeble’s Junky blank-date gig poster"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Festival Hall and Albert Street during the 1974 flood (street photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Fightin' Amish"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Fortitude Valley"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Frank'n'Stein"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Friends of the Iguana"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Fruitpicking"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Full Fathom Five"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Galleon's Lap"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Gasoline"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Gazoonga Attack"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Genshen"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Gentle Ben & His Sensitive Side"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Gentle Ben & His Sensitive Side at The Troubadour and Ric’s (flyer)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Gentle Ben & His Sensitive Side with Spencer P. Jones at Ric’s (flyer)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "George"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Gerling at Livid 2001 (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Giants of Science"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Gig posters on the wall outside The Arena (street photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Gin Club"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Glistentwine"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Godnose"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Gotacola"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Granite Lakes at The Troubadour (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Greg Brady and the Anchors album launch at Fat Louie’s (flyer)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Halfway"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Happy Christmas"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Hard-Ons final tour at The Roxy (flyer)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Hateman"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Hateman, Daisygrinders and The Melniks at The Zoo (flyer)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Heavyweight Champion"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Highway Five/Cargiigan"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "HO2"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Holster"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Hooray Henries"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Hugbubble"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Hyperstation"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "I/O Three"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Impromptulons"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Indie Brisbane"
+    properties:
+      - key: "Location"
+        value: "Brisbane"
+  - name: "Indigohusk"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Inside Rocking Horse Records (shop photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Intercooler"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "International Rescue"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Iron On"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Isis"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Jailhouse Rock crowd at Boggo Road Gaol (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Johnlee Spider"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Jupiter 2"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Kate Miller-Heidke at The Zoo (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Kate Miller-Heidke Band"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Keiran WAters & the young casuals"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Kilgore Trout"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Killcherry"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Knaw"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Krud"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Kt26ers"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "La Cosa Nostra"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Ladder"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Le Fancy Boys"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Livid (1990)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Livid (1991)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Livid (1992)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Livid (1993)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Livid (1994)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Livid (1995)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Livid (1996)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Livid (1997)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Livid (1998)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Livid (1999)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Livid (2000)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Livid (2001)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Livid (2002)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Livid (2003)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Livid (December 1989)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Livid (January 1989)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Loveless"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Lucy Beegle"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Marty O’Brien of Small Mercies at The Troubadour (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Meanstreaks"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Melniks Are Uncool! (zine)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Metrosexuals"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Mexico City"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Miami"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Milch"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Minimum Chips"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Minor Treat"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Misinterprotato"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Molliger"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Moonjuice at Crash & Burn (flyer)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Moonjuice at Live Lab, Sly Fox (flyer)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Moonjuice at the Roxy (poster)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Moonjuice at the Story Bridge Hotel (poster)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Mouthguard"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Nadsat"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Neighbourhood Groove Collective"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Never the Sane"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "New Farm"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Nicewigted/The Re-Runs"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Nightstick"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Noose"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Not From There"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Not Telling in the 4ZZZ car park (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "OK2Cry"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Olympic Games"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Pale"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Palimpsest"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Pangaea"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Parkertron"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "People of Earth"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "People playing pool inside the Empire Hotel (nightlife photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Pig City at the University of Queensland (ticket)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Polyvinyl"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Ponyloaf"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Powderfinger"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Prix Divers"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Promiscuous"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Propane"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Pug Butterfly"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Queen Street Mall"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Radiodolls"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Rampant Scabies"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Razel"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Red Cross Live Band Session at Viva2000 (handbill)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Regurgitator"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Resin Dogs"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "RNA Showgrounds"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Robert Forster and Grant McLennan at the Legions Club (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Rocking Horse Records storefront (street photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Roshambo"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Roshambo at The Rev on Easter Saturday (flyer)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "RÜFÜS audience at The Zoo (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Sagabarbies"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Screamfeeder"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Scrumfeeder"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Seaplane"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Sekiden"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Sekiden at 4ZZZ Market Day 2005 (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Shifter"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Shuriken"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Shutterspeed"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Sidewalk Regrets"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Silver Circus"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Simon and Tim at Livid 1999 (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Sir Johke"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Six Ft Hick"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Skippy/The Lookalikes"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Slide"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Slippery Roger"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Slugfest"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Smallworld Experience"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Snow Husky"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Solotaro"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Sooty"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Special Branch"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Speedstar*"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Squelch"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "St Jude"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Stag"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Standing 8 Counts"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Stigmata Wednesdays at the Normanby Hotel (flyer)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Strange nightclub at The Zoo (flyer)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Strontium Dog"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Strutter"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Sugadust"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Sump"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Sunset Sounds crowd at Riverstage (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Taiyo"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Tampon"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Team Plastique"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Teen Period Collective"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Texas Tea"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Th3 Dead Boys"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Able C-Men"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Arena frontage and sign (street photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "The Autumn Giants"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The B-Sides"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Bird at 4ZZZ Market Day 2006 (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "The Boat People"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Boatshow"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Clowns"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Devereaux"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Fabulous Nobodies"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Falklands"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Go-Betweens"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Go-Betweens onstage at The Zoo (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "The Golden Circles"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Grates"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Hi-Waves"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Hollardores"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Horse You Rode In On"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Hymies"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Indie Temple at the Embassy Hotel (flyer)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "The Informants"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Madmen"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Meadows"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Melniks"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Melniks’ advertised last show at The Chelsea (poster)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "The Mess Hall"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Negative Trio"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Nobodies"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Parasite Tampons"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Perfect Lovers"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Poloroids"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Pop Star Massage Units"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Prodigy at The Site (flyer)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "The Rational Academy"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Riptides at the Griffith University Refectory (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "The Rooftops at The Zoo (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "The Sips"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Slight Parade"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Tapes"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Tarantulas"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Tidemills"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Titanics"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Tremors"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Visitors"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Whats"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Wickham pub (street photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "The Winters"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "The Zebras"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Toadracer"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Tom Boy"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Toothfaeries"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Toxic Lipstick"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Transport"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Treehouse"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Trinkets"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Tripod (QLD)"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Tuffnel"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Tullipan"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Turtlebox"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Ukowave"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Vaginabillies"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Valhalla"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Valley Fiesta festivalgoers on Brunswick Street Mall (street photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Van Lustbader"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Vegas Kings"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Veya at The Troubadour (gig photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "VNV Nation Formation Tour at The Arena (poster)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Warm Nights"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "West End"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Westernstarr"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Who's Gerald?"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Winchestar"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Wonderous Fair"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "WordArt"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "World Expo 88"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Yellow Music"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"
+  - name: "Young punks on Brunswick Street (street photo)"
+    properties:
+      - key: "city"
+        value: "Brisbane"
+  - name: "Zombie Crime Boss"
+    properties:
+      - key: "Based in"
+        value: "Brisbane"

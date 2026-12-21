@@ -1,0 +1,17 @@
+items:
+  - name: "Splendour in the Grass"
+    properties:
+      - key: "Category"
+        value: "Festival"
+      - key: "Wikipedia-url"
+        value: "https://en.wikipedia.org/wiki/Splendour_in_the_Grass"
+      - key: "Source"
+        value: "Wikipedia"
+      - key: "Source-site"
+        value: "https://en.wikipedia.org"
+      - key: "Source-url"
+        value: "https://en.wikipedia.org/wiki/Splendour_in_the_Grass"
+  - name: "The Mess Hall at Splendour In The Grass (2010-08-01)"
+    properties:
+      - key: "Venue"
+        value: "Splendour In The Grass"

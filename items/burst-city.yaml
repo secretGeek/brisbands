@@ -1,0 +1,23 @@
+items:
+  - name: "Burst City"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2010/07/bursting-with-super-wild-goodness.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2010/05/burst-city.html"
+        extra: "a gig post naming this venue"
+  - name: "Dick Nasty at Burst City (2010-04-18)"
+    properties:
+      - key: "Venue"
+        value: "Burst City"
+  - name: "The Sips at Burst City (2010-07-16)"
+    properties:
+      - key: "Venue"
+        value: "Burst City"

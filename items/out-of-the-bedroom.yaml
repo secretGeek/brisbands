@@ -1,0 +1,12 @@
+items:
+  - name: "Out Of The Bedroom"
+    extra: "BMG catalogue credit: Eugene and The Egg"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Eugene and The Egg"

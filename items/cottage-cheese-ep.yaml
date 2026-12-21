@@ -1,0 +1,12 @@
+items:
+  - name: "Cottage Cheese [EP]"
+    extra: "BMG catalogue credit: The Gonzalez 3"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "The Gonzalez 3"

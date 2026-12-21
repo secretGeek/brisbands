@@ -1,0 +1,57 @@
+items:
+  - name: "Squelch"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Rob Lennox"
+      - key: "Member"
+        value: "Andrew Peake"
+      - key: "Member"
+        value: "Andrew Thompson"
+      - key: "Member"
+        value: "Shannon Jessop"
+      - key: "Member"
+        value: "Lana Gishkariany"
+  - name: "4ZZZ Hot 100 1992"
+    properties:
+      - key: "Chart-Band"
+        value: "Squelch"
+        extra: "21"
+      - key: "Chart-Band"
+        value: "Squelch"
+        extra: "32"
+  - name: "4ZZZ Hot 100 1996"
+    properties:
+      - key: "Chart-Band"
+        value: "Squelch"
+        extra: "84"
+  - name: "4ZZZ Hot 100 1999"
+    properties:
+      - key: "Chart-Band"
+        value: "Squelch"
+        extra: "54"
+  - name: "4ZZZ Market Day (14 March 1992)"
+    properties:
+      - key: "Band"
+        value: "Squelch"
+  - name: "4ZZZ Market Day (18 October 1997)"
+    properties:
+      - key: "Band"
+        value: "Squelch"
+  - name: "4ZZZ Market Day (31 October 1992)"
+    properties:
+      - key: "Band"
+        value: "Squelch"
+  - name: "BNE - The Definitive Archive (Compilation)"
+    properties:
+      - key: "Band"
+        value: "Squelch"
+  - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
+    properties:
+      - key: "Band"
+        value: "Squelch"

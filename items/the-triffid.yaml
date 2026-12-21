@@ -1,0 +1,16 @@
+items:
+  - name: "The Triffid"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2015/12/custard-some-new-songs-at-triffid.html"
+        extra: "a gig post naming this venue"
+  - name: "Custard at The Triffid (2015-12-12)"
+    properties:
+      - key: "Venue"
+        value: "The Triffid"

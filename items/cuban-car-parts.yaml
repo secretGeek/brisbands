@@ -1,0 +1,17 @@
+items:
+  - name: "Cuban Car Parts"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Stephen Parker"
+      - key: "Member"
+        value: "Graham"
+      - key: "Member"
+        value: "Mark"
+      - key: "Member"
+        value: "Vanessa"

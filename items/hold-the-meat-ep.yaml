@@ -1,0 +1,12 @@
+items:
+  - name: "Hold The Meat!? [EP]"
+    extra: "BMG catalogue credit: Godnose"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Godnose"

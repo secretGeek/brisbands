@@ -1,0 +1,15 @@
+items:
+  - name: "The Pop Star Massage Units"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Michael Elliot"
+      - key: "Member"
+        value: "Kate Jacobson"
+      - key: "Member"
+        value: "Gail Hardgraves"

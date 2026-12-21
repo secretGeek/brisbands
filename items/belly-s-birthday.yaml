@@ -1,0 +1,20 @@
+items:
+  - name: "Belly's Birthday"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2010/03/dollar-bar.html"
+        extra: "a gig post naming this venue"
+  - name: "Dollar Bar at Belly's Birthday (2010-02-26)"
+    properties:
+      - key: "Venue"
+        value: "Belly's Birthday"
+  - name: "Giants of Science at Belly's Birthday (2010-02-26)"
+    properties:
+      - key: "Venue"
+        value: "Belly's Birthday"

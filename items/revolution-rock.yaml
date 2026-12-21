@@ -1,0 +1,533 @@
+items:
+  - name: "Revolution Rock"
+    extra: |-
+      **An Oral History of Brisbane Music 1942-present**
+
+      Revolution Rock was a project envisioned and executed by Kelvin Johnston with the stated goal that:
+
+      > through collaboration with individual artists and the community, the Revolution Rock project examines key events in Brisbane's social history which have galvanised residents and artists to creative action in order to protect, preserve and enhance their cultural identity.
+
+      At some point the original domain (revolutionrock.com.au) went offline, but thankfully copies were available in the 'wayback machine' (internet archive)
+    properties:
+      - key: "Author"
+        value: "Kelvin Johnston"
+      - key: "Category"
+        value: "Source"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/"
+  - name: "3B2 recollection 2447"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "4 of the 12 recollection 1571"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "4 of the Twelve recollection 1472"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "4zzz recollection 2393"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "70s Rock Bands recollection 764"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Acts listings for Riptides recollection 2426"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Amber recollection 2387"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Architecture Revue Band recollection 2398"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Bad Ronald recollection 40"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Bands and Brisbane Music Culture recollection 20"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Billy Thorpe recollection 111"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Black Assassins recollection 24"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Black Assassins recollection 36"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Black Cat Circle recollection 2453"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Black Cat Circle recollection 2454"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "black night recollection 2430"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Blackwater Borgus recollection 89"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "burke and wills recollection 2446"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Capital Showband recollection 35"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Capitol Showband recollection 950"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Carol Lloyd recollection 23"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Carol Lloyd recollection 42"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Clash recollection 46"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Clefs and Treble clefs recollection 77"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Coloured Balls recollection 2399"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "coloured balls recollection 2428"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Coloured Balls recollection 74"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Contraband recollection 37"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Contraband recollection 43"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Country Graveyard recollection 2435"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Crosstown Traffic recollection 2429"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Dead Kennedys recollection 65"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Disc Jockey recollection 39"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "DJ Bill Gates recollection 2436"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Dj recollection 67"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Dreamkillers recollection 110"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Dreamkillers recollection 50"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Dreamkillers recollection 85"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Earwigs recollection 4"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Ed Kuepper recollection 8"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Emma Dean recollection 2407"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Everton Park Band recollection 2388"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Exiles recollection 2427"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "George recollection 82"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Hard Ons recollection 63"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Harry Lebler recollection 79"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Harry Leblers Drum School recollection 2404"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Headkase recollection 87"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Heinz recollection 71"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Hello Wall recollection 2448"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Hgfs recollection 2442"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Hgfs recollection 53"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "James Currie Enterprises recollection 52"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Jamie Dunn recollection 2385"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Johnny Cash recollection 47"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Johnny Gray @ the G-Men recollection 78"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Jon Blanchfield recollection 25"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Julie Paris recollection 86"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Junction recollection 2443"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Kiss recollection 2425"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "light recollection 2439"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Light! recollection 2441"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Madness recollection 198"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Mark 5 recollection 2434"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Masters Apprentices and The Twilights recollection 108"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Moonlight recollection 2417"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Morpheus recollection 2416"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "New Vision recollection 2423"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Nigel Bennet Burns guitars recollection 2450"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Presidents 11 recollection 76"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Purple Hearts recollection 22"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Rail Road Gin recollection 2389"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Railroad Gin recollection 19"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Railroad Gin recollection 2386"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Railroad Gin recollection 2415"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Railroad Gin recollection 28"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Railroad Gin recollection 29"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Railroad Gin recollection 56"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Ray Oliver recollection 1164"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Razar recollection 2392"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Razar recollection 26"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Reserved Happening recollection 2414"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Reserved Happening recollection 2438"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Riptides recollection 31"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Riptides recollection 45"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Riptides recollection 6"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Rock against Racism recollection 32"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Sales person recollection 2419"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Sales person recollection 2420"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Screaming Jay Hawkins recollection 38"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Sebastian Wood recollection 2413"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Sebastian Wood recollection 84"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "show drummer recollection 2444"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Six Ft Hick recollection 2406"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Spastic Reaction recollection 2397"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Spike recollection 81"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "The Capitol Showband recollection 73"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "the five recollection 2437"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "The Five recollection 69"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "The Five recollection 83"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "the hucklebucks recollection 2449"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "The Mystics recollection 2431"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "The Nasties recollection 199"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "The Pacifics recollection 2424"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "the pacifics recollection 2440"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "The Pits recollection 62"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "The Pleazers recollection 101"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "The Pleazers recollection 66"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "the Purple Hearts recollection 2451"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "The Saints recollection 57"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "The Survivors recollection 58"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "The Treble Clefs recollection 892"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Tony Worsley recollection 21"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Treble Clefs recollection 2396"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Treble Clefs recollection 2412"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Unknown Act recollection 9"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "V2 and the Hiltons recollection 68"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "V2 recollection 2390"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "V2 recollection 2391"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "V2 recollection 72"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Various recollection 75"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Various recollection 80"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Various recollection 99"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Vice recollection 48"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Voodahas recollection 5"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "Voodoo Lust recollection 14"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "X- Men recollection 59"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "X-Men recollection 60"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"
+  - name: "X-Men recollection 61"
+    properties:
+      - key: "Source"
+        value: "Revolution Rock"

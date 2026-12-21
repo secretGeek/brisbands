@@ -1,0 +1,15 @@
+items:
+  - name: "Fairmuses"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Nicole Thibault"
+      - key: "Member"
+        value: "Deb Cavallero"
+      - key: "Member"
+        value: "Jeanette Gilfedder"

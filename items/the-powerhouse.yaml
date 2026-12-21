@@ -1,0 +1,30 @@
+items:
+  - name: "The Powerhouse"
+    properties:
+      - key: "Category"
+        value: "Venue"
+      - key: "Source"
+        value: "Turn It Up To 10"
+      - key: "Source-site"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2012/04/bigstrongbrute-and-texas-tea-at.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2011/09/ummmm-custard.html"
+        extra: "a gig post naming this venue"
+      - key: "Source-url"
+        value: "https://turnitupto10.blogspot.com/2009/02/dave-ben-at-powerhouse.html"
+        extra: "a gig post naming this venue"
+  - name: "Custard at The Powerhouse (2011-09-17)"
+    properties:
+      - key: "Venue"
+        value: "The Powerhouse"
+  - name: "Gentle Ben & His Sensitive Side at The Powerhouse (2009-02-15)"
+    properties:
+      - key: "Venue"
+        value: "The Powerhouse"
+  - name: "Texas Tea at The Powerhouse (2012-04-01)"
+    properties:
+      - key: "Venue"
+        value: "The Powerhouse"

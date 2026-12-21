@@ -1,0 +1,17 @@
+items:
+  - name: "Canvas"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Mark Brown"
+      - key: "Member"
+        value: "Steve Farry"
+      - key: "Member"
+        value: "Dan Gallea"
+      - key: "Member"
+        value: "Ben Moore"

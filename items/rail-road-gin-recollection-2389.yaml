@@ -1,0 +1,25 @@
+items:
+  - name: "Rail Road Gin recollection 2389"
+    extra: |-
+      Loved the flute and intruments plus the depth of sound
+      I was still in High School and met my husband at Carol Loyds last concert. Is she is singing a true legend.
+      Mary Shaw
+    properties:
+      - key: "Category"
+        value: "Recollection"
+      - key: "Source"
+        value: "Revolution Rock"
+      - key: "Author"
+        value: "Mary Shaw"
+      - key: "Archive-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=2389"
+      - key: "Band"
+        value: "Rail Road Gin"
+      - key: "Venue"
+        value: "cloudland"
+      - key: "Verified"
+        value: "probable"
+      - key: "Source-site"
+        value: "http://web.revolutionrock.com.au"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=2389"

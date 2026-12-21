@@ -1,0 +1,18 @@
+items:
+  - name: "Slippery Roger"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Stephen Parker"
+      - key: "Member"
+        value: "Thomas Madden"
+        extra: "(\"bastard boy”)"
+      - key: "Member"
+        value: "Adam Scott"
+      - key: "Member"
+        value: "Xavier Poropat"

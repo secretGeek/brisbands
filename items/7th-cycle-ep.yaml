@@ -1,0 +1,12 @@
+items:
+  - name: "7th Cycle [EP]"
+    extra: "BMG catalogue credit: Hotel 44"
+    properties:
+      - key: "Category"
+        value: "EP"
+      - key: "Source-site"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/music"
+      - key: "Band"
+        value: "Hotel 44"

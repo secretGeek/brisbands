@@ -1,0 +1,47 @@
+items:
+  - name: "The Sips"
+    properties:
+      - key: "attachment"
+        value: "the-sips-photo.jpg"
+      - key: "Attachment-source-url"
+        value: "https://www.abc.net.au/triplejunearthed/artist/sips"
+      - key: "Attachment-source-site"
+        value: "https://www.abc.net.au"
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "James"
+      - key: "Member"
+        value: "Dan"
+  - name: "The Sips at Burst City (2010-07-16)"
+    properties:
+      - key: "Band"
+        value: "The Sips"
+  - name: "The Sips at The Step Inn (2007-11-10)"
+    properties:
+      - key: "Band"
+        value: "The Sips"
+  - name: "The Sips at The Step Inn (2009-07-18)"
+    properties:
+      - key: "Band"
+        value: "The Sips"
+  - name: "The Sips at The Step Inn (2009-09-05)"
+    properties:
+      - key: "Band"
+        value: "The Sips"
+  - name: "The Sips at The Troubadour (2010-11-20)"
+    properties:
+      - key: "Band"
+        value: "The Sips"
+  - name: "The Sips at The Waiting Room (2012-05-12)"
+    properties:
+      - key: "Band"
+        value: "The Sips"
+  - name: "The Sips at Woodland (2011-02-05)"
+    properties:
+      - key: "Band"
+        value: "The Sips"
