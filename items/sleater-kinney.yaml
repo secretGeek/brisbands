@@ -1,7 +1,7 @@
 items:
   - name: "Sleater-Kinney"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "sleater-kinney-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://www.bostonglobe.com/2024/03/13/arts/sleater-kinney-carrie-brownstein-its-been-30-years-change/"

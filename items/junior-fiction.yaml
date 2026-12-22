@@ -10,3 +10,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Sekiden"
+  - name: "Sekiden"
+    properties:
+      - key: "Release"
+        value: "Junior Fiction"

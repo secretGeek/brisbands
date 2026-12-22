@@ -1,0 +1,59 @@
+items:
+  - name: "Luminous Humbug"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Stephen Bishop"
+        extra: "Drums"
+      - key: "Member"
+        value: "Anthony Lay"
+        extra: "Bass, Vocals"
+      - key: "Member"
+        value: "Timothy Pierce"
+        extra: "Guitar, Vocals"
+      - key: "Website"
+        value: "http://www.brispop.com/\\\\luminoushumbug.tripod.com"
+        extra: "Historical link: Official Luminous Humbug Site"
+      - key: "Brispop-artist-id"
+        value: "118"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=118"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=196"
+        extra: "Spanners & Bugs: Shifter 'Always' Single Launch @ The Healer, 24 April 2002"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=148"
+        extra: "Snout, Shutterspeed, Lancaster & Luminous Humbug @ The Waterloo, 8 December 2001"
+      - key: "Biography"
+        value: |-
+          Snatched from the gaping Jaws of a sleeping beast known as Obscurity and ready to ride the airwaves, come the spanking sounds of Luminous Humbug. Previously perched in the picturesque palace of the local Brisbane scene, these boys are ready to hijack the first shuttle and take on the universe, as we know it.
+
+          The Nucleus of Luminous Humbug is based around the song writing partnership of bass/vocals Anthony Lay (ex Puzzlehouse) and Guitar/vocals Tim Pearce (ex Batfinks). Steven Bishop is the final member of the trio on drums (ex Powderfinger).
+
+          Their mastery of chord structure and Rhythm, coupled together with seamless harmonies ensure that Luminous Humbug are heading down the most righteous sonic path.
+
+          Recently the ‘bug have launched a single Supermarket at the Queens Arms Hotel to a packed audience of excited revelers. They anticipate more inner city gigs and touring throughout the year in Brisbane and South East Queensland.
+
+          Presently, Luminous Humbug are preparing to release a second single for the year, a double A-side Gene Says and Funny Guy, the fruits of recording with producer Jason Millhouse. Stay tuned for dates for the single launch in late November.
+        extra: "Brispop biography, archived 2008-08-10"
+      - key: "Release"
+        value: "Supermarket"
+      - key: "Release"
+        value: "Gene"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080810084225id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=118"
+        extra: "2002-05-25LuminousHumbug150.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080810084225id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=118"
+        extra: "Archived 2008-08-10"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824140143id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=118"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824141731id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=118"
+        extra: "Archived 2008-08-24"

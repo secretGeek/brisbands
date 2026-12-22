@@ -1,7 +1,7 @@
 items:
   - name: "Friends of the Iguana"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "friends-of-the-iguana-photo.jpg"
         extra: "Friends of the Iguana in 1996. Photo by Andrew Hodges."
       - key: "Attachment-source-url"

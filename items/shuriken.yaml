@@ -1,7 +1,7 @@
 items:
   - name: "Shuriken"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "shuriken-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://nekiruhs.bandcamp.com/community"

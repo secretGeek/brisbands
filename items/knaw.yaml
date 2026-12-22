@@ -1,7 +1,7 @@
 items:
   - name: "Knaw"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "knaw-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://knaw.bandcamp.com/community"

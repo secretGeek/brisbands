@@ -1,7 +1,7 @@
 items:
   - name: "Skippy/The Lookalikes"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "skippy-the-lookalikes-photo.jpg"
         extra: "Skippy"
       - key: "Attachment-source-url"

@@ -1,0 +1,43 @@
+items:
+  - name: "Freckle"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Daniel Allen"
+      - key: "Member"
+        value: "Becky Willis"
+      - key: "Management"
+        value: "Bec Willis (+61) (0418) 768 452"
+      - key: "Brispop-artist-id"
+        value: "152"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=152"
+      - key: "Biography"
+        value: |-
+          Freckle are a Brisbane based original duo comprising of Bec Willis (guitar, harmonica, vocals) and Big Dan (guitar, vocals). The duo perform a swag of inspiring tunes and their style could best be described as contemporary folk-pop.
+
+          Bec Willis has been singing and performing for over 12 years and has performed at a diverse range of venues throughout Australia as a solo songwriter. Having previously fronted Brisbane band ‘The Getaway Drivers’ who were amongst winners of the 1998 Brisbane Rock Awards, Bec now invests her creative energy in this dynamic duo, as well as adding harmonica and backing vocals to Brisbane band ‘Spintop Ashtray’.
+
+          Big Dan Allen lends a solid, colourful guitar style; sweet harmonies and a big stage presence to this group. His passion for music and love of performing is communicated with zest as he animatedly engages his audience.
+
+          Together, this duo present a raw, exciting and original music experience.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Bec'n'Dan Demo"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916225853id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=152"
+        extra: "BecWillisband150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916225853id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=152"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925134349id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=152"
+        extra: "Archived 2009-09-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925134537id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=152"
+        extra: "Archived 2009-09-25"

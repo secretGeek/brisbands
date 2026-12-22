@@ -1,7 +1,7 @@
 items:
   - name: "The Clowns"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "the-clowns-artwork.jpg"
         extra: "Release artwork for Live @ the Melbourne Hotel"
       - key: "Attachment-source-url"

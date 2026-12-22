@@ -1,13 +1,75 @@
 items:
   - name: "Tuffnel"
+    extra: "Acoustic band."
     properties:
       - key: "Category"
         value: "Band"
-      - key: "Source"
-        value: "DF tree of Brisbane bands"
-      - key: "Based in"
-        value: "Brisbane"
+      - key: "Genre"
+        value: "Acoustic"
+        extra: "Mentioned in biography text"
       - key: "Member"
         value: "Kate Cooper"
       - key: "Member"
         value: "Anna Young"
+      - key: "Management"
+        value: "Anna"
+      - key: "URL"
+        value: "http://www.visible-ink.org/visink.asp?cat=yourstuff&sub=audiogallery"
+        extra: "Historical link: Resonate 2001 Audio Gallery @ Visible Ink"
+      - key: "Brispop-artist-id"
+        value: "120"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=120"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=117"
+        extra: "Women in Docs Live CD Launch @ Zoo, Thurs 16 August 2001 - words"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=102"
+        extra: "Women in Docs Live CD Launch @ Zoo, Thurs 16 August 2001- pictures"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=92"
+        extra: "Valley Fiesta - Sunday 15 July 2001 - Part 1"
+      - key: "Biography"
+        value: |-
+          Tuffnel are an acoustic songwriting duo who write songs from a unique, often insightful perspective. The stripped down settings for their songs are uniquely constructed and well performed. Best described as Indie-Folk, Tuffnel have a strong following within Brisbane due to their constant hard work and unique line up.
+
+          Tuffnel began in late 1999 as a side project for both Kate Cooper and Anna Young. They began playing weekly at popular university cafes but after various gig offers, they decided to make Tuffnel a full time committment and began playing regularly in many venues throughout Brisbane.
+
+          Since then they have achieved a great deal. Tuffnel were invited to perform at the 2001 Woodford Folk Festival as part of the emerging artists program. In May 2001, Tuffnel were chosen out of 120 emerging Brisbane bands to be part of the incredibly successful Resonate project. A panel of judges selected Tuffnel to professionally record a track as part of a compilation CD along with eight other bands, to participate in industry workshops and ultimately join the host of brilliant and popular bands that have emerged out of Brisbane. Since this release, Tuffnel have played regularly at The Zoo and Ric's Bar, two of Brisbane's best venues.
+
+          In November 2001, Tuffnel performed at the Q Music "Rocket" festival held in the Brisbane Botanical Gardens, supporting bands such as Gota Cola and The Resin Dogs. Over 2000 people came to the one day event and Tuffnel's performance urged one reviewer to claim "one cute indie-chick on acoustic guitar, and one cute indie-chick singing, the result is a cut above the standard singer/songwriter fare".
+
+          Tuffnel landed the much sought after Sarah Dougher support. Dougher is one of the most talented singer/songwriters to come out of America in recent years. Tuffnel are also favourites at the Cotton Bowls Club and Cheeseboard at Ric's and play regularly at both. Tuffnel have played with Brisbane artists Skippy, Tim and Kellie (Screamfeeder), Guy Webster, Gota Cola and Jason 'Cass' Cassidy (Cunningham, Standing 8 Counts) to name only a few.
+
+          Tuffnel have recently launched their EP Airport Mornings. The EP is the duo's debut release, produced and mixed by Brisbane producer Jeff Lovejoy. The EP comes after several years of Tuffnel playing with local, interstate and overseas musicians such as Sarah Dougher, Origami, Screamfeeder, Gota Cola and Guy Webster.
+
+          The five track release sees Tuffnel expand their live acoustic sound to include a vast array of instrumentation including drums, cello and keys.
+
+          Airport Mornings is the debut release for independent label, Ruth Street Records (founded by Kate Cooper and Ian Rogers).
+
+          For bookings please contact Kate or Anna or to join the Tuffnel mailing list please email us.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Resonate 2001 Compilation CD (Tuffnel)"
+      - key: "Release"
+        value: "Airport Mornings"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916223720id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=120"
+        extra: "tuffnel.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916223720id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=120"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923105034id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=120"
+        extra: "Archived 2009-09-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923105143id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=120"
+        extra: "Archived 2009-09-23"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"

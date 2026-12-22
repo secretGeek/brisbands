@@ -2,7 +2,9 @@ items:
   - name: "4ZZZ Market Day"
     properties:
       - key: "Category"
-        value: "Festival-Series"
+        value: "Festival-series"
+      - key: "Created by"
+        value: "4ZZZ"
   - name: "4ZZZ Market Day (10 March 1984)"
     properties:
       - key: "Festival-series"
@@ -137,9 +139,9 @@ items:
         value: "4ZZZ Market Day"
   - name: "Sekiden at 4ZZZ Market Day 2005 (gig photo)"
     properties:
-      - key: "event"
+      - key: "Event"
         value: "4ZZZ Market Day"
   - name: "The Bird at 4ZZZ Market Day 2006 (gig photo)"
     properties:
-      - key: "event"
+      - key: "Event"
         value: "4ZZZ Market Day"

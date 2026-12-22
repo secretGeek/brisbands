@@ -1,0 +1,64 @@
+items:
+  - name: "Matthew Hoffman"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Dave Bourke"
+      - key: "Member"
+        value: "Tom Farmer"
+      - key: "Member"
+        value: "Eri Kimura"
+        extra: "Keyboards"
+      - key: "Management"
+        value: "Lempicka Records"
+      - key: "URL"
+        value: "http://www.myspace.com/matthewhoffman"
+        extra: "Historical link: Matthew Hoffman's MySpace"
+      - key: "URL"
+        value: "http://matthewhoffman.info/"
+        extra: "Historical link: Site"
+      - key: "Brispop-artist-id"
+        value: "699"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=699"
+      - key: "Biography"
+        value: |-
+          Matthew Hoffman is a solo singer/songwriter/guitarist and performer based in Brisbane, Queensland.
+
+          Aged 26, Brisbane-based singer/songwriter Matthew Hoffman finds himself at the crossroads of a musical journey that has built him up a solid resume over the last five years. Matthew has forged himself into a seasoned performer, proficient with the guitar, comfortable on stage and equally capable of rocking the room with electric power chords or engaging audiences with sincerely emoted vocals and soft acoustic sounds.
+
+          Currently performing solo, Matthew is equipped with a vast repertoire of material that includes a wealth of originals and a long list of cover songs that reads like every jukebox you've ever fed a coin into. He flows between genres and styles with ease, belting out Buddy Holly tunes, Beatles numbers or tracks by Crowded House and The Smashing Pumpkins all in the same set without missing a single beat.
+
+          News:
+
+          October 2006: His new CD - the five track EP GINZA - has recently been released by independent label Lempicka Records and is a marked departure from his acoustic folk and alternative rock, a dive-in-deep exploration of the multi-textured domain of electronic trip-hop.
+
+          To promote GINZA and the forthcoming follow-up album, Matt will be performing live in Brisbane venues over the coming months. He plans a combination of solo sets alternated with shows accompanied by a varying ensemble of talented musicians delivering original material from the past alongside new songs translated from GINZA's trip-hop offerings.
+
+          The band features Eri Kimura on keys, Dave Bourke on Lead Guitar and Tom Farmer on Bass.
+
+          March 2007: To coincide with the release of his promotional radio single "The Blame Game" Matthew Hoffman will be playing a string of acoustic shows at venues in the Brisbane area. He will be joined onstage by keyboardist Eri Kimura to deliver a set that not only showcases the new single, but will also feature previews from the upcoming album "Atami" alongside acoustic translations of songs from last years experimental electronic trip-hop EP Ginza.
+
+          The Blame Game promotional single released this March will contain two B-sides: She (previously available on myspace) and a previously unreleased live version of Let It Bleed.
+
+          Hoffman will kick start the series of acoustic shows with an appearance at Ric's Bar on the 28th of February where he will be supported by local country/folk performer Sue Ray.
+
+          September 2007: Matthew Hoffman's latest single, "Athena", is now available through independent label Lempicka Records. The special release will come in a limited pressing of 51 numbered copies. Featuring a live performance of "White Noise" from March, 2007, "Athena" can be purchased at Rocking Horse, Skinny's and Butter Beats and online from Hoffman's webpage.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916232710id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=699"
+        extra: "hoffmanpressrelease.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824071118id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=699"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916232710id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=699"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925155805id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=699"
+        extra: "Archived 2009-09-25"

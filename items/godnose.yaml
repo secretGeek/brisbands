@@ -1,7 +1,7 @@
 items:
   - name: "Godnose"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "godnose-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://historyofaussiemusic.blogspot.com/2021/07/godnose.html"

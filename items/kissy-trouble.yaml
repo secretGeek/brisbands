@@ -1,0 +1,51 @@
+items:
+  - name: "Kissy Trouble"
+    extra: "Jazz band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Jazz"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Chrissie Trabucco"
+        extra: "Keyboards, Piano"
+      - key: "URL"
+        value: "http://www.myspace.com/kissytroublecompany"
+        extra: "Historical link: Kissy Trouble MySpace"
+      - key: "Brispop-artist-id"
+        value: "957"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=957"
+      - key: "Biography"
+        value: |-
+          Based solely around keyboard and guitar, Kissy Trouble aka Chrissie Trabucco delivers a delicate mixture of electro and acoustic tunes with undeniable jazz pop sensibilities.
+
+          Drawing inspiration from Bright Eyes, Mates of State, Bjork and Japanese philosophy, Trabucco's music is a seamless picture of relationships and poetry.
+
+          Her live performance is somewhat indefinable, being described as a juxtaposition of tentative trembles and decisive power. Behind her cute and perhaps withdrawn stage presence, Trabucco's powerfull voice is a surprise that strikes every listener.
+
+          KISSY TROUBLE Wabi Sabi (Independent)
+
+          According to the philosophy of ‘Wabi Sabi’, there is great beauty to be found in imperfection. Here local girl Chrissie Trabucco, under the moniker Kissy Trouble, harnesses that beauty and expels it as whimsical tails of fractured love formed amidst pretty melodies. Standout track ‘Sneaking In’ is a wonderful example, its boy/girl harmonies over layers of simple keyboards and glitch beats recalling the innocence and charm of The Postal Service.
+
+          - (PD) TIME OFF
+        extra: "Brispop biography, archived 2009-09-17"
+      - key: "Release"
+        value: "Wabi Sabi"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090917003811id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=957"
+        extra: "KissyTroubleByBeesley.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822213141id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=957"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822213310id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=957"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090917003811id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=957"
+        extra: "Archived 2009-09-17"

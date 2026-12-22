@@ -1,0 +1,52 @@
+items:
+  - name: "Bittersuite"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Emma Dean"
+        extra: "Piano"
+      - key: "Member"
+        value: "Georgia Weber"
+        extra: "Piano"
+      - key: "Management"
+        value: "Samuel Boyd"
+      - key: "URL"
+        value: "http://www.bittersuite.net"
+        extra: "Historical link: Bittersuite Site"
+      - key: "Brispop-artist-id"
+        value: "309"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=309"
+      - key: "Biography"
+        value: |-
+          “Telling me to wait, For something that may never come, No more love songs after this one.”
+
+          In a world full of people, it’s funny how many of us are trying to deny how human we are. Bittersuite embraces the thoughts and feelings within us.
+
+          Emma Dean (lead vocals, piano, violin) and Georgia Weber (double bass, vocals, piano) have not looked back since early 2002. Classically trained musicians, their professional association started at the Queensland Conservatorium of Music with Emma asking Georgia to gig with her. Since then, they have grown together – studying, creating music, and challenging the expectations of their instrumental styles. In their down time, they are mounting a campaign to stamp out jelly beans from their diet.
+
+          Taking inspiration from Tori Amos, Fiona Apple, Jeff Buckley, Sarah McLachlan, George, Carol King, Muse, and a multitude of musical voices from the jazz world, Bittersuite has created a unique sound fusing jazz, folk, and rock. Emma and Georgia consider improvisation an integral part of their arrangements.
+
+          Bittersuite has performed at original music venues and universities in Brisbane. Bittersuite has also appeared at the Noosa Jazz Festival, Woodford Folk Festival, and the Venus Rising Music Festival national tour in both Brisbane and The Basement in Sydney.
+        extra: "Brispop biography, archived 2009-09-17"
+      - key: "Release"
+        value: "Bittersuite Live at the Music Platform"
+      - key: "Release"
+        value: "Front Row Seat (EP)"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090917004931id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=309"
+        extra: "bittersuitemay2003150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824081755id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=309"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824082027id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=309"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090917004931id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=309"
+        extra: "Archived 2009-09-17"

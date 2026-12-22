@@ -1,0 +1,37 @@
+items:
+  - name: "Naomi Sunderland"
+    extra: "Folk band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Folk"
+        extra: "Mentioned in biography text"
+      - key: "Management"
+        value: "Coffee Bean Records Independent"
+      - key: "URL"
+        value: "http://www.coffeebeanrecords.com"
+        extra: "Historical link: Coffee Bean Records"
+      - key: "Brispop-artist-id"
+        value: "944"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=944"
+      - key: "Biography"
+        value: |-
+          Naomi Sunderland’s debut album, Red Dirt Road is a delicate and powerful album that combines all the elements of the “new folk” movement emerging in Brisbane.
+
+          Sunderland’s songwriting and performance style is a unique fusion of folk, pop, jazz, and country that is both insightful and inspiring. It is an album that provides “music to nourish the soul”.
+        extra: "Brispop biography, archived 2009-09-19"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090919025351id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=944"
+        extra: "naomi 043_crop_250 wide.png"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829120447id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=944"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919025351id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=944"
+        extra: "Archived 2009-09-19"

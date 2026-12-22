@@ -1,7 +1,7 @@
 items:
   - name: "Dream Poppies"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "dream-poppies-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://scenestr.com.au/music/dream-poppies-90s-trailblazers-are-still-plotting-to-influence-the-next-wave-of-women-musicians-20231025"

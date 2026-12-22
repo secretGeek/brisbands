@@ -1,0 +1,83 @@
+items:
+  - name: "Lovejoy"
+    extra: "Rock band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Rock"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Daniel Hack"
+        extra: "Vocals"
+      - key: "Member"
+        value: "Jeff Lovejoy"
+        extra: "Guitar"
+      - key: "Member"
+        value: "Kylie Lovejoy"
+        extra: "Backing Vocals, Bass"
+      - key: "Member"
+        value: "Ross McLennan"
+        extra: "Drums"
+      - key: "Management"
+        value: "Priscilla Sutton, Moonshadow Music"
+      - key: "Website"
+        value: "http://www.lovejoyrock.com"
+        extra: "Historical link: Official Lovejoy Site"
+      - key: "URL"
+        value: "http://www.blackboxrecording.com.au"
+        extra: "Historical link: Black Box Recording"
+      - key: "Brispop-artist-id"
+        value: "363"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=363"
+      - key: "Biography"
+        value: |-
+          lovejoy [l v joi] n. Dirty rock with a tasty injection of 21st century sass.
+
+          Lovejoy emerged in Brisbane late 2002. It all started when Kylie Lovejoy (x System 13) had the idea of starting a band with her brother Jeff (x Lavish and producer extraordinaire - see www.blackboxrecording.com.au). They invited friends Daniel Hack and Ross McLennan to join on vocals and drums respectively.
+
+          Ross’ stix history includes Turtlebox, The Far Out Corporation, Tomboy and touring drummer for The Go-Betweens.
+
+          Daniel is Brisbane’s best keep secret. An enigmatic and mercurial vocalist with a stage presence to match.
+
+          The word about this Brisbane band’s live shows has been on the street for some time now. “…a deliciously guilty pleasure, the kind of larger-than-life, theatrical strut-and-grind that was near-illegal two years ago.” Kate Scott, Rave Magazine 2004
+
+          They have played at various venues throughout Australia, toured with international artists, and were invited to join Livid in October 2003. In December 2003, only a year after their debut gig, they were voted the Best Live Band by Brisbane’s Courier Mail. In April 2004 Lovejoy graced the cover of Brisbane street press Rave Magazine.
+
+          And with their first self-funded EP, Lovejoy have turned up ‘the buzz’ a few more decibels. Blistering guitars and killer vocals leer out from simple, yet cleverly crafted, rockin’ tunes. So far the EP has been embraced by radio stations nationally, reached No 12 on the AIR Charts and the first single Do It Again moved up nicely in the JJJ Net50. With production guidance from Magoo & Jeff Lovejoy, the hooks and melodies are set to stick like glue to your ears & stereo.
+
+          This is succulent and sexy rock. Take a bite…
+        extra: "Brispop biography, archived 2008-08-12"
+      - key: "Release"
+        value: "Lovejoy (EP)"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080812123820id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=363"
+        extra: "Lovejoy250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080812123820id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=363"
+        extra: "Archived 2008-08-12"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824170154id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=363"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824170246id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=363"
+        extra: "Archived 2008-08-24"
+  - name: "4ZZZ Hot 100 2004"
+    properties:
+      - key: "Chart-Band"
+        value: "Lovejoy"
+        extra: "47"
+  - name: "4ZZZ Hot 100 2010"
+    properties:
+      - key: "Chart-Band"
+        value: "Lovejoy"
+        extra: "16"
+  - name: "Livid (2003)"
+    properties:
+      - key: "Band"
+        value: "LoveJoy"

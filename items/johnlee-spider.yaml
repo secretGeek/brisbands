@@ -1,7 +1,7 @@
 items:
   - name: "Johnlee Spider"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "johnlee-spider-artwork.jpg"
         extra: "Release artwork for Queen Bee"
       - key: "Attachment-source-url"

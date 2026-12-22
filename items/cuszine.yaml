@@ -5,7 +5,7 @@ items:
         value: "Zine"
       - key: "Band"
         value: "Custard"
-      - key: "attachment"
+      - key: "Attachment"
         value: "cuszine1.pdf"
       - key: "Attachment-source-site"
         value: "Music is crap (website)"
@@ -14,5 +14,5 @@ items:
         value: "https://www.musiciscrap.com/davemccormack/cuszine.html"
   - name: "DF tree of Brisbane bands"
     properties:
-      - key: "published-in"
+      - key: "Published-in"
         value: "Cuszine"

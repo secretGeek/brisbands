@@ -3,33 +3,130 @@ items:
     properties:
       - key: "Category"
         value: "Band"
-      - key: "origin"
-        value: "Brisbane, Queensland, Australia"
-      - key: "genre"
-        value: "Geek rock"
-      - key: "label"
-        value: "Rhythm Ace"
-      - key: "label"
-        value: "Plus One Records"
-      - key: "years active"
-        value: "1999–present"
-      - key: "website"
-        value: "https://www.plusonerecords.com.au/project/giants-of-science/"
+      - key: "Member"
+        value: "Steve Lynagh"
+        extra: "Percussion"
       - key: "Member"
         value: "Ben Salter"
       - key: "Member"
-        value: "Ben Tuite"
+        value: "Matthew Tanner"
+        extra: "(Budd)"
       - key: "Member"
-        value: "Steve Lynagh"
+        value: "Ben Tuite"
+      - key: "Management"
+        value: "Steve Bell for Wiggum Management"
+      - key: "URL"
+        value: "http://www.giantsofscience.com.au/"
+        extra: "Historical link: Giants of Science Site"
+      - key: "URL"
+        value: "http://www.uq.net.au/~zzsayuri/"
+        extra: "Historical link: Fan Site - Blueprint for Courageous Action"
+      - key: "URL"
+        value: "http://www.geocities.com/courageous_action"
+        extra: "Historical link: Fan Site - Giants of Science"
+      - key: "URL"
+        value: "http://www.rhythmacerecords.com"
+        extra: "Historical link: Rhythm Ace Records"
+      - key: "URL"
+        value: "http://www.desertones.com.au"
+        extra: "Historical link: Desertones"
+      - key: "Brispop-artist-id"
+        value: "45"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=45"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=231"
+        extra: "Livid 2002 (Brisbane) Part One"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=213"
+        extra: "Indie Label Profiles - Part 2: Rhythm Ace Records"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=191"
+        extra: "Abdoujaparov [UK], Dollar Bar, Giants of Science, Dick Nasty @ The Gabba, Saturday 16 March 2002"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=121"
+        extra: "Livid 2001 - Giants of Science"
+      - key: "Biography"
+        value: |-
+          “They tried to change the world with their bullshit and drinking".
+
+          Finding themselves suddenly in Brisbane mid 1998, four disenfranchised youths set out to blaze a trail of iconoclastic rock mayhem through the seedy underbelly and soft buttocks of the Brisbane music scene.
+
+          After some experimentation with monikers and line-ups at such hallowed venues as The Orient and The Buffalo Club/ Red Room, the Ginads proper played throughout late 99 and 2000 racking up over 50 gigs at The Shamrock, The Alliance, The Normanby, Bonapartes, The Zoo, and various other shitholes. Something of a local curio, the Girons adopted a policy of lab coat wearing, bad haircuts and nudging the turps. Whilst the labcoats and turps-nudging happen only sporadically these days, all four members still sport prodigiously bad haircuts to full effect.
+
+          Now, armed with their freshly recorded E.P. Blueprint For Courageous Action, as well as a healthy disrespect for things like ‘bios’, the Grunts are set to take on the outer suburbs of Brisbane and beyond.
+
+          It's not okay, it's mandatory
+
+          The Ginerds of Scerosis line-up displays great cultural diversity, its members drawn from all four corners of Queensland-Townsville, Kingaroy, Weipa and Logan. However, they stress that in spite of this somewhat cosmopolitan make-up, they are simple men at heart, with simple dreams.
+
+          Let’s introduce the collective:
+
+          S.J. Pacek is a self-confessed “vomiting nut” who enjoys aggressive contact sports and meeting new people. His primary role within the band is that of the “Wise Man” or wise-man, whose gravity and calm shine like a beacon when last drinks are called.
+
+          Ken “Danger” Manne draws heavily from Slavonic mythology and culture to inspire and drive his bombastic performances. He exemplifies the traits of the Slavonic god of joy, Yarilo: “Where he sets his foot, The corn grows in mountains; Wherever he glances, The grain flourishes.” Thus, his role in the band is largely as corn production supervisor, keeping the band and their many followers/disciples from starving through the bitter Brisbane winters.
+
+          “Cincinatti” Matty remains something of an enigma. Perhaps everything of an enigma. Nothing is known about him whatsoever-if he really is a ’he’. He, or ’it’, shuns the light of day and, presumably, the trappings of 21st century life also. (We can infer this by its unwillingness to be a celebrity.) Cincinatti is the ideological spinal column of the band.
+
+          Happy Trails, so-called because that is his name, is a blithering psychopathic moron, making him almost overqualified to be in a band. Spending most of his time doing nothing or proffering his twisted opinions on topics such as morality and the flavour-to- packet ratio of Peter Stuyvesant cigarettes, you could say that Trails’ role in the band is largely cosmetic.
+
+          Colonel Wiggum (retired) is the shady, deal making, gun-toting uber-dude behind the Giants mediocrity story. Over the past 5 years the Colonel (retarded) has manipulated and back-stabbed his young wards all the way to the middle of the heap. In doing so he has shaken the once upstanding, morally sound and not-at-all-money-driven-or-completely-f$%^ed-up music industry to its very foundations. Think Tom Parker, Andrew Loog-Oldham, Bill Stock, Ted Aitken, Des Waterman and notorious serial killer Ted West. Now ask yourself: Why the hell am I thinking about that pack of arseholes?
+
+          Now these four avant-rock geek-punk wannabes lie in wait, faces turned towards the sun, as the day of reckoning draws near….
+
+          GIANTS OF INSOU-SCIENCE?
+
+          Bullshit, Drinking
+
+          The Cliants regime of death threats and intimidation tactics has found their live following growing steadily, and shows with Rollerball, Thumlock, Musclecar, Mustang, Strutter, The Boat Show and The Onyas (nearly). They also have support spots coming up with Supersheist and the legendary Hard-Ons.
+
+          As
+        extra: "Brispop biography, archived 2009-09-19"
+      - key: "Release"
+        value: "Blueprint for Courageous Action"
+      - key: "Release"
+        value: "I've Tried / Super C"
+      - key: "Release"
+        value: "History of Warfare"
+      - key: "Release"
+        value: "Core Sample '03 (Giants of Science)"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090919033657id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=45"
+        extra: "GOS150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080825142622id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=45"
+        extra: "Archived 2008-08-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080825142740id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=45"
+        extra: "Archived 2008-08-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919033657id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=45"
+        extra: "Archived 2009-09-19"
+      - key: "Origin"
+        value: "Brisbane, Queensland, Australia"
+      - key: "Genre"
+        value: "Geek rock"
+      - key: "Label"
+        value: "Rhythm Ace"
+      - key: "Label"
+        value: "Plus One Records"
+      - key: "Years active"
+        value: "1999–present"
+      - key: "Website"
+        value: "https://www.plusonerecords.com.au/project/giants-of-science/"
       - key: "Member"
         value: "Matt \"Tanzie\" Tanner"
       - key: "Source-url"
         value: "https://en.wikipedia.org/wiki/Giants_of_Science"
         extra: "Wikipedia band article"
-      - key: "source-revision-url"
+      - key: "Source-revision-url"
         value: "https://en.wikipedia.org/w/index.php?title=Giants_of_Science&oldid=1349696348"
         extra: "Wikipedia revision used"
-      - key: "attachment"
+      - key: "Attachment"
         value: "giants-of-science-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://scenestr.com.au/music/giants-of-science-brisbane-review-crowbar-20180606"
@@ -39,16 +136,13 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
-      - key: "Member"
-        value: "Matthew Tanner"
-        extra: "(Budd)"
       - key: "Wikidata"
         value: "Q5558539"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/edbd33a9-ef93-4545-b49e-74178c8defb0 (matched: Brisbane/Queensland area; shared member ben salter)"
       - key: "Wikipedia-url"
         value: "https://en.wikipedia.org/wiki/Giants_of_Science"
         extra: "Source: Wikidata https://www.wikidata.org/wiki/Q5558539"
-      - key: "website"
+      - key: "Website"
         value: "http://www.myspace.com/giantsofscienceaustralia"
         extra: "Source: Wikidata https://www.wikidata.org/wiki/Q5558539"
   - name: "2003-07-05 - Overcranked 3"

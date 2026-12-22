@@ -18,6 +18,6 @@ items:
         value: "https://regurgitator.bandcamp.com"
       - key: "Source-url"
         value: "https://regurgitator.bandcamp.com/track/pest-2"
-      - key: "Song"
+      - key: "Track-name"
         value: "PEST"
         extra: "Track 1"

@@ -4,9 +4,9 @@ items:
     properties:
       - key: "Category"
         value: "Book"
-      - key: "author"
+      - key: "Author"
         value: "Andrew McGahan"
-      - key: "first-published"
+      - key: "First-published"
         value: "1992"
-      - key: "topic"
+      - key: "Topic"
         value: "Brisbane cultural history"

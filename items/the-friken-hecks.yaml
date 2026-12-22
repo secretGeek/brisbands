@@ -1,0 +1,48 @@
+items:
+  - name: "The Friken Hecks"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Ben"
+      - key: "Member"
+        value: "Brodie"
+      - key: "Member"
+        value: "Dane"
+        extra: "Noise"
+      - key: "Member"
+        value: "Hannah"
+        extra: "Strings"
+      - key: "Management"
+        value: "Waldo"
+      - key: "URL"
+        value: "http://www.myspace.com/thefrikenhecks"
+        extra: "Historical link: Website"
+      - key: "Brispop-artist-id"
+        value: "956"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=956"
+      - key: "Biography"
+        value: |-
+          LE FRIKEN HECKS
+
+          Four figures under dim lights, really damn cool twangsome desert sound as exemplified by the likes of the brooding 'Control' influenced by The Velvet Underground and early Floyd. All instrumental, all good, a darkly hewn gem." Bugbear. (The Hope and Anchor, London, 2007).
+
+          Guitar, bass, drums, violin and occasional female voice comprise their sound, which flitters curiously between interesting and repetitive. The skeletal rhythm section of Control draws attension to the guitarist's mesmerising progression across twelve odd minutes. Andrew McMillen, Rave Magazine. (The Troubadour, Brisbane 2008).
+        extra: "Brispop biography, archived 2008-10-25"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20081025141757id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=956"
+        extra: "FranceFrikenHecksBy Beesley.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20081025141757id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=956"
+        extra: "Archived 2008-10-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090921060537id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=956"
+        extra: "Archived 2009-09-21"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090921060619id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=956"
+        extra: "Archived 2009-09-21"

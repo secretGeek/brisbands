@@ -1,0 +1,67 @@
+items:
+  - name: "Spintop Ashtray"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Andrew Chapman"
+        extra: "Guitar, Vocals"
+      - key: "Member"
+        value: "Duncan Neil"
+        extra: "Bass"
+      - key: "Member"
+        value: "George Pelekanos"
+        extra: "Keyboards, Saxophone"
+      - key: "Member"
+        value: "Aaron Saxon"
+        extra: "Harmonica, Vocals"
+      - key: "Member"
+        value: "Kevin Shilling"
+        extra: "Drums, Vocals"
+      - key: "Member"
+        value: "Becky Willis"
+        extra: "Harmonica, Vocals"
+      - key: "Brispop-artist-id"
+        value: "113"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=113"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=215"
+        extra: "Doogle VCD Launch @ The Healer, 17 May 2002"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=186"
+        extra: "The Carousel, Spintop Ashtray, Bryce & Dave @ The Healer, 22 March 2002"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=103"
+        extra: "Lancaster & Spintop Ashtray @ Pop Factory"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=52"
+        extra: "Carousel CD Launch (with Spintop Ashtray and Lancaster)"
+      - key: "Biography"
+        value: |-
+          Spintop Ashtray formed in April of 2001 with the intention of playing a one off show for "The Carousel" cd launch in May of that year. After a surprising response to the sound of the band the original four members decided to keep things moving. The remainder of 2001 and early 2002 has seen Spintop keeping a fairly low profile playing only a handful of shows during this time.
+
+          May of 2002 however, saw a turning point for the band with the recording of their debut EP (Dead Mans' Soldier) to be released later this year. This four track EP recorded by up and coming engineer Damon Fealy (Shifter) gave the band an opportunity to really listen to their product and realise the potential of their sound. This awareness has triggered a new found commitment and enthusiasm to push Spintop to a new level with plans to play more regular shows and become a part of the Brispop movement.
+
+          The introduction of the keyboard and saxophone talents of George Pelekanos has expanded the acoustic, melody based sound of Spintop Ashtray to an exciting new realm and there is even talk of the electric guitar coming out of the closet for a few rock tunes!
+
+          For the remainder of this year expect to see a lot more of the band and keep an eye open for solo performances by singer songwriter Andrew Chapman.
+
+          An EP launch date for Dead Mans' Soldier will announced shortly, look out for it!!
+        extra: "Brispop biography, archived 2008-08-06"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080806155955id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=113"
+        extra: "spintop150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080806155955id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=113"
+        extra: "Archived 2008-08-06"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925175616id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=113"
+        extra: "Archived 2009-09-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925175829id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=113"
+        extra: "Archived 2009-09-25"

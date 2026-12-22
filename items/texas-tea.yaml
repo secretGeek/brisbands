@@ -1,7 +1,7 @@
 items:
   - name: "Texas Tea"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "texas-tea-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://texastea.bandcamp.com/"
@@ -21,6 +21,11 @@ items:
       - key: "Member"
         value: "Cowboy Bob"
         extra: "(Vaginabillies, Dirtcatchers, Gin Club etc.)"
+  - name: "4ZZZ Hot 100"
+    properties:
+      - key: "Poll-Winner"
+        value: "Texas Tea"
+        extra: "4ZZZ Hot 100 2007"
   - name: "4ZZZ Hot 100 2006"
     properties:
       - key: "Chart-Band"

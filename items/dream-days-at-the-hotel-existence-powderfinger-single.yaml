@@ -18,6 +18,6 @@ items:
         value: "https://powderfinger.bandcamp.com"
       - key: "Source-url"
         value: "https://powderfinger.bandcamp.com/album/dream-days-at-the-hotel-existence"
-      - key: "Song"
+      - key: "Track-name"
         value: "Lost & Running"
         extra: "Track 1"

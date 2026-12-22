@@ -9,7 +9,7 @@ items:
       - key: "Date"
         value: "2003-10-12"
         extra: "Sunday"
-      - key: "city"
+      - key: "City"
         value: "Melbourne"
       - key: "Venue"
         value: "Melbourne Park"

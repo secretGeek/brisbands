@@ -1,0 +1,43 @@
+items:
+  - name: "Scott Mellis"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Scott Mellis"
+        extra: "Guitar, Vocals"
+      - key: "Management"
+        value: "Self-managed."
+      - key: "URL"
+        value: "http://www.myspace.com/scottmellis"
+        extra: "Historical link: Scott Mellis Myspace"
+      - key: "Brispop-artist-id"
+        value: "774"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=774"
+      - key: "Biography"
+        value: |-
+          Scott Mellis is a 21 year old singer/songwriter from Brisbane, Queensland.
+
+          Melbourne street magazine Inpress described him as having a vocal delivery that was hauntingly reminiscent of Al Green and possessing a great knowledge and respect for music past and present.
+
+          Relocating to Melbourne in 2006 Scott immersed himself into touring and to playing live relentlessly in Melbourne and around Australia .Gaining attention from new fans and music industry figures alike. On this journey he recorded a live solo EP titled The Acoustic Sessions at Martin Street Studios in Melbourne which went on to sell over 1000 copies in live sales alone. He has had the opportunity to support international artists such as Richard Thompson and Serena Ryder as well as being part of James Reyne’s 2006 Australian solo tour.
+
+          Scott Mellis’s debut studio album Cold September Days will fulfil the promise of his live shows capturing moods and stories written about surviving the Melbourne winter and the cold realities and excitement that go with living in the red light district of St Kilda. The record is set for a spring 2007 release and will be accompanied by live shows around Australia and abroad.
+        extra: "Brispop biography, archived 2008-07-24"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080724035928id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=774"
+        extra: "PICT0135.JPG"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080724035928id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=774"
+        extra: "Archived 2008-07-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923080538id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=774"
+        extra: "Archived 2009-09-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923080640id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=774"
+        extra: "Archived 2009-09-23"

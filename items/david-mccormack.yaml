@@ -40,6 +40,10 @@ items:
     properties:
       - key: "Member"
         value: "David McCormack"
+  - name: "Dave McCormack & The Polaroids"
+    properties:
+      - key: "Member"
+        value: "David McCormack"
   - name: "Frank'n'Stein"
     properties:
       - key: "Member"
@@ -51,10 +55,6 @@ items:
   - name: "Pig City at the University of Queensland (ticket)"
     properties:
       - key: "Band"
-        value: "David McCormack"
-  - name: "The Poloroids"
-    properties:
-      - key: "Member"
         value: "David McCormack"
   - name: "The Titanics"
     properties:

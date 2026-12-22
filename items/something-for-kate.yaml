@@ -1,7 +1,7 @@
 items:
   - name: "Something for Kate"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "something-for-kate-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://bluntmag.com.au/music/opening-up-with-something-for-kate/"
@@ -19,7 +19,7 @@ items:
       - key: "Wikipedia-url"
         value: "https://en.wikipedia.org/wiki/Something_for_Kate"
         extra: "Source: Wikidata https://www.wikidata.org/wiki/Q3489831"
-      - key: "website"
+      - key: "Website"
         value: "http://somethingforkate.com/"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/f5b6d250-2cf6-44d3-b6ff-b91c0215b583 (matched: Australian)"
       - key: "Spotify-url"

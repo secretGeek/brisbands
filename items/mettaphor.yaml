@@ -1,0 +1,84 @@
+items:
+  - name: "Mettaphor"
+    extra: "Funk band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Funk"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Angelika Heinrich"
+        extra: "Percussion, Saxophone"
+      - key: "Member"
+        value: "Kaeleen Hunter"
+      - key: "Management"
+        value: "Kaeleen Hunter"
+      - key: "Management"
+        value: "www.mettaphor.com"
+      - key: "Management"
+        value: "www.myspace.com/mettaphor"
+      - key: "Management"
+        value: "www.myspace.com/livevibemusicstudio"
+      - key: "Management"
+        value: "www.livevibemusic.com"
+      - key: "URL"
+        value: "http://www.mettaphor.com/"
+        extra: "Historical link: mettaphor site"
+      - key: "URL"
+        value: "http://www.myspace/livevibemusicstudio"
+        extra: "Historical link: myspace - Live Vibe Music"
+      - key: "URL"
+        value: "http://www.myspace.com/mettaphor"
+        extra: "Historical link: myspace mettaphor"
+      - key: "Brispop-artist-id"
+        value: "159"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=159"
+      - key: "Biography"
+        value: |-
+          SWEET JAZZY FUNK
+
+          dance or chill –its a saxophone driven soulful guitar groove experience with sensual vocals wrapped around articulate lyrics & funky beatz.
+
+          Nu jazz is a tag if you need one – though defining jazz goes against the essence - we prefer to make music rather than define it.........
+
+          Angelika Heinrich & Kaeleen Hunter – are mettaphor.
+
+          Their art is in their songwriting, musicianship, creative synergy.
+
+          Angelika burns air like few other women on alto & soprano saxophones going from funky sax solos to jazzy lead vocals with a precision that defies. Endorsed by www.temby.com she integrates nu jazz funk soul & groove into her playing & vocal lines. She is inspirec by Candy Dulfer & is responsible for all mettaphor visuals.
+
+          Kaeleen sings & plays custom maton guitars & is an audio tech geek who creates 'the rhythm section' in their studio to trigger it on stage in ableton live from a laptop. Permanently engaged to a mac loaded with a bag of tricks she is inspired by Prince big time & a force to be reckoned with.
+
+          Mettaphor are continually creating, discovering & reinventing their sound at their Live Vibe Music studio. As women in the music industry they are innovators in their chosen fields and remain fiercely independent exploring the infinite possibilities of musicality embracing the options technology affords todays musician.
+
+          Based on the Sunshine Coast Queensland Australia, Hunter & Heinrich have performed on National tours of the USA playing 24 venues such as the prestigious Kennedy Centre Washington & Lincoln Centre New York, several tours of New Zealand & throughout Australia. In 2008 a Connecting to Country Australian tour featuring over 60 shows & 30 workshops was a resounding success and the future for Mettaphor includes extensive Australian tours in 2009 and Europe in 2010.
+
+          On a mission to make 100% original feel good music...
+
+          www.myspace.com/mettaphor www.mettaphor.com
+
+          CHECK OUT HUNTER & HEINRICHS COMMUNITY MUSIC PRODUCTION CO. @ www.myspace.com/livevibemusicstudio
+        extra: "Brispop biography, archived 2009-02-25"
+      - key: "Release"
+        value: "Gush"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090225193839id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=159"
+        extra: "M4funk.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080829091354id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=159"
+        extra: "2004mettaphor.jpg"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829091354id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=159"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829091448id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=159"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090225193839id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=159"
+        extra: "Archived 2009-02-25"

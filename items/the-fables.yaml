@@ -1,0 +1,65 @@
+items:
+  - name: "The Fables"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Simon Dickie"
+        extra: "Bass, Trumpet"
+      - key: "Member"
+        value: "Greg Long"
+        extra: "Drums"
+      - key: "Member"
+        value: "Brendan Marsh"
+        extra: "Guitar"
+      - key: "Member"
+        value: "Kyle Smith"
+        extra: "Guitar"
+      - key: "Member"
+        value: "David Thorley"
+        extra: "Keyboards"
+      - key: "Member"
+        value: "Paul Williams"
+        extra: "Guitar, Vocals"
+      - key: "Member"
+        value: "Andre Camilleri"
+        extra: "Guitar, Vocals"
+      - key: "Website"
+        value: "http://www.the-fables.com"
+        extra: "Historical link: Official Fables Site"
+      - key: "Brispop-artist-id"
+        value: "252"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=252"
+      - key: "Biography"
+        value: |-
+          The Fables arose from mundane beginnings when school friends Craig (Vocals/Guitar), Kyle (Vocals/Guitar), Simon (Bass), Brendan (Guitar) and Dave (Keys/Vocals) got together on weekends to play and write songs together.
+
+          After a while, owing to their hugely limited imagination for the future, both Craig and Kyle decided to leave. During this period, various combinations of siblings and acquaintances donated their vocal and instrumental talents to the group, but in the end the original three were all that remained.
+
+          By this stage, though, Dave had written enough songs to record a demo. To this end, a friend's younger (and perhaps a little simple) brother, Greg, was brought in to play drums. Being too nice to tell him to stop coming to rehearsals they let him stay on after the demo was recorded. Meanwhile, unhappy with his vocal prowess, Dave decided that The Fables needed a 'proper' singer so Andre was brought in.
+
+          After witnessing a few successful (but mostly crap) gigs Kyle (Guitar/Vocals) decided that he wanted to get back in on the action, thus bringing the head count up to 6. The Fables then began to gig fairly frequently and recorded a four-track EP at Fortune studios.
+
+          When Andre left to start the alternative country sensation, The Strange Things, a new singer was required to fill the gap. Paul (Vocals/Guitar), of Toast fame, stepped in and filled the gap perfectly. The band's second EP was quickly recorded in a burst of excitement. Now, with four songwriters, the band is beginning to write songs they can be proud to perform in front of strangers.
+
+          Despite looming legal battles over 'The Fables' trademark, the band is looking confidently to the future with their ever expanding fan-base of extended family members. The Fables can be seen at various dodgy venues around Brisbane playing their derivative brand of indie pop, or in digital form at www.the-fables.com.
+        extra: "Brispop biography, archived 2008-07-24"
+      - key: "Release"
+        value: "The Fables (demo)"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080724034721id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=252"
+        extra: "2004fables150250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080724034721id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=252"
+        extra: "Archived 2008-07-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823100023id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=252"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823100141id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=252"
+        extra: "Archived 2008-08-23"

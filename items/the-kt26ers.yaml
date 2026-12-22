@@ -1,0 +1,55 @@
+items:
+  - name: "The KT26ers"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Brispop-artist-id"
+        value: "174"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=174"
+      - key: "Biography"
+        value: |-
+          The KT26ers formed in November 2001, jumped straight off the shelf and headed for the studio. The result is a five track EP which has generated interest from venues, record companies and listeners alike.
+
+          During the past six months the KT’s have taken their distinctive style of indie rock to the listening ears of brisbane. Venues such as The Gutter, Rebel Alliance, The Alley, Paddington Workers Club and the Maroochy Sands Hotel have all played host to the new and powerful sounds this band has to offer.
+
+          This should be the part where we enter the sounds like spiel, where we mention some high profile bands and make unsubstantiated claims to the likeness of our music ... get the EP and make up your own mind.
+        extra: "Brispop biography, archived 2008-08-22"
+      - key: "Release"
+        value: "KT26ers"
+      - key: "Release"
+        value: "I Wanna Rock / Holiday Road"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080822083218id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=174"
+        extra: "kt26ers.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822083218id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=174"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829120504id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=174"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829120600id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=174"
+        extra: "Archived 2008-08-29"
+  - name: "4ZZZ Hot 100 2002"
+    properties:
+      - key: "Chart-Band"
+        value: "The KT26ers"
+        extra: "16"
+  - name: "4ZZZ Hot 100 2003"
+    properties:
+      - key: "Chart-Band"
+        value: "The KT26ers"
+        extra: "31"
+      - key: "Chart-Band"
+        value: "The KT26ers"
+        extra: "41"
+  - name: "Big Day Out (Gold Coast, 2004)"
+    properties:
+      - key: "Band"
+        value: "The KT26ers"
+        extra: "Green Stage, scheduled 11:30 am"

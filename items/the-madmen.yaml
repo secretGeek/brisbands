@@ -1,7 +1,7 @@
 items:
   - name: "The Madmen"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "the-madmen-photo.png"
       - key: "Attachment-source-url"
         value: "https://historyofaussiemusic.blogspot.com/2024/01/the-madmen.html"

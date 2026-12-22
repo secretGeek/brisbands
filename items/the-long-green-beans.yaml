@@ -1,0 +1,65 @@
+items:
+  - name: "The Long Green Beans"
+    extra: "Hip-hop band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Hip-hop"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Rino Breebaart"
+      - key: "Member"
+        value: "Ash Frawley"
+        extra: "Percussion"
+      - key: "Member"
+        value: "Burl Ivers"
+      - key: "Member"
+        value: "Nash Townson"
+      - key: "Management"
+        value: "Groove Street Records"
+      - key: "Management"
+        value: "34 Abraham St"
+      - key: "Management"
+        value: "Red Hill Qld 4064"
+      - key: "Management"
+        value: "The Long Green Beans are:"
+      - key: "Management"
+        value: "Burl Ivers, Nash Townson, Ash Frawley"
+      - key: "Management"
+        value: "Contact: (0427) 092 285"
+      - key: "URL"
+        value: "http://www.brispop.com/www.myspace.com/thelonggreenbeans"
+        extra: "Historical link: The Beans"
+      - key: "Brispop-artist-id"
+        value: "927"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=927"
+      - key: "Biography"
+        value: |-
+          Born in the Leprechaun Colonel's veggie patch (circa 1978-79), were the individuals we’ve come to love as The Long Green Beans. This Brisbane based musical juggernaught lays down slabs of funk, folk, blues, rock, reggae, jazz, latin, gypsy, hip-hop, even bluegrass!
+
+          Since their genesis in 2003, the group have acted independently, recording four homegrown E.P's, whilst gigging extensively throughout South East Queensland and beyond. The past year has seen founding members Burl and Nash explore different musical ideas, collaborating with new musicians around the traps.
+
+          Now settled back in the Brissy surrounds, the guys have re-assembled for an exciting new show in a more rollicking, big-band format, complete with auxiliary instrumentation and funky soundscapes.
+
+          2008 sees the release of The Long Green Beans debut album Beanstalkin; a grand collection of vibrant, soul infused songwriting, perfect for any lively gathering. The Beans will back the album by embarking on their first Australian tour with a focus on rural area and the festivals circuit.
+
+          From the ground up, The Beans deliver music in an in an earthy, raw, wholesome fashion. To this collective of musicians, life’s epiphanies are just another gig away.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916220459id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=927"
+        extra: "Thebeans250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916220459id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=927"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923075900id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=927"
+        extra: "Archived 2009-09-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923075931id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=927"
+        extra: "Archived 2009-09-23"

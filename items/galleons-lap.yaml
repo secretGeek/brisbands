@@ -1,0 +1,52 @@
+items:
+  - name: "Galleons Lap"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Adam Campbell"
+        extra: "Guitar, Vocals"
+      - key: "Member"
+        value: "Luke Foran"
+        extra: "Guitar, Vocals"
+      - key: "Member"
+        value: "Yann Godillon"
+        extra: "Drums, Percussion"
+      - key: "Member"
+        value: "Andrew White"
+        extra: "Keyboards"
+      - key: "URL"
+        value: "http://cdbaby.com/cd/galleonslap"
+        extra: "Historical link: New CD for Sale"
+      - key: "Brispop-artist-id"
+        value: "107"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=107"
+      - key: "Biography"
+        value: |-
+          “There's something infinitely reassuring in falling in love with a band the first time you see them. Experiences like this have the ability to restore your faith in the talent of your local scene.” (Lou Nutt).
+
+          Galleons Lap have featured on the Brisbane independent music scene for about five years. Now a four-piece outfit, this is a band unafraid of where the songs take them. Whether it be ballad or bluegrass, blues or news, they arrange and perform each song with respect and dynamic intensity.
+
+          Galleons Lap are: Luke Foran (vocals, bass), Adam Campbell (guitar, vocals), Andy White (keys, vocals) and Yann Godillon (drums).
+
+          Galleons Lap have played with many great artists such as Bertie Blackman, The Boat People, Gorgeous, Palladium, Loren, Paul Greene, Bittersweet, and Cameron Elliot. They have played at Brisbane venues such as the Troubadour, the Rev, the Zoo, Rics… basically anywhere that supports independent Brisbane music. They have trekked up the coast a little, but have spent most of their time supporting local and visiting artists. Galleons Lap are well known in Brisbane for their reliability in delivering a well crafted, soulful set of truly original music.
+
+          Now self managed and full of beans, Galleons Lap embrace 2006 with an ocean of song material and a band with a facelift.
+        extra: "Brispop biography, archived 2008-08-12"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080824164628id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=107"
+        extra: "at the bar b&w.gif"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080812104217id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=107"
+        extra: "Archived 2008-08-12"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824164308id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=107"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824164628id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=107"
+        extra: "Archived 2008-08-24"

@@ -1,0 +1,45 @@
+items:
+  - name: "Fasttrak to Euphoria"
+    extra: "Indie rock band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Indie rock"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Raoule"
+      - key: "Brispop-artist-id"
+        value: "912"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=912"
+      - key: "Biography"
+        value: |-
+          Indie rock to roots? hip hop to latin? a touch of gypsy? Welcome FASTTRAK TO EUPHORIA’s unique musical blend to the ever evolving Australian music scene. FTE’s interpretation of these genres are combined to create innovative and often politically charged songs and a dance friendly set.
+
+          An energetic young Brisbane based 6 piece, fresh to the scene aged from 16 - 20 years of age, who’s influences include bands such as The Cat Empire, The Arctic Monkeys, Blue King Brown and Muse. Originally founded in August 2006, the past 12 months has seen them further progress and define their sound, leading to many shows around Brisbane and surrounding areas including supports for locals Wipsnade Zoo, Funky Mantis, Three Dirty Birds, as well as Sydney’s King Farook and a headline slot at The Gold Coasts ‘Big Night in’ to name a few. On each occasion proving their worth drawing solid numbers to the venues with their ever growing loyal fan base.
+
+          The line up includes the collective minds of a classical guitarist, a rock/funk guitarist, a country & western drummer, a saxophonist and an electric violinist. They are currently gearing up to record their first official release after recording an early demo in 2006 that even in it’s raw form gained the interest of many and a decent spin on community radio. Keep your ears out for what is destined to be a great release as FTE continue to experiment in the studio and evolve their Llve sound.
+
+          Their song - 'Lights Go Out', has earned them some recent excitement, as, with it's help, FTE finished 7th in the Peoples Choice Award in the National Musicoz Awards, held in Sydney in November.
+
+          FTE’s cyber success is apparent as their myspace account got slammed by punters eager to hear their tunes. Over 18000 listens in only a few months and an ever growing friend list and growing fan base.
+
+          Keep a look out for FASTTRAK TO EUPHORIA as they grace stages around the country with their high energy set and original, politically charged sounds.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916224605id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=912"
+        extra: "big night in.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823081858id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=912"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823082039id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=912"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916224605id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=912"
+        extra: "Archived 2009-09-16"

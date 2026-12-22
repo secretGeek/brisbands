@@ -1,0 +1,61 @@
+items:
+  - name: "Roz & The Wayward Gentlemen"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Savannah Jo Lack"
+      - key: "Member"
+        value: "Josef Muller"
+        extra: "Upright Bass"
+      - key: "Member"
+        value: "Silas Palmer"
+        extra: "Keyboards, Mandolin"
+      - key: "Member"
+        value: "Roz Pappalardo"
+      - key: "Member"
+        value: "Lincoln Retallack"
+      - key: "Member"
+        value: "Rob Sherwood"
+        extra: "Slide Guitar"
+      - key: "Management"
+        value: "Jo Bell, Brispop.com"
+      - key: "Brispop-artist-id"
+        value: "584"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=584"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=288"
+        extra: "Live Photos: Roz & The Wayward Gents + Phil Smith @ Ric's"
+      - key: "Biography"
+        value: |-
+          Roz Pappalardo has a guilty secret.
+
+          The Women in Docs singer/guitarist has another pair of boots. With spurs.
+
+          After seven years of touring around Australia and the world with her femme-folk fraulein-in-crime Chanel Lucas, Roz has decided to indulge her inner cowgirl with a quaint little alt.country side project. With boys.
+
+          The Wayward Gentlemen involves a floating lineup, cobbled together from some of Brisbane's finest, customised to suit the mood and occasion.
+
+          Drawing on influences ranging from Lucinda Williams to Bob Dylan, Roz & The Wayward Gentlemen meld Pappalardo's effusive stage presence, endearing songwriting and self-deprecating sense of humour with some good honest country-style secret herbs and spices. And a cheeky little dash of the T-hormone.
+
+          Women in Docs have scheduled a couple of months at home amidst their usually relentless touring schedule, so Roz will be using that time - and a windfall profit from her 2006 Q Song Awards win - to record a Roz & The Wayward Gents EP. All going according to plan, that record will be available before mid-2007.
+
+          ...In the meantime, keep an eye out for sneaky local shows, ready to pounce when you least expect it.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916223219id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=584"
+        extra: "2006Roz250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824230903id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=584"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824231426id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=584"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916223219id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=584"
+        extra: "Archived 2009-09-16"

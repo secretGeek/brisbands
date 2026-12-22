@@ -1,0 +1,50 @@
+items:
+  - name: "Chris Lord"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Chris Lord"
+      - key: "URL"
+        value: "http://www.myspace.com/chrislordmusician"
+        extra: "Historical link: Chris Lord's Myspace Site"
+      - key: "Brispop-artist-id"
+        value: "785"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=785"
+      - key: "Biography"
+        value: |-
+          Chris Lord is a guitarist/musician who specializes in instrumental music.
+
+          Discography- 2009- "V" 2006- "Subconsciousness" 2003- "Masked"
+
+          These luscious albums flow through atmospheric, hypnotic and rhythmic textures of intricate layers of guitar, ethereal keyboards, fretless bass, cello bow playing on guitar/ bass and drum patterns create a totally original sound and style of instrumental music. Lately the music has taken on a more live sound of singular guitar with effect pedals and amps still capturing the beauty of earlier work. The albums have had excellent reviews and airplay on 4zzzfm.
+
+          Chris has played live in Brisbane's Valley and inner city music scene Sunshine and Gold Coasts, Northern New South Wales and Tasmania,(where the album "Masked" was recorded).
+
+          Chris has recently purchased a hundred year old church in northern N.SW. as his new recording studio.(where "V" was recorded).
+
+          Chris has also played guitar in 2 Brisbane instrumental bands- Three Horse Beach and The Confirmation.Both have recorded an E.P.
+
+          Contact-www.myspace.com/chrislordmusician
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Subconsciousness"
+      - key: "Release"
+        value: "Masked"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916205446id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=785"
+        extra: "Chris 2.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916205446id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=785"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919071141id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=785"
+        extra: "Archived 2009-09-19"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919071255id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=785"
+        extra: "Archived 2009-09-19"

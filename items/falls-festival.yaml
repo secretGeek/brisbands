@@ -2,7 +2,7 @@ items:
   - name: "Falls Festival"
     properties:
       - key: "Category"
-        value: "Festival-Series"
+        value: "Festival-series"
       - key: "Wikipedia-url"
         value: "https://en.wikipedia.org/wiki/Falls_Festival"
       - key: "Source"

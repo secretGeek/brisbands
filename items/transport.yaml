@@ -1,14 +1,74 @@
 items:
   - name: "Transport"
     properties:
-      - key: "attachment"
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Keir Nuttall"
+      - key: "Member"
+        value: "Steve Pope"
+      - key: "Member"
+        value: "Scott Saunders"
+      - key: "Management"
+        value: "Leanne de Souza"
+      - key: "Management"
+        value: "BUZZ Office"
+      - key: "URL"
+        value: "http://www.yetanotherband.com/"
+        extra: "Historical link: Transport Site"
+      - key: "URL"
+        value: "http://www.myspace.com/transportmusic"
+        extra: "Historical link: Transport's MySpace"
+      - key: "Brispop-artist-id"
+        value: "375"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=375"
+      - key: "Biography"
+        value: |-
+          Transport is a band that sounds like they are from 2006. Not 1981, 1975 or the summer of ‘69. In contrast to the retro trend, they deliver a hybrid and modern sound.
+
+          Australia is a crossroads for music from all over the world and Transport’s sound reflects this; their music is like British Pop colliding head on with American Rock, with a twist of Hip Hop.
+
+          Transport kicked off 2006 with a coveted spot at the Big Day Out festival and an interstate tour. They now hit the road to support their new high octane single Stone Hearted (at radio now) from the forthcoming album The Inner Chimp.
+
+          The band began their career in 2003 winning the National Campus Band Competition, joining the ranks of past winners Jebediah, Eskimo Joe and George.
+
+          Their last EP Sunday Driver was a woven tapestry of elements from all styles of poplar music after with the track Sunday Driver achieving: > high rotation on Triple J “Hit list”. > 7 weeks in Triple J’s net 50, peaking at number 5. > “Most Requested Song” on JJJ Super Request. > the record for the most downloaded track in the history of Triple J with 23, 556 downloads. > Release in September 2006 in the UK through MSR Music. > current playlisting on Kerrang Radio UK.
+
+          The second single off the EP Shallow was also added to the Triple J playlist and reached number #1 on the Net 50. The overwhelming support from Triple J and community radio, as well as constant touring and a strong online presence has created fiercely loyal Transport fans all over Australia and beyond.
+
+          Transport also play as the backing band for rising star Kate Miller-Heidke, furthering both their live and songwriting credentials. Kate’s debut single Space They Cannot Touch was written by Transport’s singer/guitarist and chief songwriter Keir Nuttall.
+
+          Transport are sponsored by Sydney based clothing label Sutake while Steve Pope (drums) is endorsed by Pearl and Zildjian.
+        extra: "Brispop biography, archived 2009-09-19"
+      - key: "Release"
+        value: "Safe No Rebounds"
+      - key: "Release"
+        value: "Transport (Self-Titled)"
+      - key: "Release"
+        value: "Stone Hearted"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090919034300id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=375"
+        extra: "ACF1E94.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829084234id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=375"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829084251id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=375"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919034300id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=375"
+        extra: "Archived 2009-09-19"
+      - key: "Attachment"
         value: "transport-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://en.wikipedia.org/wiki/Transport_(band)"
       - key: "Attachment-source-site"
         value: "https://en.wikipedia.org"
-      - key: "Category"
-        value: "Band"
       - key: "Source"
         value: "DF tree of Brisbane bands"
       - key: "Based in"
@@ -23,7 +83,7 @@ items:
       - key: "Wikipedia-url"
         value: "https://en.wikipedia.org/wiki/Transport_(band)"
         extra: "Source: Wikidata https://www.wikidata.org/wiki/Q7834842"
-      - key: "website"
+      - key: "Website"
         value: "http://www.yetanotherband.com"
         extra: "Source: Wikidata https://www.wikidata.org/wiki/Q7834842"
       - key: "Archive-url"

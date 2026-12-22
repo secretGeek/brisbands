@@ -6,7 +6,7 @@ items:
       Brisbane Music Graveyard is a South East Queensland music archive that restores and shares out-of-print, obscure, or previously unreleased recordings from local Brisbane bands and artists. Founded around 2015 and run as an initiative of 4000 Records, the project helps keep local releases from disappearing into old hard drives and storage boxes.
     properties:
       - key: "Category"
-        value: "source"
+        value: "Source"
       - key: "Bandcamp-url"
         value: "https://thebmg.bandcamp.com/"
       - key: "Facebook-url"

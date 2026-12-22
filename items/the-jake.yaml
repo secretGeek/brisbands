@@ -1,0 +1,69 @@
+items:
+  - name: "The Jake"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Jason Firkin"
+      - key: "Member"
+        value: "Eddie Kriletich"
+      - key: "Member"
+        value: "Kevin Smerdon"
+      - key: "Management"
+        value: "Liquid Entertainment Enterprises"
+      - key: "Management"
+        value: "PO Box 505"
+      - key: "Management"
+        value: "Jamison ACT 2614"
+      - key: "URL"
+        value: "http://www.thejake.com.au"
+        extra: "Historical link: Jake Site"
+      - key: "URL"
+        value: "http://www.myspace.com/thejakeband"
+        extra: "Historical link: The Jake's MySpace"
+      - key: "Brispop-artist-id"
+        value: "706"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=706"
+      - key: "Biography"
+        value: |-
+          "What do they sound like? Unique. These guys have created their own style. If it's musical innovation you want, this dynamic trio will not disappoint." (Rave Magazine)
+
+          "They're very much in a niche of their own here. Completely and utterly unique, I dare anyone to try and pidgeonhole it." (Kristen Veltmeyer – Tsunami Magazine)
+
+          Born out of their collective love for a variety of vastly differing genres, The Jake’s sound has always proved difficult to define. Whether it could be described as "a compelling mix of funky, groovy guitars and indie pop sounds, breezy rhythms, delicious melodies and quirky vocals" (Skinny’s Music), or "a blend of jazz beats, borderline punk style vocals with funky rhythms" (The Music Platform) or simply "a sonic swirl of retroism" (Tsunami), it seems almost every listener has a different perspective of The Jake's style.
+
+          Having already made an impression on their hometown of Brisbane under their former moniker, Namaste Jake, the trio found themselves exposed to a much trio found themselves exposed to a much wider audience following the release of their second EP, The Underground Groove in 2002.
+
+          This release was immediately followed by their first Australian East-Coast tour and then a two month tour through Britain and the Netherlands where the band received an overwhelming response to their music and live shows.
+
+          Spearheaded by the tracks Sayonara and Just Like Eve and Adam, the EP quickly received airplay on community and commercial radio throughout Australia, Britain and the United States as well as the Australian Triple J network.
+
+          Additional highlights from The Jake’s career to date include: - Festivals including Woodford Folk Festival (with George, John Butler Trio, Alex Lloyd) and Hoogie Fest (with Motor Ace, David McCormack and The Polaroids, Tripod and The Porkers) - Supporting acts such as Screamfeeder, Rhubarb, Rollerball, The Bedroom Philosopher and You Am I. - Contributions to several short films and the "Moneyshot" feature film soundtrack - Performances at venues throughout Australia, Britain and the Netherlands including The Basement (Sydney), The Esplanade Hotel (Melbourne), The Arena (Brisbane), The Great Northern Hotel (Byron Bay), The Star and Garter (Manchester), Night and Day (Manchester) and De Rokerij (Amsterdam)
+
+          Following four years of relentless gigging, the band settled back into the studio to work on their third release. Collaborating with acclaimed producer, Jeff Lovejoy (Regurgitator, Powderfinger, The Cruel Sea, Resin Dogs), the EP entitled More to Life, sees The Jake branching off in even more novel directions, while still maintaining their distinctive sound.
+
+          In the few weeks since it’s release, tracks from More to Life have been aired on Triple J, Rage and community radio stations throughout Australia. More to Life is available nationally through Creative Vibes.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "More To Life"
+      - key: "Release"
+        value: "The Underground Groove"
+      - key: "Release"
+        value: "Namaste Jake"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916204522id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=706"
+        extra: "the jake - 250x125.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916204522id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=706"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919053141id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=706"
+        extra: "Archived 2009-09-19"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919053401id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=706"
+        extra: "Archived 2009-09-19"

@@ -1,0 +1,55 @@
+items:
+  - name: "Peter Ayscough"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Peter Ayscough"
+        extra: "Guitar, Vocals"
+      - key: "Management"
+        value: "Contact Peter Ayscough directly..."
+      - key: "Website"
+        value: "http://www.peterayscough.com/index.htm"
+        extra: "Historical link: Official Peter Ayscough Site"
+      - key: "Brispop-artist-id"
+        value: "260"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=260"
+      - key: "Biography"
+        value: |-
+          Peter was born in Swindon, England and immigrated to Australia while he was a boy. He started playing drums at the age of 16 and in the following years played the Sydney pub circuit with a number of bands, most notably The Glam Savages who evolved into The Candy Harlots.
+
+          At age 21 he started learning guitar and shortly afterwards he stopped learning guitar. He wasn’t interested in becoming a guitar hero, but wanted to know an instrument he could write songs with (and bash out the standards at parties). Peter’s early songs were strongly influenced by The Smiths and were played by short-lived Sydney band The Children for whom Peter sang. Shortly after the demise of The Children, Peter moved to Brisbane, where he started looking for people with whom he could form a new pop band.
+
+          In Brisbane, Peter met guitarist Ted Patterson and eventually, guitarist Sam Magriplis and singer Craig Vance joined the fold. These four formed a band called Edies Playpen (after the Jon Waters film: Pink Flamingos). Edies Playpen played the sparse Brisbane circuit for a couple of years, and gathered a small but devoted following. A long weekend in a 16 track recording studio in South Brisbane gave birth to a 6 song CD. Shortly following this recording the band split up.
+
+          By this stage Peter was a fairly experienced songwriter and multi-instrumentalist, with a reasonably impressive repertoire of original material. Rather than try and form another band, Peter instead built himself a computer-based home studio and started working by himself, learning how to record and produce.
+
+          Peters early tunes recorded in the home studio are entirely sequenced and contain no singing or live instruments. His album: Motion Picture Soundtrack contains 9 songs from this period. Although these songs are completely computer-based, they are not typically electronic or techno sounding.
+
+          Following the release of Motion Picture Soundtrack, Peter began work on a second album, this time an album of mainly non-instrumental pop songs. This album, entitled Phoebe on Roundabout (after Peter's oldest daughter) took 16 months to create and was released in February 2003.
+
+          Peter’s style is diverse, but never strays too far from alternative pop. He counts XTC, The Cure, R.E.M, and The Church as major influences, but somehow his tunes never seem to come out sounding much like any of the above. He is a pretty dedicated fan of 80's alternative guitar-based pop.
+
+          Peter intends to continue writing songs and releasing albums for many years to come.
+        extra: "Brispop biography, archived 2008-08-05"
+      - key: "Release"
+        value: "Motion Picture Soundtrack"
+      - key: "Release"
+        value: "Phoebe on Roundabout"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080805011309id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=260"
+        extra: "peterays150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080805011309id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=260"
+        extra: "Archived 2008-08-05"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919073606id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=260"
+        extra: "Archived 2009-09-19"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919073632id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=260"
+        extra: "Archived 2009-09-19"

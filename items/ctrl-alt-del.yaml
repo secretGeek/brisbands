@@ -1,7 +1,7 @@
 items:
   - name: "Ctrl+Alt+Del"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "ctrl-alt-del-artwork.jpg"
         extra: "Release artwork for Repeat [EP]"
       - key: "Attachment-source-url"

@@ -1,7 +1,7 @@
 items:
   - name: "Dreamkillers"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "dreamkillers-photo.png"
       - key: "Attachment-source-url"
         value: "https://www.abc.net.au/triplejunearthed/artist/dreamkillers1990"
@@ -21,7 +21,7 @@ items:
       - key: "Wikidata"
         value: "Q25387895"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/320467bd-a1ff-4330-a3f4-b4676e0c3771 (matched: Brisbane/Queensland area)"
-      - key: "website"
+      - key: "Website"
         value: "http://www.dreamkillers.com.au/"
         extra: "Source: Wikidata https://www.wikidata.org/wiki/Q25387895"
       - key: "Archive-url"

@@ -1,0 +1,79 @@
+items:
+  - name: "The Neurotransmitters"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Daz Gray"
+        extra: "Backing Vocals, Banjo, Bass, Guitar, Vocals"
+      - key: "Member"
+        value: "Bart Lucas"
+        extra: "Guitar"
+      - key: "Member"
+        value: "Aaron Millard"
+        extra: "Backing Vocals, Drums"
+      - key: "Member"
+        value: "Brett"
+        extra: "Bass"
+      - key: "Member"
+        value: "Franz"
+        extra: "Bass"
+      - key: "Member"
+        value: "Mark Deere"
+        extra: "Bass"
+      - key: "Member"
+        value: "Ben Hall"
+        extra: "Bass"
+      - key: "Member"
+        value: "Tim Hancock"
+        extra: "Bass"
+      - key: "Member"
+        value: "Matt Napier"
+        extra: "Guitar"
+      - key: "Member"
+        value: "Jeff Tall Guy"
+        extra: "Bass"
+      - key: "Website"
+        value: "http://www.brispop.com/www.theneurotransmitters.com"
+        extra: "Historical link: Official Neurotransmitters Site"
+      - key: "URL"
+        value: "http://www.myspace.com/theneurotransmitters"
+        extra: "Historical link: The Neurotransmitters Myspace"
+      - key: "Brispop-artist-id"
+        value: "746"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=746"
+      - key: "Biography"
+        value: |-
+          Chief Neuro Darryl Gray has always liked things sweet and sour. Perhaps that is why he so diligently chronicles the lives of the downtrodden and desperate within the realm of epic, life affirming music. Or maybe he is just a morbid bastard.
+
+          Everyday vignettes that chronicle the absurdities of real life pepper the story-songs of The Neurotransmitters. Each character appears to exist uneasily inside their skin, with euphoria or despair never far away. Indeed, if he had an attention span any greater than 5 minutes, Darryl Gray would make a fine novelist, albeit one obsessed with sex and death.
+
+          Great lyrics are nothing, however, if the music doesn’t compliment the overall feeling and drama of the picture being painted and this is where The Neurotransmitters come into their own. The lively and thoughtful drumming of Aaron Millard and the hooky, spidery guitar lines of Bart Lucas definitely have their focus on conveying emotion and underscoring the sentiments in Darryl’s words.
+
+          Although an avid Anglophile, Darryl Gray’s songs with The Neurotransmitters find an affinity with the new breed of North American bands such as The Arcade Fire, The Shins, The Dears, The Decemberists and Band Of Horses. However, The Neuro’s still furrow a similar vein to that of Icehouse, Died Pretty and The Sunnyboys with a sound both Australian yet universal at the same time. Playing hometown supports with The Panics and Gersey is also a telling reference point.
+
+          2007 will see the release of The Neurotransmitters self titled debut EP. It has also seen the band build a strong local Brisbane following which they are hoping to expand by touring Newcastle, Sydney, Melbourne, Adelaide and Canberra during June/July as part of promoting said EP. The band have toured these territories twice before, and are looking forward to converting the southerners once again to their unique brand of moody pop.
+
+          A recent review in Time Off noted,
+
+          'At times the vocals smack of Michael Stipe plaintiveness and the song structuring confirms these guys have been reared on thinking man's rock.'
+
+          The abused, confused, pathetic and indifferent all find homes in the halfway house that is The Neurotransmitters. It’s a place where the profound meets the profane, the majestic meets the mundane and the extraordinary meets the ordinary. And a place you can visit simply by slipping on a CD and losing yourself.
+        extra: "Brispop biography, archived 2008-07-24"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080724032935id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=746"
+        extra: "3pieceneurossmall.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080724032935id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=746"
+        extra: "Archived 2008-07-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823083103id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=746"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823083245id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=746"
+        extra: "Archived 2008-08-23"

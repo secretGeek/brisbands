@@ -10,7 +10,11 @@ items:
         value: "Disgraceland"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-thundering-skies-of-disgraceland"
-      - key: "producer"
+      - key: "Producer"
         value: "John Willsteed"
-      - key: "producer"
+      - key: "Producer"
         value: "Michael Hiron"
+  - name: "Disgraceland"
+    properties:
+      - key: "Release"
+        value: "The Thundering Skies of Disgraceland"

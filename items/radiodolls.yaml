@@ -1,7 +1,7 @@
 items:
   - name: "Radiodolls"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "radiodolls-artwork.jpg"
         extra: "Release artwork for Vibe [EP]"
       - key: "Attachment-source-url"

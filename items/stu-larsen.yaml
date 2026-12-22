@@ -1,0 +1,59 @@
+items:
+  - name: "Stu Larsen"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Shem Allen"
+      - key: "Member"
+        value: "Trent Bryson-Dean"
+      - key: "Member"
+        value: "Paullie Finch"
+      - key: "Member"
+        value: "Chris Poulsen"
+        extra: "Keyboards"
+      - key: "URL"
+        value: "http://www.myspace.com/stularsen"
+        extra: "Historical link: Stu Larsen"
+      - key: "URL"
+        value: "http://www.ebenezerfilms.com"
+        extra: "Historical link: Ebenezer Films"
+      - key: "URL"
+        value: "http://www.katiefinn.com.au"
+        extra: "Historical link: Katie Finn Photography"
+      - key: "Brispop-artist-id"
+        value: "899"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=899"
+      - key: "Biography"
+        value: |-
+          Stu Larsen has been a fixture in the local music scene for some time now, playing a wide variety of gigs ranging from supporting The Whitlams to James Morrison, from mainstage slots at festivals to sleepy, smoke-free pubs downtown on any given weekend.
+
+          In an industry overflowing with 'sound-a-likes', there's little chance you will mistake Stu's voice for anyone else's. Stu is equally well known for his cleverly crafted original songs as he is for his captivating versions of popular cover songs.
+
+          Whatever the case, things are taking a step or two up with the release of his debut Album 'Lies Will Keep You Out'. Stu's deput EP, 'Already Late', has provided a solid platform and fan-base for the current release.
+
+          Five weeks in a Brisbane studio with producer Caleb James has proven time well spent, with the album creating talk amongst industry insiders and fans alike.
+
+          Despite this growing success, Stu is keen to maintain his 'independent' status for the time being, concentrating on extensive touring throughout Austraila and New Zealand over the next 18 months.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Already Late"
+      - key: "Release"
+        value: "Lies Will Keep You Out"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916231930id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=899"
+        extra: "Handssmall.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916231930id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=899"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925153711id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=899"
+        extra: "Archived 2009-09-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925153928id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=899"
+        extra: "Archived 2009-09-25"

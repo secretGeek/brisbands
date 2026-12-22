@@ -1,7 +1,7 @@
 items:
   - name: "Custard Gun"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "custard-gun-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://www.musiciscrap.com/themelniks/photos.html"

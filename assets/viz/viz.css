@@ -121,14 +121,16 @@ nav.admin-menu {
 .admin-menu li a { display: block; padding: 0.3rem 0.8rem; margin-left: -1px; border-left: 2px solid transparent; color: var(--fg); }
 .admin-menu li a:hover { text-decoration: none; background: var(--code-bg); }
 .admin-menu li a[aria-current="page"] { border-left-color: var(--accent); color: var(--accent); font-weight: 600; }
+.admin-menu-heading { font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted, inherit); margin: 0.8rem 0 0.2rem 0.8rem; }
+.admin-menu section:first-child .admin-menu-heading { margin-top: 0; }
 .admin-menu-toggle { display: none; }
 .admin-content { min-width: 0; }
 @media (max-width: 700px) {
   .admin-layout { grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
   nav.admin-menu { position: static; }
   .admin-menu-toggle { display: inline-flex; gap: 0.4rem; align-items: center; }
-  .admin-menu ul { display: none; margin-top: 0.4rem; }
-  .admin-menu.open ul { display: block; }
+  .admin-menu #admin-menu-list { display: none; margin-top: 0.4rem; }
+  .admin-menu.open #admin-menu-list { display: block; }
 }
 
 h1 { margin: 0.4rem 0; font-size: 1.8rem; }
@@ -1146,6 +1148,28 @@ button.swatch-button { background: none; border: none; padding: 0; cursor: point
 .key-selector { display: inline-flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; vertical-align: middle; font-size: 1rem; font-weight: 400; }
 .key-choice { display: inline-flex; gap: 0.2rem; align-items: center; }
 .key-selector select { font-size: 0.9rem; max-width: 14rem; }
+.tech-details { margin-top: 1.5rem; text-align: left; }
+
+/* Admin -> Conventions */
+.convention-group { margin-top: 1.5rem; max-width: 46rem; }
+.convention-block { margin: 0.8rem 0 1.1rem; padding-left: 0.8rem; border-left: 3px solid var(--line); }
+.convention-block h3 { margin: 0 0 0.2rem; }
+.convention-block ul { margin: 0.3rem 0; padding-left: 1.2rem; }
+.convention-choices { margin: 0.2rem 0 0.2rem; }
+.conventions-example { max-width: 46rem; overflow-x: auto; padding: 0.6rem; border: 1px solid var(--line); border-radius: 6px; font-size: 0.9rem; }
+.conventions-editor { max-width: 52rem; }
+.conventions-editor label { display: block; font-weight: 600; margin-bottom: 0.3rem; }
+.conventions-text { display: block; width: 100%; min-height: 24rem; font-family: ui-monospace, Consolas, monospace; font-size: 0.9rem; padding: 0.6rem; resize: vertical; tab-size: 2; }
+.convention-problems { margin: 0.6rem 0; padding-left: 1.4rem; }
+.conventions-editor .actions, .conventions-none .actions { display: flex; gap: 0.5rem; margin-top: 0.6rem; }
+
+/* Check conventions: the report under its button */
+.convention-check-result { flex-basis: 100%; width: 100%; margin: 0.5rem 0; }
+.convention-rules { list-style: none; padding-left: 0; margin: 0.4rem 0; }
+.convention-rule { margin: 0.35rem 0; }
+.convention-breaches { margin: 0.4rem 0 0.4rem 1rem; font-size: 0.9rem; }
+.convention-breaches td, .convention-breaches th { text-align: left; vertical-align: top; padding: 0.15rem 0.6rem 0.15rem 0; }
+.results-bar:has(.convention-check-result) { flex-wrap: wrap; }
 
 }
 /* What the app's stylesheet (wrapped to apply below .viz-root) expects of the page: its colour names. */

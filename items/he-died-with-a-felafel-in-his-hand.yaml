@@ -4,9 +4,9 @@ items:
     properties:
       - key: "Category"
         value: "Book"
-      - key: "author"
+      - key: "Author"
         value: "John Birmingham"
-      - key: "first-published"
+      - key: "First-published"
         value: "1994"
-      - key: "topic"
+      - key: "Topic"
         value: "Brisbane cultural history"

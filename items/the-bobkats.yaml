@@ -1,0 +1,60 @@
+items:
+  - name: "The BobKats"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Nell E Bean"
+      - key: "Member"
+        value: "Chops McFudd"
+      - key: "Management"
+        value: "But we are keen to talk with prospective Management."
+      - key: "URL"
+        value: "http://www.bobkats.info/"
+        extra: "Historical link: Bobkats Website"
+      - key: "URL"
+        value: "http://www.thebasshop.com"
+        extra: "Historical link: The Bass Shop"
+      - key: "URL"
+        value: "http://www.myspace.com/janellesweeney"
+        extra: "Historical link: Nell E Bean"
+      - key: "Brispop-artist-id"
+        value: "623"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=623"
+      - key: "Biography"
+        value: |-
+          Nell E Bean. Upright Slap Bass. Nelle slaps the bullfiddle and a top job she does too. Do not argue with this Gal or will be slapped too....
+
+          Nell is endorsed and sponsored by www.thebassshop.com.au
+
+          Chops on Vocals & Stand up Drums. Chops is quick witted and really has a ball. Laying down a hypnotic Rockabilly Swing groove.
+
+          Tim Devereaux Guitar and Vox. Time has 4 Sunnie awards to his name, he brings a new dimension into a great band..
+
+          The BobKats enjoy interacting with their Audiences and always have a full dance floor and happy punters. Why not come along and say hello.....
+
+          In the studio recording album number 4 should be great stay tuned...
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Red Hot Rocket"
+      - key: "Release"
+        value: "The BobKats Live @ Wintersun DVD"
+      - key: "Release"
+        value: "BobKats Live @ Wintersun DVD"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916224917id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=623"
+        extra: "bobkats4719 copy.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829064619id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=623"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829064644id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=623"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916224917id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=623"
+        extra: "Archived 2009-09-16"

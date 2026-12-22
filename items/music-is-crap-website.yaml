@@ -1,12 +1,12 @@
 items:
   - name: "Music is crap (website)"
     properties:
-      - key: "url"
+      - key: "URL"
         value: "https://www.musiciscrap.com/"
-      - key: "myspace-url"
+      - key: "Myspace-url"
         value: "https://myspace.com/musiciscrap"
         extra: "(see `archive-myspace-url`)"
-      - key: "archive-myspace-url"
+      - key: "Archive-myspace-url"
         value: "https://web.archive.org/web/20160422150647/https://myspace.com/musiciscrap"
         extra: "2016-04-22"
       - key: "Category"

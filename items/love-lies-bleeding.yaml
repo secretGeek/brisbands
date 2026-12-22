@@ -1,0 +1,76 @@
+items:
+  - name: "Love Lies Bleeding"
+    extra: "Rock band together since 1999."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Formed"
+        value: "1999"
+        extra: "Per biography text"
+      - key: "Genre"
+        value: "Rock"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Matt McKeering"
+      - key: "Member"
+        value: "Simon Mogridge"
+      - key: "Member"
+        value: "Adam Neill"
+      - key: "Member"
+        value: "Scott Rutherford"
+      - key: "Management"
+        value: "Chris Neehause"
+      - key: "URL"
+        value: "http://www.loveliesbleeding.com.au"
+        extra: "Historical link: Love Lies Bleeding Site"
+      - key: "Brispop-artist-id"
+        value: "72"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=72"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=198"
+        extra: "Lancaster, Hunnicut, Love Lies Bleeding @ The Healer, 27 April 2002"
+      - key: "Biography"
+        value: |-
+          Ever committed to refined song writing, check in with Love Lies Bleeding for sublime yet potent contemporary rock. Formed in 1999, this Brisbane guitar based four piece has matured on the Brisbane gigging scene, delivering powerful, transfixing and emotional live shows.
+
+          Introduced through mutual friends, Love Lies Bleeding came together around the song writing talent of Simon Mogridge, who brings to the music enigmatic and emotionally charged lyrics.
+
+          Love Lies Bleeding have made their mark in Brisbane’s foremost original venues and have supported the likes of The Sleepy Jackson, Noogie, Charles Foster Kane, Shutterspeed, Dave Graney, and many other quality local acts.
+
+          Last year LLB signed a partnership deal with the Psi-fi Label, and have just completed their debut EP Holding Air.
+
+          "The Psi-fi Label has worked with the likes of Palladium, Screamfeeder, The Go-Betweens and Powderfinger and everyone at Psi-fi Studios and Psi-fi Records feels privileged to be helping bring LLB’s music to the people," said Chris Neehause of the Psi-fi Label.
+
+          "Rarely have I seen such a warm response for a lesser-known act. They appeal to such a wide cross-section of people…they really move people," says Neehause. "I figure if LLB can't make you feel good then you probably don't want to."
+
+          "To make your mark as a world class act you need to be driven, believe in yourselves, affect people emotionally, have proficient musicianship, and really hone your sound. I see a lot of emerging acts and Love Lies Bleeding would have to be one of the most consistent around."
+
+          A recent review by Jeanette Bergman of Rave Magazine supports this:
+
+          “Bursting into their opening track with the confidence and connectedness of a ‘mature’ band, I’m guessing they’ve had a couple of years experience. If not, they’re certainly well-disciplined musos each adding a distinct style to their craft.”
+
+          LLB’s music has recently ventured into the wider arts community. Their track, Leap of Faith from their 2001 demo ICBM, features in the elevator scene in Sixth Scent, an internationally acclaimed short film written, produced and directed by local filmmaker Petrina Buckley.
+
+          Experience Love Lies Bleeding for yourself. Check for gigs in your local street press.
+        extra: "Brispop biography, archived 2009-09-17"
+      - key: "Release"
+        value: "Intercontinental Ballistic Missile"
+      - key: "Release"
+        value: "Holding Air"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090917003952id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=72"
+        extra: "LLB2003150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080825043431id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=72"
+        extra: "Archived 2008-08-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080825045215id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=72"
+        extra: "Archived 2008-08-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090917003952id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=72"
+        extra: "Archived 2009-09-17"

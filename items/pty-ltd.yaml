@@ -1,0 +1,70 @@
+items:
+  - name: "Pty Ltd"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Peter Golikov"
+        extra: "Rhodes, Synths"
+      - key: "Member"
+        value: "Daniel Tainsh"
+        extra: "Samples"
+      - key: "Member"
+        value: "Tim Tainsh"
+      - key: "Management"
+        value: "Chocolate Loveboat Records"
+      - key: "URL"
+        value: "http://www.ptyltdinc.com"
+        extra: "Historical link: Pty Ltd Site"
+      - key: "URL"
+        value: "http://www.collisionrecords.com.au"
+        extra: "Historical link: Collision Records"
+      - key: "Brispop-artist-id"
+        value: "203"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=203"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=193"
+        extra: "Valley Mall Gigs - March, April 2002"
+      - key: "Biography"
+        value: |-
+          Pty Ltd is on the up.
+
+          With their debut album release, You Should Be Like This More Often on the shelves in August 2003, Pty Ltd are ready to get their groove on and go.
+
+          "Their sound soulfully entwines deep house grooves with thei own sophisticated Funk Flava, creating something fresh and new that'll go down easier than a Sunday afternoon martini."
+
+          When you combine the subtly structured chords and melodies of Peter G's keyboards, the solid rhythm of Daniel's drums and samples and Tim's smooth vocals and underlying deep bass, you get the sound of Pty Ltd.
+
+          Following the success of Derrick Carter's remixes of Who's Been Watching You (that has been tearing up dance floors throughout the world including America), Pty Ltd has had a very busy year. To support this success the band are about to embark on a tour that will see them playing clubs along the East Coast of Australia - including a week at Thredbo, followed by a tour of Kathmandu, Pokra, Bangkok and India... 2003 will be a year to remember.
+
+          Their musical resume has expanded to include events such as Valley Fiesta (2001 & 2002), New Year's Eve at Family nightclub (2002 & 2003), The Soul Jazz Sound System, Woodford Folk Festival and a continuing Sunday night residency at the GPO Hotel.
+
+          Pty Ltd has also supported acts including Dmitri from Paris, JJ Hernandez, The Resin Dogs, Sonic Animation, Pre-Shrunk and Endorphin.
+
+          Things You Should Know About Pty Ltd:
+
+          > Two singles from the Pty Ltd EP Liquid Sunshine were licensed to American house label Gallery Records in late 2002. The band was first to sign to the JT Donaldson label and both Feeling's Gone and Who's Been Watching You? have been remixed by famous American DJs including Derrick Carter, DJ IZ and JT Donaldson himself.
+
+          > Feeling's Gone and Who's Been Watching You? have been distributed all around Australia and the world, and the record has reached #1 on the American Independent House Charts. The three track EP consists of two original mixes plus a remix of Feeling's Gone by man of the moment, Joshua, who is huge on the underground dance scene.
+
+          > The Derrick Carter native dub and bonus rub remixes are featured on another Gallery Records release and it is an honour to be associated with the godfather of Chicago house. The record also features a remix by JT Donaldson and his Second Shift partner, Tim Schumacher.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "You Should Be Like This More Often"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916222902id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=203"
+        extra: "ptyltdinc260.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822143425id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=203"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822143538id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=203"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916222902id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=203"
+        extra: "Archived 2009-09-16"

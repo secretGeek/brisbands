@@ -1,0 +1,68 @@
+items:
+  - name: "Dancing About Architecture"
+    extra: "Jazz band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Jazz"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Andrew Carter"
+      - key: "Member"
+        value: "Charis Chua"
+        extra: "Rhodes"
+      - key: "Member"
+        value: "Bec Del Valle"
+      - key: "Member"
+        value: "James Gray"
+      - key: "Member"
+        value: "Matthew Horsley"
+        extra: "Percussion"
+      - key: "Member"
+        value: "Joseph Mullins"
+      - key: "URL"
+        value: "http://www.dancingaboutarchitecture.com.au"
+        extra: "Historical link: Dancing About Architecture Site"
+      - key: "URL"
+        value: "http://www.myspace.com/dancingaboutarchitectureband"
+        extra: "Historical link: Dancing About Architecture's MySpace"
+      - key: "URL"
+        value: "http://www.jazzqueensland.com/artists/dancingaboutarchitecture"
+        extra: "Historical link: Jazz Queensland Press Kit"
+      - key: "URL"
+        value: "http://www.last.fm/music/Dancing+About+Architecture/Romance%2B%2526%2BReality"
+        extra: "Historical link: Last.fm Band Profile"
+      - key: "Brispop-artist-id"
+        value: "618"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=618"
+      - key: "Biography"
+        value: |-
+          "This 6-7 piece brisbane based jazz-funk band is as fresh as it gets" - Jim Budd, Marketing and Development Officer for Jazz Queensland
+
+          "Andrew Ward from Jazz Queensland says stylistic emphases tend to vary from state to state. In Perth there is a preoccupation with harmony and in southeast Queensland a strong interest in rhythmic complexity and time due to percussionists Ken Edie, Grant Collins and the ensembles Babal, Dancing About Architecture and the Trevor Hart Trio." - Article on the Australian jazz scene, Courier Mail, June 24 2006.
+
+          About the band...
+
+          It all started with the ‘College Funk Ensemble’ – a rebellion against the typically narrow music curriculum back in high school days. Then came graduation, and the realisation that this music was just too much fun to give up on. So a new band was formed…
+
+          Three years out and Dancing About Architecture continues to grow steadily, picking up extra players and added groove along the way. Now a 7-piece outfit, the band represents the youth of Brisbane’s jazz scene, playing all original jazz funk compositions…good fun music!
+
+          In recent months the band has been exploring a wider range of jazz influences including elements of Swing, Bob, Fusion, and even Soul.
+
+          For PayPal album sales, email the band.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Romance & Reality"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080825005405id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=618"
+        extra: "Archived 2008-08-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080825010112id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=618"
+        extra: "Archived 2008-08-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916212107id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=618"
+        extra: "Archived 2009-09-16"

@@ -27,7 +27,7 @@ items:
         extra: "a gig post naming this venue"
   - name: "Gentle Ben & His Sensitive Side at The Troubadour and Ric’s (flyer)"
     properties:
-      - key: "venue"
+      - key: "Venue"
         value: "The Troubadour"
         extra: "2006-07-21"
   - name: "Giants of Science at The Troubadour (2009-04-17)"
@@ -36,11 +36,11 @@ items:
         value: "The Troubadour"
   - name: "Granite Lakes at The Troubadour (gig photo)"
     properties:
-      - key: "venue"
+      - key: "Venue"
         value: "The Troubadour"
   - name: "Marty O’Brien of Small Mercies at The Troubadour (gig photo)"
     properties:
-      - key: "venue"
+      - key: "Venue"
         value: "The Troubadour"
   - name: "Texas Tea at The Troubadour (2008-10-17)"
     properties:
@@ -64,5 +64,5 @@ items:
         value: "The Troubadour"
   - name: "Veya at The Troubadour (gig photo)"
     properties:
-      - key: "venue"
+      - key: "Venue"
         value: "The Troubadour"

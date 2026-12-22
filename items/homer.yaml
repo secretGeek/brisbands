@@ -1,0 +1,48 @@
+items:
+  - name: "Homer"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Glenn Twiddle"
+        extra: "Guitar"
+      - key: "Management"
+        value: "Lui"
+        extra: "Rockart Entertainment - 07 3890 3544"
+      - key: "URL"
+        value: "http://www.nikphillips.com.au"
+        extra: "Historical link: Nik Phillips"
+      - key: "Brispop-artist-id"
+        value: "835"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=835"
+      - key: "Biography"
+        value: |-
+          How does one describe the ‘Homer’ experience. Well, it’s guitar, singing, carrying on, fun entertainment. So take a mix of the charisma of Robbie Williams, Frank Sinatra and Freddie Mercury, throw in some wide eyed humility of Garth Brooks, and a ‘reach for the stars’ attitude of Jon Bon Jovi and that’s the mix Homer is striving for. (And often failing to hit, haha)
+
+          Homer started performing when a band called Small Torque used to let him get up and play the one song he knew on guitar with them at their gigs. Since that time Homer has toured, played, drank or hung out with some of the top names in the business. (See the Photo Gallery)
+
+          Since then Homer has played at just about every high (and low) profile venue all over Queensland including a year long residency in Weipa as the town entertainer.
+
+          Supporting some awesome musicians like the Choirboys, The Radiators, Nik Phillips, Phil Emmanuel and others, Homer has never failed to entertain.
+
+          Rock, Country and a Few Laughs !!!
+        extra: "Brispop biography, archived 2008-07-31"
+      - key: "Release"
+        value: "Coming Out"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080731034014id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=835"
+        extra: "Web banner250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080731034014id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=835"
+        extra: "Archived 2008-07-31"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090921101727id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=835"
+        extra: "Archived 2009-09-21"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090921101817id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=835"
+        extra: "Archived 2009-09-21"

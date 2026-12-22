@@ -1,7 +1,7 @@
 items:
   - name: "Toxic Lipstick"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "toxic-lipstick-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://collapseboard.com/rip-toxic-lipstick/"

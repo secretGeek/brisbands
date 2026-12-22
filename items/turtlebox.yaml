@@ -1,7 +1,7 @@
 items:
   - name: "Turtlebox"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "turtlebox-artwork.jpg"
         extra: "Release artwork for UFO Jesus Returns [EP]"
       - key: "Attachment-source-url"

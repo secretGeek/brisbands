@@ -13,6 +13,11 @@ items:
         value: "Andrew Davidson"
       - key: "Member"
         value: "Brad"
+  - name: "4ZZZ Hot 100"
+    properties:
+      - key: "Poll-Winner"
+        value: "Chopper Division"
+        extra: "4ZZZ Hot 100 1991"
   - name: "4ZZZ Hot 100 1991"
     properties:
       - key: "Chart-Band"

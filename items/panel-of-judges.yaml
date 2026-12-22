@@ -1,7 +1,7 @@
 items:
   - name: "Panel of Judges"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "panel-of-judges-artwork.jpg"
         extra: "Release artwork for bad vibrations"
       - key: "Attachment-source-url"
@@ -20,7 +20,7 @@ items:
       - key: "Wikipedia-url"
         value: "https://en.wikipedia.org/wiki/Panel_of_Judges"
         extra: "Source: Wikidata https://www.wikidata.org/wiki/Q7130823"
-      - key: "website"
+      - key: "Website"
         value: "http://panelofjudges.info/"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/1d20e31a-8dff-4725-857a-4a509844b374 (matched: Australian)"
       - key: "Spotify-url"

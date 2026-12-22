@@ -1,0 +1,79 @@
+items:
+  - name: "Chris Brady"
+    extra: "Pop band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Pop"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Chris Brady"
+        extra: "Bass, Guitar, Vocals"
+      - key: "Management"
+        value: "Self-managed, phone (0423) 959 237"
+      - key: "URL"
+        value: "http://www.myspace.com/chrisbradymusic"
+        extra: "Historical link: Chris Brady's MySpace"
+      - key: "URL"
+        value: "http://www.mp3.com.au/chrisb"
+        extra: "Historical link: Chris Brady Page @ mp3.com.au"
+      - key: "Brispop-artist-id"
+        value: "272"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=272"
+      - key: "Biography"
+        value: |-
+          Chris Brady is an honest and fearless singer/songwriter, whose haunting voice and stealthy pop savvy continue to resonate and surprise long after one’s first listen.
+
+          Brady’s style embraces a knowing nod in the direction of past musical luminaries (The Beatles, Led Zeppelin, Pink Floyd, and without inferring has-been status, Neil Young) but both his feet are firmly stamped in the present.
+
+          Melding folk, funk, rock and country, Brady’s accomplished acoustic guitar and ambient voice drip with attitude, curiosity and confidence in equal measure.
+
+          The former Jilted frontman cut his songwriting teeth in the local punk-rock scene, then expanded his repertoire to include session performances with some of Brisbane’s best-loved acts, including Bernard Fanning, Andrew Morris, Halfday, The Boat People and James Grehan. These cameos have seen Brady tour nationally countless times, most recently as bass player / backing singer with roots-rock sensation Andrew Morris and the Dry Bones.
+
+          In the midst of these collaborations, Brady has continued to write and perform his own original material, culminating in the recording of two CDs of beautifully constructed, emotive, soul-pop music.
+
+          Brady’s first CD, an independent EP called Mexican Eyes is available now through Jarsonic Records. With a light, beachy feel that belies its underlying yearning and melancholy, the first single Happy enjoyed radio airplay on TripleJ’s Roots’n’All show, as well as on Brisbane’s 4ZzZ.
+
+          The title track of Mexican Eyes has also become a live favourite, with addictive Spanish-tinged staccato strums and surging vocals providing plenty of enticement for any drunkards needing something to shake their arse to.
+
+          Brady’s debut long player, Satellites, featuring some songs from Mexican Eyes as well as a wealth of newer material, is slated for release in February 2007.
+
+          As a session performer, Brady has a wealth of experience rare in one so young, having played many of Australia’s premier rooms as well as major festivals.
+
+          As a soloist, he has shared the stage with the likes of Tyrone Noonan, Palladium, Shifter, Paul Greene, Loren, Sean & Bronwyn of The Spoils, Halfday and Christian Pyle (Acre). Chris regularly plays at Brisbane indie music institutions Ric’s and The Troubadour, and has also showcased his original material at various clubs in Melbourne including The Espy, Bar Open and The Wesley Anne.
+
+          For more information please visit:
+
+          http://www.myspace.com/chrisbradymusic
+
+          http://www.jarsonic.com/chrisbrady/index.html
+
+          www.brispop.com
+        extra: "Brispop biography, archived 2007-10-22"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20071022224848id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=272"
+        extra: "2006chrisbrady250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20070901162542id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=272"
+        extra: "Archived 2007-09-01"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20071022224848id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=272"
+        extra: "Archived 2007-10-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923082618id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=272"
+        extra: "Archived 2009-09-23"
+  - name: "Jilted"
+    properties:
+      - key: "Member"
+        value: "Chris Brady"
+  - name: "Lost Of Love"
+    properties:
+      - key: "Member"
+        value: "Chris Brady"
+        extra: "Guitar"

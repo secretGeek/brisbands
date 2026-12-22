@@ -1,7 +1,7 @@
 items:
   - name: "The City Lights"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "the-city-lights-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://thecitylightsaustralia.bandcamp.com/community"
@@ -13,7 +13,7 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Member"
         value: "Shane Melder"
-      - key: "website"
+      - key: "Website"
         value: "http://www.thecitylights.com.au/"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/9cda545f-036e-45e5-b8f1-1a776fcb1df3 (matched: Australian; shared member shane melder)"
       - key: "Spotify-url"

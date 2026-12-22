@@ -20,6 +20,6 @@ items:
         value: "https://chucknee.bandcamp.com"
       - key: "Source-url"
         value: "https://chucknee.bandcamp.com/album/in-your-car"
-      - key: "Song"
+      - key: "Track-name"
         value: "in your car"
         extra: "Track 1"

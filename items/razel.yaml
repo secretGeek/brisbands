@@ -1,7 +1,7 @@
 items:
   - name: "Razel"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "razel-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://www.abc.net.au/triplejunearthed/artist/razel"

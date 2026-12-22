@@ -1,7 +1,7 @@
 items:
   - name: "Van Lustbader"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "van-lustbader-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://www.musiciscrap.com/themelniks/photos.html"

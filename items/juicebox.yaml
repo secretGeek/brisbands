@@ -1,0 +1,63 @@
+items:
+  - name: "Juicebox"
+    extra: "Pop band from Brisbane."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Origin"
+        value: "Brisbane"
+        extra: "Per biography text"
+      - key: "Genre"
+        value: "Pop"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Brendan Christou"
+        extra: "Guitar"
+      - key: "Member"
+        value: "Peter Christou"
+        extra: "Drums"
+      - key: "Member"
+        value: "Mark Godfrey"
+        extra: "Bass"
+      - key: "Member"
+        value: "Marty Sima"
+        extra: "Guitar, Vocals"
+      - key: "Website"
+        value: "http://www.juiceboxmusic.com"
+        extra: "Historical link: Official Juicebox site"
+      - key: "Brispop-artist-id"
+        value: "168"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=168"
+      - key: "Biography"
+        value: |-
+          Juicebox is a new breed of guitar pop band from Brisbane. The band formed in the early months of 2001 and already the creative fluid has been shaken and stirred.
+
+          Describing music in print is always fun and never accurate, but we have to do this, right? The juicebox sound is a colourful concoction. It starts with a liberal dash of sparkling guitar over a chunky rhythmic sensibility and addictive zesty vocal. Around the top there are thinly slice floaty bits ... I think they're harmonies ... not too sure, but it's all good.
+
+          It's guitar based pop with some cool grooves and rhythms, OK ... we could have just said that: but that's only one line and we needed a paragraph.
+
+          The band is sporting a new three song promotional/demo CD, and they're grins-aplenty in the Juicebox camp with the guys having recently returned to the stage. There's a wealth of bris-band experience with Juicebox. The band is new although the faces are familiar. Previous endeavours include the ever-rhythmic AphasiA and melody laden Remody 9. Initial nervous anticipation of the acceptance of the new material was allayed by the warm response and nods of approval from those who have been close to the members' previous creative jaunts.
+
+          The very near future will see Juicebox using the studio to polish new material. They'll be on stages in and around Brisbane, and all going well, there'll be some fun happenings a bit further afield.
+
+          The three song demo is a teaser if you like, of the fuller Juicebox picture ... check them out live, download the MP3s and keep an ear open for further recordings.
+
+          ... still not sure what the floaty bits are ... but it's all good.
+        extra: "Brispop biography, archived 2008-08-01"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080801082157id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=168"
+        extra: "juicebox.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080801082157id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=168"
+        extra: "Archived 2008-08-01"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919065323id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=168"
+        extra: "Archived 2009-09-19"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919065422id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=168"
+        extra: "Archived 2009-09-19"

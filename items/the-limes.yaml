@@ -1,0 +1,56 @@
+items:
+  - name: "The Limes"
+    extra: "Punk band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Punk"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Brett Limes"
+      - key: "Member"
+        value: "Megan Limes"
+      - key: "Member"
+        value: "Nigel Limes"
+      - key: "Member"
+        value: "Scott Limes"
+        extra: "Percussion"
+      - key: "Management"
+        value: "Scott Buchanan ph (0412) 024 607"
+      - key: "Brispop-artist-id"
+        value: "269"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=269"
+      - key: "Biography"
+        value: |-
+          The Limes: Four musicians who drive around in a van solving mysteries. The Singer and guitarist fight over whether they are Punk or Pop. The drummer yells out we are Goth Rock. The bass player keeps seeing imaginary dogs. The Limes identity crisis - decide for yourself.
+
+          The Limes formed in July 2002 with Scott Buchanan on Drums, Brett Carswell on Bass, Nigel Appleton on Guitar and Megan Talty on Vocals.
+
+          The early stages of the band consisted of Brett, Scott and Nigel jamming together in a small practice room in Albion.
+
+          Each of the three guys came from very different musical backgrounds working in other musical projects as diverse as Punk, Pop and Goth Rock. They wanted to work with a female vocalist to write and develop songs with a tonal contrast they had enjoyed in other bands such as Garbage, The Sundays, Curve and Sneaker Pimps.
+
+          After three months of auditioning, the boys had not yet found their front person. In true Rockumentry style it was at this point in time when bassist Brett contacted Megan. A friend who had been playing acoustic style music and doing studio session work for other songwriters. Megan was keen to work in a band and came along to a jam session with the boys. It was an instant success. Megan's vocals and vibe gave the contrast of the female voice over grungy rock pop music that the band was looking for.
+
+          The line up now complete, only three months old and yet to name themselves, the band were offered their first gig in September 2002. They band now had only 2 hours during a practice session to decide on a band name. The Limes were born.
+
+          The Limes, what are they about? Four musicians from four different musical backgrounds. Each member bringing a different musical style and influence to the songwriting to create music with a unique feel and vibe. The Limes are now playing live shows in South East Queensland and getting ready to go into preproduction for their first up and coming CD release.
+        extra: "Brispop biography, archived 2009-09-19"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090919030142id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=269"
+        extra: "thelimes2002250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20070905223250id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=269"
+        extra: "Archived 2007-09-05"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20070905223315id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=269"
+        extra: "Archived 2007-09-05"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919030142id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=269"
+        extra: "Archived 2009-09-19"

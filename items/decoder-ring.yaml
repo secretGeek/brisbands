@@ -1,7 +1,7 @@
 items:
   - name: "Decoder Ring"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "decoder-ring-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://indiemusicfilter.com/they-blind-the-stars-and-the-wild-team-by-decoder-ring"
@@ -19,7 +19,7 @@ items:
       - key: "Wikipedia-url"
         value: "https://en.wikipedia.org/wiki/Decoder_Ring"
         extra: "Source: Wikidata https://www.wikidata.org/wiki/Q5249536"
-      - key: "website"
+      - key: "Website"
         value: "http://www.decoderring.com.au"
         extra: "Source: Wikidata https://www.wikidata.org/wiki/Q5249536"
       - key: "Spotify-url"

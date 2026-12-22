@@ -1,7 +1,7 @@
 items:
   - name: "Kate Miller-Heidke Band"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "kate-miller-heidke-band-photo.jpg"
         extra: "Kate Miller-Heidke and Keir Nuttall performing together in 2018. Partial line-up."
       - key: "Attachment-source-url"

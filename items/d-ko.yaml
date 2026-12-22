@@ -1,7 +1,7 @@
 items:
   - name: "D-KO"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "d-ko-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://www.abc.net.au/triplejunearthed/artist/d-ko"

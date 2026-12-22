@@ -1,0 +1,69 @@
+items:
+  - name: "Lost Of Love"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Chris Brady"
+        extra: "Guitar"
+      - key: "Member"
+        value: "Mick Elliott"
+        extra: "Guitar"
+      - key: "Member"
+        value: "Angela Gadd"
+        extra: "Trombone"
+      - key: "Member"
+        value: "Edward Guglielmino"
+        extra: "Vocals"
+      - key: "Member"
+        value: "Matt Harrison"
+        extra: "Hammond, Harmonica"
+      - key: "Member"
+        value: "Jackie Marshall"
+        extra: "Guitar"
+      - key: "Member"
+        value: "James O'Brien"
+        extra: "Bass"
+      - key: "Management"
+        value: "Edward Guglielmino"
+      - key: "URL"
+        value: "http://www.myspace.com/lostoflove"
+        extra: "Historical link: Lost of Love's MySpace"
+      - key: "Brispop-artist-id"
+        value: "759"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=759"
+      - key: "Biography"
+        value: |-
+          "Has to be seen to be believed..." - Time-Off.
+
+          Lost Of Love formed in the early part of the 21st century. The founding members of this group James O'Brien, Edward Guglielmino, and Jackie Marshall have helped to redefine music for the 21st century.
+
+          Love of Love is responsible for starting the post-constructed musical era called free-gard music.
+
+          Free-gardism is free improvised avant-garde music, similar to the modern jazz of the early sixties. The clear distinction, however, between free-gardism and free- jazz is that free-gardism skips between musician genres.
+
+          O'Briens' other project "The Boat People" is a modern pop-band, Marshall and Guglielmino both visual / musicial solo artists and are well established in the industry. Obrien was educated in Jazz at the conservatorium of Music in Brisbane, as was Mashall. Guglielmino on the other hand was educated in Film, Sound, and Fine Art at the Queensland University of Technology. All the artists within Lost Of Love had played nationally, and internationally.
+
+          Lost of Love has played at première venues including The Troubadour and Rics Bar. At this point in time Lost of Love's line up includes Matthew Harrison for percussion, and Chris Brady for guitar noises, and sonic scapes. When available Robin Waters also provides sonic texture though keyboard.
+
+          The recent addition of Angie Gadd (Redbreast) and Mick Elliott (Mexico City) allows the term superband to be used for this act. Furthermore, the recent annoucement placing Brisbane in the top music cities of the world, makes Lost of Love one of the worlds best bands.
+
+          Once seen, everyone states, that "this is the best band in Brisbane" or they may state something else, but the chorus of cheers, and the increadble music drowns out the useless criticisms.
+        extra: "Brispop biography, archived 2008-07-20"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080720053506id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=759"
+        extra: "lostoflove2007.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080720053506id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=759"
+        extra: "Archived 2008-07-20"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822180243id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=759"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822180423id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=759"
+        extra: "Archived 2008-08-22"

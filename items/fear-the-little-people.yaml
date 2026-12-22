@@ -40,7 +40,7 @@ items:
         value: "418"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_release&artistID=207&releaseID=418"
-      - key: "attachment"
+      - key: "Attachment"
         value: "kingmungifearthelittlepeople70.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090925190002id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=207"

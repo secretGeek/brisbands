@@ -1,7 +1,7 @@
 items:
   - name: "Ponyloaf"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "ponyloaf-artwork.jpg"
         extra: "Release artwork for PONYLOAF - O Complex"
       - key: "Attachment-source-url"

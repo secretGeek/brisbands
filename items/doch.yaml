@@ -1,7 +1,7 @@
 items:
   - name: "Doch"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "doch-artwork.jpg"
         extra: "Release artwork for Chasing Grasshoppers"
       - key: "Attachment-source-url"

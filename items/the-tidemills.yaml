@@ -3,13 +3,51 @@ items:
     properties:
       - key: "Category"
         value: "Band"
-      - key: "Source"
-        value: "DF tree of Brisbane bands"
-      - key: "Based in"
-        value: "Brisbane"
       - key: "Member"
         value: "Steve Farry"
       - key: "Member"
         value: "Yance Jones"
       - key: "Member"
         value: "Jess Seitz"
+      - key: "Management"
+        value: "Yance Jones"
+      - key: "Management"
+        value: "Post: PO Box 5365, West End, Qld 4101"
+      - key: "Brispop-artist-id"
+        value: "308"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=308"
+      - key: "Biography"
+        value: |-
+          The Tidemills formed in June 2002, and have now produced their first demo.
+
+          Their demo was recorded in one day and in many cases one take, the aim was to capture a live sound. The Tidemills first EP is due out in early 2003.
+
+          The Brisbane three piece is made up of two of the founding members of Brisvegas indie popsters Cloudland, along with Steve Farry from Canvas.
+
+          As part of Cloudland the band has played gigs at the Healer, Rics and The Alley.
+
+          Two of the songs from this demo feature regularly on 4ZZZ.
+
+          The Tidemills have developed their own sound relying on a mixture of acoustic and electric guitars. They have a variety of original songs ranging from indie pop to country influenced pop tunes.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916231817id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=308"
+        extra: "tidemills150x180.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916231817id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=308"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925153440id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=308"
+        extra: "Archived 2009-09-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925153522id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=308"
+        extra: "Archived 2009-09-25"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"

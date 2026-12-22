@@ -1,0 +1,53 @@
+items:
+  - name: "Biff co"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Simon Lever"
+      - key: "Member"
+        value: "Jimmy Patch"
+        extra: "Keyboards"
+      - key: "Member"
+        value: "Noel Smyth"
+      - key: "URL"
+        value: "http://www.myspace.com/biffioso"
+        extra: "Historical link: Biff Co MySpace"
+      - key: "Brispop-artist-id"
+        value: "952"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=952"
+      - key: "Biography"
+        value: |-
+          You walk into the shady bar, searching for a familiar face. Instead you’re greeted by the cockeyed sneer of the bartender. So you turn around to face the stage, drawn to the eminating sound. As it fills your body, you find yourself wondering who or what it could be?
+
+          A blonde front man throws himself and his guitar across the stage, wild and untame, his riffs radiate like a stab into your ear drum.
+
+          The mellow bassist, who brings refinement to the group settles into the bass groove and moves swiftly in and out of the darkness. The crazed drummer whose energy is unrestricted; throws his curly head around, smashing the drums with such force that you can feel them belt right through you.
+
+          Since the early hours of 2007, progressive rock band Biff Co have been creating music as original as their name and making a stir in Brisbane’s live music scene.
+
+          Known for their knock out live performances, playful stage persona and for bringing suspenders back into fashion, local boys Jimmy Patch, Noel Smyth and Simon Lever have energised the rock gig, giving it a bizarre and alternative edge.
+
+          The band’s myspace brags its music is mixed with “two tablespoons of fire and a bottle of scotch” and this is the only explanation for the fearless blend of guitar, piano and percussion that ultimately culminates in a rock spectacular demanding an audience participation.
+
+          Whilst maintaining this stirring musical overtone where the sins of rock are committed in full, an original paradox is created; the music is wild but Biff Co’s lyrical tone is nostalgic. Patch’s Dylan-esque lyrical associations take the music to the next level; melancholic stories of lies, deception and frustration are told, but not without a touch of sanguinity.
+
+          Biff Co’s music resonates mysteriously into the listener’s core, creating a mixture of emotional responses; you will feel indefinitely disturbed, intensely captivated and ultimately addicted.
+        extra: "Brispop biography, archived 2009-09-19"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090919030724id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=952"
+        extra: "Biff co-Brispop images.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823022351id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=952"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823022722id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=952"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919030724id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=952"
+        extra: "Archived 2009-09-19"

@@ -5755,11 +5755,13 @@ function bh(e) {
   if (t === "graph") return { page: "graph", item: r, key: pa(n[1]), categories: da(n[2]) };
   if (t === "network") return { page: "network", item: r, key: pa(n[1]), categories: da(n[2]) };
   if (t === "admin")
-    return r === "attachments" ? { page: "adminAttachments" } : r === "backups" ? { page: "adminBackups" } : r === "boothlet" ? { page: "adminBoothlet" } : r === "history" ? { page: "adminHistory" } : r === "lite" ? { page: "adminLite" } : { page: "admin" };
+    return r === "attachments" ? { page: "adminAttachments" } : r === "backups" ? { page: "adminBackups" } : r === "boothlet" ? { page: "adminBoothlet" } : r === "history" ? { page: "adminHistory" } : r === "icon" ? { page: "adminIcon" } : r === "lite" ? { page: "adminLite" } : { page: "admin" };
   if (t === "import") return r === "log" ? { page: "importLog" } : { page: "import" };
   if (t === "export") return { page: "export" };
   if (t === "same-value") return { page: "sameValue", a: r, b: o };
   if (t === "orphans") return { page: "orphans" };
+  if (t === "conventions") return { page: "conventions" };
+  if (t === "check-conventions") return { page: "checkConventions" };
   if (t === "attachment-problems") return { page: "attachmentProblems" };
   if (t === "data-summary") return { page: "summary" };
   if (t === "data-dictionary") return { page: "dictionary", table: r, column: o };
@@ -5788,6 +5790,7 @@ const em = {
   adminBackups: () => "#/admin/backups",
   adminBoothlet: () => "#/admin/boothlet",
   adminHistory: () => "#/admin/history",
+  adminIcon: () => "#/admin/icon",
   adminLite: () => "#/admin/lite",
   import: () => "#/import",
   /** The log of previous imports. */
@@ -5803,6 +5806,8 @@ const em = {
   keys: () => "#/keys",
   sameValue: (e = "", t = "") => e || t ? `#/same-value/${we(e)}/${we(t)}` : "#/same-value",
   orphans: () => "#/orphans",
+  conventions: () => "#/conventions",
+  checkConventions: () => "#/check-conventions",
   attachmentProblems: () => "#/attachment-problems",
   summary: () => "#/data-summary",
   /** The Data dictionary, at `table`'s section if given (not a plain #anchor: that would be a route). */

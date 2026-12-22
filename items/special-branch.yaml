@@ -1,7 +1,7 @@
 items:
   - name: "Special Branch"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "special-branch-artwork.jpg"
         extra: "Special Branch artwork"
       - key: "Attachment-source-url"

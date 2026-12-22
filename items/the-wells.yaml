@@ -1,0 +1,43 @@
+items:
+  - name: "The Wells"
+    extra: "Indie rock band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Indie rock"
+        extra: "Mentioned in biography text"
+      - key: "Management"
+        value: "For any bookings or other enquiries contact:"
+      - key: "Management"
+        value: "Ben Eckersley: (0400) 906 273"
+      - key: "Brispop-artist-id"
+        value: "941"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=941"
+      - key: "Biography"
+        value: |-
+          The Wells are a five-piece Indie Rock Band that started gigging around Brisbane mid 2005.
+
+          They perform original material (written by brothers Ben & Josh Eckersley) which displays great pop sensibility with big dirty smears of Blues and Country…. and these boys can really sing. Their focus on vocal harmonies and catchy melodic hooks add a great depth to the band’s overall appeal, as their densely layered instrumentation enriches each song. They all hail from the sleepy country-town of Lismore, NSW and slowly migrated to the city of Brisbane after hearing they still accept food stamps up here.
+
+          The Wells have played numerous live shows including supports for Something For Kate, Gaslight Radio and The Basics. They have also played at Brisbane’s Valley Fiesta and just returned from this years Woodford Folk Festival.
+
+          The Wells have released their FIRST E.P which is available through ROCKING HORSE RECORDS or online at: www.soundfoundation.com.au.
+        extra: "Brispop biography, archived 2008-07-24"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080724040102id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=941"
+        extra: "ACF617.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080724040102id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=941"
+        extra: "Archived 2008-07-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919043207id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=941"
+        extra: "Archived 2009-09-19"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919043242id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=941"
+        extra: "Archived 2009-09-19"

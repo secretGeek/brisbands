@@ -1,7 +1,7 @@
 items:
   - name: "Carton"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "carton-artwork.jpg"
         extra: "Release artwork for Pin Cushions And Cactus Butts"
       - key: "Attachment-source-url"

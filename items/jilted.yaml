@@ -1,0 +1,66 @@
+items:
+  - name: "Jilted"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Damian Barnes"
+      - key: "Member"
+        value: "Chris Brady"
+      - key: "Member"
+        value: "Jimi Bright"
+      - key: "Member"
+        value: "Pat Oliver"
+      - key: "URL"
+        value: "http://www.jiltedxxx.com"
+        extra: "Historical link: Jilted Site"
+      - key: "URL"
+        value: "http://stations.mp3s.com/stations/177/brispopcom.html"
+        extra: "Historical link: Brispop.com station @ mp3.com"
+      - key: "Brispop-artist-id"
+        value: "92"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=92"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=154"
+        extra: "Jilted, The Boat People & Unidentified Australian Project @ The Zoo, 11 January 2002"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=54"
+        extra: "Pop Factory, Transcontinental Hotel, 16 May 2001"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=28"
+        extra: "Jilted - Jilted"
+      - key: "Biography"
+        value: |-
+          This band broke up in June 2003
+
+          Jilted have been playing fine original, alternative/ pop/rock music since their inception in September 1997.
+
+          As finalists in the Channel [V] LegUp Competition run by Sydney record company Engine Room Music, Jilted are among 10 up-and-coming Australian bands (selected from thousands of entrants) appearing on the new compilation 'Leg-Up - 10 Kickin' Tracks'.
+
+          Jilted have been celebrating their LegUp success with recent headlining gigs at The Zoo, a tour of Melbourne, plus a live performance and interview on Channel [V]'s By Demand slot.
+
+          The LegUp effort follows a busy year 2000, with the band playing at the Normanby, the Paddo Tavern's Music Platform, the Orient, and the Double Helix to name a few. Jilted also won the Triple MMM 'Unsigned Find' competition for Queensland, which allowed them to play at the sold out (9,500 tickets) Olympic Opening Redfest gig with Nitocris and Oblivia (and earned them airplay on MMM).
+
+          In addition to making a name for themselves in the local scene, Jilted have been making people take notice overseas. Their music was seriously considered by the producers of Dawson's Creek for their new series last year. Also, Jilted were the new artist of the month on a music website called Melomania (http://melomania.netcabins.com) in October 2000.
+
+          Jilted released an independent three song self-titled EP, which went to No.7 on the RockingHorse records top 15 singles chart, with songs from the EP receiving airplay on 4zzz 102.1fm.
+        extra: "Brispop biography, archived 2009-09-19"
+      - key: "Release"
+        value: "Jilted... (EP)"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090919024914id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=92"
+        extra: "Jilted250x150Dec01.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822173600id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=92"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822174132id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=92"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919024914id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=92"
+        extra: "Archived 2009-09-19"

@@ -1,0 +1,66 @@
+items:
+  - name: "The Quills"
+    extra: "Alternative rock band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Alternative rock"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Dave Butler"
+        extra: "Vocals, Guitar"
+      - key: "Member"
+        value: "Will Feeney"
+        extra: "Bass, Double Bass"
+      - key: "Member"
+        value: "John Pickering"
+        extra: "Drums"
+      - key: "Member"
+        value: "Andrew Stone"
+        extra: "Keyboards, Piano, Rhodes"
+      - key: "Website"
+        value: "http://www.myspace.com/thequills"
+        extra: "Historical link: Official Band Myspace"
+      - key: "Brispop-artist-id"
+        value: "834"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=834"
+      - key: "Biography"
+        value: |-
+          The Quills are an Alternative Rock group pumped with synths and catchy melodies!
+
+          Refusing to be confined by current trends, The Quills' music, as their name suggests, possesses a quality of timelessness, containing elements that transcend decades. From 80s synthesisers to blues guitar, pop melodies to grooving drum beats, the band combines diverse musicianship in a modern, cohesive, distinct sound. With influences from Coldplay to John Mayer, Jimi Hendrix to The Killers, and many in between, as the band matures they progressively break away from comparisons and forge their own identity.
+
+          What gives the Quills their distinct sound is:
+
+          -a blues and roots songwriter/guitarist -a metal drummer -a rock bassist, and -a jazz pianist.
+
+          Sound interesting? It is!!
+
+          Recently The Quills played at the sold out Caxton Street Seafood Festival alongside hot Australian acts such as Little Birdy. In April 2007 they released their first single 'Foresight' to a packed out house at the Fox Hotel in Brisbane.
+
+          They continue to perform regularly around Brisbane to a growing and passionate fan base!
+
+          The next single 'At Night' is due for release in September. You can hear it now on http://www.myspace.com/thequills
+
+          Get excited!!
+
+          The Quills are: Dave Butler- Vocals/Guitar; Andrew Stone- Keyboards; John Pickering- Drums; Will Feeney- Bass
+        extra: "Brispop biography, archived 2008-08-21"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080821141722id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=834"
+        extra: "dave.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080821141722id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=834"
+        extra: "Archived 2008-08-21"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829081404id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=834"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829081438id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=834"
+        extra: "Archived 2008-08-29"

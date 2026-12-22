@@ -1,7 +1,7 @@
 items:
   - name: "The Sips"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "the-sips-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://www.abc.net.au/triplejunearthed/artist/sips"

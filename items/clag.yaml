@@ -1,7 +1,7 @@
 items:
   - name: "Clag"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "clag-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://historyofaussiemusic.blogspot.com/2026/09/clag.html"

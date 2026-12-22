@@ -1,0 +1,68 @@
+items:
+  - name: "A Fleeting Glimpse"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Svein Aage Lillehamre"
+        extra: "Percussion"
+      - key: "Member"
+        value: "Corinna Scanlon"
+      - key: "Member"
+        value: "Jamie Trevaskis"
+        extra: "Saw"
+      - key: "Management"
+        value: "Junkship Records"
+      - key: "Management"
+        value: "c/- The Troubadour"
+      - key: "Management"
+        value: "Brunswick Street Fortitude Valley"
+      - key: "URL"
+        value: "http://www.afleetingglimpse.tk"
+        extra: "Historical link: A Fleeting Glimpse Site"
+      - key: "URL"
+        value: "http://www.myspace.com/afleetingglimpseband"
+        extra: "Historical link: A Fleeting Glimpse's MySpace"
+      - key: "Brispop-artist-id"
+        value: "369"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=369"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=293"
+        extra: "Live Photos: A Fleeting Glimpse + Jacob S Harris & The Morning Belles @ The Zoo"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=278"
+        extra: "Brispop PR Photos"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=275"
+        extra: "Livespark Photos 2006"
+      - key: "Biography"
+        value: |-
+          Dark soundscape trio A Fleeting Glimpse have been captivating Brisbane audiences and dumbfounding jaded “seen-it-all” critics since 2001, but have only just released their debut EP Prose & Thistle.
+
+          The wait for a recording is hardly surprising, given the band’s strong focus on building into each live performance a lush and innovative musical journey. Attempting to capture that dynamic on a record would be challenging, to say the least. But one listen provides a bounty of reassurance - this CD was worth the wait.
+
+          A Fleeting Glimpse weaves the unnervingly beautiful voice of Canadian-born songstress Corinna Scanlon with the deep, sombre vocals of Australian Jamie Trevaskis. Norwegian percussionist Svein Aage Lillehamre helps navigate an ocean of dark, haunting melodies, as it builds and swirls, in turn buffeting and then lulling the listener. The sound of distant rolling thunder swells around layers of rich guitar tones, as it collides brilliantly with unexpected, soaring countermelodies on bowed guitar and musical saw.
+
+          The band’s dusky sound and moody instrumentation has led to comparison with the likes of hem, Neko Case, Paradise Motel, Dead Can Dance, Low and the darker side of Smog. But their ethereal drama and earthiness make A Fleeting Glimpse feel more like a living movie soundtrack - in places structured and intricate, elsewhere improvised and experimental, but always hypnotic and engaging.
+
+          In the past, A Fleeting Glimpse has shared the stage with acts like Ollie Browne (Art of Fighting), Francois Breut (France),schvendes, cam buttler(silver ray), iota, The Spoils, The Gin Club, Season, Tylea, Jacob S Harris and Tom Cooney.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Prose and Thistle"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916235331id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=369"
+        extra: "2005-02-25AFG184bs250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824120014id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=369"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824121138id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=369"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916235331id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=369"
+        extra: "Archived 2009-09-16"

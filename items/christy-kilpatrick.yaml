@@ -1,0 +1,56 @@
+items:
+  - name: "Christy Kilpatrick"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Christy Kilpatrick"
+        extra: "Guitar, Keyboards, Vocals"
+      - key: "Management"
+        value: "Julie Kilpatrick, Creative Jus"
+      - key: "Management"
+        value: "Post: PO Box 1147, Hampton North Vic 3188."
+      - key: "URL"
+        value: "http://www.myspace.com/christykilpatrick"
+        extra: "Historical link: Christy Kilpatrick's MySpace"
+      - key: "Brispop-artist-id"
+        value: "640"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=640"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=278"
+        extra: "Brispop PR Photos"
+      - key: "Biography"
+        value: |-
+          Brace yourself: Dynamic Brisbane songstress Christy Kilpatrick is set to release her self-titled debut album. But you have a little time to run a background check first, so you can claim you knew her all along.
+
+          A gifted storyteller with a passion for pure, unpretentious melodies, Christy Kilpatrick unveils the beauty of everyday experiences through song. Walking the line between country, folk, roots and rock, she melds infectious harmonies with a spirited exploration of life, love and things that go bump in the night.
+
+          Christy’s album is a collection of songs that are immediately accessible and contagious, in an engaging, worldly sense. Whether celebrating simple light-hearted moments or delving through oceans of pain for meaning and direction, she exposes a thread of raw, honest emotion that can be universally understood. The result is an elegant, stimulating journey - an inspired fusion of sweet and sour.
+
+          Christy's soothing vocals and soaring country-tinged arrangements invite comparisons with the likes of Neko Case, Mia Dyson, Missy Higgins, Sarah McLauchlan, and Sheryl Crow. Her album is the soundtrack to a dusk roadtrip adventure - chasing a warm Spring sunset through grassy, winding dirt roads - with the windows down. Maybe not in a ute though.
+
+          Perhaps this is a product of Christy's commuting between Brisbane and the Sunshine Coast during the gestation of this record - performing residencies at established Noosa and hinterland venues, amid regular shows at key Valley venues.
+
+          Kilpatrick assembled an eviable ensemble to perform on this stunning debut, borrowing the likes of Ben McCarthy and Pete Williamson (from Pete Murray's band The Stonemasons), Tim Webb and Dave Sanders (Acre), Silas Palmer (Women in Docs, The Daybridges) and Peter Golikov (Pty Ltd). With a music degree from the Queensland Conservatorium, Kilpatrick is no slouch on the instruments herself - but making a record is so much more fun with a posse. And the richness of that vibe comes through in the finished product.
+
+          Recorded at Rockinghorse Studios in the Byron Bay hinterland, and guided by the magic ears of Anthony Lycenko (who recorded Pete Murray's indie debut), Christy Kilpatrick's debut album will be released independently in early 2007. Selected songs are published by Daniel Jones (Savage Garden)'s production company Werk Publishing.
+
+          Keep an ear out for the advance singles, available soon.
+        extra: "Brispop biography, archived 2008-08-08"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080808153906id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=640"
+        extra: "2006-07-07ChristyKilpatrick.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080808153906id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=640"
+        extra: "Archived 2008-08-08"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824110934id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=640"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824111013id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=640"
+        extra: "Archived 2008-08-24"

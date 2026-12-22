@@ -1,0 +1,52 @@
+items:
+  - name: "Francis Kneebone"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Francis Kneebone"
+      - key: "URL"
+        value: "http://www.brispop.com/www.myspace.com/franciskneebone"
+        extra: "Historical link: Site"
+      - key: "URL"
+        value: "http://www.myspace.com/franciskneebone"
+        extra: "Historical link: Francis Kneebone's MySpace"
+      - key: "Brispop-artist-id"
+        value: "684"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=684"
+      - key: "Biography"
+        value: |-
+          Francis Kneebone has been making music in the Brisbane scene since 1996.
+
+          Originally from Melbourne, his strong and emotive vocals color his jazz laden tunes with full heart and honest sounds. Now 28 years old, his songs are maturing into something special and anyone who stops to listen closely to his dynamic live performances is left wanting more.
+
+          Often compared to Jeff Buckley, Francis has found his own voice with influences ranging from PJ Harvey, Vince Jones and the ultimate Irish band 'The Frames'.
+
+          Francis is currently drifting down a folk like river at night, looking up, waiting for the next shooting star. His new EP 'Only Abandoned' has captured the true soul of his voice thanks to the work of producer Caleb James.
+
+          For a good time;), listen in at:
+
+          www.myspace.com/franciskneebone.
+        extra: "Brispop biography, archived 2009-09-17"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090917005815id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=684"
+        extra: "mespace.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823194602id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=684"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823194655id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=684"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090917005815id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=684"
+        extra: "Archived 2009-09-17"
+  - name: "Limousine"
+    properties:
+      - key: "Member"
+        value: "Francis Kneebone"
+        extra: "Guitar, Vocals"

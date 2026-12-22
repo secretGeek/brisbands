@@ -1,0 +1,69 @@
+items:
+  - name: "Polaroid Fame"
+    extra: "Indie band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Indie"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Mitchel Hill"
+      - key: "Member"
+        value: "Frankie Kimpton"
+      - key: "Member"
+        value: "Zoe Kimpton"
+        extra: "Keyboards"
+      - key: "Member"
+        value: "Damian Watts"
+      - key: "Management"
+        value: "Looking for somebody to manage us."
+      - key: "URL"
+        value: "http://myspace.com/polaroidfame"
+        extra: "Historical link: Myspace"
+      - key: "URL"
+        value: "http://www.polaroidfame.com"
+        extra: "Historical link: Polaroid Fame"
+      - key: "Brispop-artist-id"
+        value: "602"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=602"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=285"
+        extra: "Live Photos: The Frankie Band CD Launch"
+      - key: "Biography"
+        value: |-
+          A recent with Pete Murray in Melbourne’s The Age newspaper featured a pic of ‘what’s on Pete Murray’s ipod’. First on the list, just above Credence Clearwater Revival, was a band called The Frankie Band (now Polaroid Fame) – with the words “Young exciting indie band from the Byron Bay area (of NSW)”.
+
+          Byron Bay quintet Polaroid Fame are proud to announce the release of their debut single ‘Facing Extinction’ – and to celebrate are hitting the bitumen on the Facing Extinction east-coast tour. The tour will see them yo-yoing up and down the eastern seaboard throughout June, July and August.
+
+          Whilst Polaroid Fame may hail from the Northern NSW laidback surfing Mecca that is Byron Bay, they are not another acoustic rootsy band singing about the ocean. Their debut single is a driving alternative rock foray that is soaked in a healthy dose of pop alchemy. ‘Facing Extinction’ highlights the bands depth of hook nuance, yet merely hints at their musical depth. Featuring an anthemic chorus and cluster bomb guitar line, ‘Facing Extinction’ is a magnificent introduction to the musical wealth that is Polaroid Fame
+
+          This collection of talented musicians is not so easily classified – their inventive sound is a fresh and unique offering to the thriving local music scene. The catchy upbeat tunes on their most recent EP ‘Another Place To Live’ offers the listener pop rock hooks and lashings of electric riffs.
+
+          Polaroid Frame’s strong roots were nurtured in the simplest of inceptions. While studying, songwriter and lead singer Frankie met bassist Mitch and the duo formed the core of what was once known as ‘The Frankie Band’. Frankie’s childhood friend Damian soon joined on lead guitar and then keyboardist Zoe finally completed the sound. Audiences were listening as the band steadily built their popularity.
+
+          Frankie acknowledges that soon after the band formed he discovered a chorus pedal. As a child Frankie would often arrive home from school to his mum pumping ‘chorus’ drenched Prince and The Police on vinyl until the cops came to shut it down. To Frankie, stumbling across the Chorus pedal was the defining moment when he realised the bands musical direction. A name change ensured, and Polaroid Fame was born.
+
+          Polaroid Fame’s passion and drive has seen the band build a steady fan base in the local music scene, with their music gaining rotation on community and national radio stations. Renowned producer Anthony Lycenko (Pete Murray, The Beautiful Girls, Elvis Costello) produced their last EP ‘Another Place To Live’, and has returned once again to co-produce Polaroid Fame’s new single ‘Facing Extinction’.
+
+          Now, with their new single ‘Facing Extinction’ firmly tucked under their arm, Polaroid Frame are set to colonise the country with their warm-hearted tunes.
+        extra: "Brispop biography, archived 2008-10-25"
+      - key: "Release"
+        value: "Another Place To Live"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20081025141737id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=602"
+        extra: "2007-03-30FrankieCDLaunch298300.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823192425id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=602"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823192719id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=602"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20081025141737id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=602"
+        extra: "Archived 2008-10-25"

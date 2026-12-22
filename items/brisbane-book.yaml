@@ -1,0 +1,12 @@
+items:
+  - name: "Brisbane (book)"
+    extra: "History and personal reflections on Brisbane. A $properties.category by $properties.author, first published in $properties.\"first-published\"."
+    properties:
+      - key: "Category"
+        value: "Book"
+      - key: "Author"
+        value: "Matthew Condon"
+      - key: "First-published"
+        value: "2010"
+      - key: "Topic"
+        value: "Brisbane cultural history"

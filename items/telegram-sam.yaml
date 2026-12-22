@@ -1,0 +1,62 @@
+items:
+  - name: "Telegram Sam"
+    extra: "Rock band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Rock"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Christy Clarke"
+      - key: "Member"
+        value: "Graham Clarke"
+      - key: "Member"
+        value: "Daniel McNaulty"
+        extra: "Percussion"
+      - key: "Member"
+        value: "Paul Robinson"
+      - key: "Member"
+        value: "Adrian Ryan"
+      - key: "URL"
+        value: "http://www.telegramsammusic.com"
+        extra: "Historical link: Telegram Sam Site"
+      - key: "Brispop-artist-id"
+        value: "116"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=116"
+      - key: "Biography"
+        value: |-
+          Forming in October 2000, telegram sam are yet another fine example of the talent emerging from the thriving Brisbane original band scene. Along with the likes of Rhubarb, Battered Fish and Dumpster, telegram sam bring a commitment to producing mature, inspiring and infectious rock/pop.
+
+          telegram sam are a band whose original material covers a wide spectrum of the sonic landscape. Whether it be emotive choruses or hooky guitar charged pop, telegram sam have a collection of original material that remains in the mind long after the drums are packed and the amps switched off.
+
+          Graham and Paul’s previous musical partnership existed in local act Pedestrian, whilst Adrian and Daniel have built a solid ten-year partnership in bands such as Birdcage and Wunderbar. Finally, newcomer Christy Clarke provides the icing on this musical cake with her heart-felt and distinctive vocal stylings. It is Christy’s undoubted talent behind the mike that will draw you in, and with her voice developing power and character with every performance, telegram sam are giving many people good reason to sit up and take notice.
+
+          While influences are often transparent in music, telegram sam use their references as a starting point to move on from, rather than a landmark to move towards. Listen carefully to discern for yourself the many and varied influences that contribute to telegram sam’s sound. You may hear shades of Harriet Wheeler and the Sundays, moments of Pavement, and maybe a hint of the “femme–rock” tones of The Superjesus.
+
+          After initial self-imposed absence from the live scene, telegram sam began putting their musical toe in the water in early February. In a short period, the band has strung together a number of strong performances in pubs, clubs, and festivals, Late 2000 saw the self-production of an interim demo CD, and now the studio beckons in mid-June for the first single release in July/August.
+
+          Although the band is still in its infancy, telegram sam’s ability to combine inspiring and memorable melodies and harmonies with the unabashed power of punchy, guitar-driven riffs and hooks proves convincingly that you can have your cake and eat it too. telegram sam are committed and passionate about creating music that is both meaningful and memorable for the listening public of Brisbane and beyond.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916223444id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=116"
+        extra: "TelegramSamPhoto2906.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916223444id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=116"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923103700id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=116"
+        extra: "Archived 2009-09-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923103731id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=116"
+        extra: "Archived 2009-09-23"
+  - name: "4ZZZ Hot 100 1983"
+    properties:
+      - key: "Chart-Song"
+        value: "Telegram Sam"
+        extra: "79"

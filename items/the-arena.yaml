@@ -12,15 +12,15 @@ items:
         extra: "a gig post naming this venue"
   - name: "Butterfingers at The Arena (gig photo)"
     properties:
-      - key: "venue"
+      - key: "Venue"
         value: "The Arena"
   - name: "Gig posters on the wall outside The Arena (street photo)"
     properties:
-      - key: "venue"
+      - key: "Venue"
         value: "The Arena"
   - name: "The Arena frontage and sign (street photo)"
     properties:
-      - key: "venue"
+      - key: "Venue"
         value: "The Arena"
   - name: "The Grates at The Arena (2008-10-03)"
     properties:
@@ -28,5 +28,5 @@ items:
         value: "The Arena"
   - name: "VNV Nation Formation Tour at The Arena (poster)"
     properties:
-      - key: "venue"
+      - key: "Venue"
         value: "The Arena"

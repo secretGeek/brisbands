@@ -3,7 +3,7 @@ items:
     extra: "Frank Yamma performing at Livid in 1998; historical retrospective."
     properties:
       - key: "Category"
-        value: "gig-photo"
+        value: "Gig-photo"
       - key: "Festival-Series"
         value: "Livid"
       - key: "Festival"
@@ -82,5 +82,5 @@ items:
         extra: "1998 festival, as reported in caption"
       - key: "Caption"
         value: "Musician Frank Yamma at the Livid Festival at the RNA Showgrounds in Bowen Hills, Queensland, 1998. From 30299 Jo-Anne Driessens photographs. In copyright. John Oxley Library, State Library of Queensland."
-      - key: "attachment"
+      - key: "Attachment"
         value: "frank-yamma-livid-1998.jpg"

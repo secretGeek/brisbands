@@ -1,7 +1,7 @@
 items:
   - name: "Community Cervix"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "community-cervix-photo.jpg"
         extra: "Live performance"
       - key: "Attachment-source-url"

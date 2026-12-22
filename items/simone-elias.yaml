@@ -1,0 +1,52 @@
+items:
+  - name: "Simone Elias"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Simone Elias"
+      - key: "Management"
+        value: "Simone Elias"
+      - key: "URL"
+        value: "http://www.simoneelias.com"
+        extra: "Historical link: Simone Elias Site"
+      - key: "URL"
+        value: "http://www.myspace.com/simoneelias"
+        extra: "Historical link: Simone's MySpace"
+      - key: "URL"
+        value: "http://www.sonicbids.com/simoneelias"
+        extra: "Historical link: Simone's Sonicbids EPK"
+      - key: "Brispop-artist-id"
+        value: "709"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=709"
+      - key: "Biography"
+        value: |-
+          From childhood, Simone has been directly influenced by inspired performers Kristina Olsen, Cath Mundy and Jay Turner. After taking guitar and vocal lessons, she began performing in Cairns at the beginning of 2005.
+
+          Simone’s first CD, “Beyond Innocence”, was launched in October 2006. Since then, she has played support roles for Daryl Braithwaite, Jackie Marshall, Kristina Olsen, Loren and Women in Docs. After receiving the Port Fairy Folk Festival’s ‘Best New Talent’ award in March 2007, Simone‘s sights are now set on the national festival circuit.
+
+          The beginning of 2008 saw Simone relocate to Brisbane to explore a new and exciting realm of music opportunities. Whilst being based in her new city, she has spent the last few months flying between Cairns and Brisbane music studios to complete her new EP, “Borrowed Wings”.
+
+          "Simone’s performances now showcase the strong vocal skills, guitar competence and easy stage presence one would expect from a very experienced performer. I expect to welcome her back as a headline act before too long…" - Mark Both, Festival Director- Yungaburra Folk Festival (2007)
+
+          "A great new talent on the Australian singer-songwriter scene … she delivers brilliantly constructed and original songs." - Roz Pappalardo, women in docs (2007)
+
+          "Simone is a very captivating performer who radiates an energy that completely fills the space she's in … she effortlessly expresses the emotive nature of her music; all with an infectious smile … She has limitless potential" - Loren (2007)
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916222423id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=709"
+        extra: "IMG_0671_web.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823113802id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=709"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916222423id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=709"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923090802id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=709"
+        extra: "Archived 2009-09-23"

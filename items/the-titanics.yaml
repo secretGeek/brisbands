@@ -1,7 +1,7 @@
 items:
   - name: "The Titanics"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "the-titanics-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://15min.org/articles/2001/october/31/rock_1.html"

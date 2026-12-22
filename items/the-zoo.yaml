@@ -32,7 +32,7 @@ items:
         value: "The Zoo"
   - name: "Audience for The Go-Betweens at The Zoo (gig photo)"
     properties:
-      - key: "venue"
+      - key: "Venue"
         value: "The Zoo"
   - name: "Chopper Division at The Zoo (2010-06-19)"
     properties:
@@ -44,7 +44,7 @@ items:
         value: "The Zoo"
   - name: "Hateman, Daisygrinders and The Melniks at The Zoo (flyer)"
     properties:
-      - key: "venue"
+      - key: "Venue"
         value: "The Zoo"
   - name: "Indie Brisbane"
     properties:
@@ -52,11 +52,11 @@ items:
         value: "The Zoo"
   - name: "Kate Miller-Heidke at The Zoo (gig photo)"
     properties:
-      - key: "venue"
+      - key: "Venue"
         value: "The Zoo"
   - name: "RÜFÜS audience at The Zoo (gig photo)"
     properties:
-      - key: "venue"
+      - key: "Venue"
         value: "The Zoo"
   - name: "Sekiden at The Zoo (2008-12-20)"
     properties:
@@ -64,11 +64,11 @@ items:
         value: "The Zoo"
   - name: "Strange nightclub at The Zoo (flyer)"
     properties:
-      - key: "venue"
+      - key: "Venue"
         value: "The Zoo"
   - name: "The Go-Betweens onstage at The Zoo (gig photo)"
     properties:
-      - key: "venue"
+      - key: "Venue"
         value: "The Zoo"
   - name: "The Grates at The Zoo (2007-12-11)"
     properties:
@@ -80,5 +80,5 @@ items:
         value: "The Zoo"
   - name: "The Rooftops at The Zoo (gig photo)"
     properties:
-      - key: "venue"
+      - key: "Venue"
         value: "The Zoo"

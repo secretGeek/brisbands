@@ -1,7 +1,7 @@
 items:
   - name: "Who's Gerald?"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "who-s-gerald-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://historyofaussiemusic.blogspot.com/2017/03/whos-gerald.html"

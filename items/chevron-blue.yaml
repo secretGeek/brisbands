@@ -1,0 +1,56 @@
+items:
+  - name: "Chevron Blue"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Chris Absell"
+        extra: "Drums, Percussion"
+      - key: "Member"
+        value: "Chris Dowdle"
+        extra: "Keyboards, Vocals"
+      - key: "Member"
+        value: "Dan Fish"
+        extra: "Backing Vocals, Bass"
+      - key: "Member"
+        value: "Robert Rock"
+        extra: "Guitar"
+      - key: "Website"
+        value: "http://www.chevronblue.brispop.com"
+        extra: "Historical link: Official Chevron Blue Site"
+      - key: "Brispop-artist-id"
+        value: "70"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=70"
+      - key: "Biography"
+        value: |-
+          Somewhere between Thomas Newman and Ben Fold’s Five lies ChevronBlue, a band consistent in creating magical musical moments with melodic intensity and passionate performances.
+
+          Having played with such acts as The Resin Dogs, Girls Germs, Brindle and Polyvinyl (to name but a few) ChevronBlue seldom fail to reach the virgin punter, constantly building on the already firm foundations of a sizeable fan base, lured by their timeless tunes of instant punch and lasting appeal.
+
+          After much buzz and anticipation, ChevronBlue are set to release their long overdue debut double A-side Fall / Mr Genius. With several unofficial demo’s already completed, ChevronBlue has opted not to rush its beloved music, patiently crafting an impressive catalogue of tunes, each existing within its own unique space. Their debut release includes four songs from the repertoire, ranging from the aching ballad beauty of Fall to the cheeky poignant pop-smarts of Mr Genius.
+
+          ChevronBlue pride themselves on a goal orientated, professional attitude with all members immersed in the musical game for the long haul.
+
+          For more information regarding ChevronBlue please join the Chevron News mailing list at the official website.
+        extra: "Brispop biography, archived 2008-08-01"
+      - key: "Release"
+        value: "Chevron Demo"
+      - key: "Release"
+        value: "Fall / Mr Genius"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080801082335id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=70"
+        extra: "2002ChevronBlue150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080801082335id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=70"
+        extra: "Archived 2008-08-01"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923070322id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=70"
+        extra: "Archived 2009-09-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923070448id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=70"
+        extra: "Archived 2009-09-23"

@@ -1,0 +1,44 @@
+items:
+  - name: "Xana"
+    extra: "Electronica band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Electronica"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Xana"
+      - key: "Management"
+        value: "Self-managed."
+      - key: "Website"
+        value: "http://www.xana.com.au"
+        extra: "Historical link: Xana's official website"
+      - key: "Brispop-artist-id"
+        value: "644"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=644"
+      - key: "Biography"
+        value: |-
+          Xana is a folksinger/songwriter based in Brisbane, Australia. An accomplished guitarist, poet , performer and producer, Xana weaves her way through a diverse range of musical genres (folk, funk, country and electronica), all the while engaging audiences with her percussive guitar playing style and rich vocals spinning melodic tales of love, relationships and politics.
+
+          Xana performs extensively up and down the east coast of Australia, with performance highlights including supporting Ember Swift on her Australian tour, and in 2005 collaborating with internationally acclaimed composer/arranger Robert Davidson (Topology).
+
+          As shown by the warm reception and immense support from Xana’s audiences over the years, the deeply affective nature of Xana’s songs, guitar skills and sincere performance energy are gifts that listeners carry with them long after the chords have faded.
+        extra: "Brispop biography, archived 2009-09-19"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090919023927id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=644"
+        extra: "xanaatguitar[1].jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822213726id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=644"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822213831id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=644"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919023927id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=644"
+        extra: "Archived 2009-09-19"

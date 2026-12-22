@@ -1,0 +1,59 @@
+items:
+  - name: "FAQ"
+    extra: "Funk band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Funk"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Peter Branjerdporn"
+        extra: "Guitar, Vocals"
+      - key: "Member"
+        value: "Dave Carter"
+        extra: "Bass"
+      - key: "Member"
+        value: "Hudson Read"
+        extra: "Guitar"
+      - key: "Member"
+        value: "Paul Young"
+        extra: "Drums, Percussion"
+      - key: "Management"
+        value: "Dave Carter"
+      - key: "Website"
+        value: "http://www.faqmusic.net"
+        extra: "Historical link: Official FAQ site"
+      - key: "Brispop-artist-id"
+        value: "125"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=125"
+      - key: "Biography"
+        value: |-
+          Building on the classic sounds of funk and soul FAQ’s rootsy grooves, authentic lyrics and impassioned performances have seen the Brisbane band go from strength to strength. On the back of their debut EP All Over The World the band have procured international support slots (Ursula Rucker and Prefuse 73), toured interstate and received radio and television airplay in Australia (including Triple J and Rage) and overseas.
+
+          FAQ’s new EP Testify! was recorded with George’s Paulie Bromley and was launched at the Zoo (Bris) in June 2006 with the help of a raucous crowd, Hammond organ and eight piece choir. Testify! Is now available through Reverberation and is being enjoyed on radio across Australia including Triple J’s Roots ‘n All.
+
+          “…sweet, soulful pop/rock sound fused with jazz, funk and soul that leaves you wishing for more” – Ben Preece
+
+          “…smooth textured voice as soothing as it is hypnotising” – RAVE
+
+          “Why aren’t you guys on the radio?” – Clem Bastow, Inpress
+
+          “Covering it all from sweet, sweet soulful sounds to classic 50s doo-wop vocals, rootsy funk grooves and old-school RnB flavours … pure excellence” - Time Off
+
+          “FAQ kindly remind us that R&B stands for Rhythm and Blues, not rap and bling” – Australian Musician
+        extra: "Brispop biography, archived 2008-08-04"
+      - key: "Release"
+        value: "Demo"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080804174753id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=125"
+        extra: "Archived 2008-08-04"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824025215id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=125"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824025347id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=125"
+        extra: "Archived 2008-08-24"

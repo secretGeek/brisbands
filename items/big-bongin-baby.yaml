@@ -1,7 +1,7 @@
 items:
   - name: "Big Bongin' Baby"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "big-bongin-baby-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://stripedsunlight.blogspot.com/2011/08/big-bongin-baby-2-weeks-of-decadence.html?showComment=1652397472304"

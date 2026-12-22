@@ -1,7 +1,7 @@
 items:
   - name: "You Am I"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "you-am-i-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://au.rollingstone.com/music/music-features/you-am-i-the-lives-of-others-interview-25648/"
@@ -19,7 +19,7 @@ items:
       - key: "Wikipedia-url"
         value: "https://en.wikipedia.org/wiki/You_Am_I"
         extra: "Source: Wikidata https://www.wikidata.org/wiki/Q3113014"
-      - key: "website"
+      - key: "Website"
         value: "http://youamiband.net/"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/b1865773-6b30-40e4-87bb-906bcbc45f91 (matched: Australian; shared member greg hitchcock)"
       - key: "Spotify-url"

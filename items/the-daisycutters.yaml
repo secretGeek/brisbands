@@ -1,0 +1,107 @@
+items:
+  - name: "The Daisycutters"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Kieran Clair"
+        extra: "Backing Vocals, Guitar"
+      - key: "Member"
+        value: "Giles Hamwood"
+        extra: "Backing Vocals, Bass"
+      - key: "Member"
+        value: "Peter Nicholas"
+        extra: "Drums"
+      - key: "Member"
+        value: "Cameron Wilson"
+        extra: "Guitar, Vocals"
+      - key: "Member"
+        value: "Anthony Dettori"
+        extra: "Backing Vocals, Guitar"
+      - key: "Management"
+        value: "Handsome Devil Records"
+      - key: "Website"
+        value: "http://www.thedaisycutters.com.au"
+        extra: "Historical link: Official Daisycutters Site"
+      - key: "URL"
+        value: "http://www.myspace.com/daisycutters"
+        extra: "Historical link: Daisycutters MySpace"
+      - key: "Brispop-artist-id"
+        value: "26"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=26"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=284"
+        extra: "Hooks, Lines and Sinkers"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=214"
+        extra: "Music For Life - Cancer Research Benefit Gig @ The Zoo, 16 May 2002"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=185"
+        extra: "Abdoujaparov, The Daisycutters, Arbuckle & Lancaster @ The Troccadero, Friday 15 March 2002"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=146"
+        extra: "Shutterspeed & The Daisycutters @ The Island, 22 November 2001"
+      - key: "Biography"
+        value: |-
+          The Daisycutters - a quartet responsible for some of the most 'hummable' tunes to come out of Queensland in the past decade - are pleased to present their third album Come Sweet Bullets.
+
+          Dripping with impossible hooks, witty lyrics and meaty guitar riffs, Come Sweet Bullets features lashings of the trademark pop gems we've come to expect from Southport's favourite sons - but also much, much more.
+
+          Come Sweet Bullets reveals a new layer of confidence as the band explores lush, experimental arrangements and brutally soul-sharing themes. The Daisycutters prove that you really can't keep a good man down, as they twist heartache and defeat into triumphant anthems of adventure, misadventure and survival.
+
+          Singles I love you... but we're just no good together, Looks like I'll be going home alone again tonight and If today was a movie I'd be slashing the seats pretty much sum up the situation. Rome is burning, so let's get the beers in and bung a few steaks on. Life's too short.
+
+          Exuberant, irreverant and irrepressible, the Daisycutters are back - and they shall prevail.
+
+          Come Sweet Bullets:
+
+          Recorded in Brisbane at the home studio of good friend Darren Middleton of Powderfinger fame (...Darren also snuck in guest appearances on a couple of tracks...), Come Sweet Bullets reflects a refining and maturing of the band's sound.
+
+          Produced by the band and two of Brisbane's brightest stars - Jeff Lovejoy (Midnight Oil, Cruel Sea) and Mark McElligott (Powderfinger), the album draws from many classic influences and expands the band's ever growing musical palette with a liberal splashing of piano, organ and vintage mellotron added into the mix. These new colours are a perfect garnish to singer/songwriter Cameron Wilson's heartfelt 'kitchen sink dramas' - a murky world of late drunken nights, retrospective hangovers, hangups, hookups and breakups. Always the observer, the voyeur - always the bridesmaid, never the bride!
+
+          "The Daisycutters... are perhaps this country's most under-rated band!" - The Courier Mail.
+
+          The Back Catalogue:
+
+          The Daisycutters are still buzzing from the success of their 2006 retrospective collection Lines & Sinkers (The EP Years), which saw the band nostalgically revisit their extensive back catalogue. All of their past radio singles finally made available on one album for the first time!
+
+          The Lines & Sinkers collection also included possibly their most memorable tune, Sick Day - a sweet little slice of tidy Queensland pop that proved an enormous radio favourite. In 2003, the song was also chosen as the soundtrack to a Mastercard advertising campaign which enjoyed massive prime time TV rotation. (Selling your song to the Mastercard Corporation... priceless!).
+
+          The Daisycutters debut album Awake Among the Sleepers (released in August 2004) left the critics unanimous in their praise, setting the benchmark for impassioned, unpretentious rock'n'roll in Australia. Melbourne's Beat Magazine promptly named the release Album of the Week and hailed it as "one of the best albums you are likely to hear all year".
+
+          The blistering opening track We Don't Need Ya set radios alight around the country, and filmclips for three songs enjoyed rotation on Rage, MTV and Channel V.
+
+          The success of Awake Among the Sleepers saw the band touring relentlessly, wowing crowds with electrifying live shows alongside the likes of The Hellacopters, The Living End, You Am I, Eskimo Joe, Shihad, Rocket Science, Killing Heidi, The Whitlams and many more - as well as several Big Days Out.
+
+          As with all great bands, success for The Daisycutters has been a while coming. After bursting onto the Brisbane music scene in the late 90s, the band soon garnered a reputation as a formidable live act.
+
+          The self-financed EP Gift Horse propelled the band straight into a deal with Mushroom Publishing, who after actively pur
+        extra: "Brispop biography, archived 2008-09-24"
+      - key: "Release"
+        value: "Gift Horse (The Daisycutters)"
+      - key: "Release"
+        value: "Caffeinated and Wide Eyed"
+      - key: "Release"
+        value: "Sick Day / Nowhere Fast"
+      - key: "Release"
+        value: "Core Sample 98 (The Daisycutters)"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080924163744id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=26"
+        extra: "2008Daisycuttersbrispop.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080824024129id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=26"
+        extra: "daisycutters150250.jpg"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824015901id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=26"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824024129id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=26"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080924163744id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=26"
+        extra: "Archived 2008-09-24"

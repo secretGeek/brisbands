@@ -1,7 +1,7 @@
 items:
   - name: "Front End Loader"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "front-end-loader-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://www.greatsouthernnights.com.au/front-end-loader"

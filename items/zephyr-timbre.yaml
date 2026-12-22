@@ -1,0 +1,130 @@
+items:
+  - name: "Zephyr Timbre"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Funck Da Bass"
+        extra: "Sequencer"
+      - key: "Member"
+        value: "Porl DeVille"
+        extra: "Percussion, Sequencer"
+      - key: "Member"
+        value: "Manta Ray"
+      - key: "Member"
+        value: "Sure Shock"
+      - key: "Management"
+        value: "Grant Thomas"
+      - key: "Management"
+        value: "Bookings:"
+      - key: "Management"
+        value: "Michael Harrison, The Harbour Agency"
+      - key: "Management"
+        value: "Publicity and Promotion:"
+      - key: "URL"
+        value: "http://www.zephyrtimbre.com"
+        extra: "Historical link: Zephyr Timbre Site"
+      - key: "URL"
+        value: "http://www.littlebigmusic.com"
+        extra: "Historical link: Little Big Music"
+      - key: "Brispop-artist-id"
+        value: "271"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=271"
+      - key: "Biography"
+        value: |-
+          The words may conjure up a sense of exotic intrigue, but in actual fact their meaning is as eloquent as it is relevant.
+
+          “Timbre” (pronounced “Tamber”) is literally the description of a sound. For instance, the timbre of a flute differs greatly from the timbre of a nuclear submarine. A “Zephyr” can be many things – a cool breeze before a storm, the west wind of change personified, a 1960s art deco automobile or even a powerful wizard from Arthurian legends. Slap both of these words together and we get the name of a collective of musicians and vocalists who have a total dedication to creating tasty, beat-laden sounds capes filled with emotion and integrity.
+
+          “Whisper my name – sounds like a cool breeze…” Manta Ray (Abstrakt Fusion)
+
+          Since the dawn of Zephyr Timbre in 1998, the level of growth between those involved has been an extraordinary phenomenon.
+
+          More than just a case of being “in the right place at the right time”, the group have almost been locked into a unified trajectory. This groove was laid down like the start of a train line back in the late 80s by dakarDAN and Porl DeVille, who both started jamming with whatever type of sound making devices were available to them during school lunchbreaks.
+
+          Their musical symbiosis grew stronger through the formation of garage bands, the experiments with bleepy electronic toys and the genuine passion for leftfield music.
+
+          Meanwhile, a feisty MC named Shureshock was cutting his teeth in the then evolving rave scene, getting himself on the line-up at dance events and parties all over the nation. His ragga fused toasting complemented both hardcore and drum & bass DJ sets and fuelled the dance floor with energy.
+
+          At this time also, the beautiful Manta Ray was using her honey smooth vocal chords to perform jazz standards in cabaret shows. She developed her original style through a blend of jazz training and her own individual quirkiness. Fusing their passion, personalities and skills together, the four elements of ZT have no artistic boundaries.
+
+          With their Abstrakt Fusion EP, ZT have fused live and organic musicianship with sequencing and programming to create a radical mix of textured music. To deliver such an intricate and layered sound live must surely be a challenge, but this highly professional and experienced unit have got their sound down.
+
+          More importantly, this foundation of proficiency is transformed by the chemistry within the band and it is this energy exuding from the stage that really takes the Zephyr audio engine to the next level.
+
+          Such enthused praise for a band and their live capabilities must surely be harnessed to an impressive catalogue of achievements, and here Zephyr Timbre certainly command respect…
+
+          Supports: As well as supporting Jamiroquai nationally in 2002, ZT have shared the stage with the likes of Spearhead, Nelly Furtado, Blackalicious, Endorphin, george and Alex Lloyd - with Moby soon to be added to the list.
+
+          Festivals: The Big Day Out 2000/01/02, Livid 2001/02, The Falls Festival 2002, Vibes on a Summer’s Day 2002, HeadFUNK (with DJs Roger Sanchez & Mark Farina), Gatecrasher & Woodford Folk Festival 2001/02.
+
+          Radio and Television: Zephyr Timbre have received frequent and ongoing radio play on Triple J, as well as numerous local stations (such as 4ZZZ & Bay FM). Their Abstrakt Fusion Video has also received play on Rage, Fly TV, MTV and Channel V, and they’ve clocked up two mind-blowing live performances on Channel V’s ‘The Bus Show’ and ‘The Gig’.
+
+          Other Stuff: > YB Blue – An awareness campaign highlighting the early warning signs of depression in young people, which can in some cases lead to suicide. YB Blue is a National Campaign, which will be launched on April 8th in Brisbane; Zephyr Timbre will be playing at the launch. The campaign will feature “Awe” in all TV and radio commercials, which also go to air week commencing April 8th. Zephyr Timbre support this initiative as
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Zephyr Timbre (EP)"
+      - key: "Release"
+        value: "Spirit Level"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916204236id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=271"
+        extra: "zephyrtimbre2003150.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916204236id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=271"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919051815id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=271"
+        extra: "Archived 2009-09-19"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919052006id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=271"
+        extra: "Archived 2009-09-19"
+  - name: "4ZZZ Market Day (7 October 2000)"
+    properties:
+      - key: "Band"
+        value: "Zephyr Timbre"
+  - name: "Big Day Out (Gold Coast, 2000)"
+    properties:
+      - key: "Band"
+        value: "Zephyr Timbre"
+        extra: "Hot House, scheduled 11:30 am"
+  - name: "Big Day Out (Gold Coast, 2002)"
+    properties:
+      - key: "Band"
+        value: "Zephyr Timbre"
+        extra: "Boiler Room, scheduled 11:45 am"
+  - name: "BNE - The Definitive Archive (Compilation)"
+    properties:
+      - key: "Band"
+        value: "Zephyr Timbre"
+  - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
+    properties:
+      - key: "Band"
+        value: "Zephyr Timbre"
+  - name: "Livid (2001)"
+    properties:
+      - key: "Band"
+        value: "Zephyr Timbre"
+        extra: "Annex · scheduled 1:30 pm"
+  - name: "Livid (2002, Sydney)"
+    properties:
+      - key: "Band"
+        value: "Zephyr Timbre"
+        extra: "Royal Hall of Industries · scheduled 12:45 pm"
+  - name: "Livid (2002)"
+    properties:
+      - key: "Band"
+        value: "Zephyr Timbre"
+        extra: "Annex · scheduled 12:45 pm"
+  - name: "Spirit Level [EP]"
+    properties:
+      - key: "Band"
+        value: "Zephyr Timbre"
+  - name: "Zephyr Timbre [EP]"
+    properties:
+      - key: "Band"
+        value: "Zephyr Timbre"

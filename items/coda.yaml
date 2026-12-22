@@ -17,7 +17,7 @@ items:
         value: "Helena"
       - key: "Member"
         value: "Chelsea"
-      - key: "website"
+      - key: "Website"
         value: "http://codaplanet.com/"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/e7f0716e-abb8-472f-85d3-6e43d05807b3 (matched: Australian)"
       - key: "Archive-url"

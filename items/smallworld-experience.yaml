@@ -1,7 +1,7 @@
 items:
   - name: "Smallworld Experience"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "smallworld-experience-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://smallworldexperience.bandcamp.com/"

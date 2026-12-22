@@ -1,0 +1,71 @@
+items:
+  - name: "Glasshouse"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Dan James"
+        extra: "Vocals"
+      - key: "Member"
+        value: "Raven D. Jones"
+        extra: "Guitar"
+      - key: "Member"
+        value: "Stew Riddle"
+        extra: "Bass, Vocals"
+      - key: "Member"
+        value: "Matt Wedmaier"
+        extra: "Drums, Vocals"
+      - key: "Management"
+        value: "Stew Riddle"
+      - key: "Website"
+        value: "http://www.glasshouseband.com"
+        extra: "Historical link: Official Site"
+      - key: "URL"
+        value: "http://www.myspace.com/glasshouseband"
+        extra: "Historical link: Myspace"
+      - key: "Brispop-artist-id"
+        value: "126"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=126"
+      - key: "Biography"
+        value: |-
+          Wash the cancer out, it’s just a splinter I’m only cold, but it stops me from the pain
+
+          Glasshouse take to the road this winter, earning their reputation as Brisbane’s hardest working band, by clocking up thousands of Tarago miles as they travel from Brisbane to Adelaide, Sydney, Melbourne and in between, to promote their latest single, Only Cold, taken from debut album, Restore Factory Settings.
+
+          Only Cold deals with the idea of people anesthetising themselves to the suffering that goes on around them, so that it’s easier to get on with the business of selfishly consuming large quantities of precious, non-renewable resources. After all, if you don’t think about it, it isn’t really happening…right?
+
+          Tour Dates:
+
+          Fri 8th Jun Jive, Adelaide SA Sat 9th Jun Grace Emily, Adelaide SA Thu 14th Jun The Troubadour, Brisbane QLD Sat 16th Jun AA Instore @ Rockaway Records, Ashgrove QLD Fri 22nd Jun Bon Amici, Toowoomba QLD Sat 23rd Jun The Chophouse, Surfers Paradise QLD Sat 7th Jul O’Dowd’s, Rockhampton QLD Thu 12th Jul National Hotel, Geelong VIC Fri 13th Jul The Espy, St Kilda VIC Sat 14th Jul AA Instore @ Pure Pop Records, St Kilda VIC Thu 26th Jul Ric’s Café, Fortitude Valley QLD Fri 27th Jul Sandwich Club @ Candy’s Apartment, Kings Cross NSW
+        extra: "Brispop biography, archived 2008-08-22"
+      - key: "Release"
+        value: "Silver Daddy/Breathe"
+      - key: "Release"
+        value: "Resonate 2001 Compilation CD (Glasshouse)"
+      - key: "Release"
+        value: "Doublespeak"
+      - key: "Release"
+        value: "nothing comes of thinking"
+      - key: "Release"
+        value: "Restore Factory Settings"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080822014012id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=126"
+        extra: "1160807802_l.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822014012id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=126"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829084606id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=126"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829084738id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=126"
+        extra: "Archived 2008-08-29"
+  - name: "2003-06-28 - Rapid Festival"
+    properties:
+      - key: "Band"
+        value: "Glasshouse"

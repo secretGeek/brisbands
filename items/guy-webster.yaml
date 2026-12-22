@@ -1,0 +1,69 @@
+items:
+  - name: "Guy Webster"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Guy Webster"
+        extra: "Guitar, Vocals"
+      - key: "Brispop-artist-id"
+        value: "193"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=193"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=194"
+        extra: "Ric's Unplugged Gigs March, April 2002"
+      - key: "Biography"
+        value: |-
+          They say the Phoenix rises out of the ashes to live again.
+
+          Brisbane has one such Phoenix, and he goes by the name of Guy Webster.
+
+          He has had many former incarnations including, The Fabulous Nobodies, the Guy Webster Quartet and of course Broken Head (with Ben Ely and Skritch) whose debut album Locarno was released in 2000.
+
+          As one of Brisbane’s most accomplished and respected musicians Webster has recently supported george and Powderfinger. These shows debuted material from his newly released self-titled ep with fantastic responses from critics and audiences alike.
+
+          “While anyone who has seen Webster on stage knows he is a fine singer, this really captures it on record for the first time, a simple, slow-building groove that leaves plenty of room for that soulful voice to soar above.” Noel Mengel – Courier Mail
+
+          “Solo singer/songwriters on the Brisbane circuit are in short supply, and very few seem to possess the passion, beauty and romantic sentiment of a talent such as Guy Webster.” www.ozmusicproject.net
+
+          Guy Webster will draw you into a personal world of melancholy and reflection with his gloriously smooth voice, silence the room, then leave you haunted by the dream-like beauty in his words.
+
+          Prepare to be swept away with…Guy Webster.
+        extra: "Brispop biography, archived 2008-08-03"
+      - key: "Release"
+        value: "Guy Webster (Guy Webster, Brispop release 254)"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080803174154id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=193"
+        extra: "2002guywebster150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080803174154id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=193"
+        extra: "Archived 2008-08-03"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090921064404id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=193"
+        extra: "Archived 2009-09-21"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090921064431id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=193"
+        extra: "Archived 2009-09-21"
+  - name: "Brokenhead"
+    properties:
+      - key: "Member"
+        value: "Guy Webster"
+  - name: "Livid (2002)"
+    properties:
+      - key: "Band"
+        value: "Guy Webster"
+        extra: "Zoo Stage · scheduled 7:20 pm"
+  - name: "The Fabulous Nobodies"
+    properties:
+      - key: "Member"
+        value: "Guy Webster"
+  - name: "The Informants"
+    properties:
+      - key: "Member"
+        value: "Guy Webster"
+        extra: "Guitar, Vocals"

@@ -1,0 +1,106 @@
+items:
+  - name: "Gorgeous"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Fiona Claus"
+      - key: "Member"
+        value: "Emma Heeney"
+        extra: "Piano Accordian"
+      - key: "Management"
+        value: "Snail mail: C/O"
+        extra: "PO Box 1359, Fitzroy North, Victoria 3069 AUSTRALIA."
+      - key: "URL"
+        value: "http://www.gorgeous-band.com"
+        extra: "Historical link: Gorgeous Site"
+      - key: "Brispop-artist-id"
+        value: "150"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=150"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=276"
+        extra: "Local Rock Chick Photos from Ladyfest Brisbane 2005"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=194"
+        extra: "Ric's Unplugged Gigs March, April 2002"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=182"
+        extra: "Gorgeous Video Shoot @ The Zoo"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=149"
+        extra: "Marcello, Gorgeous, Daybridges, Lancaster @ Valley Mall Rotunda, 2001"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=124"
+        extra: "Livid 2001 - Gorgeous"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=118"
+        extra: "Gorgeous, Pete Murray, Kelt @ Valley Mall Rotunda, 6 October 2001"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=119"
+        extra: "Pete Murray D-Day CD Launch @ Upside Arena, 6 October 2001"
+      - key: "Biography"
+        value: |-
+          Gorgeous are making waves in air again March-To-May 2004 with the nationwide radio release and tour of Whenever It Rains (immediately added to rotation programming on Triple J) - cute second single from their shiny new 6-song EP Air Balloon, which is in stores through MGM Distribution from March 01 2004.
+
+          Pretty, mostly-acoustic pop at its best: Whenever It Rains follows Gorgeous tradition in combining great pop melodies and sunshiny instrumentation with cute but same-time deeper delving lyrics. The boys are back (Chris Pickering and James O’Brien from The Boat People play rhythm section for this and three other tracks on Air Balloon), but this single differs from the last two (Air Balloon & DoDoDo Song), as - for the first time - both Fi and Emma’s vocals feature equally on this very catchy track.
+
+          When reviewing a Gorgeous show, Nick Coppack from Brisbane's Timeoff Magazine was moved to write: "There's nothing pretentious.…just honest lyrics, beautiful instrumentation, sweet harmonies, and commanding stage presence." He's right. What Gorgeous duo Emma Heeney and Fi Claus do (with vocals, guitars, violin, cello, mandolin, piano accordion and glockenspiel) commands attention through beauty and heart-hinged honesty instead of pretence - and their name couldn't be more fitting.
+
+          The beauty and accessibility of Gorgeous have led to a wide range of requested supports (from acts as diverse as The Whitlams, george, The Waifs, Pete Murray, iOTA, Waikiki, Mick Thomas and the Sure Thing, Sally Dastey, Richard Thompson, Things of Stone and Wood, Monique Brumby, Mick Hart, Jodi Phillis, The Guild League, Clare Bowditch, Ember Swift and The Bluehouse), and the gracing of Livid Festival, Woodford Folk Festival, Valley Fiesta, 4ZZZ Market Day, and Women in Voice Festival stages.
+
+          It has also secured interviews, live-to-air recordings, rotation airplay and ‘Hottest 100’ short-listing of Gorgeous singles Air Balloon and DoDoDo Song on national radio network Triple J, as well as countless community radio stations around the country. Gorgeous have released four CDs since forming three and a half years ago (all thru MGM Distribution). Gorgeous Video clips have aired on Rage. Rolling Stone Magazine featured the single Evaporate on a compilation CD, and the list goes on….
+
+          Following packed shows at Woodford Folk Festival, a string of dates at The Corner Hotel VIC (four in two months with the likes of Pete Murray, Clare Bowditch & Ember Swift [Canada], as the girls are now Melbourne-based) sees Gorgeous through to their March-to-May Whenever It Rains Tour which is set to include at least four States and many more towns & cities- so keep eyes as well as ears out for Gorgeous near you very soon.
+
+          A few Gorgeous things critics have said:
+
+          "The Air Balloon EP is almost an album in itself, containing six new songs with an evolved sound. Having a rhythm section...adds perfection to something that was already damn good..." Beat Magazine
+
+          "One that fans of real music shouldn’t miss." Daily Telegraph
+
+          "The passion and rapport of this duo is electric." Juice Magazine
+
+          "...renowned for their exquisite harmonies and direct lyrics..." Rip It Up Magazine
+
+          "The result is something different from almost any folk-pop you've heard lately." The Courier Mail
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Hits From The Box (compilation album)"
+      - key: "Release"
+        value: "Gorgeous (album)"
+      - key: "Release"
+        value: "More"
+      - key: "Release"
+        value: "Twelve Plus 1"
+      - key: "Release"
+        value: "Air Balloon"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916233338id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=150"
+        extra: "gorgeousportrait11-2002.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916233338id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=150"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925164538id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=150"
+        extra: "Archived 2009-09-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925171436id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=150"
+        extra: "Archived 2009-09-25"
+  - name: "4ZZZ Market Day (26 October 2002)"
+    properties:
+      - key: "Band"
+        value: "Gorgeous"
+  - name: "4ZZZ Market Day (7 October 2000)"
+    properties:
+      - key: "Band"
+        value: "Gorgeous"
+  - name: "Livid (2001)"
+    properties:
+      - key: "Band"
+        value: "Gorgeous"
+        extra: "Zoo Stage · scheduled 11:50 am"

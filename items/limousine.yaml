@@ -1,0 +1,58 @@
+items:
+  - name: "Limousine"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Daile Coey-Braddon"
+        extra: "Bass"
+      - key: "Member"
+        value: "Francis Kneebone"
+        extra: "Guitar, Vocals"
+      - key: "Member"
+        value: "Tom Moore"
+        extra: "Drums"
+      - key: "Member"
+        value: "Ashton Ward"
+        extra: "Guitar, Vocals"
+      - key: "Management"
+        value: "Ashton Ward"
+      - key: "URL"
+        value: "http://www.wildbluemusic.com"
+        extra: "Historical link: Wild Blue Music Site"
+      - key: "Brispop-artist-id"
+        value: "347"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=347"
+      - key: "Biography"
+        value: |-
+          This band broke up in June 2004
+
+          Limousine are an emotive four-piece indie pop band, formed in Brisbane in February 2003.
+
+          Francis and Ashton began writing songs together in early 2002, and since joining forces with Daile and Tom have been busily roadtesting arrangements at various Brisbane venues.
+
+          Early feedback has included comparisons to the likes of Coldplay, Travis and Grant Lee Buffalo. Their philosophy is to combine warm guitar tones, rhythmic textures, and earthy vocal harmonies to complement accessible pop melodies.
+
+          Ashton is a recording engineer and filmscore composer whose soundtrack credits include the documentary Ocean Empires (which won a bronze medal at the 2001 Cannes Film Festival).
+
+          Francis is the main lyricist, and has been performing original material at local venues since the late 1990's. Until recently, he owned the Splash Cafe at Manly, where he hosted weekly jam nights to showcase emerging original artists.
+
+          The band is aiming to record their debut album in late 2003.
+        extra: "Brispop biography, archived 2008-08-18"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080818172723id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=347"
+        extra: "Limousine24150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080818172723id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=347"
+        extra: "Archived 2008-08-18"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080825055559id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=347"
+        extra: "Archived 2008-08-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080825055956id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=347"
+        extra: "Archived 2008-08-25"

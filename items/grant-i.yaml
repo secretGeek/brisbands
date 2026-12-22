@@ -4,9 +4,9 @@ items:
     properties:
       - key: "Category"
         value: "Book"
-      - key: "author"
+      - key: "Author"
         value: "Robert Forster"
-      - key: "first-published"
+      - key: "First-published"
         value: "2016"
-      - key: "topic"
+      - key: "Topic"
         value: "Brisbane cultural history"

@@ -1,0 +1,56 @@
+items:
+  - name: "Cameron Elliott"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Cameron Elliot"
+        extra: "Guitar, Vocals"
+      - key: "Management"
+        value: "Self-managed."
+      - key: "URL"
+        value: "http://www.cameronelliott.com.au"
+        extra: "Historical link: Offical Cameron Elliott Site"
+      - key: "URL"
+        value: "http://www.brispop.com/www.myspace.com/cameronelliottsmusic"
+        extra: "Historical link: Cameron Elliott's MySpace"
+      - key: "Brispop-artist-id"
+        value: "410"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=410"
+      - key: "Biography"
+        value: |-
+          The key to Cameron Elliott's originality lies in his somewhat unusual childhood. Having lived in England, America, Japan and Malaysia all before the age of 10, it is no surprise that the subject matter of Cameron's poetic lyrics is often observational and reflective. The constant pressure to adjust to his changing surroundings and the social nuances of these foreign countries forced him into the practice of constantly studying himself and others and maintaining an open mind.
+
+          This regular upheaval could also explain the slightly schizophrenic nature of his music which shifts from song to song, always on an acoustic guitar but very rarely in a definable musical vein. He drifts through surreal, rollicking alt-country tales of shape shifters and fever dreams, folk ballads of voyages through America’s rugged west, and flamenco guitar-lined stories of ex-lover exorcisms.
+
+          Combining a playing style garnered from greats such as Joni Mitchell, Neil Young, and Nick Drake and a rich, laid back vocal quality evocative of Jim Croce, Cameron has forged a sound all of his own. He is the archetypal seeker, searching for solutions through poetry and music to most if not all of life's little puzzles and relaying them back to anyone who cares to listen.
+
+          Cameron began playing solo around Brisbane in mid 2004 and has since had the pleasure to play with many brilliant Australian artists such as The Boat People, The Gin Club, Loren, Halfday, Jackie Marshall, Tom Cooney, and Carus. He has performed at venues such as The Troubadour, Rics Cafe, Judith Wright Centre, The Powerhouse, The Zoo, and The Alley Bar.
+
+          Over the past year, he received his first airplay on Triple J (All Aboard was featured on Roots and All), completed a tour of New Zealand, and recorded his first official release entitled Witches and Pilgrims. This four track EP is scheduled to be released through Television Records on the 26th of June following its launch at the Troubadour on June 25th 2006. It will be available to purchase in all good record stores and online at Music Plug.
+
+          In the past, Cameron has been involved in various collaborations such as providing backing vocals for Jackie Marshall and Galleons Lap. He was also involved with Opera Queensland as a teenager, singing in 1995’s production of Carmen.
+
+          Reviews:
+
+          “Cameron tackles each song with an unbridled passion and intensity… inviting the audience in for a close up concert with honest, observational lyrics” - Tsunami Magazine.
+        extra: "Brispop biography, archived 2008-08-01"
+      - key: "Release"
+        value: "Witches and Pilgrims"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080801151548id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=410"
+        extra: "2006camelliott260.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080801151548id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=410"
+        extra: "Archived 2008-08-01"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823222936id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=410"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090921080729id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=410"
+        extra: "Archived 2009-09-21"

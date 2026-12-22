@@ -3,37 +3,142 @@ items:
     properties:
       - key: "Category"
         value: "Band"
-      - key: "origin"
-        value: "Brisbane, Australia"
-      - key: "genre"
-        value: "Indie pop"
-      - key: "label"
-        value: "Shock Records"
-      - key: "years active"
-        value: "2000–present"
-      - key: "website"
-        value: "https://web.archive.org/web/20010712084203/http://www.theboaties.com/"
       - key: "Member"
-        value: "James O'Brien"
-        extra: "vocals/bass"
-      - key: "Member"
-        value: "Robin Waters"
-        extra: "vocals/keyboard"
+        value: "Tony Barrett"
+        extra: "Drums"
       - key: "Member"
         value: "Charles Dugan"
-        extra: "vocals/guitar"
+        extra: "Guitar"
+      - key: "Member"
+        value: "James O'Brien"
+        extra: "Bass, Vocals"
+      - key: "Member"
+        value: "Robin Waters"
+        extra: "Keyboards, Vocals"
+      - key: "Member"
+        value: "Chris Pickering"
+        extra: "Drums, Vocals"
+      - key: "Management"
+        value: "Rick Chazan"
+      - key: "Management"
+        value: "Post: PO Box 1576, Toowong Qld 4066"
+      - key: "URL"
+        value: "http://www.theboaties.com"
+        extra: "Historical link: Offical Boat People Site"
+      - key: "URL"
+        value: "http://www.myspace.com/theboatpeople"
+        extra: "Historical link: The Boaties MySpace"
+      - key: "Brispop-artist-id"
+        value: "96"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=96"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=294"
+        extra: "Live Photos: Groove'n'Grape Festival"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=287"
+        extra: "Live Photos: David McCormack, The Boat People + Halfday @ Cremorne Theatre, QPAC"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=200"
+        extra: "Boat People, Joy Hester Eyes, Mark & Dane @ The Healer, 3 May 2002"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=174"
+        extra: "Last House on the Left, Retrospect, The Boat People @ The Waterloo 22 February 2002"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=154"
+        extra: "Jilted, The Boat People & Unidentified Australian Project @ The Zoo, 11 January 2002"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=50"
+        extra: "Pop Factory, Transcontinental Hotel, 02 May 2001"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=33"
+        extra: "Boat People - The Boat People"
+      - key: "Biography"
+        value: |-
+          Ears. You can put them to the ground. They can prick up.
+
+          Since 2000, The Boat People have been causing the latter to occur on anyone who engaged in the former.
+
+          Formed in highschool, the Boat People have since developed a solid repertoire and strong live following releasing four CDs to date, The Boat People EP (2001), Squeaky Clean EP (2002), Three Pieces For Small Ensemble EP (2003) and Tell Someone Who Cares (2004), as well as touring the east coast 12 times in the last four years.
+
+          Appearances at the Big Day Out, Woodford Folk Festival, live to air on Triple J and supports with many of Australia’s most talented artists such as george, Pete Murray, Missy Higgins, Little Birdy, The Whitlams, David Bridie, Motorace and Dallas Crane, have galvanised the band’s full potential and has taken them to new levels.
+
+          But 2005 was the year that everyone (even the clean-eared) found out who The Boat People are. For the band, it could not have been bigger, including supports with The Shins, Dogs Die in Hot Cars, Idlewild and David Byrne and the recording and release of their debut album, yesyesyesyesyes.
+
+          With yesyesyesyesyes, The Boat People delivered what has been hailed across the country as one of 2005's best Home-Grown releases, a loaf of A-grade indie-pop which illuminates a different Australian creative outlook, usuallyconcealed beneath the midden of dredged pub-rock nostalgia. So far it has provided three Triple J high-rotators with still more up its sleeve.
+
+          After spending the last two months on the road (including stints with Drag and Alex Lloyd) and with another tour coming up in December, things show no sign of slowing down.
+
+          yesyesyesyesyes is now available at a special, reduced price at all good record stores
+
+          Reviews:
+
+          "One of the best home-grown releases of the year? Yesyesyesyesyes." **** The Daily Telegraph
+
+          "The most sparkling and vibrant Australian Record in years... yesyesyesyesyes has made the world a conspicuously better place." ****1/2 Time Off Magazine
+
+          "The Boat People have steadily moved to the forefront of Aussie indie-pop." Rolling Stone Magazine
+
+          "A carefully crafted and musical first album running over with ideas." The Weekend Australian
+
+          "Yesyesyesyesyes is not just good for an Australian indie release, but a strong record by any measure...there is little else like them in 2005." **** The Courier Mail
+
+          "The back half of the album is just as brilliant as the front...Just say 'Yesyesyesyesyes.' DB (Adelaide)
+
+          "If there was a book on how to write the consummate pop-rock song, Tell Someone Who Cares would have an entire chapter dedicated to it." Beat Magazine
+
+          "A bold assertion of The Boat People's originality and lyrical flare." Drummedia
+
+          "Ambitious, focussed and quite wonderful... One of the great Australian album releases of the year." ****1/2 Rave Magazine
+        extra: "Brispop biography, archived 2008-08-20"
+      - key: "Release"
+        value: "The Boat People (self-titled debut EP)"
+      - key: "Release"
+        value: "Squeaky Clean"
+      - key: "Release"
+        value: "Three Pieces For Small Ensemble"
+      - key: "Release"
+        value: "YesYesYesYesYes"
+      - key: "Release"
+        value: "Clean"
+      - key: "Release"
+        value: "Tell Someone Who Cares"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080820062930id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=96"
+        extra: "2006boaties250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080820062930id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=96"
+        extra: "Archived 2008-08-20"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080825114641id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=96"
+        extra: "Archived 2008-08-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080825123510id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=96"
+        extra: "Archived 2008-08-25"
+      - key: "Origin"
+        value: "Brisbane, Australia"
+      - key: "Genre"
+        value: "Indie pop"
+      - key: "Label"
+        value: "Shock Records"
+      - key: "Years active"
+        value: "2000–present"
+      - key: "Website"
+        value: "https://web.archive.org/web/20010712084203/http://www.theboaties.com/"
       - key: "Member"
         value: "Tony Garrett"
         extra: "drums"
-      - key: "Member"
-        value: "Chris Pickering"
       - key: "Source-url"
         value: "https://en.wikipedia.org/wiki/The_Boat_People_(band)"
         extra: "Wikipedia band article"
-      - key: "source-revision-url"
+      - key: "Source-revision-url"
         value: "https://en.wikipedia.org/w/index.php?title=The_Boat_People_(band)&oldid=1390857344"
         extra: "Wikipedia revision used"
-      - key: "attachment"
+      - key: "Attachment"
         value: "the-boat-people-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://15min.org/articles/2005/september/7/ootm_1.html"
@@ -57,7 +162,7 @@ items:
       - key: "Wikipedia-url"
         value: "https://en.wikipedia.org/wiki/The_Boat_People_(band)"
         extra: "Source: Wikidata https://www.wikidata.org/wiki/Q7718932"
-      - key: "website"
+      - key: "Website"
         value: "http://www.theboaties.com/"
         extra: "Source: Wikidata https://www.wikidata.org/wiki/Q7718932"
       - key: "Spotify-url"

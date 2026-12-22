@@ -1,0 +1,66 @@
+items:
+  - name: "Future Native"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "PJ Creamer"
+        extra: "Guitar, Vocals"
+      - key: "Member"
+        value: "Melanie May"
+        extra: "Bass, Vocals"
+      - key: "Member"
+        value: "Scott Phillips"
+        extra: "Drums"
+      - key: "Management"
+        value: "Self managed thru www.futurenative.com"
+      - key: "Website"
+        value: "http://www.futurenative.com"
+        extra: "Historical link: Official Future Native Site"
+      - key: "URL"
+        value: "http://www.sonicbids.com/futurenative"
+        extra: "Historical link: Future Native Press Kit"
+      - key: "Brispop-artist-id"
+        value: "219"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=219"
+      - key: "Biography"
+        value: |-
+          Future Native are a band with a mission. After turning heads with their single Your Backyard off the Rusty Rocks CD, the band launched their 2nd album The Politics of Love recorded in Revelation studios, in which they built themsleves out of recycled materials.
+
+          Their debut single Superman gathered attention around the country and is now officially receiving airplay in over 20 different countries.
+
+          Rusty rocks was a culmination of seven years work and we’re really proud of the results. Its been a labour of love and we’re happy that we can get our message across by doing what we love: music,” said the band’s singer PJ. But we are very glad to have released the politics of love which we have produced our selves with the mixing skills of Jeff Lovejoy. It is a nice blend of Acoustic folk rock with a little tribal celtic for good measure.
+
+          Described as a rock band with a conscience, Future Native tackle the big issues while retaining catchy pop/rock hooks which have propelled them on to radio around the country.
+
+          Living in the quiet Gold Coast hinterland, PJ Creamer and Melanie May draw inspiration from their bush surrounds and vegetarian lifestyle.
+
+          “Our inspiration is drawn from our environment and lifestyle. We’re about positivity and thinking about the bigger picture,” says Mel.
+
+          The band has just got back from their 2nd tour of the UK were they played over 30 shows and 4 Major music festivals including Glastonbury. While there, they started work on their 3rd album with British producer Charles Foskett whom has worked with many great artists including Elvis Costello, Quincy Jones and Paul McCartney.
+
+          The band is being offered deals in Europe at the moment and will be heading back again next year after they finish the new CD. In the meantime they will be touring Australia to promote their curent CD titled "the politics of love". Things are looking bright for the future, good one natives. looking forward to your new CD.
+        extra: "Brispop biography, archived 2008-08-12"
+      - key: "Release"
+        value: "Your Backyard"
+      - key: "Release"
+        value: "Rusty Rocks"
+      - key: "Release"
+        value: "The politics of love"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080812125317id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=219"
+        extra: "Band smoke lights.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080812125317id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=219"
+        extra: "Archived 2008-08-12"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824184443id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=219"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824184707id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=219"
+        extra: "Archived 2008-08-24"

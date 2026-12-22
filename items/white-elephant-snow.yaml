@@ -1,0 +1,71 @@
+items:
+  - name: "White Elephant Snow"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Management"
+        value: "Martin Gibson (0419) 264 382"
+      - key: "Management"
+        value: "Mitchell Booth (0414) 744 241"
+      - key: "URL"
+        value: "http://www.d-wizz.com/index.htm"
+        extra: "Historical link: White Elephant Snow Website"
+      - key: "Brispop-artist-id"
+        value: "172"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=172"
+      - key: "Biography"
+        value: |-
+          Introducing…..White Elephant Snow*
+
+          "You mean those weren't covers?" - Chris Pye
+
+          "Quirky..and heaps of melody. Kinda…. Beatles, Beach Boys!" - Andrew Pashley
+
+          "You guys are like Lennon and Mc Cartney…almost." - Alan Buchan
+
+          "Thank you for coming here and doing what you did.." - Mal Boal
+
+          "I think the demo has a certain quality" - Andrew Schiewe
+
+          "An angel in a dream told me White Elephant Snow* is the name of your band" - Mitchell Booth
+
+          "It's cheezy. You can tell it's been speeded up!" - Andrew Schieve
+
+          "Well YOU guys have been writing songs since high school" - Andrew Bazzo
+
+          "What are you gonna be a rockstar?!" - Cathy Gamble
+
+          "Onstage at the Sandgate Town Hall was definitely better than the Rics gig …Definitely!" - Alison Goldspink
+
+          "Your times comin" - Mark Beresford
+
+          "What the hell was that in? 6/8 . No… 3/4 . It was 6/8. Was that 6/8?" - anonymous
+
+          "Don't buy the Gibson man. You haven't even got a band !" - Jay Webb
+
+          "Only the most devoted musos play at their own Birthday parties." - Prue Grayson
+
+          "You guys were excellent . Really good. I can't take that away from you. But what I can take away from you is...you will never be my boyfriend!" - Gemma Clarke
+
+          "Beautiful, your very own 'Yesterday'" - Brad Taylor
+
+          "I was getting a bit teary in that take" - Chris Hartley
+
+          "Could you imagine seeing U2 or somebody in a small club? I want that. That next level when someone walks in and goes Wow! that's amazing. I just wanna get out there… play gigs" - Martin Gibson
+        extra: "Brispop biography, archived 2009-09-17"
+      - key: "Release"
+        value: "White Elephant Snow (demo)"
+      - key: "Release"
+        value: "Mowg EP"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824184743id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=172"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824184835id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=172"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090917010521id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=172"
+        extra: "Archived 2009-09-17"

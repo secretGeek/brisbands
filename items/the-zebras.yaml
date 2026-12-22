@@ -1,7 +1,7 @@
 items:
   - name: "The Zebras"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "the-zebras-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://thezebrasband.bandcamp.com/"
@@ -21,7 +21,7 @@ items:
         value: "Max Budan"
       - key: "Member"
         value: "Jeremy Cole"
-      - key: "website"
+      - key: "Website"
         value: "http://www.thezebras.com/"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/92db820a-9863-47d0-801e-34f909f93480 (matched: Brisbane/Queensland area)"
       - key: "Spotify-url"

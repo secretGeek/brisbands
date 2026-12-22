@@ -1,0 +1,89 @@
+items:
+  - name: "Webster"
+    extra: "Pop band from Brisbane."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Origin"
+        value: "Brisbane"
+        extra: "Per biography text"
+      - key: "Genre"
+        value: "Pop"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Steve Clarke"
+      - key: "Member"
+        value: "Rick Forsyth"
+      - key: "Member"
+        value: "Paul McGarry"
+      - key: "Member"
+        value: "Sog Webster"
+      - key: "URL"
+        value: "http://www.alphalink.com.au/~webbers"
+        extra: "Historical link: Webster Site"
+      - key: "URL"
+        value: "http://www.mono.net/artist/default.asp?id=258"
+        extra: "Historical link: webster @ mono.net"
+      - key: "Brispop-artist-id"
+        value: "48"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=48"
+      - key: "Biography"
+        value: |-
+          This hip four piece from Brisbane will lull you to the front barrier with their overpowering bowel shaking pop noise. These chaps can play a live show that leaves you wondering where the heck you and your now flat beer are...
+
+          Webster have played a number of festivals and venues around the nation, be sure to have a look next time they visit your local sticky venue or grassy knoll.
+
+          Webster have relocated to Melbourne "for now".
+
+          Webster launched their new single High Timin in March 2000 at the Espy Hotel with their good buds Bodie and The Res Heads.
+
+          High Timin sees the boys with their sixth release to date. This time around, it's something a little more left field - or, as they put it, 'Westfield'. This freewheelin country road song is the second release from the forthcoming debut long player Webberlution. It features Ed Bates on the pedal steel guitar, and, for the first time, new recruit Jeffrey Samin Jnr from the top rock outfit Musket on bass.
+        extra: "Brispop biography, archived 2009-09-19"
+      - key: "Release"
+        value: "Webster (Webster, Brispop release 48)"
+      - key: "Release"
+        value: "Nugget"
+      - key: "Release"
+        value: "Walk It Like Ya Talk It"
+      - key: "Release"
+        value: "Off The Record"
+      - key: "Release"
+        value: "What Makes You Rock"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090919024639id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=48"
+        extra: "webster.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824151000id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=48"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824151639id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=48"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919024639id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=48"
+        extra: "Archived 2009-09-19"
+  - name: "4ZZZ Market Day (18 February 1995)"
+    properties:
+      - key: "Band"
+        value: "Webster"
+  - name: "4ZZZ Market Day (19 March 1994)"
+    properties:
+      - key: "Band"
+        value: "Webster"
+  - name: "4ZZZ Market Day (19 October 1996)"
+    properties:
+      - key: "Band"
+        value: "Webster"
+  - name: "Livid (1995)"
+    properties:
+      - key: "Band"
+        value: "Webster"
+        extra: "Stage 4 · scheduled 6:45 pm"
+  - name: "Livid (1997)"
+    properties:
+      - key: "Band"
+        value: "Webster"

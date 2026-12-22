@@ -1,0 +1,98 @@
+items:
+  - name: "Brother Man Dude"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Brother Man Dude"
+        extra: "Vocals"
+      - key: "Member"
+        value: "Sister Fiddle-Fit"
+        extra: "Violin"
+      - key: "Member"
+        value: "Sister Mother Lover"
+        extra: "Vocals"
+      - key: "Management"
+        value: "Smythster Promotions"
+      - key: "URL"
+        value: "http://www.myspace.com/thebrothermandude"
+        extra: "Historical link: Brother Man Dude's MySpace"
+      - key: "URL"
+        value: "http://www.junkcentral.com"
+        extra: "Historical link: Salvage Music"
+      - key: "Brispop-artist-id"
+        value: "424"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=424"
+      - key: "Biography"
+        value: |-
+          Brother Man Dude will speak for himself and himself alone. No one else would dare to speak on his behalf. Some people might claim this is more to do with no one being in the slightest bit interested, but Brother Man Dude knows this is not indifference but simply the speechlessness of the awe-struck.
+
+          Brother Man Dude speaks about himself in the 3rd person so he is quite at liberty to make all sorts of claims about his own worth and importance.
+
+          Wow, the new album(s) looks pretty ambitious, has it been a long time coming for you?
+
+          Brother Man Dude has been around in various guises for quite a while. He has been involved in lots of bands and projects in both Adelaide and Brisbane, recording and releasing albums on a small scale since the early 90s. The Moonies, The Weary Drivers and Dream Wake Dream is to name a few.
+
+          This year he has already released a Weary Drivers album, he has 2 BMD albums coming out, a Dream Wake Dream album to come and is organising the launch of The Moonies 10 CD Box Set. BMD is a prolific songwriter who needs to keep recording and releasing his work as a matter of taking in and breathing out air. This is Brother Man Dude’s debut release so yes, he supposes it has been a long time coming.
+
+          Why the decision to make a 'concept' album of sorts?
+
+          Punishment To Fit The Crime is a concept album in the sense that it has themes. This is no different to any album. All that sets it apart is that Brother Man Dude has, as he does with many of his albums, put up some more obvious signposts. These are to guide (or as the case may be, misguide) listeners in the hope they might be prompted to see separate components of the music, lyrics, cover art, packaging, promotion etc. as coming together to form a whole. And it is as an homage to the vinyl format that the album has 2 sides (Crime and Punishment) and because there are 2 sides to every story and because for every crime there is a punishment but every punishment is a crime. Whether this is an epic of Dostoyevskian proportions, it is not even for the Brother Man Dude to say.
+
+          Why crime as a theme, is it something close to your heart?
+
+          There has been confusion in Brother Man Dude’s life regarding the moral dilemna of shoplifting. He addresses this problem in a song on the album called Stealing (Music is My Job).
+
+          It is about a musician who believes he has an obligation to follow his vocation. As he goes about doing what he must do to honour his integrity, he finds himself needing to supplement his meagre income with acts of larceny and shoplifting. He believes this is necessary but regrettable. As time goes by, this necessary little habit becomes more of a pleasurable pastime. Eventually he even begins to view it as a hobby. Never mind he thinks. As he always says: "Music is my life; stealing is a hobby". Except that what he begins to find is that stealing and petty crime are rather more lucrative pastimes than being a musician. He has to wonder in conclusion: is music the hobby and stealing the job?
+
+          Has it been difficult to balance recording between Adelaide and Brisbane? How was the recording process? How did you marry your one-take aesthetic with a more lush production?
+
+          Brother man Dude will record with whoever he can and whenever he can. It is a constant and ongoing process.
+
+          Because of his involvement with the lo-fi scene in Adelaide when he lived there in the 90s, it makes sense for him to continue with these collaborations whenever he is back there visiting.
+
+          His recordings in Brisbane have tended to be of a more polished nature purely because of the nature of the various recording partnerships he has formed here. Neither method is preferrable.
+
+          All recordings on this album and the album to follow, Songs You Love to Hate, are home recordings of one type or another. The intention is that the different recording styles are chosen to suit different songs. While the
+        extra: "Brispop biography, archived 2008-08-21"
+      - key: "Release"
+        value: "Punishment to Fit the Crime (Brother Man Dude)"
+      - key: "Release"
+        value: "The Holy and the Lowly (Brother Man Dude)"
+      - key: "Release"
+        value: "A Matter of Life and Death (The Weary Drivers)"
+      - key: "Release"
+        value: "Old Moon in the New Moon's Arms (Dream Wake Dream)"
+      - key: "Release"
+        value: "At the Movies/On TV (The Moonies)"
+      - key: "Release"
+        value: "In My Day (The Old Timers)"
+      - key: "Release"
+        value: "Secrets of Streetfighting (The Pussys)"
+      - key: "Release"
+        value: "Blow Yer Load (Dream Wake Dream)"
+      - key: "Release"
+        value: "Ladies and Gents (The Moonies)"
+      - key: "Release"
+        value: "Til Musical Differences Do Us Part (The Moonies)"
+      - key: "Release"
+        value: "Losing Generations (The Moonies)"
+      - key: "Release"
+        value: "Dream Wake Dream (self-titled)"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080821153924id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=424"
+        extra: "mooniesrics1.JPG"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080821153924id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=424"
+        extra: "Archived 2008-08-21"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925154321id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=424"
+        extra: "Archived 2009-09-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925154437id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=424"
+        extra: "Archived 2009-09-25"

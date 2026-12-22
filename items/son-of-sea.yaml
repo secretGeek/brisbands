@@ -1,0 +1,66 @@
+items:
+  - name: "Son of Sea"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Martin MacDonald"
+      - key: "Management"
+        value: "Martin Macdonald"
+      - key: "Website"
+        value: "http://sonofsea.com"
+        extra: "Historical link: Official Band Site"
+      - key: "URL"
+        value: "http://www.myspace.com/sonofsea"
+        extra: "Historical link: MySpace"
+      - key: "URL"
+        value: "http://www.triplejunearthed.com/Artists/View.aspx?artistid=24051"
+        extra: "Historical link: Triple J Unearthed"
+      - key: "Brispop-artist-id"
+        value: "904"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=904"
+      - key: "Biography"
+        value: |-
+          Son of Sea is Brisbane-based musician Martin Macdonald - the Montreal-born, Brisbane-raised lad with a love of nearly every aspect of the creation of music. Described by some as "the nice-guy of Brisbane music", and by others as "a bit of a geek", really he's just a young fellow who likes to write, record and perform. He is nice, but selectively so.
+
+          Despite becoming momentarily distracted by the idea that studying engineering might be a good idea, he finally came to his senses and managed to disappoint a large majority of his relatives in 2004 by making the decision to abandon the study and plunge completely into music. Since then he has slowly but surely carved a seat, or at least somewhere to comfortably stand, in the Brisbane music grand-stand.
+
+          After playing in a number of bands, including hitting skins for dirt-country rockers the Granite Lakes who's pinnacle at that time was procuring a local Violent Femmes support in 2007, Martin set about forging a solo/band project which eventually took on the name of The Westminsters (for reasons he can no longer remember), releasing two EPs during 2008, recorded in various temporary and semi-permanent home studios, as permitted by a rather nomadic lifestyle at the time. Later in 2008 however, Son of Sea sprung suddenly into existence in an earnest effort to become even more reclusive. With this new name, came an entry into the National Solo Album Month (nasoalmo.org) - a quest to write and record an entire solo album during the month of November. A 10-track record entitled "Worms" was the result, coming in around 30 seconds over the minimum allowed time. Worms can be downloaded free from sonofsea.com, and is much less harmful to the system than the organic variety.
+
+          All of Martin's song writing reflects the aural diet of Neil Young, Leonard Cohen, The Eagles and The Grateful Dead he was subjected to from his first moments in this world, and the irreparable effect of having seen Neil play live for the first time in 1986 when Martin was just 4 years old.
+
+          Many years on, and after a productive 2008 - which saw the release of 21 songs in total - Son of Sea marches confidently into an already busy 2009, kicking off the year in style with a national Big Day Out tour (with none other than Mr Young headlining the festival) as guitarist for Kate Bradley & the Goodbye Horses.
+
+          Martin has also been found lending his guitar, bass and drum meanderings to a few other like-minded Brisbane acts; The Reversals, Mr Rascal, and Andrew Morris, with whom he has been lucky enough to open for the likes of The Panics, Angie Hart, Silverchair and Powderfinger.
+
+          Be sure to also check out The Westminsters music here -> http://www.myspace.com/westminsters
+
+          What the people have said...
+
+          "One of the more pleasant surprises of 2008." - Wildy's World (wildysworld.blogspot.com)
+
+          "These tracks are indie pop at its bittersweet best." - download.com
+
+          "The warm, textured and sincerely heartfelt vocals of Martin Macdonald, singing poppy ballads over an arrangement of guitar, bass and drum, has a very Australian feel that follows traditions created by the likes of Powderfinger and You Am I." - Scene Magazine
+
+          "The output of The Westminsters is pretty darn enjoyable." - Rave Magazine
+        extra: "Brispop biography, archived 2009-02-25"
+      - key: "Release"
+        value: "Some Reasonable Fiction"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090225193916id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=904"
+        extra: "Still_1_250x200.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823124029id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=904"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823124434id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=904"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090225193916id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=904"
+        extra: "Archived 2009-02-25"

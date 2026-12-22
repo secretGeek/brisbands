@@ -1,15 +1,68 @@
 items:
   - name: "Zombie Crime Boss"
+    extra: "Jazz band."
     properties:
       - key: "Category"
         value: "Band"
-      - key: "Source"
-        value: "DF tree of Brisbane bands"
-      - key: "Based in"
-        value: "Brisbane"
-      - key: "Member"
-        value: "Alana Skyring"
+      - key: "Genre"
+        value: "Jazz"
+        extra: "Mentioned in biography text"
       - key: "Member"
         value: "Lee Fletcher"
       - key: "Member"
         value: "John Patterson"
+        extra: "Keyboards, Theremin"
+      - key: "Member"
+        value: "Alana Skyring"
+      - key: "Management"
+        value: "John Patterson"
+      - key: "URL"
+        value: "http://www.JisforJOHN.com"
+        extra: "Historical link: Zombie Crime Boss Site"
+      - key: "URL"
+        value: "http://www.mp3.com.au/zombiecrimeboss"
+        extra: "Historical link: Zombie Crime Boss @ mp3.com.au"
+      - key: "Brispop-artist-id"
+        value: "228"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=228"
+      - key: "Biography"
+        value: |-
+          What began earlier this century as an evil experiment in Dirty Voodoo Jazz Rock now continues independent of its maniacal creators. Possessed by their B-grade creation, the evil scientists that concocted ZCB were helpless under its otherworldly control / succumbed to its dirty DIY power.
+
+          Alana Skyring, is now unable to respond to any external stimuli, but for the hip grinding beats of ZCB.
+
+          Lee Fletcher, part of the hare-brain scheme from the start, became enslaved to the heart thumpingly seductive cry of the bass guitar.
+
+          An Innocent mannequin bystander was dismembered by the awesome power and is eternally doomed to be the theremin stand.
+
+          And John Patterson. Poor Johnny. His unseemly attraction to the mannequin at the time of entrapment means that not only is he a slave to both the keys and vocals, but he is also bound to the theremin. He is now incapable of anything but producing the morbid melodies and gruesome grooves of ZCB.
+
+          Not content to settle for merely 3 humans and a leg, the ZCB phenomenon took over a Brisbane lounge room and recorded a self-titled demo EP so that its stereophonic rhythmic bashings could exist in perpetuity independent of its Zombie musician creators.
+
+          The weird science of its dirty voodoo jazz took ZCB to play many gigs, and at the terrifying height of its power, the helpless ZCB musicians are forced to play their addictive melodies to ever-growing crowds of once innocent listeners and even – shock! – horror! – fans!
+
+          BEWARE! TAKE HEED! TAKE NOTICE! For this may be the only notice you get – ZCB will enslave you – its music is not of this world.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Zombie Crime Boss (Zombie Crime Boss, Brispop release 330)"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916234729id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=228"
+        extra: "zcb150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823225537id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=228"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823225823id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=228"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916234729id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=228"
+        extra: "Archived 2009-09-16"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"

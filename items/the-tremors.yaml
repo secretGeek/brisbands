@@ -1,7 +1,7 @@
 items:
   - name: "The Tremors"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "the-tremors-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://15min.org/articles/2003/november/5/rock_2.html"

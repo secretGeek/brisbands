@@ -1,0 +1,66 @@
+items:
+  - name: "Function"
+    extra: "Rock band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Rock"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Brent Hughes"
+        extra: "Drums"
+      - key: "Member"
+        value: "Jesse Richardson"
+        extra: "Vocals"
+      - key: "Member"
+        value: "Danusak Ritchie"
+        extra: "Guitar"
+      - key: "Member"
+        value: "Brad Russell"
+        extra: "Bass"
+      - key: "Member"
+        value: "Tim Wright"
+        extra: "Guitar"
+      - key: "Website"
+        value: "http://www.functiontheband.com"
+        extra: "Historical link: Official Function Website"
+      - key: "URL"
+        value: "http://www.pandamonium.com.au"
+        extra: "Historical link: Pandamonium Records"
+      - key: "Brispop-artist-id"
+        value: "286"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=286"
+      - key: "Biography"
+        value: |-
+          Function is an original music band that has been playing professionally for 3 years. Through eclectic styles melded into what has been described as chordal melodic rock craftings, Function have created a sound unique and interesting while remaining accessible.
+
+          Thier first full length album Test Pilot was released in 2003 through Pandamonium Records / MGM Distribution.
+
+          Reviews: "An innovative breath of fresh air and musicality" - Barfly Magazine "Chordal, melodic rock craftings" - Little Day Out Promotion "Intelligent blend of atmospheric rock... one of the region's most exciting prospects..." - Nick Coppack, Barfly Magazine
+
+          Some bands we have supported: George, The Tenants, The Porkers, Butterfly Effect, Shutterspeed, The Daisycutters, Martini Club.
+
+          Some places we have played: The Zoo, Ric's, Her Majesty's Bar, The Cornish Arms, Johnno's Blues Bar (weekly), Tablelands Folk Festival, Little Day Out (2000, 2001), World AIDS Day charity concert, Headline Mossman Mini Day Out, Centenary of Federation Promenade, Orientation Weeks at James Cook Uni, True Blues, Youth Week Concert - plus live performances on Bumma Biperra 98.7fm, Coast 101.9fm, ABC Radio North Queensland.
+        extra: "Brispop biography, archived 2008-08-19"
+      - key: "Release"
+        value: "Weight of Expectation"
+      - key: "Release"
+        value: "Test Pilot"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080819142638id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=286"
+        extra: "function150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080819142638id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=286"
+        extra: "Archived 2008-08-19"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080825091530id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=286"
+        extra: "Archived 2008-08-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080825091727id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=286"
+        extra: "Archived 2008-08-25"

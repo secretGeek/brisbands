@@ -1,0 +1,55 @@
+items:
+  - name: "Brown Bear"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Cliff Bradley"
+      - key: "Member"
+        value: "Justin Daughtry"
+      - key: "Member"
+        value: "Colin Hockey"
+      - key: "Member"
+        value: "Ryan Murray"
+        extra: "Keyboards, Lap Steel Guitar, Programming, Samples, Sequencer, Synths"
+      - key: "Member"
+        value: "Isaac Myers"
+      - key: "Management"
+        value: "Self-managed."
+      - key: "URL"
+        value: "http://myspace.com/brownbearblog"
+        extra: "Historical link: Brown Bear's Myspace"
+      - key: "Brispop-artist-id"
+        value: "695"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=695"
+      - key: "Biography"
+        value: |-
+          Originally conceived in 2003 through the collaboration of then Tonjip guitarist Col Hockey and local film composer / producer Cliff Bradley, Brown Bear was later joined by Col’s fellow music student buddies Ryan Murray and Justin Daughtry, and Col’s lifelong mate and all round nice guy, Isaac Myers. Together, the five-piece effortlessly take the mood from delicate to intense, with a remarkable ability to create a sound that is both unpredictable and structured in nature.
+
+          Drawing on an eclectic catalogue, Brown Bear’s original release ‘The Casual’ (2004) lured fans and gained airplay on Triple J’s ‘Home and Hosed’ program, as well as attracting attention from local record company ‘Starving Kids Records’. The EP continued to impress as Brown Bear were established as a real songwriter’s band, and went from playing low profile gigs to larger venues, such as The Troubadour and The Zoo.
+
+          Armed with confidence, boutique beer and a record deal, Brown Bear are close to releasing their much-awaited second EP ‘Music to Swim To’, due for release in mid 2007. A statement of new musical vision, many of the songs due to be released on the new EP have been performed with great reception to audiences throughout Brisbane.
+
+          As Grandpa Hockey says, “If its hard to play, its hard to listen to” and Brown Bear continue to live by this motto.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "The Casual"
+      - key: "Release"
+        value: "Music To Swim To"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916230221id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=695"
+        extra: "silouhette03.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916230221id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=695"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925135311id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=695"
+        extra: "Archived 2009-09-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925135713id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=695"
+        extra: "Archived 2009-09-25"

@@ -1,7 +1,7 @@
 items:
   - name: "Hateman"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "hateman-artwork.jpg"
         extra: "Release artwork for Triple Forte"
       - key: "Attachment-source-url"

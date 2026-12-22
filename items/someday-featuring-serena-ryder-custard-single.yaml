@@ -20,6 +20,6 @@ items:
         value: "https://custar0.bandcamp.com"
       - key: "Source-url"
         value: "https://custar0.bandcamp.com/track/someday-featuring-serena-ryder"
-      - key: "Song"
+      - key: "Track-name"
         value: "Someday (featuring Serena Ryder)"
         extra: "Track 1"

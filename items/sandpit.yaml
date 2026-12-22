@@ -1,7 +1,7 @@
 items:
   - name: "Sandpit"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "sandpit-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://idioteq.com/australian-90s-alt-indie-rock-act-sandpit-re-release-first-2-eps-unveil-signature-pedals/"

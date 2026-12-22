@@ -1,0 +1,71 @@
+items:
+  - name: "Last House On The Left"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Vanessa Jones"
+        extra: "Bass"
+      - key: "Member"
+        value: "Kathy Krause"
+        extra: "Drums"
+      - key: "Member"
+        value: "Joscelyn Smith"
+        extra: "Guitar, Vocals"
+      - key: "Website"
+        value: "http://www.lasthouseontheleft.net"
+        extra: "Historical link: Official Home Page"
+      - key: "URL"
+        value: "http://stations.mp3s.com/stations/177/brispopcom.html"
+        extra: "Historical link: Brispop.com station @ mp3.com"
+      - key: "Brispop-artist-id"
+        value: "31"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=31"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=174"
+        extra: "Last House on the Left, Retrospect, The Boat People @ The Waterloo 22 February 2002"
+      - key: "Biography"
+        value: |-
+          Last House on the Left formed in January 1998 when Vanessa and Kathy met Joscelyn through an advertisement in a local music store, which was placed there by a musically frustrated Vanessa.
+
+          Since that date they have not stopped playing. Travelling from Sydney to Cairns and many towns in between. Including shows with bands including Lavish, Daisycutters, Frenzal Rhomb, Matt Walker and Ashley Davies, Phillipa Nihill (Underground Lovers). 78 Saab, Skulker, Dianah Ah Naid, Tumbleweed, The Titanics, Sunk Loto, Machine Gun Falatio, Nokturnl and more.
+
+          Last House On The Lefts self titled debut EP is available in selected stores now (and online), and it is receiving a great response from radio and media. Last House On The Left have received airplay on many local radio stations including Triple M, Bay Fm, 2BBB, 2UNE, 3PBS and 4zzz. The songs 'Wasted' and 'Freak Magnet' reached 31 and 48 respectively in the 4zzzfm Top 100 for the year 2000.
+
+          The song 'Fade' was in the top100 of the national Channel V Leg up competition and the EP has reached number 3 on the 4zzzfm top 5. Last House has also been featured on National / Overseas radio stations including Triple J and WMUA (in USA). A new Album is currently in pre-production and is scheduled to be released in September of 2001.
+
+          As well as radio play, the Last House on the Left video for the song 'Wasted' has been featured on music television programmes including A&V, Rage and MTV and Channel [V] .
+        extra: "Brispop biography, archived 2008-08-12"
+      - key: "Release"
+        value: "Last House On The Left - demo"
+      - key: "Release"
+        value: "Last House On The Left (Last House On The Left, Brispop release 43)"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080812072722id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=31"
+        extra: "lasthouseontheleft.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080812072722id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=31"
+        extra: "Archived 2008-08-12"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919080755id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=31"
+        extra: "Archived 2009-09-19"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919081002id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=31"
+        extra: "Archived 2009-09-19"
+  - name: "4ZZZ Hot 100 2000"
+    properties:
+      - key: "Chart-Band"
+        value: "Last House on the Left"
+        extra: "31"
+      - key: "Chart-Band"
+        value: "Last House on the Left"
+        extra: "48"
+  - name: "4ZZZ Market Day (7 October 2000)"
+    properties:
+      - key: "Band"
+        value: "Last House on the Left"

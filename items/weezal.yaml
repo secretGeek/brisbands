@@ -1,0 +1,59 @@
+items:
+  - name: "Weezal"
+    extra: "Pop band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Pop"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Mark Batten-O'Donohoe"
+      - key: "Member"
+        value: "Justin Carr"
+      - key: "Member"
+        value: "Mick Commons"
+      - key: "Member"
+        value: "Tim O'Donohoe"
+      - key: "URL"
+        value: "http://www.weezal.com"
+        extra: "Historical link: Weezal Site"
+      - key: "Brispop-artist-id"
+        value: "265"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=265"
+      - key: "Biography"
+        value: |-
+          Weezal are a Brisbane guitar pop band featuring some old faces and some young tunes.
+
+          Weezal's sound is based on the two 12-string approach to pop. With influences ranging from the Byrds in the 60's to Screamfeeder today, Weezal have put the edge back into harmony pop.
+
+          The combined talents of Mark Batten-O'Donohoe (The Casualtease, Bould, BamBams) J Carr (the Cultured Few, The Beers) Mick Commons (the Panic Merchants) and Tim O'Donohoe (first band) have found an energy they think is worthy of the odd show.
+
+          Originally Weezal were a 3-piece experiment for J, Mark and Tim, following a long lay-off from playing for Mark and J. "I just wanted to start playing again, I was writing and all of a sudden I was in a band again," Mark Says. "It was fun and all, but then one day J, who was drumming, bought a long a sort of mutual friend who wanted a bash at the drums." With Michael pounding the drums, the thicker guitar sound of Weezal soon had the enery levels of the band up.
+
+          Currently recording their third, yet to be titled, CD, Weezal are quietly booking a heavy gig roster around South East Queensland in 2007/8.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Not Too Serious"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916221901id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=265"
+        extra: "weezal150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824012355id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=265"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916221901id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=265"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923084238id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=265"
+        extra: "Archived 2009-09-23"
+  - name: "4ZZZ Hot 100 2014"
+    properties:
+      - key: "Chart-Band"
+        value: "Weezal"
+        extra: "23"

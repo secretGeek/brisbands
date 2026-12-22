@@ -9,7 +9,7 @@ items:
       - key: "Date"
         value: "2002-10-20"
         extra: "Sunday"
-      - key: "city"
+      - key: "City"
         value: "Sydney"
       - key: "Venue"
         value: "Moore Park"

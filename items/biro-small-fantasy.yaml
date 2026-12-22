@@ -1,7 +1,7 @@
 items:
   - name: "Biro/Small Fantasy"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "biro-small-fantasy-photo.jpg"
         extra: "Biro performing live"
       - key: "Attachment-source-url"

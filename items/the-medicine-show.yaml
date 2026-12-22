@@ -1,0 +1,54 @@
+items:
+  - name: "The Medicine Show"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Scott Dawkins"
+      - key: "Member"
+        value: "Harry Gilbeys"
+      - key: "Member"
+        value: "Bob Sponge"
+      - key: "Management"
+        value: "Simmo"
+        extra: "+61 416 434 489"
+      - key: "URL"
+        value: "http://www.myspace.com/themedicineshownet"
+        extra: "Historical link: The Myspace Place"
+      - key: "Brispop-artist-id"
+        value: "907"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=907"
+      - key: "Biography"
+        value: |-
+          These guys always perform as an act you'd expect to see down south in Texas, in a small bar somewhere on route 66 with a couple of pool tables and some heavy drinkin' clientele propping up the bar and eyeing everyone else in the room with a dangerous stare. Totally live and totally authentic - uniquely bluesy and perfect for bars.
+
+          Harry Gilbeys (guitar, vox)
+
+          "Burning Log" Dawkins (bass)
+
+          "Sponge" Bob Sponnge (drums)
+
+          These boys sound like the hottest, wettest, most nasty swamp you've ever even heard tell about. Crocs & snakes that'll crawl right up the inside of your leg, and skeeters big enough to strip the living flesh from a grown man's arm. A tar paper shack with a boiled ham hanging in a sack in the shade of the willow tree. fear, aching, love, pain, running from the cops cos you just know they's gonna put you in jail again.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916233036id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=907"
+        extra: "the med show2.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916233036id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=907"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925163856id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=907"
+        extra: "Archived 2009-09-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925164038id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=907"
+        extra: "Archived 2009-09-25"
+  - name: "4ZZZ Hot 100 2009"
+    properties:
+      - key: "Chart-Band"
+        value: "The Medicine Show"
+        extra: "89"

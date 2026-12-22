@@ -509,7 +509,7 @@ items:
         value: "Big Day Out"
   - name: "Controlled Kaos"
     properties:
-      - key: "festival-series"
+      - key: "Festival-series"
         value: "Big Day Out"
   - name: "Discrespective"
     properties:
@@ -520,8 +520,23 @@ items:
     properties:
       - key: "Festival-Series"
         value: "Big Day Out"
-        extra: "Performed in 2003"
+        extra: "Biography mentions a 2003 performance; no city or date given"
+  - name: "Mary Trembles"
+    properties:
+      - key: "Festival-Series"
+        value: "Big Day Out"
+        extra: "Biography mentions a 2007 performance; no city or date given"
   - name: "Peace, Love and Brown Rice: A Photographic History of the Big Day Out"
     properties:
-      - key: "festival-series"
+      - key: "Festival-series"
         value: "Big Day Out"
+  - name: "Skinpop"
+    properties:
+      - key: "Festival-Series"
+        value: "Big Day Out"
+        extra: "Biography mentions a 2000 performance; no city or date given"
+  - name: "The Butterfly Effect"
+    properties:
+      - key: "Festival-Series"
+        value: "Big Day Out"
+        extra: "Biography mentions a 2002 performance; no city or date given"

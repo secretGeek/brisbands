@@ -1,7 +1,7 @@
 items:
   - name: "Blowhard"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "blowhard-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://scenestr.com.au/music/blowhard-pay-one-final-tribute-to-their-leader-rollo-with-a-massive-send-off-gig-20210224"
@@ -22,7 +22,7 @@ items:
       - key: "Member"
         value: "Phill Wilson"
       - key: "Member"
-        value: "Fred"
+        value: "Fred Noonan"
         extra: "(Sixfthick)"
       - key: "Member"
         value: "Scott Melville"

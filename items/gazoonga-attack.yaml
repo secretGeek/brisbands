@@ -15,6 +15,11 @@ items:
         value: "Renae Collette"
       - key: "Member"
         value: "Serinda Rogers"
+  - name: "4ZZZ Hot 100"
+    properties:
+      - key: "Poll-Winner"
+        value: "Gazoonga Attack"
+        extra: "4ZZZ Hot 100 2001"
   - name: "4ZZZ Hot 100 2001"
     properties:
       - key: "Chart-Band"

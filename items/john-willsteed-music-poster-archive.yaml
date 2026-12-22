@@ -18,5 +18,5 @@ items:
         value: "https://collections.slq.qld.gov.au"
       - key: "Source-url"
         value: "https://collections.slq.qld.gov.au/node/267"
-      - key: "author"
+      - key: "Author"
         value: "John Willsteed"

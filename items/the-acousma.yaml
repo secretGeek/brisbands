@@ -1,0 +1,57 @@
+items:
+  - name: "The Acousma"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Aleksander Chojnacki"
+        extra: "Guitar, Keyboards"
+      - key: "Member"
+        value: "The Littleman"
+        extra: "Effects, Noise"
+      - key: "Member"
+        value: "Antonie Machejefski"
+        extra: "Drums, Samples"
+      - key: "Member"
+        value: "James Nielson"
+        extra: "Bass, Keyboards"
+      - key: "Member"
+        value: "Arun Warszawski"
+        extra: "Guitar, Vocals"
+      - key: "Website"
+        value: "http://www.theacousma.net"
+        extra: "Historical link: The Acousma Official Site"
+      - key: "Brispop-artist-id"
+        value: "133"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=133"
+      - key: "Biography"
+        value: |-
+          By interweaving and pushing the boundaries of traditional genres, the acousma is constantly creating and re-creating it's own musical identity. Each song falls in and out of step with the familiar, treating the listener to a challenging yet rewarding auditory experience.
+
+          The acousma draws its power from a well balanced combination of instruments and voices. The rich melodic textures and rhythms of Arun's acoustic guitar blend with the atmospheric flights of Aleks' electric. This blend floats atop the rumbling spontaneities of Jim's colourful bass lines; punctuated, syncopated and re-routed through the dynamic rhythms of Tony's drumming.
+
+          Occasionally the Littleman may be heard as he joins the acousma to play keys, giving musical form to ideas inexpressible through any other medium.
+
+          This instrumental landscape is complimented by an eclectic mix of harmonised vocals; exploring life, emotions, philosophies and other worlds in a lyrical journey through the four minds that make up the acousma.
+        extra: "Brispop biography, archived 2008-08-05"
+      - key: "Release"
+        value: "Demo (The Acousma)"
+      - key: "Release"
+        value: "Spin the Globe / Close Your Eyes"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080805011437id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=133"
+        extra: "2004Acousma150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080805011437id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=133"
+        extra: "Archived 2008-08-05"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824031655id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=133"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824032000id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=133"
+        extra: "Archived 2008-08-24"

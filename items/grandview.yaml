@@ -1,7 +1,7 @@
 items:
   - name: "Grandview"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "grandview-artwork.jpg"
         extra: "Release artwork for Room 15"
       - key: "Attachment-source-url"

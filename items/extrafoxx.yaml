@@ -1,7 +1,7 @@
 items:
   - name: "Extrafoxx"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "extrafoxx-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://extrafoxx.bandcamp.com/"

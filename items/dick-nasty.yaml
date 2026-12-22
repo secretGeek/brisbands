@@ -1,7 +1,7 @@
 items:
   - name: "Dick Nasty"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "dick-nasty-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://dicknasty.bandcamp.com/"
@@ -21,6 +21,11 @@ items:
         value: "John Mercer"
       - key: "Member"
         value: "Cuffy"
+  - name: "4ZZZ Hot 100"
+    properties:
+      - key: "Poll-Winner"
+        value: "Dick Nasty"
+        extra: "4ZZZ Hot 100 2004"
   - name: "4ZZZ Hot 100 2002"
     properties:
       - key: "Chart-Band"

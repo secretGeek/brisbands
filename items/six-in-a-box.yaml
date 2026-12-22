@@ -1,0 +1,69 @@
+items:
+  - name: "Six in a Box"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Chris Bird"
+      - key: "Member"
+        value: "JP Crawford"
+      - key: "Member"
+        value: "Kane Mazlin"
+        extra: "Keyboards"
+      - key: "Member"
+        value: "Adthe Miles"
+      - key: "Member"
+        value: "Carl Roosmale-Cocq"
+      - key: "Member"
+        value: "Dave Rylands"
+      - key: "Management"
+        value: "C/- Andrew Miles"
+      - key: "Management"
+        value: "Post: PO Box 1081, Coorparoo B.C. QLD 4151"
+      - key: "URL"
+        value: "http://www.sixinabox.com"
+        extra: "Historical link: Six in a Box Site"
+      - key: "Brispop-artist-id"
+        value: "356"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=356"
+      - key: "Biography"
+        value: |-
+          Six in a Box are an exciting new Brisbane band who’ve been on a steady climb through the local scene since forming in 2001.
+
+          They have played repeated performances at venues such as The Zoo, Her Majesty's, and The Gabba Hotel.
+
+          The six-member outfit includes JP (vocals), Kane (keyboards and vocals), Dave (guitar and vocals), Carl (bass), Adthe (turntables) and Chris (drums). Collectively, the band has extensive musical experience with band members forming key parts of now defunct local bands like Greef, Sponky, Da Gindi and Headrush.
+
+          Musically the band cover ground ranging from rock through groove and funk all the way to hip-hop. Their excellent live show regularly ranges from slowed down, smoothed out ambient grooves, all the way to emotion fuelled metal. One reviewer suggested that vocally the band’s live show oscillated between “angelic harmonies and adrenaline charged hollers”. Back this up with some zany antics, and no two Six in a Box performances are ever the same.
+
+          “We like to entertain the crowd by keeping things moving, changing and heading on all kinds of tangents…where’s my shoes?”
+
+          The band themselves claim that their music is best described as representing their own unique synthesis of their diverse influences which include Faith No More, Beastie Boys, Bob Marley, Jamiroquai and Ben Folds.
+        extra: "Brispop biography, archived 2009-09-17"
+      - key: "Release"
+        value: "Think You're Something"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090917005428id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=356"
+        extra: "sixinabox150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824114222id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=356"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824114828id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=356"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090917005428id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=356"
+        extra: "Archived 2009-09-17"
+  - name: "2003-06-28 - Rapid Festival"
+    properties:
+      - key: "Band"
+        value: "Six in a Box"
+  - name: "Brisneyland"
+    properties:
+      - key: "Band"
+        value: "Six in a Box"

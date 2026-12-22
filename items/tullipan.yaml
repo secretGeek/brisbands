@@ -1,7 +1,7 @@
 items:
   - name: "Tullipan"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "tullipan-artwork.jpg"
         extra: "Release artwork for Manic Celeste, credited to Tulipan"
       - key: "Attachment-source-url"

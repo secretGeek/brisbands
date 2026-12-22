@@ -2,8 +2,10 @@ items:
   - name: "4ZZZ Hot 100 2003"
     properties:
       - key: "Category"
+        value: "Music-poll"
+      - key: "Music-poll-series"
         value: "4ZZZ Hot 100"
-      - key: "topic"
+      - key: "Topic"
         value: "4ZZZ"
       - key: "Source"
         value: "4ZZZ"
@@ -809,3 +811,7 @@ items:
       - key: "Chart-Band"
         value: "Yo La Tengo"
         extra: "100"
+  - name: "4ZZZ Hot 100"
+    properties:
+      - key: "Poll"
+        value: "4ZZZ Hot 100 2003"

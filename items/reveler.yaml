@@ -1,0 +1,71 @@
+items:
+  - name: "Reveler"
+    extra: "Rock band from Brisbane."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Origin"
+        value: "Brisbane"
+        extra: "Per biography text"
+      - key: "Genre"
+        value: "Rock"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Jess Ralph"
+        extra: "Backing Vocals, Bass"
+      - key: "Member"
+        value: "Joel Ralph"
+        extra: "Guitar, Vocals"
+      - key: "Member"
+        value: "Andrew Tooley"
+        extra: "Drums"
+      - key: "Management"
+        value: "Self-managed."
+      - key: "URL"
+        value: "http://www.myspace.com/reveler"
+        extra: "Historical link: Reveler's Myspace"
+      - key: "Website"
+        value: "http://www.revelermusic.com"
+        extra: "Historical link: Official Reveler Website"
+      - key: "Brispop-artist-id"
+        value: "680"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=680"
+      - key: "Biography"
+        value: |-
+          REVELER are a three-piece Melodic Rock Band from Brisbane.
+
+          Reveler music has been described as a commercial based sound with strong harmonies, catchy melodies and a solid structure developed from different forms of rock. Very tight and energetic, it is guitar driven and diverse from one song to the next.
+
+          From the ashes of Joel and Jessica's previous band Retrospect, REVELER was born when Andrew Tooley jumped on the skins in 2004.
+
+          After performing at top venues in South East QLD including supports for bands such as Karnivool, The Living End and Eskimo Joe, Reveler were featured as Local Headliners at the Fallout Festival held at Logan Entertainment Centre in April 2005. They also represented Brisbane in the National Final of the Global Battle of the bands held at the Home Niteclub, Darling Harbour, Sydney where they received second place.
+
+          After recording in Sydney as part of the prize Reveler more recent studio visits have included recording a six track demo in Burleigh with friend and engineer Matthew Bartlem.
+
+          Look out for more Reveler music in 2006. More detailed Bio is located on the official band website.
+        extra: "Brispop biography, archived 2008-08-05"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080805100200id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=680"
+        extra: "ACF209.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080805100200id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=680"
+        extra: "Archived 2008-08-05"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090921104246id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=680"
+        extra: "Archived 2009-09-21"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090921104319id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=680"
+        extra: "Archived 2009-09-21"
+  - name: "2005-04-15 - Fallout Festival"
+    properties:
+      - key: "Band"
+        value: "Reveler"
+  - name: "2005-10-20 - King Mungi - The Zoo"
+    properties:
+      - key: "Band"
+        value: "Reveler"

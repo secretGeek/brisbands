@@ -1,0 +1,73 @@
+items:
+  - name: "Rival Flight"
+    extra: "Indie band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Indie"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Shaun Darcy"
+        extra: "Keyboards"
+      - key: "Member"
+        value: "Justin Dee"
+      - key: "Member"
+        value: "Saul Jarvie"
+      - key: "Member"
+        value: "Joel O'Brien"
+      - key: "URL"
+        value: "http://www.rivalflight.com"
+        extra: "Historical link: Rival Flight Site"
+      - key: "Brispop-artist-id"
+        value: "85"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=85"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=143"
+        extra: "Rival Flight CD Launch, 30 November 2001"
+      - key: "Biography"
+        value: |-
+          The sound of Gold Coast four-piece Rival Flight is so NOW it barely makes a reflection [from contemporary influences], yet their kaleidoscopic movements bestow enough impact to leave a Tyrannosuaric impression. Rival Flight’s debut EP is a startling introduction to one of Queenslands brightest indie hopes.” [Matt Connors, Time Off, Nov 28, 2001]
+
+          Rival Flight produce an emotional, hypnotic, atmospheric rock sound full of wandering guitars, touching vocal melodies and unusual drum patterns that build and soar into pulverizing walls of noise and then back into soft caresses. Invigorating and passionate aural cinema at it’s loudest.
+
+          You know how sometimes certain groups of friends tend to grow their own language, their own way of communicating, depending on their influences and experiences? Well this band, Rival Flight, they… talk in films. Sit down with them at a pub and try to follow their rapid-fire exchanges, spurred on by obscure movie lines and visual gags. They are obsessed. From trashy Hollywood to b-grade kung fu, from beautiful foreign language classics to obscure Japanese anime, from stoner cult crap to blockbuster horrors….you name it, one or all of them have seen it and memorized at least 3 minutes of dialogue or visual puns. It drives me mad, all I can do and shake my head and mumble something about having too much time on your hands….
+
+          Unsurprisingly, it was in the making of a short film back in 1998 that this band was created. The then 3 piece (sans bass) intended to write both musical scores and songs to accompany the visual image. The project proved successful, the music proved to be unique and distinct, and the band was born, with the name Watership Down. Interest arose quickly, they developed a diehard audience base and some astonishing industry support, and somewhere along the way, I fell in love with them their music so much that I became their manager.
+
+          As Watership Down, the band were lucky enough to share the stage with the likes of Trans Am, June of 44, Smog, Sam Prekop (Sea and Cake) and Rebecca Gates (Spinanes), Something For Kate, Not From There, Gerling, Gota Cola, The Art of Fighting, Screamfeeder, Full Fathom Five, Pale, Arbuckle, and many more. When they fell into a show at the 2001 Gold Coast Big Day Out they realised that there might be something to all this making music business... especially the free beer and no toilet queue’s aspect.
+
+          2001 was a busy year for Rival Flight - most importantly was the mid-year name change from Watership Down to Rival Flight after discovering the former moniker was already in overuse by bands around the world. March saw the band make their first foray interstate, joining Glascow’s Arab Strap and Melbourne’s Soda Stream for a show at The Metro in Sydney. It was a hellish overnight drive – arriving in Sydney around midday, and leaving again around 2 am the next morning, but hell, it was an amazing gig.
+
+          July saw the completion of their first studio recording – a 5 track, 36 minute EP recorded at Shaun Darcy’s Home studio in the hills of the Gold Coast hinterland. Shaun worked with the band so well during the recording process that he ended up becoming the new fourth member, filling in the already dense sounds with the new dimension of bass guitar.
+
+          In August, they joined Big Heavy Stuff on their Qld/Nthn NSW Album launch tour, playing Brisbane, Toowoomba and Byron Bay. In September, a fundraiser gig was held in Brisbane to raise funds to master and press the CD. A week later, Saul and Shaun spent a day at Sydney’s 301 studios mastering with the very cool Oscar Gaona.
+
+          Nov 30, 2001 saw the independent release of the debut EP, Bewildered Beyond Hope of Remembrance. The launch was held at The Zoo, with special guests including Sydney’s The Rebel Astronauts and local instrumental act Trinkets. It was a steamy night, with 300 people in the room to cheer on the lineup.
+
+          2002 saw the band take a step back from the madness, to write new m
+        extra: "Brispop biography, archived 2009-09-19"
+      - key: "Release"
+        value: "Bewildered Beyond Hope of Remembrance"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090919033455id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=85"
+        extra: "watershipdown.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829081942id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=85"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829082058id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=85"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919033455id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=85"
+        extra: "Archived 2009-09-19"
+  - name: "4ZZZ Hot 100 2001"
+    properties:
+      - key: "Chart-Band"
+        value: "Rival Flight"
+        extra: "80"

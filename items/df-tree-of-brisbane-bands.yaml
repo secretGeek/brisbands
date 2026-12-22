@@ -2,14 +2,14 @@ items:
   - name: "DF tree of Brisbane bands"
     properties:
       - key: "Category"
-        value: "source"
+        value: "Source"
       - key: "Source-site"
         value: "dj glad rappa"
-      - key: "attachment"
+      - key: "Attachment"
         value: "df_family_tree_original.jpg"
-      - key: "attachment-source"
+      - key: "Attachment-source"
         value: "The Spring Hill Clubhouse, Australian Rolling Stone, October 1996"
-      - key: "published-in"
+      - key: "Published-in"
         value: "Cuszine"
   - name: "1981 (band)"
     properties:
@@ -31,7 +31,7 @@ items:
     properties:
       - key: "Source"
         value: "DF tree of Brisbane bands"
-  - name: "Afro-Dizzi-Act"
+  - name: "AfroDizziAct"
     properties:
       - key: "Source"
         value: "DF tree of Brisbane bands"
@@ -155,7 +155,7 @@ items:
     properties:
       - key: "Source"
         value: "DF tree of Brisbane bands"
-  - name: "Cloudland"
+  - name: "Cloudland (Band)"
     properties:
       - key: "Source"
         value: "DF tree of Brisbane bands"
@@ -212,6 +212,10 @@ items:
       - key: "Source"
         value: "DF tree of Brisbane bands"
   - name: "Das Rumpas"
+    properties:
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+  - name: "Dave McCormack & The Polaroids"
     properties:
       - key: "Source"
         value: "DF tree of Brisbane bands"
@@ -368,10 +372,6 @@ items:
       - key: "Source"
         value: "DF tree of Brisbane bands"
   - name: "Giants of Science"
-    properties:
-      - key: "Source"
-        value: "DF tree of Brisbane bands"
-  - name: "Gin Club"
     properties:
       - key: "Source"
         value: "DF tree of Brisbane bands"
@@ -735,7 +735,7 @@ items:
     properties:
       - key: "Source"
         value: "DF tree of Brisbane bands"
-  - name: "Silver Circus"
+  - name: "Silver Sircus"
     properties:
       - key: "Source"
         value: "DF tree of Brisbane bands"
@@ -911,6 +911,10 @@ items:
     properties:
       - key: "Source"
         value: "DF tree of Brisbane bands"
+  - name: "The Gin Club"
+    properties:
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
   - name: "The Givegoods"
     properties:
       - key: "Source"
@@ -980,10 +984,6 @@ items:
       - key: "Source"
         value: "DF tree of Brisbane bands"
   - name: "The Perfect Lovers"
-    properties:
-      - key: "Source"
-        value: "DF tree of Brisbane bands"
-  - name: "The Poloroids"
     properties:
       - key: "Source"
         value: "DF tree of Brisbane bands"

@@ -1,7 +1,7 @@
 items:
   - name: "Standing 8 Counts"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "standing-8-counts-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://www.musiciscrap.com/themelniks/photos.html"

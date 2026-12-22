@@ -3,7 +3,7 @@ items:
     extra: "BMG catalogue credit: Belladonnas"
     properties:
       - key: "Category"
-        value: "EP"
+        value: "Release"
       - key: "Source-site"
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"

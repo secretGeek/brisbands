@@ -13,7 +13,7 @@ items:
         value: "https://en.wikipedia.org/wiki/Livid_%28festival%29"
   - name: "Custard at Livid Festival (gig photo)"
     properties:
-      - key: "festival-series"
+      - key: "Festival-series"
         value: "Livid"
   - name: "Indie Brisbane"
     properties:

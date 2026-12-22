@@ -4,9 +4,9 @@ items:
     properties:
       - key: "Category"
         value: "Book"
-      - key: "author"
+      - key: "Author"
         value: "Matthew Condon"
-      - key: "first-published"
+      - key: "First-published"
         value: "2014"
-      - key: "topic"
+      - key: "Topic"
         value: "Brisbane cultural history"

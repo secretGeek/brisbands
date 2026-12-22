@@ -18,6 +18,6 @@ items:
         value: "https://sandpit.bandcamp.com"
       - key: "Source-url"
         value: "https://sandpit.bandcamp.com/album/the-tyranny-of-creeps-guitar-tab-ebook"
-      - key: "Song"
+      - key: "Track-name"
         value: "Tab Books Intro by Brendan"
         extra: "Track 1"

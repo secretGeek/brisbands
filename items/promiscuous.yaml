@@ -1,7 +1,7 @@
 items:
   - name: "Promiscuous"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "promiscuous-artwork.jpg"
         extra: "Release artwork for Symbiosis"
       - key: "Attachment-source-url"

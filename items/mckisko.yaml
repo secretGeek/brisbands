@@ -1,0 +1,57 @@
+items:
+  - name: "Mckisko"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Helen Franzmann"
+        extra: "Keyboards, Melodica, Noise"
+      - key: "URL"
+        value: "http://www.myspace.com/mckisko"
+        extra: "Historical link: myspace"
+      - key: "Brispop-artist-id"
+        value: "939"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=939"
+      - key: "Biography"
+        value: |-
+          McKisko is gifted with one of those rare voices that can glide straight to the heart of an audience. It can powerfully soar or it can brush gently against you, beckoning goose bumps. "Her songs have the immediacy and simplicity of a Vashti Bunyan, matched with a kind of emotional rawness and vulnerability reminiscent of early Cat Power or Nico’s solo work." Rave Magazine
+
+          Incorporating keys, guitar, melodica and masterful use of a loop pedal, McKisko’s songs sway between delicately layered lullabies and emotionally charged assaults. She has a gift for building songs using inventive instrumentation, an intimate honesty and a lyricism that journeys through abstract landscapes imbued with emotion.
+
+          Helen Franzmann spent her childhood on a macadamia nut farm in Queensland, the second youngest of six children. After soaking in her parents and older sibling’s music collections as a child, she restlessly tumbled through boarding school in Brisbane, completed a nursing degree and left for Europe at 21. It was during the next four years in London and Barcelona that she was influenced by bands like Low, The Black Heart Procession, Smog, Yo La Tengo, Cat Power and Beth Orton.
+
+          She spent her days working 12 hour shifts as a cardiology nurse and her nights at gigs or playing a small Spanish guitar and cheap keyboard, given to her by a love one Christmas.
+
+          She began to write and perform the simplest of songs at parties and within two years was offering her unique and choppy style of keys and compelling voice in the hauntingly beautiful redbreast, gracing stages on the east coast of Australia.
+
+          A return trip to London in 2007 with the band ended in a split and Helen moved to Dublin to work on McKisko. She returned with McKisko’s songs ready for recording. Her debut album 'Glorio' is due for release through independent label El Nino El Nino in March 2009.
+
+          2009 has seen her perform with Bon Iver, Juana Molina and Jose Gonzales.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Glorio"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916215603id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=939"
+        extra: "Mckisko_CU_Web.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916215603id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=939"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923071811id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=939"
+        extra: "Archived 2009-09-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923071842id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=939"
+        extra: "Archived 2009-09-23"
+  - name: "4ZZZ Hot 100 2009"
+    properties:
+      - key: "Chart-Band"
+        value: "McKisko"
+        extra: "51"
+      - key: "Chart-Band"
+        value: "McKisko"
+        extra: "72"

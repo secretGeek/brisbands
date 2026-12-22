@@ -1,0 +1,85 @@
+items:
+  - name: "semicolon"
+    extra: "Rock band together since 2000."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Formed"
+        value: "2000"
+        extra: "Per biography text"
+      - key: "Genre"
+        value: "Rock"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Nick Bragg"
+        extra: "Bass"
+      - key: "Member"
+        value: "Jodie Lawlor"
+        extra: "Guitar, Vocals"
+      - key: "Member"
+        value: "Nathan Lee"
+        extra: "Drums"
+      - key: "Member"
+        value: "Nick Gothard"
+        extra: "Guitar, Vocals"
+      - key: "Member"
+        value: "Amalia Kilvert-Evans"
+        extra: "Guitar, Vocals"
+      - key: "Management"
+        value: "Michael Da-Re, Rock Division Music Management"
+      - key: "Management"
+        value: "Assisted by: Nick Bragg"
+      - key: "Website"
+        value: "http://www.semicolon.info"
+        extra: "Historical link: Official Semicolon Site"
+      - key: "URL"
+        value: "http://www.mp3.com.au/semicolon"
+        extra: "Historical link: Semicolon @ mp3.com.au"
+      - key: "Brispop-artist-id"
+        value: "50"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=50"
+      - key: "Biography"
+        value: |-
+          Hailing from Brisbane, Australia, semicolon are an original four piece rock outfit that have a lot more to offer than just punctuation.
+
+          The History: semicolon was formed in 2000 out of three friends appreciation of Australian music and aren't anything like their "half-arsed" namesake. Since their inception, semicolon consistently performed in and around Brisbane, receiving solid support from local press. The line-up shuffled around, leaving Nathan and Nick as the only original members with Jodie as the new addition. They have created a refreshing sound and attitude towards their music, not only for themselves, but for the strong fan base they have formed around the country in the last 3 years.
+
+          It's the members diverse range of influences that contribute to semicolon's unique sound, and has allowed semicolon to play alongside bands of different genres including Even, The Tremors, Genshen, Genevieve Maynard (Stella One Eleven), The Spazzys, The Daybridges, Intercooler, The Daisycutters, Shifter, Turnpike, Dollarbar, Japan's Baraka and New Zealand's MightyScoop.
+
+          In May 2003, semicolon released their debut EP 'teach yourself to think', which received solid airplay across the nation on various radio stations including Nova, Triple M, 4ZZZ, RRR and even found a place on Mojo in America. The video film clip of the single from the EP received rotation on Rage, MTV and Channel [V]. The success of the EP saw semicolon hit the road on their first tour through QLD and Northern NSW. Later in the year, their Brisbane and Melbourne tour proved that semicolon are one of the most highly regarded independent rock bands around.
+
+          They are on the eve of releasing the new EP Heartsucker with yet another tour to Sydney and Melbourne, but this time also venturing to Cairns and Townsville later on in the year. Look out for the EP’s first single The Penisth Song, and the follow-up Be Here Now in Late September (see “gigs” link for Heartsucker tour dates, or visit the official semicolon website www.semicolon.info).
+
+          Reviews: > “… a diverse band who make good use of dynamics.” - Gold Coast Bulletin. > “… a chameleon outfit, but still retaining a strong sense of individual character.” - Time Off Magazine. > “… think mid 90's but without a dated feel.” - Andrew Tuttle (Oz Music Project).
+
+          More recent shows have been described as highly energetic and explosive.
+        extra: "Brispop biography, archived 2008-08-10"
+      - key: "Release"
+        value: "Teach Yourself to Think"
+      - key: "Release"
+        value: "Heartsucker"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080810121342id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=50"
+        extra: "Semicolon Band Photo.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080810121342id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=50"
+        extra: "Archived 2008-08-10"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824142724id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=50"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824143221id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=50"
+        extra: "Archived 2008-08-24"
+  - name: "Heartsucker [EP]"
+    properties:
+      - key: "Band"
+        value: "Semicolon"
+  - name: "Teach Yourself To Think [EP]"
+    properties:
+      - key: "Band"
+        value: "Semicolon"

@@ -1,7 +1,7 @@
 items:
   - name: "Fur"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "fur-artwork.jpg"
         extra: "Release artwork for Jimmy Rogers [Single]"
       - key: "Attachment-source-url"

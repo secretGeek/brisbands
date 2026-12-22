@@ -1,0 +1,61 @@
+items:
+  - name: "Steven Jaymes"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Steven Jaymes"
+        extra: "Piano, Vocals"
+      - key: "Management"
+        value: "Jamie Brammah for Jamestar Management."
+      - key: "Website"
+        value: "http://www.stevenjaymes.com"
+        extra: "Historical link: Official Steven Jaymes Site"
+      - key: "Brispop-artist-id"
+        value: "597"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=597"
+      - key: "Biography"
+        value: |-
+          The past 20 years has seen Steven Jaymes disappear hitch hiking into the mountains of Mexico and Cuba looking for solace and peace away from the madness of his nightly work in the bars and clubs all around the world. He has had his front teeth cracked and chipped numerous times by drunks falling over his Mic stand.
+
+          He has gone from performing with the likes of Gavin DeGraw and Keith Urban in such legendary venues as The Bitter End in New York and Ronnie Scotts in London, to playing in a piano bar in Switzerland which was a front for a brothel.
+
+          As he said "it is a hard one to reconcile going from a beautiful venue with such respect and appreciation, to a piano bar where people are so drunk they passed out sitting at the piano while girls so trashed take off their tops and roll around on top of the piano doing their best Michelle Phiffer impressions" He has played over 5000 professional gigs yet still admits to getting a little nervous when dragged up to play for family and friends.
+
+          He has survived smashing his left arm in a hang gliding accident that saw him as the only one armed piano player in town wearing a contraption of wires and steel to regain the use of his fingers from the nerve damage.
+
+          While still gigging nights he has worked as a builder's laborer, barman, laid railroad track, a truck driver a window cleaner, but mostly just a professional gypsy musician.
+
+          He has played in Spain, Japan, Belgium, Germany, Switzerland, Norway, United States, Ireland, England, Denmark, New Zealand, Sweden, Cuba and Australia, yet does not really live anywhere, but dreams of building a cabin in the mountains of New Zealand where he was born.
+
+          While living in New York Stevens 3rd album Hemingway's Cats was completed & even being downtown on September 11th couldn't dampen Steven's love for Manhattan.
+
+          The new Album is Black 17 but don't ask me to describe what sort of music this is, except that Steven seems to collect and combine amazing musicians and artists from far flung places.
+
+          He has been compared to Jackson Browne, Ben Folds, Leon Russell, Van Morrison and Joe Jackson. Some call it the best jazzy roots you will ever hear others call him a folk rocker, I think the "new" term is singer songwriter.
+
+          There are tales on everyday life, on brothels in Belgium and Gay bars in Christchurch. There is humor romance and bawdiness, stories of love and tragedy. The result is a sensitivity that draws you in and holds you close while at the same time setting you free and not a sign of a rapper in here anywhere.
+
+          Steven Jaymes is unwaveringly musical in style with a dark velvety soulful voice that sounds like it has been well tested and through the fire of experience.
+
+          I think Michael Smith from the Drum media summed it up best when he wrote "he's just doing his thing without an ounce of pretension and there is something refreshing about that".
+
+          Black 17 by Steven Jaymes is out through Rex Morgan Records and is available at all Normal music outlets and on line at iTunes, Nine MSN and www.stevenjaymes.com.
+        extra: "Brispop biography, archived 2008-08-22"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080822082240id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=597"
+        extra: "StevenJaymesPromo1.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822082240id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=597"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829093248id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=597"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829093310id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=597"
+        extra: "Archived 2008-08-29"

@@ -1,7 +1,7 @@
 items:
   - name: "People of Earth"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "people-of-earth-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://www.musiciscrap.com/themelniks/photos.html"

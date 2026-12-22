@@ -1,0 +1,48 @@
+items:
+  - name: "Cipher"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Scott Brady"
+      - key: "Member"
+        value: "Jason Guy"
+      - key: "Member"
+        value: "Dana Perkovic"
+      - key: "URL"
+        value: "http://www.ciphertheband.com"
+        extra: "Historical link: Cipher site"
+      - key: "Brispop-artist-id"
+        value: "201"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=201"
+      - key: "Biography"
+        value: |-
+          This band broke up in August 2005
+
+          Cipher is a stylish 3-piece contemporary/alternative outfit that does not have to rely on cheap tricks like high volume or shock content to turn heads. In the collective cipher CD cabinet, you’ll find bands as diverse as Live, Radiohead, U2, Led Zeppelin, Tori Amos, Portishead, The Cure, Dream Theatre, Tool and PJ Harvey.
+
+          In the public eye since early 2001, cipher are beginning to make their mark on the local scene. Cipher has gigged at high profile venues such as The Healer, the Zoo and QUT, and played on the Triple M stage at the Ekka.
+
+          The band’s philosophy is based on the idea that you get back what you put in. Cipher’s self-produced EP Do Not Look Directly Into the Sun was officially launched at The Healer mid 2002.
+
+          To keep up-to-date with all the latest cipher news and events or to contact the band, hit their web site at www.ciphertheband.com.
+        extra: "Brispop biography, archived 2009-09-19"
+      - key: "Release"
+        value: "Do Not Look Directly Into the Sun"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090919033842id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=201"
+        extra: "cipher.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829083746id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=201"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829083846id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=201"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919033842id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=201"
+        extra: "Archived 2009-09-19"

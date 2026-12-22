@@ -1,0 +1,59 @@
+items:
+  - name: "The Gonzo Show"
+    extra: "Indie band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Indie"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Foxy"
+      - key: "Member"
+        value: "Gonzo"
+      - key: "Member"
+        value: "Mickey Rooney"
+      - key: "Member"
+        value: "Ken Dogg"
+        extra: "Organ"
+      - key: "URL"
+        value: "http://www.brispop.com/www.myspace.com/thegonzoshow"
+        extra: "Historical link"
+      - key: "Brispop-artist-id"
+        value: "486"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=486"
+      - key: "Biography"
+        value: |-
+          At heart the Gonzo Show are a sweet, mean jam band. combining the best elements of the early nineties american indie scene with the hazy wash of 60s revival bands like the brian jonestown massacre and the dandy warhols, the Gonzo Show deliver a live sound you can lose yourself in.
+
+          After a year of establishing themselves amongst the live Brissy indie scene, Gonzo Show have just released their debut EP "zlato baby" with a launch at the Zoo.
+
+          The Gonzo Show are an independent new wave 60’s band with indie rock roots and a tendency to drift into country (ala Richmond Fontaine), all out guitar assaults (Jimi Hendrix / Sonic Youth), tuneful indie chimes (Pavement) but never drifting far from a melodic pop structure (think Blur). The 60’s comparisons would include Velvet Underground / Television and early Stones and Jimi Hendrix blues jams – there have also been Beach Boys comparisons by one punter!
+
+          The independently released EP was recorded January to April 2007 with up and coming producer Bryce Moorhead at the helm at his Zero Interference studios in inner Brisbane. One thing you can be sure of is the Gonzo Show believe in creating albums (in this case an EP) where every song stands on its own, something the 6 tracks on “zlato baby” have achieved.
+
+          With a love and flair for live performances, the Gonzo Show are part of a thriving indie scene that has been brought together by new venues such as the Lofly labels, the Hangar, which is showcasing the best of the new Brissy underground scene. Within their first year they played the cream of Brissy Venues including the Zoo (their first gig drew 260 people on a Thursday night), Ric’s, the Globe, the Living Room and the Alley Bar.
+
+          Up ahead, will be hosting their own Beer and Loathing in Bris Vegas festival (a Brisbane indie rock festival) and a handful of local shows to support the release locally. 2008 holds an East Coast tour with some of their Brisbane friends. And there are already plans to make another recording in the 2008 pipeline.
+
+          The Gonzo Show will warm you up and get your heart pounding with guitar driven tracks like the fox and zlato; they will move you into a groove with red cherry stains and have you singing along to the chorus in the acoustic green apple eye girl and go for gold.
+
+          "The Gonzo Show are just one of an ever growing list of successfully kick-arse bands to be gracing Brisbane’s indie scene. Dreamy electro guitar noise, deliciously delicate but prominent bass-lines, a steady, driving rhythm section and a vocalist whose melodies scream ‘sing with me!’ make for worthwhile listening." Rave Magazine
+        extra: "Brispop biography, archived 2009-09-17"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090917000613id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=486"
+        extra: "band promo pic.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824011624id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=486"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824011729id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=486"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090917000613id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=486"
+        extra: "Archived 2009-09-17"

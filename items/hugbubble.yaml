@@ -1,7 +1,7 @@
 items:
   - name: "Hugbubble"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "hugbubble-artwork.jpg"
         extra: "Release artwork for Melodophobia [EP]"
       - key: "Attachment-source-url"

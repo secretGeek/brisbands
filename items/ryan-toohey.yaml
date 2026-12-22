@@ -1,0 +1,54 @@
+items:
+  - name: "Ryan Toohey"
+    extra: "Band from Caloundra."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Origin"
+        value: "Caloundra"
+        extra: "Per biography text"
+      - key: "Member"
+        value: "Ryan Toohey"
+      - key: "Management"
+        value: "Joel Dullroy"
+      - key: "URL"
+        value: "http://www.ryantoohey.com"
+        extra: "Historical link: Ryan Toohey Site"
+      - key: "Brispop-artist-id"
+        value: "372"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=372"
+      - key: "Biography"
+        value: |-
+          Ryan Toohey is a 20-year old blues-roots-folk-rock artist from Caloundra on the Sunshine Coast.
+
+          Ryan and his band whip up an infectious jam session, blending acoustic guitar, electrified slide guitar, djembe drums, stomp box, blues harp and acoustic bass.
+
+          The young singer-songwriter was raised on a diet of jazz and blues classics, and is today influenced by artists such as Bob Dylan, Ben Harper, Tim Buckley, Tex Perkins, Nick Drake and Jeff Buckley.
+
+          He began gigging around the coast and Brisbane in mid 2003, and within months found himself supporting didgeridoo bluesman Xavier Rudd at sold-out concerts. A string of other impressive support spots followed – iOTA, Dirty Lucy, The Beautiful Girls, Jodi Martin and Carus.
+
+          In February 2004 his debut album Space In Your Stride was released independently through MGM.
+
+          Space In Your Stride was an impressive debut which demonstrated his strong songwriting and inspiring guitar skills. Triple J picked up the track Cotton Ball, with its warm and flowing melody, killer guitar solo and driving djembe beats. Radio stations also paid close attention to the song Late Night Lovers, which exposed Ryan’s haunting falsetto vocals, and the track Clown Train Blues, which laid bare his deep connection to rhythmic blues music.
+
+          The Sunshine Coast has embraced Ryan, one of the few musical exports to emerge from the region. He has been plastered on the covers of street press magazines and invited to headline local music festivals. The rest of the country has begun to catch on, thanks to regular tours, radio airplay and word of mouth.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Space In Your Stride"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916230737id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=372"
+        extra: "ryantoohey250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916230737id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=372"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925142602id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=372"
+        extra: "Archived 2009-09-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925142706id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=372"
+        extra: "Archived 2009-09-25"

@@ -1,12 +1,12 @@
 items:
   - name: "Aitch"
+    extra: "Rock band."
     properties:
       - key: "Category"
         value: "Band"
-      - key: "Source"
-        value: "DF tree of Brisbane bands"
-      - key: "Based in"
-        value: "Brisbane"
+      - key: "Genre"
+        value: "Rock"
+        extra: "Mentioned in biography text"
       - key: "Member"
         value: "Mark Brown"
       - key: "Member"
@@ -15,3 +15,36 @@ items:
         value: "Hugh Thomson"
       - key: "Member"
         value: "Patrick Thomson"
+        extra: "Piano"
+      - key: "Brispop-artist-id"
+        value: "110"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=110"
+      - key: "Biography"
+        value: |-
+          Aitch is a four-piece original pop/rock band, incorporating strong guitar and bass, along with drums and piano to provide a fresh and likable sound.
+
+          With a new line-up Aitch has been together for six months focusing on writing catchy original songs with a strong pop element.
+
+          Playing around Brisbane over the past year and riding on second place in the 2000 QUT campus band competition, Aitch provide an entertaining, vibrant and enjoyable performance which is sure to enthrall all who see it.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916235735id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=110"
+        extra: "aitch.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823091557id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=110"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823091826id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=110"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916235735id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=110"
+        extra: "Archived 2009-09-16"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"

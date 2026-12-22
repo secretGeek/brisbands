@@ -1,7 +1,7 @@
 items:
   - name: "Computor"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "computor-artwork.jpg"
         extra: "Release artwork for space lava"
       - key: "Attachment-source-url"

@@ -1,7 +1,7 @@
 items:
   - name: "Cow"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "cow-photo.jpg"
         extra: "At the Story Bridge Hotel, Kangaroo Point, circa 1992. Photo by Peter Fischmann."
       - key: "Attachment-source-url"

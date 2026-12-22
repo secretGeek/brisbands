@@ -1,0 +1,82 @@
+items:
+  - name: "AfroDizziAct"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Ant Aggs"
+        extra: "Keyboards"
+      - key: "Member"
+        value: "Nick Aggs"
+        extra: "Percussion, Saxophone"
+      - key: "Member"
+        value: "Mark Henman"
+      - key: "Member"
+        value: "OJ Newcomb"
+        extra: "Percussion"
+      - key: "Member"
+        value: "Shaun Soul R."
+      - key: "Management"
+        value: "https://www.hydrofunk.com.au"
+      - key: "URL"
+        value: "http://www.afrodizziact.com"
+        extra: "Historical link: Afrodizziact Site"
+      - key: "Brispop-artist-id"
+        value: "332"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=332"
+      - key: "Biography"
+        value: |-
+          “These Afro boys you know they’re such a dizzy act. Get me movin’ and a groovin’ sendin’ shivers up my back. Can you feel it, Do you understand? Do you feel the vibe that’s alive in the band? Come from down below. Come from up above. Just like the candy man they mix it up with love. They make the world taste good…. They make the word taste good.” - Marcello Milani (Toothfaeries) Lyrics from One Question 4 U Live at Woodford.
+
+          Welcome to the biography defining “The extraordinary fusion of jazz, funk, rock, hip hop and electronic sounds of Brisbane’s super group Afro Dizzi Act”. (Nepali Times)
+
+          “Afro‘s” innovative approach has seen them playing a diverse range of festivals and gigs crossing many styles solidifying their presence in Brisbane & the Australian artistic community. As a group who push the boundaries they are committed to high quality playing & performance.
+
+          Afro Dizzi Act were established in 1997 to provide an opportunity for some enthused musicians to experiment with some original ideas. The sound was positively influenced by electric Miles Davis, 70’s fusion, Funk, Hiphop, Jazz and all types of world music. Five years on and many gigs later, Afro Dizzi Act has refined its sound playing original music that we feel is distinctively Australian, and world class.
+
+          History > Sold out The Zoo (Brisbane) for the launching of there debut album “Audio Cookie”; > Played to capacity crowds for the 2002 Valley Fiesta & Qld Beer Festival (RNA show grounds); > In March/April 2002 Afro toured Nepal performing to sellout audiences at the Kathmandu Jazz Festival (Jazzmandu) leading to invitations to perform in Delhi, Dubai and Kathmandu 2003; > Will be performing @ the Dubai Jazz Festival with musicians such as Trilok Gurtu; > Performed to capacity crowds in Brisbane venues such as The Zoo, Troccadero, The Arena, The Monastery, The Family & Great Northern ( Byron Bay ) with band such as the Resin Dogs, Good Buddha, Rhibosome, George, 2 Dogs, Soma Rasa, The Visitors & Toothfairies; > Headlined “Get the Funk” in King George Square for Brisbane City Council; > Were offered to support Michael Franti & Spearhead @ the Arena in March 2002 but declined due to over seas commitments; > Received rave reviews from their Amphitheater, Big Top, Carnival and Concert Stage performances at the Woodford Folk Festival 99’- 00’, 00’- 01’ & 01’- 02’; > Pinnacles Festival of improvised music, 1998 &1999; > Supported Australian Jazz Legends such as Bernie McGann & Don Burrows; > Townsville Jazz Festival 2000.
+
+          Afro Dizzi Act have recently completed their debut studio album, Audio Cookie, collaborating with some of Australia’s most innovative producers and sound engineers: Jeff Lovejoy (Cruel Sea, Resin Dogs / 2 Dogs), & Justin Tresidder (george, Amiel, Josh Abrahams) and Mastered @ 301 studios with Don Bartley . Out soon on Hydrofunk.
+
+          Nice Things Said About... “Afro’s rhythmic jams have become the stuff of inner city legend. They manage to combine a natural approach to their music with a deadly precision when it comes to both arrangement and instrumentation.” - Gavin Sawford (Editor, Rave & Street Press).
+
+          “Afro dizzi Act have a lot to answer for. They’re partly resposible for giving Brisvegas its reputation a a city that knows how to fuse its funk, jazz, rock & hip hop.” - Joel Dullroy (Courier Mail).
+
+          “ The extraordinary fusion of jazz, funk, rock, hip hop and electronic sounds of Brisbane’s super group Afro Dizzi Act had the whole crowd up on their feet and swarming to the stage area. Hundreds started swaying and jumping to their funky grooves and catchy lyrics.” - Nepali Times.
+
+          “That was a smoking set. Great wah guitar, and that drummer is a monster. Send me some material.” - Will White (Propellerheads) Ric's Café, November 2000.
+
+          “Definitely one of the best live bands around.” - Dave & Katch (Resin Dogs, 2 Dogs).
+
+          “Afro are hot!” - Ian Haug (Powderfinger).
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Audio Cookie"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916220116id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=332"
+        extra: "afro150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916220116id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=332"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923074323id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=332"
+        extra: "Archived 2009-09-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923074504id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=332"
+        extra: "Archived 2009-09-23"
+      - key: "Attachment"
+        value: "afro-dizzi-act-artwork.gif"
+        extra: "Band logo"
+      - key: "Attachment-source-url"
+        value: "https://www.bandmine.com/afrodizziact"
+      - key: "Attachment-source-site"
+        value: "https://www.bandmine.com"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"

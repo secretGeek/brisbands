@@ -1,0 +1,77 @@
+items:
+  - name: "The Strange Things"
+    extra: "Folk band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Folk"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Andre Camilleri"
+        extra: "Guitar, Vocals"
+      - key: "Member"
+        value: "Jodie Davis"
+        extra: "Mandolin, Violin"
+      - key: "Member"
+        value: "Robert Hawley"
+        extra: "Bass"
+      - key: "Member"
+        value: "Greg McHugh"
+        extra: "Drums"
+      - key: "Member"
+        value: "Kyle Smith"
+        extra: "Guitar"
+      - key: "Management"
+        value: "...or contact the band directly via Andre Camilleri, phone (+61) (0438) 179 737."
+      - key: "Website"
+        value: "http://www.thestrangethings.com"
+        extra: "Historical link: Official Strange Things Site"
+      - key: "URL"
+        value: "http://www.mp3.com.au/thestrangethings"
+        extra: "Historical link: The Strange Things @ mp3.com.au"
+      - key: "URL"
+        value: "http://andrecamilleri.com/"
+        extra: "Historical link: Andre Camilleri Solo Website"
+      - key: "Brispop-artist-id"
+        value: "290"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=290"
+      - key: "Biography"
+        value: |-
+          The Strange Things are an alt.country/folk five-piece consisting of André Camilleri (vocals, guitar), Jodie Davis (violin, mandolin), Rob Hawley (bass), Greg McHugh (drums, percussion), and Kyle Smith (guitar).
+
+          Since their formation by André and Kyle in August 2002, they have recorded two full-length albums and played a number of well-received gigs, including the Zoo, Ric’s Bar, the Arena, the National Hotel (Toowoomba), the Tongue & Groove, the Paddington Tavern, the Calamvale Hotel, and the Sunnybank Hotel (where they won the Cougar Unplugged band competition). Articles about the Strange Things have been published in the Courier-Mail, Scene Magazine and the Southern Star newspaper. Their songs ranked at numbers 2 and 7 in mp3.com.au’s Alternative Country chart.
+
+          Their influences are legends such as Hank Williams, Johnny Cash and Townes Van Zandt; young guns like Uncle Tupelo, Wilco, Son Volt, 16 Horsepower, The Jayhawks; and the diamond-in-the-rough genius of Will Oldham and Songs:Ohia. This gives the Strange Things a sound that draws from these different styles, and also blurs the lines between country, folk, blues and rock.
+
+          The Strange Things released their self-titled debut album in November, 2002. It was completely self-produced and reflects well their broad range of influences. Among the 13 tracks is the raw, bluesy rock of Bottle of Whiskey; the Johnny Cash-like Sinner Man; the tense, moody Let It Rain; the swamp blues of Live Free; a slight flamenco edge to Cats & Dogs; and the more traditional country tear-jerker (as well as consistent live favourite) Broken Heart. The Strange Things’ original rhythm section departed soon after the album was finished but, in January 2003, André and Kyle started work on the follow-up in January.
+
+          Their second album, Follow the Sun (again entirely self-produced), was completed in March and is now available via the Strange Things’ website. For Follow the Sun, André knew that he wanted a more coherent album with a raw acoustic folk feel. Jodie’s contribution of violin, backing vocals, drums and mandolin helped to achieve this. André and Kyle divided the rest of the work between them, adding guitar and vocals, bass, drums, accordion, mandolin, and piano.
+
+          Greg McHugh joined the band just in time for the Strange Things’ first headline show (and Follow the Sun album launch) at Ric’s Bar on March 31st, 2003 (supported by the Vegas Kings). Rob Hawley was in the audience and subsequently became the fifth and final Strange Thing! Greg and Rob are both experienced musicians: Greg has a long history playing blues, and Rob is formerly of Gold Coast trio Toast. Together they have quickly formed an incredibly powerful and versatile rhythm section.
+
+          The five-piece line-up was debuted on April 6th, 2003, and has given the Strange Things a new confidence. They’re all very excited about the coming months, and have several projects on the boil, including a music video, a third album, a tour of Northern Queensland, and an accompanying documentary.
+        extra: "Brispop biography, archived 2008-08-16"
+      - key: "Release"
+        value: "The Strange Things (demo)"
+      - key: "Release"
+        value: "The Strange Things (LP)"
+      - key: "Release"
+        value: "Follow The Sun"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080816054540id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=290"
+        extra: "strangethingsmay03150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080816054540id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=290"
+        extra: "Archived 2008-08-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824233144id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=290"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090921092739id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=290"
+        extra: "Archived 2009-09-21"

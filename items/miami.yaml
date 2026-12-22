@@ -1,7 +1,7 @@
 items:
   - name: "Miami"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "miami-artwork.jpg"
         extra: "Release artwork for Costume of Sand"
       - key: "Attachment-source-url"

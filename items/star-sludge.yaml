@@ -1,7 +1,72 @@
 items:
   - name: "Star Sludge"
-    extra: "BMG catalogue credit: Star Sludge"
+    extra: "Punk band."
     properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Punk"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Sally Cooper"
+        extra: "Drums"
+      - key: "Member"
+        value: "Cal Crilly"
+        extra: "Vocals"
+      - key: "Member"
+        value: "Troy Farrell"
+        extra: "Bass"
+      - key: "Member"
+        value: "Doug Mohr"
+        extra: "Guitar"
+      - key: "Management"
+        value: "Self-managed."
+      - key: "URL"
+        value: "http://www.myspace.com/starsludge"
+        extra: "Historical link: Star Sludge at Myspace"
+      - key: "URL"
+        value: "http://www.mp3.com.au/starsludge"
+        extra: "Historical link: Star Sludge at mp3.com.au"
+      - key: "Brispop-artist-id"
+        value: "741"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=741"
+      - key: "Biography"
+        value: |-
+          Star Sludge is a 4 piece pop punk something.
+
+          Going since 2004.
+
+          We cover Baudelaire by Trail of the Dead and Slide by a mid 90’s NZ band called Superette.
+
+          Cal does vocals and guitar/keyboard.
+
+          Was in Escape from Toytown, Acid World, Mr. Bastard, Queer, Mortis, Surly Girls and Act in the 80’s.
+
+          Doug does guitar and was in Escape from Toytown 95-96.
+
+          Sally drums and was in Black Athena.
+
+          Troy is on bass and was in Pollen and Mickeyflip in the ‘90’s.
+
+          All members are in Alien Virus, our part time band except Sally.
+        extra: "Brispop biography, archived 2008-07-31"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080731033843id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=741"
+        extra: "God is saying Remember the holiday in Vona VonaCD.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080731033843id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=741"
+        extra: "Archived 2008-07-31"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823204407id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=741"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090923082729id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=741"
+        extra: "Archived 2009-09-23"
       - key: "Category"
         value: "Release"
       - key: "Source-site"

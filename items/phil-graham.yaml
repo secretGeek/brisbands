@@ -1,0 +1,46 @@
+items:
+  - name: "Phil Graham"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Management"
+        value: "Coffee Bean Records coffeebeanrecords.com"
+      - key: "URL"
+        value: "http://www.coffeebeanrecords.com"
+        extra: "Historical link: Coffee Bean Records"
+      - key: "Brispop-artist-id"
+        value: "943"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=943"
+      - key: "Biography"
+        value: |-
+          The members of Phil Graham Band have played together on and off for over 25 years.
+
+          Reunion is the band's first album in 15 years, and the first they have done entirely for themselves. Phil and the band have worked together and separately on some of Australia's best known albums, soundtracks, and advertisements.
+
+          The lead guitarist, Tim Gaze, is one of Australia's finest, first rising to fame in Stonehenge at the age of 14. He's played at the top of Australian music ever since, with Ariel, Rose Tattoo, Air Supply, Tamum Shud, and recently toured with Jimmy Barnes.
+
+          Peter (Willy) Willersdorf has played bass at the forefront of the Australian music scene since the late 70s, playing with Gyan, The Dukes, and Solid Citizens to name a few.
+
+          Steve Roy (drums and vocals) has been in the footlights for more than 30 years, playing with Edge City, The Fargen Brothers, Skin Game, Barry Charles and the Last Resort, and the Steve Tibbet Band.
+
+          After 20 something years of making music for records, shows, advertisements, movies, and television, Phil has a day job as a University Professor.
+        extra: "Brispop biography, archived 2009-09-19"
+      - key: "Release"
+        value: "Reunion"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090919031023id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=943"
+        extra: "p3 acousic on table pic_250 pix w.png"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829072422id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=943"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080829072526id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=943"
+        extra: "Archived 2008-08-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919031023id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=943"
+        extra: "Archived 2009-09-19"

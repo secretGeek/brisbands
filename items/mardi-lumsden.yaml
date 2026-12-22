@@ -1,0 +1,71 @@
+items:
+  - name: "Mardi Lumsden"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Dave Callanan"
+        extra: "Mandolin"
+      - key: "Member"
+        value: "Anthony Lawrence"
+      - key: "Member"
+        value: "Jane McEniery"
+      - key: "Member"
+        value: "Andrew Pennay"
+        extra: "Melodica"
+      - key: "Member"
+        value: "Kenji Uranishi"
+      - key: "Management"
+        value: "self managed / Wallflower Records"
+      - key: "URL"
+        value: "http://www.mardilumsden.com"
+        extra: "Historical link: Mardi Lumsden Site"
+      - key: "URL"
+        value: "http://www.myspace.com/mardilumsdenmusic"
+        extra: "Historical link: Mardi Lumsden's Myspace"
+      - key: "Brispop-artist-id"
+        value: "868"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=868"
+      - key: "Biography"
+        value: |-
+          Mardi Lumsden is a singer–songwriter from Brisbane, Australia. She has been playing around Brisbane in various forms for six years.
+
+          Mardi’s music is acoustic / pop / folk and is simple, truthful and tells stories. She likes telling stories using instruments like the melodica or banjo-mandolin that she has picked up on her travels.
+
+          Mardi released her long awaited debut EP Going is Finding in Brisbane in June 2007, as well as a new indie record label called Wallflower Records that she co-owns with fellow music lover Catriona MacIvor.
+
+          Going is Finding has received rave reviews in local press with one critic calling it, “A cute little package of folk, acoustic and pop telling life stories through the eyes of a child... but with the mature, sorrowful voice of Mardi Lumsden.” (Rave Magazine)
+
+          Another saying, “She has something special that was previously untapped in the current market.” (www.thetransitlounge.com.au)
+
+          Going is Finding reached #5 on the 4ZZZfm Radio Most Played New Releases chart and also did well on the TripleJ Radio Unearthed charts.
+
+          The Rising Seas include Andrew Pennay (The Australian Voices), David Callanan (Cloud Run, The Hopesmiths Project), Jane McEniery (Doch), and Anthony Lawrence (Rialto Decibel Choir, Hanabi).
+
+          2008 started with a bang for Mardi with a mini international tour and performances in London and Dublin.
+
+          A lover of live music, Mardi has worked in the music street press and has written a thesis on its workings. She currently does a spot on ABC local radio on the Brisbane music scene. She is also a journalist and teaches rhythmic gymnastics.
+
+          For more information email hello@mardilumsden.com
+
+          Going is Finding is out now through Wallflower Records and is available from Rocking Horse Records, Brisbane and Polyester Records, Fitzroy.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Going is Finding"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916225745id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=868"
+        extra: "mardi250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916225745id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=868"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925134001id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=868"
+        extra: "Archived 2009-09-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925134030id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=868"
+        extra: "Archived 2009-09-25"

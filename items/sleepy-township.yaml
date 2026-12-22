@@ -1,7 +1,7 @@
 items:
   - name: "Sleepy Township"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "sleepy-township-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://sleepytownship.bandcamp.com/community"

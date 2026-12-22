@@ -3,10 +3,6 @@ items:
     properties:
       - key: "Category"
         value: "Band"
-      - key: "Source"
-        value: "DF tree of Brisbane bands"
-      - key: "Based in"
-        value: "Brisbane"
       - key: "Member"
         value: "Malcolm Brown"
       - key: "Member"
@@ -15,3 +11,49 @@ items:
         value: "Brian L'Huillier"
       - key: "Member"
         value: "Phil Slade"
+        extra: "Keyboards"
+      - key: "Management"
+        value: "Liz Buchanan (0401) 884 559"
+      - key: "URL"
+        value: "http://www.glistentwine.com"
+        extra: "Historical link: Glistentwine Site"
+      - key: "Brispop-artist-id"
+        value: "340"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=340"
+      - key: "Biography"
+        value: |-
+          "…Then the pure comes into view, the priceless arrives right on cue."
+
+          A voice of delicacy and power drives this new Brisbane collaboration. Singer-songwriter Liz Buchanan and producer Phil Slade (Propane) met in the land of theatrical music scores while wearing their other hats (she as actor, he as composer). They joined forces with the very smooth Brian L'Huillier (The Daybridges) and bassman Malcolm Brown (Swing'n Lounge) to delve into some rich, jazz-infused, atmospheric pop soul-searching.
+
+          GLiStENtWiNE blur the boundaries of creative expression. It's not just about being hip and making new friends; it's about the relationship between laptops and vintage keyboards, samples and tube amplifiers, poetry and fashion…and above all, a good song.
+
+          GLiStENtWiNE launched their debut self-titled EP at the Healer along with an exhibition of paintings by established artist Jacinta Stewart inspired by the band's lyrics.
+
+          The 5-track taster meshes vocal depth with a broad spectrum incorporating spacious bass tracks, bluesy pop, soothing guitar jangle and sparkling, string-laden melodic moments.
+
+          Beautiful, insightful, genuine. Immediate, yet timelessly stylish.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "GLiStENtWiNE (EP)"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916225029id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=340"
+        extra: "glistentwine200.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822164545id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=340"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822164701id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=340"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916225029id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=340"
+        extra: "Archived 2009-09-16"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Based in"
+        value: "Brisbane"

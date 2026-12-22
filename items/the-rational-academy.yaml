@@ -1,7 +1,7 @@
 items:
   - name: "The Rational Academy"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "the-rational-academy-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://therationalacademy.bandcamp.com/"

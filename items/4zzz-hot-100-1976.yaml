@@ -2,8 +2,8 @@ items:
   - name: "4ZZZ Hot 100 1976"
     properties:
       - key: "Category"
-        value: "4ZZZ Hot 100"
-      - key: "topic"
+        value: "Music-poll"
+      - key: "Topic"
         value: "4ZZZ"
       - key: "Source"
         value: "4ZZZ"
@@ -809,3 +809,9 @@ items:
       - key: "Chart-Band"
         value: "JJ Cale"
         extra: "100"
+      - key: "Music-poll-series"
+        value: "4ZZZ Hot 100"
+  - name: "4ZZZ Hot 100"
+    properties:
+      - key: "Poll"
+        value: "4ZZZ Hot 100 1976"

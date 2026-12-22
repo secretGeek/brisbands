@@ -1,7 +1,7 @@
 items:
   - name: "The Clouds"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "the-clouds-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://au.rollingstone.com/music/music-news/the-clouds-penny-century-30th-anniversary-tour-38825/"

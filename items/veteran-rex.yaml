@@ -1,0 +1,60 @@
+items:
+  - name: "Veteran Rex"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "JB Lewis"
+        extra: "Backing Vocals, Guitar"
+      - key: "Member"
+        value: "Matt Lye"
+        extra: "Backing Vocals, Bass, Guitar"
+      - key: "Member"
+        value: "Stevie Robin"
+        extra: "Drums, Keyboards, Vocals"
+      - key: "Website"
+        value: "http://www.veteranrex.com"
+        extra: "Historical link: Official Veteran Rex Website"
+      - key: "URL"
+        value: "http://www.myspace.com/veteranrex"
+        extra: "Historical link: Veteran Rex on Myspace"
+      - key: "Brispop-artist-id"
+        value: "611"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=611"
+      - key: "Biography"
+        value: |-
+          Rarely do bands come along with the right mix of purpose and passion to lift their music out of the humdrum and onto a higher plane. Veteran Rex is one such band.
+
+          Three musicians from vastly different backgrounds have crafted a batch of fresh and different songs and now they are ready to share the Veteran Rex experience with the release of their new EP and an honest and powerful live show.
+
+          The newly self titled EP was recorded in the dusty farming town of Gatton, west of Brisbane, in Stevie’s home studio, and mastered by Don Bartley at 301 Studios in Sydney.
+
+          Combine a drummer with a Masters degree in classical composition, throw in a guitarist who has dedicated his years to early blues, add a bass player with punk roots who’s passionate playing is enough to fuel any band, and, finally, give them some very classy songs… that’s Veteran Rex.
+
+          The music that results is a joyous fusion of classic sounds, purposeful pop and contemporary rock with its own distinctive attitude and voice.
+
+          You can hear the Byrds, The Band, the Beatles and the Blues but mostly you can hear three accomplished musicians exploring their music and themselves to produce their own distinctive sound.
+
+          Veteran Rex are a band of singer songwriters to whom good music is everything. The passion and integrity of their songs fuels their foray into the business and this is one band that will always disdain the glitter and go for the guts.
+
+          By Veteran Rex and Steve Stockwell © 2006
+        extra: "Brispop biography, archived 2008-08-18"
+      - key: "Release"
+        value: "Self Titled EP"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080818003442id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=611"
+        extra: "photo1_lge.jpeg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080818003442id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=611"
+        extra: "Archived 2008-08-18"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080825045312id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=611"
+        extra: "Archived 2008-08-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080825045638id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=611"
+        extra: "Archived 2008-08-25"

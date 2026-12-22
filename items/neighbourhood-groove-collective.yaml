@@ -1,7 +1,7 @@
 items:
   - name: "Neighbourhood Groove Collective"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "neighbourhood-groove-collective-artwork.jpg"
         extra: "Release artwork for Volume 1"
       - key: "Attachment-source-url"

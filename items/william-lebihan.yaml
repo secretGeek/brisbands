@@ -1,0 +1,53 @@
+items:
+  - name: "William Lebihan"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "William Lebihan"
+      - key: "Management"
+        value: "Post: PO Box 30, Chermside South, Qld 4032"
+      - key: "URL"
+        value: "http://www.williamlebihan.com"
+        extra: "Historical link: William Lebihan Site"
+      - key: "URL"
+        value: "http://www.mp3.com.au/williamlebihan"
+        extra: "Historical link: William Lebihan page at mp3.com.au"
+      - key: "Brispop-artist-id"
+        value: "199"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=199"
+      - key: "Biography"
+        value: |-
+          Brisbane’s hunger for quality music has produced yet another fine talent in William Lebihan who released his debut album Coconut Milk in May 2002.
+
+          Whether it's been on a JJJ hard-rock compilation or an easy listening jazz ensemble, William Lebihan has been treading the music industry boards for years. His brand of song-oriented pop is proving to be a hit with live audiences and radio as he impresses with his heartfelt songwriting and outstanding live show.
+
+          Starting out in Brisbane heavy rock band Pharaoh's Playground as a teenager, William released two EPs, Forked Tongue and Latitude which received support from JJJ including the inclusion of Forked Tongue on their Thirteen compilation. Pharaoh's Playground were well received with national touring and interest from many facets of the industry.
+
+          In 2000, William left Pharaoh's Playground to pursue his solo career, forming a 7 piece band to aid in live performances and writing songs which have pricked the attention of many in the industry.
+
+          While writing and tracking the album and new single Where Is Your Love, William took some time out to support some of the country’s top musicians including Joe Camilleri, Mick Hart and Things of Stone & Wood.
+
+          With radio already picking up on the single (including airplay on JJJ and MMM) and a national tour planned for mid 2002, Australia is only just beginning to taste the fruits of a life-long journey that has only just begun.
+        extra: "Brispop biography, archived 2009-09-17"
+      - key: "Release"
+        value: "Where is Your Love?"
+      - key: "Release"
+        value: "Coconut Milk"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090917005520id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=199"
+        extra: "wlebihan150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822180627id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=199"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822180709id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=199"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090917005520id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=199"
+        extra: "Archived 2009-09-17"

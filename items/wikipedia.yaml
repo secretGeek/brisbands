@@ -6,6 +6,9 @@ items:
       The related group [Wikipedia - Category: Musical groups from Queensland](https://en.wikipedia.org/wiki/Category:Musical_groups_from_Queensland) is also worth exploring.
 
       It's particularly helpful that Wikipedia is clear about the rights associated with images that it hosts.
+    properties:
+      - key: "Category"
+        value: "Source"
   - name: "Big Day Out"
     properties:
       - key: "Source"

@@ -29,7 +29,7 @@ items:
         value: "419"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_release&artistID=207&releaseID=419"
-      - key: "attachment"
+      - key: "Attachment"
         value: "KMsomethingnothing70.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090925190002id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=207"

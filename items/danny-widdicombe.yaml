@@ -1,0 +1,69 @@
+items:
+  - name: "Danny Widdicombe"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Danny Widdicombe"
+        extra: "Guitar, Vocals"
+      - key: "Management"
+        value: "Self-managed."
+      - key: "URL"
+        value: "http://www.myspace.com/dannywiddicombe"
+        extra: "Historical link: Danny Widdicombe's MySpace"
+      - key: "URL"
+        value: "http://www.brispop.com/artists/index.cfm?action=dsp_bio&artistID=426"
+        extra: "Historical link: Dangerbird Brispop Profile Page"
+      - key: "Brispop-artist-id"
+        value: "569"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=569"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=300"
+        extra: "Live Photos: Danny Widdicombe + Jackie Marshall @ Livespark, 22 July 2007"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=275"
+        extra: "Livespark Photos 2006"
+      - key: "Biography"
+        value: |-
+          Danny Widdicombe is a loving husband and Father of two. He’s also obsessed with music and has recently won a battle against cancer, which lasted ten years.
+
+          Two years ago, Danny underwent a life threatening bone marrow transplant to defeat the leukaemia he was diagnosed with at the age of 19. Whilst in recovery at his home in Brisbane, Danny wrote and recorded an album of songs dealing with the experience entitled The Transplant Tapes.
+
+          “Music has enormous healing powers”, says Danny, who took his guitar into the isolation room and sang mantras throughout his stay in hospital.
+
+          During his recovery, Danny has been playing lead guitar with local singer songwriter Andrew Morris and has just played two critically acclaimed shows as Bernard Fanning’s lead guitar player at the Tivoli in Brisbane. He also has a band called Dangerbird who recently rocked the house at the 14th annual Brisbane Blues Festival.
+
+          “I’ve just turned 30 and I’m playing music full time, I’ve beaten cancer and I’ve got a beautiful family - I’m a very lucky man” beams Danny.
+
+          Danny’s past includes playing at the Livid Festival, the Para Olympics in 2000, supporting the likes of Paul Kelly, Bernard Fanning, Kasey Chambers, Pete Murray, the Angels and winning the national JJJ remix competition (loves his protools). He’s also played on some mates’ albums like Karl Broadie, and Andrew Morris.
+
+          The Transplant Tapes will be released in September 2006.
+
+          Select Discography: Danny Widdicombe has also performed on the following recordings: Danny Widdicombe - “Futurotica” 2000 Karl Broadie - “Nowhere Now Here” 2001 George’s Bush - “Evil Little Man” 2004 Andrew Morris - “Little By Little” 2004 Chris Brady - “Mexican Eyes” 2005 Dangerbird - “Dangerbird” 2006 The Bowls Club - “”The Bowls Club” 2006
+        extra: "Brispop biography, archived 2008-07-19"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080719182415id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=569"
+        extra: "2006widdicombe260.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080719182415id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=569"
+        extra: "Archived 2008-07-19"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919082151id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=569"
+        extra: "Archived 2009-09-19"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919082255id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=569"
+        extra: "Archived 2009-09-19"
+  - name: "Dangerbird"
+    properties:
+      - key: "Member"
+        value: "Danny Widdicombe"
+        extra: "Guitar, Vocals"
+  - name: "Livid (1997)"
+    properties:
+      - key: "Band"
+        value: "Danny Widdicombe"

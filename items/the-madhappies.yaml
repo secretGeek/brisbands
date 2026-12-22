@@ -1,0 +1,65 @@
+items:
+  - name: "The Madhappies"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Jerry Barnes"
+        extra: "Drums, Percussion"
+      - key: "Member"
+        value: "Josh Birtles"
+        extra: "Backing Vocals, Guitar, Vocals"
+      - key: "Member"
+        value: "Paul Carbine"
+        extra: "Guitar, Vocals"
+      - key: "Member"
+        value: "Jackie Horsey"
+        extra: "Backing Vocals, Bass"
+      - key: "Member"
+        value: "Nina Best"
+        extra: "Keyboards"
+      - key: "Management"
+        value: "Self-managed."
+      - key: "Website"
+        value: "http://madhappies.com/"
+        extra: "Historical link: Madhappies Official Site"
+      - key: "URL"
+        value: "http://myspace.com/themadhappies"
+        extra: "Historical link: Madhappies MySpace"
+      - key: "URL"
+        value: "http://www.last.fm/music/The+Madhappies"
+        extra: "Historical link: last.fm"
+      - key: "Brispop-artist-id"
+        value: "594"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=594"
+      - key: "Biography"
+        value: |-
+          With a brow raising blend of exotic rhythms and spaghetti western twang, The Madhappies infected the local music scene with their tight pants, modern haircuts and suggestive lyrics.
+
+          After an extended hiatus from the Brisbane music scene, and an unholy encounter with the archangel Gabriel, Paul Carbine (guitar/vox) decided it was time to get back to what he did best - creating good music; so in early 2005 Paul called his friend Jerry Barnes (drums) who along with his friend Josh Birtles (bass) have been a tight rhythm section since school music class.
+
+          Paul anxiously asked them if they'd be interested in forming a band, and to his delight the two were more than happy to rock with him and so The Madhappies were born.
+
+          After a few serendipitous events, The Madhappies went from lounge room to the stage to the studio and now finally back to the stage on their mythical journey to deliverance.
+
+          They have just released their debut long play Bad Motivator, an album worthy of high praise and accolades. With a variety of songs ranging from the heartfelt ballad to the soaring epic, this album is a must for any music enthusiast.
+        extra: "Brispop biography, archived 2008-08-08"
+      - key: "Release"
+        value: "Bad Motivator"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080808153710id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=594"
+        extra: "ACF1582.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080808153710id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=594"
+        extra: "Archived 2008-08-08"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824110153id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=594"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824110507id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=594"
+        extra: "Archived 2008-08-24"

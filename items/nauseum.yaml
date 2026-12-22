@@ -1,0 +1,41 @@
+items:
+  - name: "Nauseum"
+    extra: "Metal band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Metal"
+        extra: "Mentioned in biography text"
+      - key: "Brispop-artist-id"
+        value: "930"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=930"
+      - key: "Biography"
+        value: |-
+          Nauseum is a progressive/hard metal band young in age, but mature in musical technicality and brilliance. With each member bringing their own personal approach and style to the table, Nauseum is a band rich in diversity and experience, yet unified in it's goal to producing original and creative balls-to-the-ceiling music.
+
+          Having recently parted way with long-time drummer Kasper Simonsen due to musical difference, the Ultimate Bearded drumming styles of Major Tom Kidd, of The Rogues and Bear Challenge fame, have been appropriately selected as replacement. Along side the original band members; Sam Jarousek - Vocals, Darcy Adam - Lead Guitar, Tom Hawthorne - Rhythm Guitar and Alex Patterson - Bass, the band is well on it's way to finalising its songs for a full album length recording later this year following the release of a demo from early 2007.
+
+          With various performances and gigs in and around Brisbane lined up, be sure to keep your ears and eyes open for an opportunity to catch the band live, as the shows are full of extreme quality metal (surprisingly enough), humorous anecdotes, a live show that will leave jaws on the floor and a shitload of mother punching.
+
+          So spread the word and keep tuned because these five strapping young lads and their wonderful band called Nauseum are ready to stroke your musical clitoris in ways you have never imagined and generally fuck shit up.
+
+          Bon Appetite!
+        extra: "Brispop biography, archived 2008-07-24"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080724031345id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=930"
+        extra: "2007-10-09Nauseum027b.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080724031345id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=930"
+        extra: "Archived 2008-07-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823011905id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=930"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823011944id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=930"
+        extra: "Archived 2008-08-23"

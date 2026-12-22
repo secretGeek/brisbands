@@ -3,14 +3,71 @@ items:
     properties:
       - key: "Category"
         value: "Band"
+      - key: "Member"
+        value: "Gillian Bright"
+        extra: "Keyboards"
+      - key: "Member"
+        value: "Quentin Brown"
+        extra: "Keyboards"
+      - key: "Management"
+        value: "Quentin Brown"
+      - key: "Management"
+        value: "Post: c/o PO Box 7165, East Brisbane, QLD, Australia 4169"
+      - key: "URL"
+        value: "http://www.loveless.com.au"
+        extra: "Historical link: Loveless Site"
+      - key: "URL"
+        value: "http://www.genshen.net"
+        extra: "Historical link: Genshen Site"
+      - key: "URL"
+        value: "http://www.flyseaplane.com/qb/airtraffic.wax"
+        extra: "Historical link: Audio link: stream of Air Traffic Controller"
+      - key: "URL"
+        value: "http://www.flyseaplane.com/qb/goodbye.wax"
+        extra: "Historical link: Audio link: stream of Goodbye"
+      - key: "URL"
+        value: "http://www.flyseaplane.com/qb/icandance.wax"
+        extra: "Historical link: Audio link: stream of I Can Dance"
+      - key: "Brispop-artist-id"
+        value: "387"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=387"
+      - key: "Biography"
+        value: |-
+          Named after their favourite My Bloody Valentine record, Loveless started out as a side project for Quentin & Gillian of popular Australian synth-pop-rock band Genshen (www.genshen.net).
+
+          Loveless was formed from a need for Quentin and Gillian to explore their shoegazey roots more thoroughly, but with a catch... using their current instrument of choice, vintage keyboards!
+
+          In fact, the duo have claimed to have invented a new style - they call it "electro-gaze"... a minimalist new wave style with shoegazey stylings - loveless is a melting pot of 80s new wave and 90s shoegazey stylings...
+
+          Loveless has quickly moved from a kitschy obsession unveiled at parties to being a serious venture playing the hippest venues in their home town of Brisbane, and generating a lot of interest.
+
+          To look at playing live, Loveless are an alien landscape of synths, a drum machine, pedals, innumerable leads and two very busy musos! The duo aim to play everything organically in the live context.
+
+          Loveless have released a live recording of 6 songs.
+        extra: "Brispop biography, archived 2009-09-17"
+      - key: "Release"
+        value: "Live June 2004"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090917000320id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=387"
+        extra: "loveless250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822142615id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=387"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822142841id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=387"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090917000320id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=387"
+        extra: "Archived 2009-09-17"
       - key: "Source"
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
-      - key: "Member"
-        value: "Quentin Brown"
-      - key: "Member"
-        value: "Gillian Bright"
   - name: "BNE - The Definitive Archive (Compilation)"
     properties:
       - key: "Band"

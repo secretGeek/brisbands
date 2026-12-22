@@ -1,7 +1,7 @@
 items:
   - name: "Sidewinder"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "sidewinder-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://historyofaussiemusic.blogspot.com/2013/11/sidewinder.html"

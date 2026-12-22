@@ -1,7 +1,7 @@
 items:
   - name: "4 Horse Town"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "4-horse-town-artwork.jpg"
         extra: "Release artwork for A Horse By Any Other Name"
       - key: "Attachment-source-url"

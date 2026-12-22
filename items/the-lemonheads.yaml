@@ -1,7 +1,7 @@
 items:
   - name: "The Lemonheads"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "the-lemonheads-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://www.nme.com/news/music/lemonheads-new-album-varshonsii-yo-la-tengo-cover-2399764"
@@ -21,7 +21,7 @@ items:
       - key: "Wikipedia-url"
         value: "https://en.wikipedia.org/wiki/The_Lemonheads"
         extra: "Source: Wikidata https://www.wikidata.org/wiki/Q166006"
-      - key: "website"
+      - key: "Website"
         value: "http://www.thelemonheads.net/"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/58a53082-a629-4ff1-a44d-7492d6f6e8fb (matched: shared member nic dalton)"
       - key: "Spotify-url"

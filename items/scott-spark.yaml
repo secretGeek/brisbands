@@ -1,0 +1,57 @@
+items:
+  - name: "Scott Spark"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Scott Spark"
+        extra: "Piano"
+      - key: "Management"
+        value: "Self-managed."
+      - key: "Website"
+        value: "http://www.scottspark.com"
+        extra: "Historical link: Scott Spark Official Site"
+      - key: "URL"
+        value: "http://www.myspace.com/scottspark"
+        extra: "Historical link: Scott Spark's MySpace"
+      - key: "Brispop-artist-id"
+        value: "542"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=542"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=283"
+        extra: "Sparklife"
+      - key: "Biography"
+        value: |-
+          “He turns a conversation into a study of upbeat chord progressions … he shows his knack for emotion … the start of something big.” - Erik Jensen, Sydney Morning Herald
+
+          “What a beautiful song. And an amazing voice, too." - Caroline Tran, triple j
+
+          Does the world really need another piano bar crooner? Either way, Scott Spark's not raising his hand for the job. Instead, he prefers writing songs about being young, curious, upbeat and crestfallen.
+
+          Scott Spark began playing piano at age three. At times, lessons were straight-up perfunctory; other times, they were a playful distraction from everything else. By age 15, though, he left sheet music and exams behind, and followed intuition: songwriting was the way to go.
+
+          Now, as friends pack-up and leave, get married and assume full-time work, Scott’s taken stock and decided he’s done procrastinating.
+
+          His songs are quirky and sensitive; spare but charismatic. Scenes from a Paul Thomas Anderson or Spike Jonze movie perhaps. With a natural intuition for melody and a dark, inventive sense of humour, Scott has no need for window-dressing. Think Randy Newman, for a new set of folk.
+
+          Recording for his debut EP Wet Behind the Ears began mid-2006 at the Queensland Orchestra Studios, in West End, Brisbane. Using an old Wurltizer keyboard and Steinway grand, Scott and sound engineer Emerson Bavinton (Chris Pickering, Dan Parsons, Kate Bradley, Gorgeous, Liam Griffin, Kelt, Butcher Birds, Gentle Ben and his Sensitive Side, Genshen, Brindle, etc.) captured live and intimate performances.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Wet Behind the Ears"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916235645id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=542"
+        extra: "ACF56D.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824142210id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=542"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824142248id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=542"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916235645id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=542"
+        extra: "Archived 2009-09-16"

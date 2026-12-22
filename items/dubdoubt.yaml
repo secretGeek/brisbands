@@ -1,0 +1,96 @@
+items:
+  - name: "Dubdoubt"
+    extra: "Hip-hop band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Hip-hop"
+        extra: "Mentioned in biography text"
+      - key: "URL"
+        value: "http://www.dubdoubt.com/"
+        extra: "Historical link: Dubdoubt Site"
+      - key: "URL"
+        value: "http://www.myspace.com/dubdoubt"
+        extra: "Historical link: Dubdoubt's MySpace"
+      - key: "Brispop-artist-id"
+        value: "444"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=444"
+      - key: "Biography"
+        value: |-
+          Dubdoubt's sunshine sounds blossomed after a humble beginning as a bedroom hip-hop collective.
+
+          Kiwi Hayden Andrews eyes met those of guitarist John Ruggles across a room at a 21st birthday party in 2001.
+
+          The pair were joined by John’s brother Meetch on bass and, with Hayden on drums, began to lay Dubdoubt’s funky foundations.
+
+          Fellow Aotearoan Nic Ramsden arrived in August 2003 to compliment the three piece with his skin-beatin’ skills and in doing so freed up Hayden to concentrate on singing, songwriting, synth and samples.
+
+          Many gigs followed and as the boys’ original song catalogue increased so did their musical ambition, which eventually saw the addition of a horn section to further flesh out the sound.
+
+          After a few personnel changes the original four found like minds in saxophonist Westy (Euan Gray) and trumpeteer Disco Skaar (Darren).
+
+          With their powers combined and influences pooled, Dubdoubt’s sound settled into a smooth blend of dub, funk, jazz, hip hop and reggae with entirely original overtones.
+
+          Fat bass from a skinny player and driving drums anchor punchy horns, dreamy guitars and catchy vocal melodies.
+
+          Their positive ethos finds its way into the music and influences come from both sides of the Tasman, resulting in a distinctly Australasian style.
+
+          The Dubdoubt sound has wide appeal, evident in the variety of gigs and venues the hard-working sextet have played.
+
+          They pride themselves on being able to keep pace with the mood of the crowd; from party party to chilled out and everything in between.
+
+          Dubdoubt have performed at many Brisbane clubs and venues and have also ventured interstate to NSW on tours of duty.
+        extra: "Brispop biography, archived 2009-09-19"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090919022925id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=444"
+        extra: "2006dubdoubt250_2.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822212901id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=444"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080822212951id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=444"
+        extra: "Archived 2008-08-22"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919022925id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=444"
+        extra: "Archived 2009-09-19"
+  - name: "4ZZZ Hot 100 2004"
+    properties:
+      - key: "Chart-Band"
+        value: "Dubdoubt"
+        extra: "87"
+  - name: "4ZZZ Hot 100 2005"
+    properties:
+      - key: "Chart-Band"
+        value: "Dubdoubt"
+        extra: "19"
+  - name: "4ZZZ Hot 100 2006"
+    properties:
+      - key: "Chart-Band"
+        value: "Dubdoubt"
+        extra: "23"
+      - key: "Chart-Band"
+        value: "Dubdoubt"
+        extra: "31"
+  - name: "4ZZZ Market Day (21 October 2006)"
+    properties:
+      - key: "Band"
+        value: "Dubdoubt"
+  - name: "Big Day Out (Gold Coast, 2007)"
+    properties:
+      - key: "Band"
+        value: "Dubdoubt"
+        extra: "Hot House, scheduled 11:00 am"
+  - name: "Sunshine And Scenery"
+    properties:
+      - key: "Band"
+        value: "Dubdoubt"
+  - name: "Too Many Days [EP]"
+    properties:
+      - key: "Band"
+        value: "Dubdoubt"

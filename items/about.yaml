@@ -1,0 +1,8 @@
+items:
+  - name: "About"
+    extra: "Brisbands (currently brisbands.secretGeek.net) is intended to be a thorough catalogue of Brisbane indie culture, respectfully indexing and preserving all available sources. It's primarily maintained by Leon Bambrick."
+    properties:
+      - key: "Website"
+        value: "https://brisbands.secretGeek.net"
+      - key: "Category"
+        value: "Meta"

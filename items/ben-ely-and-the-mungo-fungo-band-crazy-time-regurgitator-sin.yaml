@@ -18,6 +18,6 @@ items:
         value: "https://regurgitator.bandcamp.com"
       - key: "Source-url"
         value: "https://regurgitator.bandcamp.com/track/ben-ely-and-the-mungo-fungo-band-crazy-time"
-      - key: "Song"
+      - key: "Track-name"
         value: "BEN ELY AND THE MUNGO FUNGO BAND - Crazy Time"
         extra: "Track 1"

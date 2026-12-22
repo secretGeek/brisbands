@@ -1,0 +1,76 @@
+items:
+  - name: "The Radio Dolls"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Danny Alder"
+        extra: "Bass"
+      - key: "Member"
+        value: "Todd Bennett"
+        extra: "Guitar, Vocals"
+      - key: "Member"
+        value: "Melissa Greensill"
+        extra: "Drums"
+      - key: "Website"
+        value: "http://www.radiodolls.brispop.com"
+        extra: "Historical link: Official Radio Dolls Site"
+      - key: "Brispop-artist-id"
+        value: "2"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=2"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=159"
+        extra: "Goodbye, Dolly: The Radio Dolls Stick a Fork in It"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=56"
+        extra: "doogle CD launch (with Radio Dolls and Shutterspeed)"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=53"
+        extra: "Pop Factory, Transcontinental Hotel, 09 May 2001"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=30"
+        extra: "Pop Factory, Transcontinental Hotel, 21 March 2001"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=8"
+        extra: "Radio Dolls - If You Want Me"
+      - key: "Biography"
+        value: |-
+          This band broke up in January 2002
+
+          There are a hell of a lot of bands out there, and only a certain number of influences they draw from. The trick is to transcend those influences and mark out your own territory.
+
+          Brisbane three-piece Radio Dolls did just that.
+
+          Although still borrowing selectively from their record collections, there's something about Radio Dolls' hummable guitar cranked pop tunes that disguises their immediate lineage.
+
+          Their songs reflect an emphasis on lyrics being more than just throwaway lines. They weave uncluttered confessional tales of love, loss and longing. There is an honesty in their observations, deceptive simplicity to their melodies and a contagious energy in their execution.
+
+          Radio Dolls' raw brand of pub-sonic pop casts a boisterous signal blending driving guitar, punchy bass and frenetic drums. And, whilst a lot of bands strive and fail to live up to larger-than-life pretensions, Radio Dolls prefer the charm of more down-to-earth pursuits. Theirs are songs about scribbled notes left on the kitchen table, watching football on Saturday afternoons, and that first romp in the back seat of a car - suburban hymns and domestic poetry. Stuff we can all relate to.
+
+          The Radio Dolls called it a day in early 2002 for logistical reasons, as band members each live in different states (Todd in Melbourne, Mel in Byron Bay and Danny in Brisbane). However, their recordings are still available - and are now officially collectible!
+
+          "Pop music is all about connecting in a naive kind of way without too much intellectual baggage. We'd like to think that anybody could dig this stuff." - Todd.
+        extra: "Brispop biography, archived 2008-08-05"
+      - key: "Release"
+        value: "If You Want Me"
+      - key: "Release"
+        value: "Vibe"
+      - key: "Release"
+        value: "Cool Young Thing / Wrecking Ball"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080805145130id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=2"
+        extra: "radiodolls.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080805145130id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=2"
+        extra: "Archived 2008-08-05"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824034437id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=2"
+        extra: "Archived 2008-08-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080824035832id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=2"
+        extra: "Archived 2008-08-24"

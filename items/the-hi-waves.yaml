@@ -1,7 +1,7 @@
 items:
   - name: "The Hi-Waves"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "the-hi-waves-artwork.jpg"
         extra: "Release artwork for Surf Punks"
       - key: "Attachment-source-url"

@@ -1,0 +1,427 @@
+items:
+  - name: "Turn It Up To 10"
+    extra: |-
+      `ex_king_john`, the creator of this site, is a music enthusiast who makes and shares bootleg recordings of every gig he attends, using binaural [in ear] mics.
+
+      Many of the recordings were shared on "Megaupload" and are no longer available, though I believe ex_king_john still has them and is willing to share them.
+
+      (I'd like to see them uploaded to archive.org, or released as albums at [[Brisbane Music Graveyard (Bandcamp)]])
+    properties:
+      - key: "Category"
+        value: "Source"
+      - key: "Website"
+        value: "https://turnitupto10.blogspot.com"
+      - key: "Previous-Website"
+        value: "http://turnitupto10parta.blogspot.com/"
+        extra: "(an archive of earlier posts originally stored on Last.fm)"
+      - key: "Author"
+        value: "ex_king_john"
+  - name: "Arbuckle at The Hanger (2011-02-26)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Belly's Birthday"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Belly's Birthday (2010)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+        extra: "a gig post naming this event"
+  - name: "Burst City"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Chopper Division at The Zoo (2010-06-19)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Custard at Meredith (2010-12-11)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Custard at The Hi-Fi (2011-02-06)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Custard at The Powerhouse (2011-09-17)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Custard at The Triffid (2015-12-12)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Dick Nasty at Burst City (2010-04-18)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Dick Nasty at The Step Inn (2008-10-24)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Dick Nasty at The Step Inn (2009-05-16)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Dick Nasty at The Waiting Room (2011-10-07)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Dick Nasty at The Waiting Room (2011-10-15)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Dick Nasty at Tym Guitars (2011-07-03)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Dollar Bar at Belly's Birthday (2010-02-26)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Dollar Bar at The X & Y Bar (2010-08-05)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Extrafoxx at Puppy Love (2011-02-25)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Extrafoxx at Ric's (2009-08-29)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Extrafoxx at The Beetle Bar (2011-08-19)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Gentle Ben & His Sensitive Side at The Hi-Fi (2009-10-10)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Gentle Ben & His Sensitive Side at The Hi-Fi (2009-12-26)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Gentle Ben & His Sensitive Side at The Hi-Fi (2011-02-06)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Gentle Ben & His Sensitive Side at The Powerhouse (2009-02-15)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Gentle Ben & His Sensitive Side at The Step Inn (2008-09-12)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Gentle Ben & His Sensitive Side at The X & Y Bar (2010-12-22)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Giants of Science at Belly's Birthday (2010-02-26)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Giants of Science at Ric's (2011-03-25)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Giants of Science at Sounds Of Spring (2009-09-26)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Giants of Science at The POW (2015-01-17)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Giants of Science at The Step Inn (2009-12-04)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Giants of Science at The Step Inn (2010-01-09)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Giants of Science at The Troubadour (2009-04-17)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Gin Club at The Valley Fiesta (2008-09-13)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Gin Club at The Zoo (2008-10-25)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Halfway at Big Day Out Gold Coast (2011-01-23)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Halfway at Island Ct Lane (2010-06-18)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Island Ct Lane"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Meredith"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Ninety-Nine at Ric's (2008-11-16)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Pangaea at Ric's Big Back Yard Festival (2011-03-26)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Puppy Love"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Regurgitator at The Hi-Fi (2011-02-06)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Ric's"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Roshambo at The Globe (2008-07-11)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Screamfeeder at The Hi-Fi (2011-02-06)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Sekiden at The Step Inn (2009-03-21)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Sekiden at The Zoo (2008-12-20)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Sounds Of Spring"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Stag at Woodland (2011-11-11)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Texas Tea at Ric's (2010-05-29)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Texas Tea at The Powerhouse (2012-04-01)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Texas Tea at The Troubadour (2008-10-17)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Texas Tea at The Valley Fiesta (2008-09-14)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Texas Tea at The X & Y Bar (2012-06-15)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Arena"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Beetle Bar"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Boat People at The Valley Fiesta (2008-09-13)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Clubhouse"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Globe"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Grates at The Arena (2008-10-03)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Grates at The Great Northern (2008-08-01)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Grates at The Hi-Fi (2011-07-01)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Grates at The RNA Show (2010-08-06)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Grates at The Troubadour (2008-06-24)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Grates at The Zoo (2007-12-11)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Great Northern"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Hanger"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Hi-Fi"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Judy"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Mess Hall at Splendour In The Grass (2010-08-01)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The POW"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Powerhouse"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Rational Academy at Island Ct Lane (2010-06-18)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Rational Academy at The Clubhouse (2009-12-18)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Rational Academy at The Judy (2008-09-11)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Rational Academy at The Step Inn (2009-11-27)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Rational Academy at The Step Inn (2010-04-01)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Rational Academy at The Troubadour (2008-08-23)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Rational Academy at The Waiting Room (2011-10-22)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Rational Academy at The Zoo (2008-08-15)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The RNA Show"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Sips at Burst City (2010-07-16)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Sips at The Step Inn (2007-11-10)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Sips at The Step Inn (2009-07-18)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Sips at The Step Inn (2009-09-05)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Sips at The Troubadour (2010-11-20)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Sips at The Waiting Room (2012-05-12)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Sips at Woodland (2011-02-05)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Step Inn"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Triffid"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Troubadour"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Waiting Room"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The X & Y Bar"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "The Zoo"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Tym Guitars"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Vegas Kings at The Hi-Fi (2009-10-10)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Vegas Kings at The Step Inn (2008-11-14)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Vegas Kings at The Step Inn (2010-09-18)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Vegas Kings at The Troubadour (2008-09-05)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "Woodland"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"
+  - name: "You Am I at Ric's Big Back Yard Festival (2011-03-26)"
+    properties:
+      - key: "Source"
+        value: "Turn It Up To 10"

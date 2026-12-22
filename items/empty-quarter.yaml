@@ -1,0 +1,56 @@
+items:
+  - name: "Empty Quarter"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Damian Moorhouse"
+      - key: "Member"
+        value: "Russell Napier"
+      - key: "Member"
+        value: "Brett Ross"
+      - key: "Member"
+        value: "David Walker"
+        extra: "Percussion"
+      - key: "URL"
+        value: "http://emptyquarter.iuma.com/"
+        extra: "Historical link: Empty Quarter @ IUMA"
+      - key: "Brispop-artist-id"
+        value: "44"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=44"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=54"
+        extra: "Pop Factory, Transcontinental Hotel, 16 May 2001"
+      - key: "Biography"
+        value: |-
+          Empty Quarter: 4 guys, 3 chords, 2 themes, 1 goal.
+
+          The guys?: Brett Ross sings, plays guitar and writes most of the tunes. He likes to hog the limelight because he thinks he's famous (all he did, however, was support Died Pretty and put out an album - we don’t have the heart to tell him that no one knows him yet). Damien Moorhouse plays bass, dances funkily and wonders what this has to do with his industrial design degree. Russell Napier plays guitar, sings some backing vocals and would like to know if he could borrow someone’s manual for the Tone Works effects processor. David Walker plays drums and hopes that people notice the subtle interplay he develops between the hi-hat and bass drum.
+
+          The chords?: D, A and G. But we know them in both the major and minor versions. We might accidentally play some other chords but we wouldn’t know what to call them.
+
+          The themes?: Our songs come in two flavours…the ones that are slowly marinated and the fast food hits. Either way they’re good consumption, msg free and the dancing they have been known to cause will actually help with weight loss.
+
+          The Goal?: To live off our tunes without having to resort to learning dance moves or wearing tight clothes.
+
+          Our music has been described as rock wrapped in a crusty pop pie with humour seasoning. We’ve recently recorded a demo ep at The Dirty Room in Brisbane (after two years of getting our act together as a band) and plan to continue playing live around Brisbane (thanks to tireless efforts from 4ZZZ FM organisers to keep a pulse in Brisbane's live music venues.) and record a complete album in mid-2001.
+        extra: "Brispop biography, archived 2009-09-16"
+      - key: "Release"
+        value: "Puff, the Magic Wagon"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090916231712id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=44"
+        extra: "EmptyQuarterAug2001.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916231712id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=44"
+        extra: "Archived 2009-09-16"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925152609id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=44"
+        extra: "Archived 2009-09-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090925152649id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=44"
+        extra: "Archived 2009-09-25"

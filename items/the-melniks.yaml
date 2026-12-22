@@ -1,7 +1,7 @@
 items:
   - name: "The Melniks"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "the-melniks-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://www.musiciscrap.com/themelniks/photos.html"
@@ -28,7 +28,7 @@ items:
       - key: "SoundCloud-url"
         value: "https://soundcloud.com/themelniks"
         extra: "Source: MusicBrainz"
-      - key: "guitar-tablature-url"
+      - key: "Guitar-tablature-url"
         value: "https://web.archive.org/web/19991104155056/http://www.geocities.com/SunsetStrip/Club/4117/tabs.html"
         extra: "DF Hannah's Melniks Tab"
   - name: "4ZZZ Hot 100 1992"

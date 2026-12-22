@@ -18,6 +18,6 @@ items:
         value: "https://screamfeeder.bandcamp.com"
       - key: "Source-url"
         value: "https://screamfeeder.bandcamp.com/track/thats-not-my-name"
-      - key: "Song"
+      - key: "Track-name"
         value: "That's Not My Name"
         extra: "Track 1"

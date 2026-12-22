@@ -1,7 +1,7 @@
 items:
   - name: "Blonde Cobra"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "blonde-cobra-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://www.abc.net.au/triplejunearthed/artist/blonde-cobra"

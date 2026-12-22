@@ -1,0 +1,67 @@
+items:
+  - name: "Becky Willis & The Hurricanes"
+    extra: "Rock band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Rock"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Daniel Allen"
+      - key: "Member"
+        value: "Jodie Davis"
+        extra: "Mandolin"
+      - key: "Member"
+        value: "Jamie Goff"
+      - key: "Member"
+        value: "Rebecca McNeill"
+      - key: "Member"
+        value: "Becky Willis"
+      - key: "Management"
+        value: "Becky Willis"
+      - key: "URL"
+        value: "http://www.beckywillis.com"
+        extra: "Historical link: Bec Willis Site"
+      - key: "URL"
+        value: "http://www.brispop.com/artists/index.cfm?action=dsp_bio&artistID=152"
+        extra: "Historical link: Freckle (Brispop Profile Page)"
+      - key: "URL"
+        value: "http://www.brispop.com/artists/index.cfm?action=dsp_bio&artistID=113"
+        extra: "Historical link: Spintop Ashtray (Brispop Profile Page)"
+      - key: "Brispop-artist-id"
+        value: "311"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=311"
+      - key: "Biography"
+        value: |-
+          Raised in the remote South Australian town of Ceduna on the far west coast, approximately 890kms west of Adelaide, Becky Willis migrated north to Brisbane in 1996 where she fronted a band called The Getaway Drivers, winners of the 1998 Brisbane Rock Awards. After leaving the band, Becky played various clubs and festivals around the Brisbane area as part of a duo as well as on her own.
+
+          However, the reaction to Becky's own material was so good she decided to focus more on her songwriting talent and soon enrolled in a songwriting course held in Brisbane by recording artist and writer John Beland, of the legendary country rock band The Flying Burrito Brothers. As fate would have it, Beland was so taken by the young singer songwriter's talent that the two got together to record Becky's first E.P titled Songs From Toohey Road.
+
+          Says Beland of Becky’s EP: "Songs From Toohey Road is by far and away the best recording project I've done since arriving in Australia, in fact since leaving The Flying Burrito Brothers. Becky's music hits right in the centre of my musical tastes making it such a great project to be involved in. She's an excellent songwriter and has a sincerity and amazing honesty that shows in every song she writes. She also has an endearing vocal style much in the same spirit as Jewel or Nancy Griffith and Im convinced this unique artist is going to be a major name in pop music in the very near future, not only in her own home country but worldwide. An artist like Becky Willis comes along once in a blue moon and I'm certain that radio listeners everywhere will soon discover one of the best treasures they've heard in years, right in their own backyard too!"
+
+          Becky recently toured the UK and US with Beland as part of his 2003 tour and has now returned to Oz to focus on the her second album, due out in February 2004 and on the hot new band she will soon be fronting.
+
+          Their first Brisbane performance will be at Ric's Cafe, Monday 29th September 2003 for 'Brispop Presents'.
+
+          For more information on Becky or her EP Songs from Toohey Road refer to her website www.beckywillis.com.
+        extra: "Brispop biography, archived 2009-09-19"
+      - key: "Release"
+        value: "Songs From Toohey Road"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090919032106id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=311"
+        extra: "becwillis150x250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080825042418id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=311"
+        extra: "Archived 2008-08-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080825042741id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=311"
+        extra: "Archived 2008-08-25"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919032106id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=311"
+        extra: "Archived 2009-09-19"

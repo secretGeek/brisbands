@@ -1,0 +1,86 @@
+items:
+  - name: "Drive"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Jamie Carruthers"
+        extra: "Backing Vocals, Guitar"
+      - key: "Member"
+        value: "Simon Cutts"
+        extra: "Drums"
+      - key: "Member"
+        value: "Matt Jones"
+        extra: "Guitar, Vocals"
+      - key: "Member"
+        value: "Scott Vanderbyl"
+        extra: "Bass"
+      - key: "Member"
+        value: "Jason Williams"
+        extra: "Vocals"
+      - key: "URL"
+        value: "http://communities.ninemsn.com.au/DriveLand"
+        extra: "Historical link: Driveland"
+      - key: "Website"
+        value: "http://www.drivetheband.com"
+        extra: "Historical link: Official Drive Site"
+      - key: "Brispop-artist-id"
+        value: "29"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=29"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=60"
+        extra: "Pop Factory, Transcontinental Hotel, 30 May 2001"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=53"
+        extra: "Pop Factory, Transcontinental Hotel, 09 May 2001"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=30"
+        extra: "Pop Factory, Transcontinental Hotel, 21 March 2001"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=19"
+        extra: "Drive @ The Queen's Arms, 17 February 2001"
+      - key: "Related-article-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=3"
+        extra: "Drive - Plastic"
+      - key: "Biography"
+        value: |-
+          “Insert Phoenix reference here.”
+
+          Drive clawed their way onto the Brisbane music scene in 1999. The boys racked up a number shows at a multitude of venues in and around Brisbane. They’ve played a slot at the Rapid festival, had a song featured in a short-film, that was screened at the “Short Crap Film Festival”, and released their first EP Plastic.
+
+          Like the afore mentioned mythical creature, Drive have re-emerged from their brief hiatus at the end of 2002.
+
+          Re-invigorated and re-vamped, the two original Drive’ers, Matt Jones (guitar, vocals) and Jason Williams (vocals, guitar), have been joined by Simon Cutts (drums), Jamie Carruthers (guitar) and Scott Vanderbyl (bass). This new line-up is already reaping the rewards from the strong platform that was laid by the first Drive team.
+
+          The Drive sound is a sum of its parts, from the varied influences and experiences of its members. From guitar churning rock, to pop, to country tinged tunes, Drive’s flexibility in their songwriting is their strength.
+
+          It is not uncommon to see the boys from Drive in or around the Brisbane venues, as they are firm believers in putting something back into the local Brisbane scene. They are fanatical supporters of the Brispop movement and are keen to see it develop into a recognised, landmark scene. To help achieve this Drive formed their own music company, My Sister Sally Music. The Company periodically ran the popular “Pop Factory” gigs at various Brisbane venues.
+
+          So, where are Drive going?
+
+          Who knows? Perhaps you should come along for the ride. It’s going to be a blast.
+        extra: "Brispop biography, archived 2007-10-29"
+      - key: "Release"
+        value: "Plastic"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20071029203321id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=29"
+        extra: "2004drive150250.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20071029203321id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=29"
+        extra: "Archived 2007-10-29"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919063642id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=29"
+        extra: "Archived 2009-09-19"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919064531id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=29"
+        extra: "Archived 2009-09-19"
+  - name: "4ZZZ Hot 100 1992"
+    properties:
+      - key: "Chart-Song"
+        value: "Drive"
+        extra: "35"

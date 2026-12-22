@@ -1,0 +1,108 @@
+items:
+  - name: "Dizzygotheca"
+    extra: "Electronica band."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Electronica"
+        extra: "Mentioned in biography text"
+      - key: "Member"
+        value: "Heidi Millington"
+        extra: "Keyboards, Synths"
+      - key: "Member"
+        value: "Anthony Smith"
+        extra: "Noise, Programming, Samples, Sequencer, Synths"
+      - key: "Management"
+        value: "self managed artist"
+      - key: "URL"
+        value: "http://www.myspace.com/dizzygotheca"
+        extra: "Historical link: Dizzygotheca Myspace Site"
+      - key: "Website"
+        value: "http://www.dizzygotheca.com"
+        extra: "Historical link: Dizzygotheca Official Band Site"
+      - key: "Brispop-artist-id"
+        value: "752"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=752"
+      - key: "Biography"
+        value: |-
+          DIZZYGOTHECA’s bittersweet textured electronica mixes Heidi’s haunting vocals with Anthony’s artistic beats as if they were the fey children of Kate Bush and Aphex Twin. For three years they have built their reputation on intuitive lyrics, evocative sounds and striking live shows.
+
+          Their live shows are renowned for often startling costuming, creative visual collaborations, enigmatic stage presence and high energy; innovative music lovers are switching on to DIZZYGOTHECA’s unique, textured, beautiful sound, and intelligent and thoughtful lyrics. Their songs explore their own shimmery vision of the world’s dark and light shades, ranging from soft, cinematic soundscapes to pop tinged, glitchy dance beats. They sing of love, truth, madness, hope, nature and machinery, in our complex world. They use hardware not laptops.
+
+          In 2008 they received local acclaim with a Q Song award nomination for their track ‘Little Beat’, which also reached 18 in local radio 4ZzZ's Hot 100. They have shared the stage with electronica luminaries such as The Bird, Severed Heads, The Hunz, My Ninja Lover, Ponyloaf, Snog, MZO, The Rational Academy and Lawrence English to name just a few, along with playing at innovative festivals like Vibewire, Straight out of Brisbane, Next Level, Pride and 4ZzZ Market Day.
+
+          DIZZYGOTHECA's name was inspired by a local drought tolerant plant called a dizygotheca elegantissima.
+
+          For music that is beautiful, authentic and creative...please listen.
+
+          *** press ***
+
+          ‘an enigmatic soundscape of light and dark…a bittersweet ride’. Scene Magazine review of Holding Pattern
+
+          ‘...nothing short of beautiful' Scout TV review of Holding Pattern
+
+          ‘A beautiful illusion surrounded by electronic sound…' Bloodline242 (Japan) review of Holding Pattern
+
+          ‘Dizzygotheca’s haunting, delicate electronica is comparable to both trip-hop and ambient post-industrial. Heidi Millington’s in-tune vocals were refreshing to the ears, harshly contrasted by off-beat distorted drum samples.” Rave Magazine live review
+
+          ‘Holding Pattern’ is ‘intriguing and unique’ with ‘beautiful emotive vocals…With their no limits approach to delicate situations, Dizzygotheca are edgy and unafraid of trying something different.’ Rave Magazine review of Holding Pattern
+
+          ***
+
+          Dizzygotheca’s first EP ‘Holding Pattern’ is now available online, on itunes and at local record stores! In hand printed recycled card sleeves each one is unique!
+
+          Their second EP is due for release mid-2009.
+        extra: "Brispop biography, archived 2009-04-14"
+      - key: "Release"
+        value: "Holding Pattern"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20090414100401id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=752"
+        extra: "1530470813_l.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090414100401id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=752"
+        extra: "Archived 2009-04-14"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919080415id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=752"
+        extra: "Archived 2009-09-19"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090919080509id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=752"
+        extra: "Archived 2009-09-19"
+  - name: "4ZZZ Hot 100 2006"
+    properties:
+      - key: "Chart-Band"
+        value: "Dizzygotheca"
+        extra: "57"
+  - name: "4ZZZ Hot 100 2007"
+    properties:
+      - key: "Chart-Band"
+        value: "Dizzygotheca"
+        extra: "34"
+  - name: "4ZZZ Hot 100 2008"
+    properties:
+      - key: "Chart-Band"
+        value: "Dizzygotheca"
+        extra: "18"
+  - name: "4ZZZ Hot 100 2009"
+    properties:
+      - key: "Chart-Band"
+        value: "Dizzygotheca"
+        extra: "20"
+  - name: "4ZZZ Hot 100 2010"
+    properties:
+      - key: "Chart-Band"
+        value: "Dizzygotheca"
+        extra: "92"
+  - name: "BNE - The Definitive Archive (Compilation)"
+    properties:
+      - key: "Band"
+        value: "Dizzygotheca"
+  - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
+    properties:
+      - key: "Band"
+        value: "Dizzygotheca"

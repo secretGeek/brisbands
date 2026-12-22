@@ -1,0 +1,51 @@
+items:
+  - name: "Sue-Anne"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Brispop-artist-id"
+        value: "949"
+      - key: "Brispop-url"
+        value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=949"
+      - key: "Biography"
+        value: |-
+          ’She sings about life and her music has an instant appeal and can be appreciated by a broad audience.’ 4/5 Tsunami Magazine
+
+          ’She is the Best new female artist to grace the folk/roots scene and her full length album Vivid sure proves that she is here to stay.’ Alleyway Music.
+
+          With the upcoming release her much anticipated EP ’Embrace’, Sue-Anne is set to hit the road again in 2008... Her 4 track EP was recorded & mixed by Jeff Lovejoy @ Blackbox Studios, backed up by a stellar line up of musicians, mainly key members of Brisbane’s hot local act Afro Dizzi Act. The tracks are strong and powerful & have a fuller, rich sound, complimenting her warm slightly husky vocals and her unique fingerpicking/strumming guitar style.
+
+          Continually moving from strength to strength with a bigger overall sound, the quality and production of these new tracks, clearly indicate where her music is heading.
+
+          Originally from Gladstone, QLD. Sue-Anne spent most of her younger years travelling up and down the East Coast of Queensland, her teenage years out on her dad’s farm in a little country town in land of Agnes Waters called Lowmead.
+
+          Her dad bought her first six string guitar for her when she was 11 years old and a 12 string when she was 18.
+
+          Coming from quite a musical family, her great grandmother a music teacher and her grandfather a self taught musician, Sue-Anne spent her early years surrounded by her parents grandparents musical taste ranging from Blues,Folk, Rock and the old Motown sounds.
+
+          In a freak accident her father lost his hearing when she was 13, however he continued right through her teenage years jamming with her and sharing his musical knowledge. "We were always playing, Bob Dylan, Neil Young, Cat Stevens, Pink Floyd, all the old classics, and because my dad couldn’t hear and we didn’t have electricity on the farm, we spent most of our time playing music together. It was amazing."
+
+          It took many years of persistence and perserverence for Sue-Anne to master her fingerpicking style and voice, when in her late teens she started to write songs of her own. Moving to the Sunshine Coast at 19, Sue-Anne surrounded herself with many talented musicians and emmersed herself in the vibrant music scene and began to pursue her music career with her next big move to Melbourne in 2002.
+
+          Since then, to her credit Sue-Anne has performed shows all around the world released two self promoted independent albums, her self titled solo EP in late 2002, and her full length album ’Vivid’ in late 2003. Her song ’Spring’ from her EP was selected for a regional compilation and garnered signifigent airplay Australia wide on the ABC and community radio stations.
+
+          Since the release of ’Vivid’ Sue-Anne has toured and promoted her album both nationally and Internationally with gig highlights in LA,Vancouver, Montreal, Halifax, San Diego, Texas, London, France,Belgium, Spain and Portugal. In 2006 she spent most of her time in the U.S and London and toured across Europe over summer.
+
+          She has performed along side artist such as John Butler, Ash Grunwald, Herb Armstrong, Martin Harley, and performed many festivals internationally including Woodford Folk Festival, Calgary Stampede,Vegoose, Las Vegas, Jack Mccoy Surf Film Festival,Portugal.
+        extra: "Brispop biography, archived 2008-07-24"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080724035035id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=949"
+        extra: "IE1E0598.JPG"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080724035035id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=949"
+        extra: "Archived 2008-07-24"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823102214id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=949"
+        extra: "Archived 2008-08-23"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080823102257id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=949"
+        extra: "Archived 2008-08-23"

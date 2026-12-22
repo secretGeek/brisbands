@@ -1,7 +1,7 @@
 items:
   - name: "Roshambo"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "roshambo-artwork.jpg"
         extra: "Kill It promotional artwork"
       - key: "Attachment-source-url"

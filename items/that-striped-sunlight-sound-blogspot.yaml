@@ -1,0 +1,16 @@
+items:
+  - name: "That Striped Sunlight Sound (blogspot)"
+    extra: |-
+      > A blog to share the sometimes rare, sometimes unusual, but always sublime music from Australia, from the 70s to now. With a particular interest in Brisbane Music.
+
+      Named after [[The Go-Betweens]] song.
+
+      > Coming to you from Brisbane the home of the striped sunlight sound, this is a my little place in cyberspace to share the music of Australia which may have passed you by. Mostly rare and out of print albums from artists that never made it into the mainstream and my recollections concerning them.
+    properties:
+      - key: "Category"
+        value: "Source"
+      - key: "Website"
+        value: "https://stripedsunlight.blogspot.com/"
+      - key: "Myspace-url"
+        value: "https://myspace.com/stripedsunlightsound"
+        extra: "(defunct)"

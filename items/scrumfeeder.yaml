@@ -1,7 +1,7 @@
 items:
   - name: "Scrumfeeder"
     properties:
-      - key: "attachment"
+      - key: "Attachment"
         value: "scrumfeeder-photo.jpg"
       - key: "Attachment-source-url"
         value: "https://scrumfeeder.bandcamp.com/community"

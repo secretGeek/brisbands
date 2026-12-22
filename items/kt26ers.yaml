@@ -12,3 +12,7 @@ items:
       - key: "Member"
         value: "Xavier Poropat"
         extra: "(Parkertron/Eat Laser Scumbag et al)"
+  - name: "The KT26ers"
+    properties:
+      - key: "Release"
+        value: "KT26ers"
