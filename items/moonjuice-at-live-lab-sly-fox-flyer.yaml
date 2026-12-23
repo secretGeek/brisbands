@@ -36,6 +36,3 @@ items:
       - key: "Attachment-source-site"
         value: "https://moonjuice.band"
         extra: "1995-10-29-moonjuice-live-lab-flyer.jpg"
-      - key: "Attachment-dimensions"
-        value: "912 × 1200"
-        extra: "1995-10-29-moonjuice-live-lab-flyer.jpg"

@@ -35,6 +35,3 @@ items:
       - key: "Attachment-source-site"
         value: "https://artsandculture.google.com"
         extra: "1979-brisbane-hotel-street-photo.jpg"
-      - key: "Attachment-dimensions"
-        value: "1200 × 802"
-        extra: "1979-brisbane-hotel-street-photo.jpg"

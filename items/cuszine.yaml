@@ -12,7 +12,23 @@ items:
         extra: "cuszine1.pdf"
       - key: "Attachment-source-url"
         value: "https://www.musiciscrap.com/davemccormack/cuszine.html"
+  - name: "Cuszine #1 (zine)"
+    properties:
+      - key: "Zine-name"
+        value: "Cuszine"
+  - name: "Cuszine #2 (zine)"
+    properties:
+      - key: "Zine-name"
+        value: "Cuszine"
+  - name: "Cuszine #3 (zine)"
+    properties:
+      - key: "Zine-name"
+        value: "Cuszine"
   - name: "DF tree of Brisbane bands"
     properties:
       - key: "Published-in"
+        value: "Cuszine"
+  - name: "News of the Custard World (zine)"
+    properties:
+      - key: "Zine-name"
         value: "Cuszine"

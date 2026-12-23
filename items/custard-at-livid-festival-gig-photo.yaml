@@ -36,6 +36,3 @@ items:
       - key: "Attachment-source-site"
         value: "https://artsandculture.google.com"
         extra: "1998-10-03-custard-livid-gig-photo.jpg"
-      - key: "Attachment-dimensions"
-        value: "1200 × 839"
-        extra: "1998-10-03-custard-livid-gig-photo.jpg"

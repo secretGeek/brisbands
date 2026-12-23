@@ -10,7 +10,6 @@ items:
         value: "https://thebmg.bandcamp.com/album/semper-in-sound"
       - key: "Release-date"
         value: "1995-10-01"
-        extra: "Date listed by BMG; exact original date not independently verified"
       - key: "Band"
         value: "Tulipan"
       - key: "Band"

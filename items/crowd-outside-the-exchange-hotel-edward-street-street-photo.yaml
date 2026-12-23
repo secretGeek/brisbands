@@ -37,6 +37,3 @@ items:
       - key: "Attachment-source-site"
         value: "https://artsandculture.google.com"
         extra: "1978-exchange-hotel-edward-street-street-photo.jpg"
-      - key: "Attachment-dimensions"
-        value: "1200 × 815"
-        extra: "1978-exchange-hotel-edward-street-street-photo.jpg"

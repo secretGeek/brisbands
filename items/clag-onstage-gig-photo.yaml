@@ -18,8 +18,5 @@ items:
       - key: "Attachment-source-site"
         value: "https://www.musiciscrap.com"
         extra: "clag-onstage-gig-photo.jpg"
-      - key: "Attachment-dimensions"
-        value: "800 × 525"
-        extra: "clag-onstage-gig-photo.jpg"
       - key: "Source"
         value: "Music is crap (website)"

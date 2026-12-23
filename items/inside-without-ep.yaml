@@ -10,7 +10,6 @@ items:
         value: "https://thebmg.bandcamp.com/album/inside-without-ep"
       - key: "Release-date"
         value: "1996-02-14"
-        extra: "Date listed by BMG; exact original date not independently verified"
       - key: "Band"
         value: "[more]"
       - key: "Track"

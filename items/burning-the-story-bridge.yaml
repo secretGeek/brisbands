@@ -10,7 +10,6 @@ items:
         value: "https://thebmg.bandcamp.com/album/burning-the-story-bridge"
       - key: "Release-date"
         value: "1993-11-01"
-        extra: "Date listed by BMG; exact original date not independently verified"
       - key: "Band"
         value: "Fat"
       - key: "Band"

@@ -32,6 +32,3 @@ items:
       - key: "Attachment-source-site"
         value: "https://moonjuice.band"
         extra: "1995-11-01-moonjuice-crash-and-burn-flyer.jpg"
-      - key: "Attachment-dimensions"
-        value: "915 × 1200"
-        extra: "1995-11-01-moonjuice-crash-and-burn-flyer.jpg"

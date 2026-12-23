@@ -13,7 +13,6 @@ items:
         value: "https://thebmg.bandcamp.com/album/fuck-the-white-race"
       - key: "Release-date"
         value: "1994-01-01"
-        extra: "Date listed by BMG; exact original date not independently verified"
       - key: "Track"
         value: "1"
       - key: "Track-name"

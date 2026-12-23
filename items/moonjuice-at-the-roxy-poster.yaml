@@ -32,6 +32,3 @@ items:
       - key: "Attachment-source-site"
         value: "https://moonjuice.band"
         extra: "1996-10-25-moonjuice-roxy-poster.jpg"
-      - key: "Attachment-dimensions"
-        value: "560 × 860"
-        extra: "1996-10-25-moonjuice-roxy-poster.jpg"

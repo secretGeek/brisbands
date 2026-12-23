@@ -17,3 +17,8 @@ items:
         value: "Stacy Rashid"
       - key: "Member"
         value: "Mary Tham"
+      - key: "Attachment"
+        value: "treehouse.jpg"
+      - key: "Attachment-source-url"
+        value: "https://www.musiciscrap.com/themelniks/photos.html"
+        extra: "treehouse.jpg"

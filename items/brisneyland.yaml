@@ -10,7 +10,6 @@ items:
         value: "https://thebmg.bandcamp.com/album/brisneyland"
       - key: "Release-date"
         value: "2007-01-01"
-        extra: "Date listed by BMG; exact original date not independently verified"
       - key: "Band"
         value: "Elephant Mojo"
       - key: "Band"

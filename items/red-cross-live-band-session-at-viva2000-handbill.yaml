@@ -38,6 +38,3 @@ items:
       - key: "Attachment-source-site"
         value: "https://moonjuice.band"
         extra: "2000-02-27-red-cross-live-band-session-handbill.jpg"
-      - key: "Attachment-dimensions"
-        value: "1200 × 611"
-        extra: "2000-02-27-red-cross-live-band-session-handbill.jpg"

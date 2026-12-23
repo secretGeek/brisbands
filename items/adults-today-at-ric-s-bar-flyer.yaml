@@ -29,6 +29,3 @@ items:
       - key: "Attachment-source-site"
         value: "https://www.musiciscrap.com"
         extra: "adults-today-rics-bar-flyer.jpg"
-      - key: "Attachment-dimensions"
-        value: "425 × 580"
-        extra: "adults-today-rics-bar-flyer.jpg"

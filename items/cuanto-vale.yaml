@@ -10,7 +10,6 @@ items:
         value: "https://thebmg.bandcamp.com/album/cu-nto-vale"
       - key: "Release-date"
         value: "2003-03-01"
-        extra: "Date listed by BMG; exact original date not independently verified"
       - key: "Band"
         value: "Afro Dizzi Act"
       - key: "Band"

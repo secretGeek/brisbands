@@ -40,6 +40,3 @@ items:
       - key: "Attachment-source-site"
         value: "https://moonjuice.band"
         extra: "1998-02-28-indie-temple-flyer.jpg"
-      - key: "Attachment-dimensions"
-        value: "930 × 1200"
-        extra: "1998-02-28-indie-temple-flyer.jpg"
