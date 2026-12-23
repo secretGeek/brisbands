@@ -61,8 +61,6 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
-      - key: "Member"
-        value: "Gwen Griffen"
   - name: "4ZZZ Hot 100 2002"
     properties:
       - key: "Chart-Band"

@@ -89,10 +89,6 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
-      - key: "Member"
-        value: "Simon Raditch"
-      - key: "Member"
-        value: "Michael Elliot"
   - name: "4ZZZ Hot 100 2005"
     properties:
       - key: "Chart-Band"

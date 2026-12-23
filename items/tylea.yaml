@@ -93,10 +93,6 @@ items:
     properties:
       - key: "Band"
         value: "Tylea"
-  - name: "Gotacola"
-    properties:
-      - key: "Member"
-        value: "Tylea"
   - name: "Livid (1997)"
     properties:
       - key: "Band"
@@ -106,8 +102,3 @@ items:
       - key: "Band"
         value: "Tylea"
         extra: "Zoo Stage · scheduled 3:50 pm"
-  - name: "Regurgitator"
-    properties:
-      - key: "Contributor"
-        value: "Tylea"
-        extra: "backing vocals on \"Feels Alright\" and \"I Love Tommy Mottola\""

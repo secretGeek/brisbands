@@ -60,8 +60,6 @@ items:
       - key: "Contributor"
         value: "Joey Mann"
         extra: "guitar (1990)"
-      - key: "Member"
-        value: "Matthew Le Noury"
       - key: "Source-url"
         value: "https://en.wikipedia.org/wiki/Vampire_Lovers_(band)"
         extra: "Wikipedia band article"

@@ -29,8 +29,6 @@ items:
       - key: "Contributor"
         value: "Brock Smith"
         extra: "drums"
-      - key: "Member"
-        value: "Brenty Finch"
       - key: "Source-url"
         value: "https://en.wikipedia.org/wiki/Rocketsmiths"
         extra: "Wikipedia band article"

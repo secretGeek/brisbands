@@ -40,8 +40,6 @@ items:
       - key: "Based in"
         value: "Brisbane"
       - key: "Member"
-        value: "Richard Johnson"
-      - key: "Member"
         value: "Greg Cathcart"
       - key: "Wikidata"
         value: "Q7575651"

@@ -18,7 +18,7 @@ items:
       - key: "Category"
         value: "Band"
       - key: "Member"
-        value: "Stephen Bishop"
+        value: "Steven Bishop"
         extra: "Drums"
       - key: "Member"
         value: "Anthony Lay"
