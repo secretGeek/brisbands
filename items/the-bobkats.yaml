@@ -1,5 +1,21 @@
 items:
   - name: "The BobKats"
+    extra: |-
+      ## Biography
+
+      > Nell E Bean. Upright Slap Bass. Nelle slaps the bullfiddle and a top job she does too. Do not argue with this Gal or will be slapped too....
+      >
+      > Nell is endorsed and sponsored by www.thebassshop.com.au
+      >
+      > Chops on Vocals & Stand up Drums. Chops is quick witted and really has a ball. Laying down a hypnotic Rockabilly Swing groove.
+      >
+      > Tim Devereaux Guitar and Vox. Time has 4 Sunnie awards to his name, he brings a new dimension into a great band..
+      >
+      > The BobKats enjoy interacting with their Audiences and always have a full dance floor and happy punters. Why not come along and say hello.....
+      >
+      > In the studio recording album number 4 should be great stay tuned...
+
+      [Biography from Brispop](https://web.archive.org/web/20090916224917id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=623)
     properties:
       - key: "Category"
         value: "Band"
@@ -22,20 +38,6 @@ items:
         value: "623"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=623"
-      - key: "Biography"
-        value: |-
-          Nell E Bean. Upright Slap Bass. Nelle slaps the bullfiddle and a top job she does too. Do not argue with this Gal or will be slapped too....
-
-          Nell is endorsed and sponsored by www.thebassshop.com.au
-
-          Chops on Vocals & Stand up Drums. Chops is quick witted and really has a ball. Laying down a hypnotic Rockabilly Swing groove.
-
-          Tim Devereaux Guitar and Vox. Time has 4 Sunnie awards to his name, he brings a new dimension into a great band..
-
-          The BobKats enjoy interacting with their Audiences and always have a full dance floor and happy punters. Why not come along and say hello.....
-
-          In the studio recording album number 4 should be great stay tuned...
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "Red Hot Rocket"
       - key: "Release"

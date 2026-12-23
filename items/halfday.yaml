@@ -1,6 +1,23 @@
 items:
   - name: "Halfday"
-    extra: "Rock band."
+    extra: |-
+      Rock band.
+
+      ## Biography
+
+      > "Halfday have produced one of the city's finest indie-pop albums yet. Now We're Happy is ripe with the spirit of rock classics."
+      >
+      > [Joel Dullroy - The Courier Mail]
+      >
+      > "Rarely has a Brisbane band been blessed with a singer and songwriter of this calibre … This is absurdly good pop music backed up with great performances"
+      >
+      > [Brett Collingwood - Rave Magazine]
+      >
+      > "A real sense of yesteryear ... unabashed, sweet pop like this is something of a rarity"
+      >
+      > [Nick Coppack - Time Off Magazine]
+
+      [Biography from Brispop](https://web.archive.org/web/20080813004903id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=86)
     properties:
       - key: "Category"
         value: "Band"
@@ -16,13 +33,13 @@ items:
       - key: "Member"
         value: "Jess Smith"
         extra: "Backing Vocals, Keyboards, Piano"
-      - key: "Member"
+      - key: "Contributor"
         value: "Ryan Argent"
         extra: "Drums"
-      - key: "Member"
+      - key: "Contributor"
         value: "Owen Jolly"
         extra: "Backing Vocals, Guitar"
-      - key: "Member"
+      - key: "Contributor"
         value: "Mario Robazza"
         extra: "Bass"
       - key: "Management"
@@ -49,20 +66,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=231"
         extra: "Livid 2002 (Brisbane) Part One"
-      - key: "Biography"
-        value: |-
-          "Halfday have produced one of the city's finest indie-pop albums yet. Now We're Happy is ripe with the spirit of rock classics."
-
-          [Joel Dullroy - The Courier Mail]
-
-          "Rarely has a Brisbane band been blessed with a singer and songwriter of this calibre … This is absurdly good pop music backed up with great performances"
-
-          [Brett Collingwood - Rave Magazine]
-
-          "A real sense of yesteryear ... unabashed, sweet pop like this is something of a rarity"
-
-          [Nick Coppack - Time Off Magazine]
-        extra: "Brispop biography, archived 2008-08-13"
       - key: "Release"
         value: "Downstairs King"
       - key: "Release"

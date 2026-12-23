@@ -1,5 +1,23 @@
 items:
   - name: "Screamfeeder"
+    extra: |-
+      ## Biography
+
+      > Screamfeeder may be old dogs on the Australian music scene but their pedigree remains impeccable - 2004 saw the release of their 21 track “singles and more” album, demonstrating their furious work ethic and consistent stream of great output from over a decade.
+      >
+      > With the August 2005 release of the 7 track EP “Delusions of Grandchildren”, Screamfeeder return to the classic 3 piece line up and prove that they still not only bark, but bite - and longer and stronger than all the young pups in shiny new collars yapping at their heels.
+      >
+      > Screamfeeder are a 3 piece noisy pop / indie rock band from Brisbane Australia. Lovers of loud and beautiful music since the day they were each conceived, they have been compared to all the greats; Husker Du, The Jam, GBV and The Who. Comparisons aside they rock in their own unique / sublime / chaotic way. Contradictions and dualities abound within Screamfeeder, and therein lies their beauty.
+      >
+      > Screamfeeder have been around since 1991. We formed out of the remain's of Tim's old band The Madmen when he moved them to Brisbane in 1990 and met Kellie. Soon enough she was in the band. We remained the same until 1995 when drummer Dean Shwereb replaced Tony Blades. In 2000 we have began playing with an extra live guitarist, first up was Mike Squire, then Darek Mudge. As of late 2004 we are back to our "classic" 3 piece line up.
+      >
+      > We live in Brisbane, Australia and have released 8 albums. Here's the official guff on our latest album:
+      >
+      > introducing: screamfeeder (the official) press release August 2004 The Screamfeeder story is a long one but a simple one. Three Brisbane kids start pumping out albums full of noisy infectious rock in the early 90s and gain critical acclaim wherever they go. Twelve years later and their accomplishments are many: recording with the country’s top producers / regulars on the festival circuit / regular hi-rotation on JJJ and Rage / overseas releases and touring / a dedicated and passionate following in Australia and overseas / 7 albums, and a huge handful of great singles… all finally together in the same place, on their new album INTRODUCING: SCREAMFEEDER Singles & More 1992-2004.
+      >
+      > A collection of all their hits & Triple J favourites such as DART, STATIC, Hi Cs, TRIPLE HOOK, 12345, ABOVE THE DOVE, MR TUBA, STOPLESS & BUNNY, as well as select tracks which have been successful in their own right, including their awesome cover of Style Council’s WALLS COME TUMBLING DOWN. It spans 12 years of consistent quality work for the band, and with a great range of songs and styles will undoubtedly appeal to fans and anyone who has heard any of these songs on the radio through the years alike. Put simply, this is an essential album for any fan of Australian Indie Rock/Pop and is a great introduction for those who up until now may not have experienced in full the brilliance that is Screamfeeder.
+
+      [Biography from Brispop](https://web.archive.org/web/20080820145831id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=15)
     properties:
       - key: "Category"
         value: "Band"
@@ -18,7 +36,7 @@ items:
       - key: "Member"
         value: "Darek Mudge"
         extra: "Guitar"
-      - key: "Member"
+      - key: "Contributor"
         value: "Michael Squire"
         extra: "Guitar"
       - key: "Management"
@@ -71,22 +89,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=15"
         extra: "Screamfeeder @ The Healer, 10 February 2001"
-      - key: "Biography"
-        value: |-
-          Screamfeeder may be old dogs on the Australian music scene but their pedigree remains impeccable - 2004 saw the release of their 21 track “singles and more” album, demonstrating their furious work ethic and consistent stream of great output from over a decade.
-
-          With the August 2005 release of the 7 track EP “Delusions of Grandchildren”, Screamfeeder return to the classic 3 piece line up and prove that they still not only bark, but bite - and longer and stronger than all the young pups in shiny new collars yapping at their heels.
-
-          Screamfeeder are a 3 piece noisy pop / indie rock band from Brisbane Australia. Lovers of loud and beautiful music since the day they were each conceived, they have been compared to all the greats; Husker Du, The Jam, GBV and The Who. Comparisons aside they rock in their own unique / sublime / chaotic way. Contradictions and dualities abound within Screamfeeder, and therein lies their beauty.
-
-          Screamfeeder have been around since 1991. We formed out of the remain's of Tim's old band The Madmen when he moved them to Brisbane in 1990 and met Kellie. Soon enough she was in the band. We remained the same until 1995 when drummer Dean Shwereb replaced Tony Blades. In 2000 we have began playing with an extra live guitarist, first up was Mike Squire, then Darek Mudge. As of late 2004 we are back to our "classic" 3 piece line up.
-
-          We live in Brisbane, Australia and have released 8 albums. Here's the official guff on our latest album:
-
-          introducing: screamfeeder (the official) press release August 2004 The Screamfeeder story is a long one but a simple one. Three Brisbane kids start pumping out albums full of noisy infectious rock in the early 90s and gain critical acclaim wherever they go. Twelve years later and their accomplishments are many: recording with the country’s top producers / regulars on the festival circuit / regular hi-rotation on JJJ and Rage / overseas releases and touring / a dedicated and passionate following in Australia and overseas / 7 albums, and a huge handful of great singles… all finally together in the same place, on their new album INTRODUCING: SCREAMFEEDER Singles & More 1992-2004.
-
-          A collection of all their hits & Triple J favourites such as DART, STATIC, Hi Cs, TRIPLE HOOK, 12345, ABOVE THE DOVE, MR TUBA, STOPLESS & BUNNY, as well as select tracks which have been successful in their own right, including their awesome cover of Style Council’s WALLS COME TUMBLING DOWN. It spans 12 years of consistent quality work for the band, and with a great range of songs and styles will undoubtedly appeal to fans and anyone who has heard any of these songs on the radio through the years alike. Put simply, this is an essential album for any fan of Australian Indie Rock/Pop and is a great introduction for those who up until now may not have experienced in full the brilliance that is Screamfeeder.
-        extra: "Brispop biography, archived 2008-08-20"
       - key: "Release"
         value: "Flour"
       - key: "Release"
@@ -158,7 +160,7 @@ items:
       - key: "Member"
         value: "Mike Squire"
         extra: "guitar"
-      - key: "Member"
+      - key: "Contributor"
         value: "Steph Hughes"
       - key: "Source-url"
         value: "https://en.wikipedia.org/wiki/Screamfeeder"

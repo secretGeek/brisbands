@@ -1,6 +1,21 @@
 items:
   - name: "The Horse You Rode In On"
-    extra: "Country band."
+    extra: |-
+      Country band.
+
+      ## Biography
+
+      > The Horse (as they are affectionately known) is the brainchild of former Elsewhere bass player and drummer John Turnbull and was born out of a genuine love for Elvis and a desire to play some good old fashioned country music, straight from the heart.
+      >
+      > John had been talking up the idea of forming a country originals outfit for years, but had never actually gotten around to doing so. After returning home from his second overseas tour playing bass for the Ten Tenors, John knew the time was right to form The Horse and launch all those tunes he’d been dreaming up into the great unknown. Being fully aware that necessity is the mother of invention, a gig was booked in order to give to whole process a sense of urgency, and Brisbane's newest original country music offering was born.
+      >
+      > Long time friend and artistic collaborator of John's, Nathan Moore was instantly recruited as The Horse 'skins' man. Ironically the drummer is the quiet one in this group, but he makes up for it with an outstanding feel for the country 'pulse' and an unmitigated skill for digital manipulation and rockin' the glock!
+      >
+      > With 2 drummers in the 1 band it became clear some serious guitar chops were in order, so enter into the picture Brisbane guitar legend Jamie Clark. Jamie brings with him incredible guitar virtuosity, as well as a strong, rich voice and love of country equal to that of the rest of the boys. No self respecting country outfit would be complete without the sound of a Tele locking it all into place, so John’s old bandmate from Spacejunk days Andy Hillhouse was recruited on rhythm guitar. Andy’s been known to sing the odd sea shanty from time to time too.
+      >
+      > The Horse You Rode In On play country flavoured originals and throw in a few classics to help ease the pain, blending solid 4 part harmony with 2 guitars, bass and drums. They are the perfect breath of fresh musical air that you've been waiting for, and gosh darn it, they're just such nice guys to boot!
+
+      [Biography from Brispop](https://web.archive.org/web/20080728130507id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=390)
     properties:
       - key: "Category"
         value: "Band"
@@ -19,10 +34,10 @@ items:
       - key: "Member"
         value: "John Turnbull"
         extra: "Bass"
-      - key: "Member"
+      - key: "Contributor"
         value: "Jose McLaughlin"
         extra: "Guitar"
-      - key: "Member"
+      - key: "Contributor"
         value: "Chris Pickering"
         extra: "Guitar, Vocals"
       - key: "Website"
@@ -32,18 +47,6 @@ items:
         value: "390"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=390"
-      - key: "Biography"
-        value: |-
-          The Horse (as they are affectionately known) is the brainchild of former Elsewhere bass player and drummer John Turnbull and was born out of a genuine love for Elvis and a desire to play some good old fashioned country music, straight from the heart.
-
-          John had been talking up the idea of forming a country originals outfit for years, but had never actually gotten around to doing so. After returning home from his second overseas tour playing bass for the Ten Tenors, John knew the time was right to form The Horse and launch all those tunes he’d been dreaming up into the great unknown. Being fully aware that necessity is the mother of invention, a gig was booked in order to give to whole process a sense of urgency, and Brisbane's newest original country music offering was born.
-
-          Long time friend and artistic collaborator of John's, Nathan Moore was instantly recruited as The Horse 'skins' man. Ironically the drummer is the quiet one in this group, but he makes up for it with an outstanding feel for the country 'pulse' and an unmitigated skill for digital manipulation and rockin' the glock!
-
-          With 2 drummers in the 1 band it became clear some serious guitar chops were in order, so enter into the picture Brisbane guitar legend Jamie Clark. Jamie brings with him incredible guitar virtuosity, as well as a strong, rich voice and love of country equal to that of the rest of the boys. No self respecting country outfit would be complete without the sound of a Tele locking it all into place, so John’s old bandmate from Spacejunk days Andy Hillhouse was recruited on rhythm guitar. Andy’s been known to sing the odd sea shanty from time to time too.
-
-          The Horse You Rode In On play country flavoured originals and throw in a few classics to help ease the pain, blending solid 4 part harmony with 2 guitars, bass and drums. They are the perfect breath of fresh musical air that you've been waiting for, and gosh darn it, they're just such nice guys to boot!
-        extra: "Brispop biography, archived 2008-07-28"
       - key: "Release"
         value: "The Horse You Rode in On (EP)"
       - key: "Attachment-source-url"

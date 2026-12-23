@@ -270,7 +270,11 @@ table { width: 100%; border-collapse: collapse; }
 th { text-align: left; color: var(--muted); font-weight: 500; font-size: 0.9rem; }
 th, td { padding: 0.4rem 0.5rem 0.4rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
 /* Long values (URLs especially) wrap to fit the page in view mode, breaking mid-word if needed. */
-td, .markdown, .value-chip, .value-chip > *, .value-chip-extra { overflow-wrap: anywhere; min-width: 0; }
+/* Capping a cell's preferred width (responsive to the window) stops one long URL taking the whole row, while
+   `anywhere` lets the column shrink and break only when the table really is too narrow. */
+td { overflow-wrap: anywhere; max-width: clamp(10rem, 45vw, 36rem); }
+td.handle-col, td.row-actions { max-width: none; }
+.markdown, .value-chip, .value-chip > *, .value-chip-extra { overflow-wrap: anywhere; min-width: 0; }
 .value-chip { max-width: 100%; }
 .row-actions { white-space: nowrap; text-align: right; }
 .row-actions button { margin-left: 0.3rem; }
@@ -598,6 +602,24 @@ tr.drop-below td { box-shadow: inset 0 -2px 0 var(--accent); }
 .net-title:hover text, .net-value-link:hover text { fill: var(--accent); text-decoration: underline; }
 .net-value { fill: var(--fg); font-size: 12.5px; }
 .net-value-link text { fill: var(--accent); }
+/* Several keys: the main key stays at full colour, the second and third are quieter (less saturated,
+   lighter weight, dashed or dotted lines) and come up to full strength on hover or focus. */
+.net-value-link.net-rank-1 text { fill: color-mix(in srgb, var(--accent) 62%, var(--fg)); font-weight: 400; }
+.net-value-link.net-rank-2 text { fill: color-mix(in srgb, var(--accent) 38%, var(--fg)); font-weight: 400; font-style: italic; }
+.net-value-link.net-rank-1:hover text, .net-value-link.net-rank-1:focus text,
+.net-value-link.net-rank-2:hover text, .net-value-link.net-rank-2:focus text { fill: var(--accent); font-style: normal; }
+.net-edge.net-rank-1 line { stroke-dasharray: 7 4; }
+.net-edge.net-rank-1 line { stroke: color-mix(in srgb, var(--muted) 80%, var(--fg)); }
+.net-edge.net-rank-2 line { stroke: color-mix(in srgb, var(--muted) 65%, var(--fg)); stroke-dasharray: 2 4; stroke-linecap: round; }
+.net-edge.net-rank-1:hover line, .net-edge.net-rank-2:hover line { stroke: var(--fg); stroke-width: 2; }
+.net-key-legend { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0 0 0.5rem; padding: 0; font-size: 0.8rem; }
+.net-key-legend li { display: inline-flex; align-items: center; gap: 0.35rem; }
+.net-key-legend svg line { stroke: var(--muted); stroke-width: 1.5; }
+.net-key-legend .net-legend-name { color: var(--accent); font-weight: 600; }
+.net-key-legend .net-rank-1 .net-legend-name { color: color-mix(in srgb, var(--accent) 62%, var(--fg)); font-weight: 400; }
+.net-key-legend .net-rank-2 .net-legend-name { color: color-mix(in srgb, var(--accent) 38%, var(--fg)); font-weight: 400; font-style: italic; }
+.net-key-legend .net-rank-1 svg line { stroke-dasharray: 7 4; }
+.net-key-legend .net-rank-2 svg line { stroke-dasharray: 2 4; stroke-linecap: round; }
 .net-toggle { cursor: pointer; }
 .net-toggle circle { fill: var(--bg); stroke: var(--accent); stroke-width: 1.3; }
 .net-toggle text { fill: var(--accent); font-size: 14px; font-weight: 700; }
@@ -618,6 +640,7 @@ button.primary { background: var(--accent); border-color: var(--accent); color: 
 button.primary:disabled { opacity: 0.6; cursor: default; }
 .suggestions .score { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .suggestions .row-actions a { margin-right: 0.3rem; }
+.suggestions .row-actions { vertical-align: bottom; }
 .dismissed-note { margin-top: 1rem; }
 .suggestions .num, .key-stats .num, .orphans .num { text-align: right; font-variant-numeric: tabular-nums; }
 .key-stats th.num .sort-button { text-align: right; }
@@ -625,6 +648,9 @@ button.primary:disabled { opacity: 0.6; cursor: default; }
 .import-log .num, .import-log th.num .sort-button { text-align: right; font-variant-numeric: tabular-nums; }
 .import-log td { vertical-align: top; }
 .import-log .error-message { max-width: 28rem; white-space: pre-wrap; }
+.import-log .error-message.collapsed { white-space: nowrap; }
+.import-log .error-message.collapsed .error-text { display: inline-block; max-width: 22rem; overflow: hidden; text-overflow: ellipsis; vertical-align: bottom; }
+.import-log-filters { margin: 0.5rem 0; display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
 .sort-button { background: none; border: none; padding: 0; font: inherit; color: inherit; cursor: pointer; }
 .sort-button:hover { color: var(--fg); }
 .key-count { align-self: center; }
@@ -637,7 +663,7 @@ button.primary:disabled { opacity: 0.6; cursor: default; }
 .merge-side > h2 { margin: 0.3rem 0; font-size: 0.9rem; font-weight: 500; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
 .merge-name { margin: 0 0 0.3rem; font-size: 1.2rem; overflow-wrap: anywhere; }
 .merge-swap { padding-top: 2.5rem; }
-.merge-properties td { vertical-align: top; overflow-wrap: anywhere; }
+.merge-properties td { vertical-align: top; }
 .merge-properties .fate-col { width: 2rem; }
 .fate-toggle[aria-pressed="true"] { color: var(--hl-string); }
 .fate-toggle[aria-pressed="false"] { color: var(--danger); }
@@ -657,6 +683,17 @@ button.primary:disabled { opacity: 0.6; cursor: default; }
 
 /* Links in markdown that open outside the app (browser or mail). */
 .external-glyph { display: inline-block; margin-left: 0.15em; font-size: 0.8em; text-decoration: none; opacity: 0.75; }
+/* A web address as a value (urlDisplay.ts, UrlValue): the open button is the prominent thing, the address beside it quiet. */
+.url-value { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.5rem; max-width: 100%; vertical-align: middle; }
+a.url-open { display: inline-flex; align-items: center; gap: 0.3rem; min-height: 1.75rem; padding: 0.1rem 0.7rem; border: 1px solid var(--accent); border-radius: 999px; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); font-weight: 600; font-size: 0.9rem; line-height: 1.3; text-decoration: none; max-width: 100%; }
+a.url-open:hover { background: color-mix(in srgb, var(--accent) 26%, transparent); text-decoration: none; }
+a.url-open:focus-visible, a.url-uses:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.url-open-site { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.url-archived { font-size: 0.75rem; font-weight: 400; opacity: 0.85; border-left: 1px solid currentColor; padding-left: 0.35rem; white-space: nowrap; }
+a.url-uses { color: var(--muted); font-size: 0.85rem; font-weight: 400; min-width: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-decoration: underline dotted; }
+a.url-uses:hover { color: var(--fg); }
+@media (pointer: coarse) { a.url-open { min-height: 2.5rem; padding: 0.3rem 0.9rem; } a.url-uses { padding: 0.5rem 0; } }
+
 
 /* Code blocks in markdown: a copy button at the top right. */
 .code-block { position: relative; }
@@ -751,6 +788,29 @@ table.dictionary code { white-space: nowrap; }
   border-radius: 999px;
   overflow-wrap: anywhere;
 }
+.value-chips > li { min-width: 0; max-width: 100%; }
+/* A long value: cut to two lines (the "more" button shows it all), a gentler corner than a pill. */
+.value-chip.is-long { border-radius: 0.9rem; padding-top: 0.1rem; padding-bottom: 0.1rem; }
+.chip-text { min-width: 0; }
+.chip-text.clipped {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+.chip-more {
+  flex: none;
+  border: none;
+  background: none;
+  padding: 0.2rem 0.1rem; /* a bigger target on a phone */
+  margin: 0;
+  color: var(--accent);
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.value-list { margin: 0; padding-left: 1.1rem; }
+.value-list li { margin: 0.1rem 0; }
 .value-chip-marker {
   border: none;
   background: none;
@@ -768,13 +828,14 @@ table.dictionary code { white-space: nowrap; }
   left: 0;
   z-index: 10;
   min-width: 12rem;
-  max-width: 24rem;
+  max-width: min(24rem, calc(100vw - 2rem));
   padding: 0.35rem 0.6rem;
   border: 1px solid var(--line);
   border-radius: 4px;
   background: var(--bg);
   color: var(--fg);
   font-size: 0.9rem;
+  overflow-wrap: anywhere;
   box-shadow: 0 2px 8px rgb(0 0 0 / 0.12);
 }
 
@@ -1167,9 +1228,46 @@ button.swatch-button { background: none; border: none; padding: 0; cursor: point
 .convention-check-result { flex-basis: 100%; width: 100%; margin: 0.5rem 0; }
 .convention-rules { list-style: none; padding-left: 0; margin: 0.4rem 0; }
 .convention-rule { margin: 0.35rem 0; }
+.case-fixes { margin: 0.4rem 0; }
+.case-fix-lines { margin: 0.4rem 0 0.4rem 1rem; font-size: 0.9rem; }
+.case-fix-lines td { text-align: left; vertical-align: middle; padding: 0.15rem 0.6rem 0.15rem 0; }
+.case-fix-result { margin: 0.4rem 0; }
 .convention-breaches { margin: 0.4rem 0 0.4rem 1rem; font-size: 0.9rem; }
 .convention-breaches td, .convention-breaches th { text-align: left; vertical-align: top; padding: 0.15rem 0.6rem 0.15rem 0; }
 .results-bar:has(.convention-check-result) { flex-wrap: wrap; }
+
+/* quiet notes after a save that breaks a convention */
+.save-notes { list-style: none; margin: 0.4rem 0; padding: 0; font-size: 0.8rem; color: var(--muted); }
+.save-note { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: baseline; padding: 0.1rem 0 0.1rem 0.6rem; border-left: 2px solid var(--muted); }
+.breach-stepper { margin: 0.6rem 0; padding: 0.6rem 0.8rem; border: 1px solid var(--border, #8884); border-radius: 6px; }
+.breach-current { margin: 0.3rem 0; font-size: 0.9rem; }
+.breach-current th, .breach-current td { text-align: left; vertical-align: top; padding: 0.1rem 0.8rem 0.1rem 0; }
+.breach-edit label { display: block; margin: 0.2rem 0; }
+.breach-batch, .breach-answer { margin: 0.4rem 0; }
+.breach-answer ul { list-style: none; padding-left: 0.5rem; font-size: 0.9rem; }
+
+/* Conventions: the one-rule form */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.rule-form { max-width: 52rem; }
+.rule-form .rule-field { margin: 0.6rem 0; }
+.rule-form .rule-label { margin: 0 0 0.3rem; font-weight: 600; }
+.rule-text { width: 100%; max-width: 36rem; }
+.rule-rows { display: flex; flex-direction: column; gap: 0.35rem; align-items: flex-start; }
+.rule-row { display: flex; flex-wrap: wrap; gap: 0.4rem 0.6rem; align-items: baseline; }
+.rule-pattern { font-family: var(--mono, monospace); min-width: 12rem; }
+.pattern-samples { display: inline-flex; flex-wrap: wrap; gap: 0.25rem 0.6rem; font-size: 0.8rem; }
+.pattern-samples .sample.matches { color: var(--ok, #1a7f37); }
+.pattern-samples .sample.no-match { color: var(--muted, #888); text-decoration: line-through; }
+.rule-buttons { font-size: 0.8rem; opacity: 0.75; }
+.rule-buttons:hover, .rule-buttons:focus-within { opacity: 1; }
+.rule-confirm { margin: 0.8rem 0; padding: 0.6rem 0.8rem; border: 1px solid var(--line); border-radius: 4px; }
+
+.key-tip { margin: 0.25rem 0 0; }
+/* the preview's stand-in for a boothlet's header: same layout as boothlet.css, the vibe supplies the look */
+.vibe-preview .bl-header { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; padding: 0.6rem 1.2rem; margin: -1rem -1rem 0; }
+.vibe-preview .bl-brand { font-weight: 700; font-size: 1.2rem; text-decoration: none; }
+.vibe-preview .bl-search { margin-left: auto; flex: 0 1 14rem; }
+.vibe-preview .bl-search input { width: 100%; padding: 0.35rem 0.6rem; border: 1px solid; border-radius: 6px; font: inherit; }
 
 }
 /* What the app's stylesheet (wrapped to apply below .viz-root) expects of the page: its colour names. */

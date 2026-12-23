@@ -1,6 +1,15 @@
 items:
   - name: "Fuscia"
-    extra: "Hip hop band."
+    extra: |-
+      Hip hop band.
+
+      ## Biography
+
+      > You can no longer live like this. Escape the surround sound of sonic depression and bands that deliver hysterical sameness. It's time to check into FUSCIA's rehabilitation clinic for musical taste. Book into the deluxe funk floor for an ear-licking climax to audio orgasm. An intense therapy session involves pulsating grooves, infectious back-beats, chillout harmonies, funking finger slaps and rich body tingling vocals. Have your mind and body cleansed in a spa of Brisbane's finest groove turbulent sound waves. A solid rhythm section pumps out swells of funk and acid jazz, fused with twists of reggae and hip hop feels, headed by Motown and soul flavoured vocals. So quit your old musical habits. The dance floor is your new best friend as FUSCIA take you on a theme park ride of musical satisfaction.
+      >
+      > Band members are Kate Mackie (vox and dogs howling FX) Peta "Scarface" Wilson (keys) Tom Penrose (bass and beer) Sam Mitchell (drums and winged monkeys).
+
+      [Biography from Brispop](https://web.archive.org/web/20090919024535id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=877)
     properties:
       - key: "Category"
         value: "Band"
@@ -23,12 +32,6 @@ items:
         value: "877"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=877"
-      - key: "Biography"
-        value: |-
-          You can no longer live like this. Escape the surround sound of sonic depression and bands that deliver hysterical sameness. It's time to check into FUSCIA's rehabilitation clinic for musical taste. Book into the deluxe funk floor for an ear-licking climax to audio orgasm. An intense therapy session involves pulsating grooves, infectious back-beats, chillout harmonies, funking finger slaps and rich body tingling vocals. Have your mind and body cleansed in a spa of Brisbane's finest groove turbulent sound waves. A solid rhythm section pumps out swells of funk and acid jazz, fused with twists of reggae and hip hop feels, headed by Motown and soul flavoured vocals. So quit your old musical habits. The dance floor is your new best friend as FUSCIA take you on a theme park ride of musical satisfaction.
-
-          Band members are Kate Mackie (vox and dogs howling FX) Peta "Scarface" Wilson (keys) Tom Penrose (bass and beer) Sam Mitchell (drums and winged monkeys).
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "Things"
       - key: "Attachment-source-url"

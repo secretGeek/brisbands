@@ -1,6 +1,19 @@
 items:
   - name: "Blaik"
-    extra: "Rock band."
+    extra: |-
+      Rock band.
+
+      ## Biography
+
+      > Although aged in their early 20s, the individual members of blaik have been performing for years, whilst collectively they have been a committed unit for three years. Their sound? Think tough Matchbox 20. Influences such as U2, Counting Crows, Aerosmith and Pearl Jam are testament to the blaik ideal of a great “band”, a tight, cohesive unit dedicated to great rock and songs with essence.
+      >
+      > The guys were all hit by music in their early teens, and were quick to take up instruments and big dreams of rock stardom. As is often the way, the guys were all influenced by their family situations.
+      >
+      > By 1999 everyone’s proficiency levels had risen, fuelled by their desire and belief that the rock dream could become reality. blaik (under the name Seventh Avenue) made it to the finals of the Brisbane Rock Awards and as a result played a showcase at the Queen Street Mall Basement, at the Hilton. The venue manager was more than impressed, and recommended the band to the promoters at Shawthing Entertainment.
+      >
+      > They spent the next two/three years as it should be – playing live. The band played original material and covers at pubs, functions, gigs and anywhere they could be heard. Steve begins to hone his skills as a songwriter and collaborates with Danny to form another notable song writing team. The tunes start getting good, really good. Anyone with an ear for a hit can hear blaik have dozens of them. Inspired by songwriters like Counting Crows’ Adam Duritz and the charismatic Steve Tyler, to the great U2, with beautiful melodies and impassioned delivery, they push boundaries while creating the most simplistic anthems.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919024758id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=293)
     properties:
       - key: "Category"
         value: "Band"
@@ -29,16 +42,6 @@ items:
         value: "293"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=293"
-      - key: "Biography"
-        value: |-
-          Although aged in their early 20s, the individual members of blaik have been performing for years, whilst collectively they have been a committed unit for three years. Their sound? Think tough Matchbox 20. Influences such as U2, Counting Crows, Aerosmith and Pearl Jam are testament to the blaik ideal of a great “band”, a tight, cohesive unit dedicated to great rock and songs with essence.
-
-          The guys were all hit by music in their early teens, and were quick to take up instruments and big dreams of rock stardom. As is often the way, the guys were all influenced by their family situations.
-
-          By 1999 everyone’s proficiency levels had risen, fuelled by their desire and belief that the rock dream could become reality. blaik (under the name Seventh Avenue) made it to the finals of the Brisbane Rock Awards and as a result played a showcase at the Queen Street Mall Basement, at the Hilton. The venue manager was more than impressed, and recommended the band to the promoters at Shawthing Entertainment.
-
-          They spent the next two/three years as it should be – playing live. The band played original material and covers at pubs, functions, gigs and anywhere they could be heard. Steve begins to hone his skills as a songwriter and collaborates with Danny to form another notable song writing team. The tunes start getting good, really good. Anyone with an ear for a hit can hear blaik have dozens of them. Inspired by songwriters like Counting Crows’ Adam Duritz and the charismatic Steve Tyler, to the great U2, with beautiful melodies and impassioned delivery, they push boundaries while creating the most simplistic anthems.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "Blaik Sampler CD"
       - key: "Release"

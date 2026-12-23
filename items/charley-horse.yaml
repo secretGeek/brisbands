@@ -1,5 +1,23 @@
 items:
   - name: "Charley Horse"
+    extra: |-
+      ## Biography
+
+      > First thing to note: we don't have a pic of the band with Jason in it yet. Is that because he's trying to stay off the net, on the run from the feds or the mob or some intergalactic confederacy of space mutants? Probably, but its more likely he's a vampire and his image doesn't appear in photographs.
+      >
+      > So whats a Charley Horse you ask? Is it some painful medical condition? Is it a fancy cocktail of illicit substances? Yes its both of those things but its also four chums from Brisbane, Australia, making sweet sweet music together.
+      >
+      > Coalescing in 2005, Charley Horse has been playing a steady run of well-received shows at some of the top live venues in Brisbane and along the east coast.
+      >
+      > With music ranging from pop to folk to rock and a smidge of country, one might well ask if the Horsies could do with a dash of focus. Nay (neigh?) they say! Strength in diversity they say! A bit of heartfelt balladry, silly pop meanderings, the odd rock posturing, and some thoughtful and emotional lyrics and moody musings on the state of the world, all in perfect four part harmony!!
+      >
+      > And they like exclamation marks.
+      >
+      > Charley Horse's debut EP will be out sometime in 2007, if the gods of rock doth smile upon them.
+      >
+      > Website: www.charleyhorse.com.au
+
+      [Biography from Brispop](https://web.archive.org/web/20071029202852id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=430)
     properties:
       - key: "Category"
         value: "Band"
@@ -29,22 +47,6 @@ items:
         value: "430"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=430"
-      - key: "Biography"
-        value: |-
-          First thing to note: we don't have a pic of the band with Jason in it yet. Is that because he's trying to stay off the net, on the run from the feds or the mob or some intergalactic confederacy of space mutants? Probably, but its more likely he's a vampire and his image doesn't appear in photographs.
-
-          So whats a Charley Horse you ask? Is it some painful medical condition? Is it a fancy cocktail of illicit substances? Yes its both of those things but its also four chums from Brisbane, Australia, making sweet sweet music together.
-
-          Coalescing in 2005, Charley Horse has been playing a steady run of well-received shows at some of the top live venues in Brisbane and along the east coast.
-
-          With music ranging from pop to folk to rock and a smidge of country, one might well ask if the Horsies could do with a dash of focus. Nay (neigh?) they say! Strength in diversity they say! A bit of heartfelt balladry, silly pop meanderings, the odd rock posturing, and some thoughtful and emotional lyrics and moody musings on the state of the world, all in perfect four part harmony!!
-
-          And they like exclamation marks.
-
-          Charley Horse's debut EP will be out sometime in 2007, if the gods of rock doth smile upon them.
-
-          Website: www.charleyhorse.com.au
-        extra: "Brispop biography, archived 2007-10-29"
       - key: "Release"
         value: "Jane - single"
       - key: "Attachment-source-url"

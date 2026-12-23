@@ -246,6 +246,9 @@ items:
         extra: "Essential Stage, scheduled 9:30 pm"
   - name: "Discrespective"
     properties:
+      - key: "Track-band"
+        value: "You Am I"
+        extra: "2-10"
       - key: "Band"
         value: "You Am I"
         extra: "Disc 2, track 10"

@@ -1,6 +1,13 @@
 items:
   - name: "Loren (and the Grow Your Owns)"
-    extra: "Folk band."
+    extra: |-
+      Folk band.
+
+      ## Biography
+
+      > Fuelled by his distinctively powerful yet gentle voice, his style is eclectic and drawn from experiences, culture, community, emotion and an open mind. He delicately balances self expression and audience connection with his lyrical imagery, communicating his inquiry into his own thoughts so vividly, that you can’t help but make the journey with him. He works his guitar with his unique melodies delivering a dynamic performance that spans from deeply grooved folk ballads to driving reggae rhythms.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916220604id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=256)
     properties:
       - key: "Category"
         value: "Band"
@@ -19,9 +26,6 @@ items:
         value: "256"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=256"
-      - key: "Biography"
-        value: "Fuelled by his distinctively powerful yet gentle voice, his style is eclectic and drawn from experiences, culture, community, emotion and an open mind. He delicately balances self expression and audience connection with his lyrical imagery, communicating his inquiry into his own thoughts so vividly, that you can’t help but make the journey with him. He works his guitar with his unique melodies delivering a dynamic performance that spans from deeply grooved folk ballads to driving reggae rhythms."
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "Homebrew"
       - key: "Release"

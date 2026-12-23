@@ -84,8 +84,15 @@ items:
         extra: "Boiler Room, scheduled 1:00 pm"
   - name: "BNE - The Definitive Archive (Compilation)"
     properties:
-      - key: "Band"
+      - key: "Track-band"
         value: "Boxcar"
+        extra: "41"
+      - key: "Track-band"
+        value: "Boxcar"
+        extra: "53"
+      - key: "Track-band"
+        value: "Boxcar"
+        extra: "63"
   - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
     properties:
       - key: "Band"

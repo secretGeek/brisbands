@@ -14,6 +14,9 @@ items:
     properties:
       - key: "Band"
         value: "Kafka"
+      - key: "Track-band"
+        value: "Kafka"
+        extra: "7"
   - name: "4ZZZ Market Day (7 October 2000)"
     properties:
       - key: "Band"

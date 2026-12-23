@@ -1,6 +1,10 @@
 items:
   - name: "Cow"
     properties:
+      - key: "Source"
+        value: "That Striped Sunlight Sound"
+      - key: "Source-url"
+        value: "https://stripedsunlight.blogspot.com/2009/03/bazzil-from-most-wonderful-prehistoric.html"
       - key: "Attachment"
         value: "cow-photo.jpg"
         extra: "At the Story Bridge Hotel, Kangaroo Point, circa 1992. Photo by Peter Fischmann."
@@ -32,12 +36,34 @@ items:
         value: "Suzi Hansen"
       - key: "Member"
         value: "Maureen Hansen"
+      - key: "Also known as"
+        value: "Country or Western"
   - name: "4ZZZ Market Day (28–29 October 1995)"
     properties:
       - key: "Band"
         value: "Cow"
         extra: "Saturday 28 October"
+  - name: "Beard (Cow album)"
+    properties:
+      - key: "Band"
+        value: "Cow"
+  - name: "COW (self-titled album)"
+    properties:
+      - key: "Band"
+        value: "COW"
+  - name: "Cow at Hotel Bondi (flyer)"
+    properties:
+      - key: "Band"
+        value: "Cow"
+  - name: "Cow at Ric's, 2006-03-26 (flyer)"
+    properties:
+      - key: "Band"
+        value: "Cow"
   - name: "Indie Brisbane"
     properties:
       - key: "Band"
         value: "COW"
+  - name: "The Chicken Dance (Cow single)"
+    properties:
+      - key: "Band"
+        value: "Cow"

@@ -1,5 +1,17 @@
 items:
   - name: "Redbreast"
+    extra: |-
+      ## Biography
+
+      > Formed at the end of 2004 in Brisbane, redbreast unites Helen Franzmann (vocals/piano/organ), Ben Schiller (vocals/guitar/melodica) and Simon Pitchers (drums/piano/organ) in a compelling musical collaboration.
+      >
+      > Lyrically touching on the more melancholy side of human nature, redbreast’s assured song writing moves from mythological fables to twisted tales of love lost. Helen’s ethereal voice mixed with Ben’s raspy vocal and Simon’s intricate rhythms create a haunting and beautiful musical experience. The band blends minimalist styles and explosive arrangements to deliver an intense and captivating live performance.
+      >
+      > "Their sound consists of eerily angelic vocals, rich guitar and the echoing pad of ringing drums. These guys produce thoughtful sound that stands on its own creative merits. They really have their shit down. They create music that starts like a bedtime story, and then sprints into a fable written by the Brothers Grimm. There's an innocence in the music they make, but its delicate feet aren't afraid to walk in some dusty, rocky ground." - Time Off (Feb 2006)
+      >
+      > "They open with a track that's like standing in a rainstorm - padded drumsticks thump the skins while keys twinkle in the back. Franzmann's voice is operatic at times and soars above the music. There are some staccato momenrts that channel Kate Bush. The 'Delicious Ange'... brings a depth of sound [on trombone] to the songs that's priceless... elongated notes creep into the swell of guitar and sit sombrely atop the keys. The delay effects on the guitar fit perfectly... redbreast can create the same definition and otherworldliness of Massive Attack, and have all the brooding sombreness of The National. There are quite amazing soundscapes throughout their set and more than a few moments that echo scenes in a David Lynch film." - Time Off (Apr 2006)
+
+      [Biography from Brispop](https://web.archive.org/web/20080801114436id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=433)
     properties:
       - key: "Category"
         value: "Band"
@@ -36,16 +48,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=275"
         extra: "Livespark Photos 2006"
-      - key: "Biography"
-        value: |-
-          Formed at the end of 2004 in Brisbane, redbreast unites Helen Franzmann (vocals/piano/organ), Ben Schiller (vocals/guitar/melodica) and Simon Pitchers (drums/piano/organ) in a compelling musical collaboration.
-
-          Lyrically touching on the more melancholy side of human nature, redbreast’s assured song writing moves from mythological fables to twisted tales of love lost. Helen’s ethereal voice mixed with Ben’s raspy vocal and Simon’s intricate rhythms create a haunting and beautiful musical experience. The band blends minimalist styles and explosive arrangements to deliver an intense and captivating live performance.
-
-          "Their sound consists of eerily angelic vocals, rich guitar and the echoing pad of ringing drums. These guys produce thoughtful sound that stands on its own creative merits. They really have their shit down. They create music that starts like a bedtime story, and then sprints into a fable written by the Brothers Grimm. There's an innocence in the music they make, but its delicate feet aren't afraid to walk in some dusty, rocky ground." - Time Off (Feb 2006)
-
-          "They open with a track that's like standing in a rainstorm - padded drumsticks thump the skins while keys twinkle in the back. Franzmann's voice is operatic at times and soars above the music. There are some staccato momenrts that channel Kate Bush. The 'Delicious Ange'... brings a depth of sound [on trombone] to the songs that's priceless... elongated notes creep into the swell of guitar and sit sombrely atop the keys. The delay effects on the guitar fit perfectly... redbreast can create the same definition and otherworldliness of Massive Attack, and have all the brooding sombreness of The National. There are quite amazing soundscapes throughout their set and more than a few moments that echo scenes in a David Lynch film." - Time Off (Apr 2006)
-        extra: "Brispop biography, archived 2008-08-01"
       - key: "Release"
         value: "Rebreast"
       - key: "Attachment-source-url"

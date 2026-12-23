@@ -1,5 +1,35 @@
 items:
   - name: "Chris Pickering"
+    extra: |-
+      ## Biography
+
+      > Chris Pickering is a Brisbane-based independent singer/songwriter.
+      >
+      > Pickering was once singer/percussionist for Brisbane indie popsters The Boat People, but since mid-2004 has beaten a solitary path back to his roots, unleashing the finger-picking alt.country troubadour within.
+      >
+      > The change has paid off, with Pickering garnering strong critical acclaim and steadily charming audiences around Australia with his quietly compelling perfomances, refreshingly innovative melodies and stark, introspective songwriting.
+      >
+      > Pickering's third solo record, an EP called Ghost City and produced by ARIA-Award winning legend Magoo, is due for national release through MRA Entertainment in November 2006 (Catalogue #CP04).
+      >
+      > Ghost City features songs from Pickering's forthcoming album (due out March-April 2007) as well as some exclusive EP-only tracks. Guest performers on the recording include Savannah Jo Lack (violin), Helen Russell (bass), Megan Washington (backing vocals), Michael Flanders (pedal steel) and Kathryn McKee (cello).
+      >
+      > Pickering's songs have a breezy country flavour, while retaining the pop instincts that scored high rotation airplay for the Boaties and even delving into acoustic folk territory. He's a little bit of Elvis, Morrissey, James Dean, James Taylor, Bob Dylan, Jeff Tweedy, Rufus Wainwright and Gram Parsons - all shook up.
+      >
+      > In addition to numerous well-received headline shows, Pickering has shared the stage with the likes of Beth Orton, The Church, Epicure, Machine Translations, Holly Throsby, Jen Cloher, Gelbison, David Ross MacDonald, James Blundell, Brendan Welch, Sophie Koh, Iron On, The Gin Club, Andrew Morris, Joel Plaskett (Canada), and Kate Miller-Heidke. He’s also played live to air several times on ABC radio and 4ZzZ.
+      >
+      > Pickering’s honesty and simple integrity enable him to endear himself to a broad range of audiences, whether it be Tamworth cowboys, jaded indie kids in the Valley, or grey wanderer hippies touring the folk festival circuit. And he doesn’t even play football. Well, he used to. But only recreationally.
+      >
+      > Pickering’s acoustic formula invites comparisons with the likes of Wilco, James Taylor, Nick Drake, Bob Dylan, Paul Kelly and even Sea Change era Beck. But one listen is proof enough that Pickering sings his own stories with his own distinctive voice and style.
+      >
+      > Ghost City follows Pickering's debut solo album A Safer Place commanded the attention of songwriting connoisseurs throughout Australia. Giving the release 4 stars, Brisbane's Courier Mail called A Safer Place "magnificent". Rave declared it "accomplished" and Time Off "a truly superb effort" (see below for full quotes).
+      >
+      > Released independently in late 2005, A Safer Place has (since February 2006) been distributed nationally by MRA Entertainment in a special limited-edition format which features a bonus disc of Pickering's June 2005 EP, Hard to Find.
+      >
+      > Chris co-produced A Safer Place with Brisbane’s Emerson Bavinton (Gentle Ben & His Sensitive Side, Gorgeous). The album contains a mixture of styles, united by Chris’s warm vocals and delicate guitar work. It varies from the indie-pop cuteness of Sleepyhead, through the jaded-youth irony of Goodbye Cruel World, to the McCartney-esque strings and piano on Somersaults (the album’s closing track). In between is the country-rock-meets-The Smiths hoedown of Better Off, the deft fingerpicking and enchanting melody of All As it Should Be, and the captivating folk troubadour storytelling of The Stars Will Fall Down Tonight.
+      >
+      > An accomplished and versatile musician, Pickering plays most instruments appearing on A Safer Place. The album is not without guest appearances however – notably, bass by the incomparable Helen Russell, slide guitar on Goodbye Cruel World by one David McCormack, violin by Tamworth Golden Fiddle winner Jo Lack, and backing vocals
+
+      [Biography from Brispop](https://web.archive.org/web/20090919030912id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=404)
     properties:
       - key: "Category"
         value: "Band"
@@ -33,34 +63,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=275"
         extra: "Livespark Photos 2006"
-      - key: "Biography"
-        value: |-
-          Chris Pickering is a Brisbane-based independent singer/songwriter.
-
-          Pickering was once singer/percussionist for Brisbane indie popsters The Boat People, but since mid-2004 has beaten a solitary path back to his roots, unleashing the finger-picking alt.country troubadour within.
-
-          The change has paid off, with Pickering garnering strong critical acclaim and steadily charming audiences around Australia with his quietly compelling perfomances, refreshingly innovative melodies and stark, introspective songwriting.
-
-          Pickering's third solo record, an EP called Ghost City and produced by ARIA-Award winning legend Magoo, is due for national release through MRA Entertainment in November 2006 (Catalogue #CP04).
-
-          Ghost City features songs from Pickering's forthcoming album (due out March-April 2007) as well as some exclusive EP-only tracks. Guest performers on the recording include Savannah Jo Lack (violin), Helen Russell (bass), Megan Washington (backing vocals), Michael Flanders (pedal steel) and Kathryn McKee (cello).
-
-          Pickering's songs have a breezy country flavour, while retaining the pop instincts that scored high rotation airplay for the Boaties and even delving into acoustic folk territory. He's a little bit of Elvis, Morrissey, James Dean, James Taylor, Bob Dylan, Jeff Tweedy, Rufus Wainwright and Gram Parsons - all shook up.
-
-          In addition to numerous well-received headline shows, Pickering has shared the stage with the likes of Beth Orton, The Church, Epicure, Machine Translations, Holly Throsby, Jen Cloher, Gelbison, David Ross MacDonald, James Blundell, Brendan Welch, Sophie Koh, Iron On, The Gin Club, Andrew Morris, Joel Plaskett (Canada), and Kate Miller-Heidke. He’s also played live to air several times on ABC radio and 4ZzZ.
-
-          Pickering’s honesty and simple integrity enable him to endear himself to a broad range of audiences, whether it be Tamworth cowboys, jaded indie kids in the Valley, or grey wanderer hippies touring the folk festival circuit. And he doesn’t even play football. Well, he used to. But only recreationally.
-
-          Pickering’s acoustic formula invites comparisons with the likes of Wilco, James Taylor, Nick Drake, Bob Dylan, Paul Kelly and even Sea Change era Beck. But one listen is proof enough that Pickering sings his own stories with his own distinctive voice and style.
-
-          Ghost City follows Pickering's debut solo album A Safer Place commanded the attention of songwriting connoisseurs throughout Australia. Giving the release 4 stars, Brisbane's Courier Mail called A Safer Place "magnificent". Rave declared it "accomplished" and Time Off "a truly superb effort" (see below for full quotes).
-
-          Released independently in late 2005, A Safer Place has (since February 2006) been distributed nationally by MRA Entertainment in a special limited-edition format which features a bonus disc of Pickering's June 2005 EP, Hard to Find.
-
-          Chris co-produced A Safer Place with Brisbane’s Emerson Bavinton (Gentle Ben & His Sensitive Side, Gorgeous). The album contains a mixture of styles, united by Chris’s warm vocals and delicate guitar work. It varies from the indie-pop cuteness of Sleepyhead, through the jaded-youth irony of Goodbye Cruel World, to the McCartney-esque strings and piano on Somersaults (the album’s closing track). In between is the country-rock-meets-The Smiths hoedown of Better Off, the deft fingerpicking and enchanting melody of All As it Should Be, and the captivating folk troubadour storytelling of The Stars Will Fall Down Tonight.
-
-          An accomplished and versatile musician, Pickering plays most instruments appearing on A Safer Place. The album is not without guest appearances however – notably, bass by the incomparable Helen Russell, slide guitar on Goodbye Cruel World by one David McCormack, violin by Tamworth Golden Fiddle winner Jo Lack, and backing vocals
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "Hard to Find"
       - key: "Release"
@@ -85,7 +87,7 @@ items:
         extra: "Archived 2009-09-19"
   - name: "Halfway"
     properties:
-      - key: "Member"
+      - key: "Contributor"
         value: "Chris Pickering"
   - name: "Jackie Marshall & The Black Alles Band"
     properties:
@@ -98,11 +100,11 @@ items:
         value: "Chris Pickering"
   - name: "The Boat People"
     properties:
-      - key: "Member"
+      - key: "Contributor"
         value: "Chris Pickering"
         extra: "Drums, Vocals"
   - name: "The Horse You Rode In On"
     properties:
-      - key: "Member"
+      - key: "Contributor"
         value: "Chris Pickering"
         extra: "Guitar, Vocals"

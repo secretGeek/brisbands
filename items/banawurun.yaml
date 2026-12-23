@@ -1,6 +1,37 @@
 items:
   - name: "Banawurun"
-    extra: "Country band."
+    extra: |-
+      Country band.
+
+      ## Biography
+
+      > In the new world of Banawurun exists a vast spectrum of roots, rock, soul and country music where the bombast meets the beautiful and hard hitting lyrics meet stories of Indigenous Australia. Soul is the teacher, rock’n’roll is the preacher and the lesson is loud and clear.
+      >
+      > Banawurun (meaning “Running Water” in Gu Gu Yelanji language) first emerged from the dust in 2006 and have since become one of Australia’s most loved Indigenous touring acts. With Matabele Zimbabwean woman Trevelyn Brady and Gu Gu Yelanji/Birra Gubba man Troy Brady sharing vocal and song writing duties, the band’s compelling blend of musical influences sees them take the baton from iconic acts like Warumpi Band and Yothu Yindi to cement their place in Australian rock history.
+      >
+      > Festivals Played:
+      >
+      > Bluesfest (09), East Coast Blues’n’Roots Festival (07), Woodford Folk Festival (06-09), Dreaming Festival (05-08), NAIDOC Awards (07, 08), Queensland Music Festival (07), Australian International Music Market (07), “Sorry Day” Parliament House (08), Brisbane Festival (07, 08), MUSEXPO (Viper Room, West Hollywood LA, 2006), River Festival (06), Kuranda Roots Festival (07, 08), Island Vibe Festival (06-08), Darwin Fringe Festival (08), Wollumbin Festival (06, 07), Girringun Cultural Festival (07), Stylin’ Up Festival (06, 07), Yabun Festival (Survival Day) (07), Yaama Festival (06)…
+      >
+      > Releases:
+      >
+      > Minjerribah Live EP (2008) Bullymen EP (2007) Insanity EP (2007) Modern Slaves/Power Double A-side (2006) Change EP (2006)
+      >
+      > TV Appearances:
+      >
+      > NITV, Chocolate Martini, Live in Perth (2008) ABC, 50th Annversary NAIDOC Awards, Live in Darwin (ABC, 2007) ABC, Deadly Awards, Sydney (2006)
+      >
+      > Awards:
+      >
+      > Deadly Awards, Band of the Year, Winner (2006) Deadly Awards, Single of the Year, Nominee (2006) MUSICOZ, Best Indigenous Artist, Nominee (2007)
+      >
+      > Hype:
+      >
+      > “Banawurun are the most electrifying soul act in the country right now - combining Indigenous spirituality and socially aware lyrics with a ballsy Rock’n’Roll meets Afro Motown sound." Morgyn Quinn, Director Island Vibe/Kuranda Roots Festivals
+      >
+      > “Banawurun’s dynamic performances at both The Dreaming and Woodford Folk Festivals left audiences longing for more. The reflection of historical, social and environmental global messages in Banawurun’s lyrics and eclectic music crosses cultural barriers and places them at the forefront of Indigenous contemporary music.” Rhoda Roberts, Director, The Dreaming Festival
+
+      [Biography from Brispop](https://web.archive.org/web/20090919033158id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=686)
     properties:
       - key: "Category"
         value: "Band"
@@ -36,34 +67,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=294"
         extra: "Live Photos: Groove'n'Grape Festival"
-      - key: "Biography"
-        value: |-
-          In the new world of Banawurun exists a vast spectrum of roots, rock, soul and country music where the bombast meets the beautiful and hard hitting lyrics meet stories of Indigenous Australia. Soul is the teacher, rock’n’roll is the preacher and the lesson is loud and clear.
-
-          Banawurun (meaning “Running Water” in Gu Gu Yelanji language) first emerged from the dust in 2006 and have since become one of Australia’s most loved Indigenous touring acts. With Matabele Zimbabwean woman Trevelyn Brady and Gu Gu Yelanji/Birra Gubba man Troy Brady sharing vocal and song writing duties, the band’s compelling blend of musical influences sees them take the baton from iconic acts like Warumpi Band and Yothu Yindi to cement their place in Australian rock history.
-
-          Festivals Played:
-
-          Bluesfest (09), East Coast Blues’n’Roots Festival (07), Woodford Folk Festival (06-09), Dreaming Festival (05-08), NAIDOC Awards (07, 08), Queensland Music Festival (07), Australian International Music Market (07), “Sorry Day” Parliament House (08), Brisbane Festival (07, 08), MUSEXPO (Viper Room, West Hollywood LA, 2006), River Festival (06), Kuranda Roots Festival (07, 08), Island Vibe Festival (06-08), Darwin Fringe Festival (08), Wollumbin Festival (06, 07), Girringun Cultural Festival (07), Stylin’ Up Festival (06, 07), Yabun Festival (Survival Day) (07), Yaama Festival (06)…
-
-          Releases:
-
-          Minjerribah Live EP (2008) Bullymen EP (2007) Insanity EP (2007) Modern Slaves/Power Double A-side (2006) Change EP (2006)
-
-          TV Appearances:
-
-          NITV, Chocolate Martini, Live in Perth (2008) ABC, 50th Annversary NAIDOC Awards, Live in Darwin (ABC, 2007) ABC, Deadly Awards, Sydney (2006)
-
-          Awards:
-
-          Deadly Awards, Band of the Year, Winner (2006) Deadly Awards, Single of the Year, Nominee (2006) MUSICOZ, Best Indigenous Artist, Nominee (2007)
-
-          Hype:
-
-          “Banawurun are the most electrifying soul act in the country right now - combining Indigenous spirituality and socially aware lyrics with a ballsy Rock’n’Roll meets Afro Motown sound." Morgyn Quinn, Director Island Vibe/Kuranda Roots Festivals
-
-          “Banawurun’s dynamic performances at both The Dreaming and Woodford Folk Festivals left audiences longing for more. The reflection of historical, social and environmental global messages in Banawurun’s lyrics and eclectic music crosses cultural barriers and places them at the forefront of Indigenous contemporary music.” Rhoda Roberts, Director, The Dreaming Festival
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "Change"
       - key: "Attachment-source-url"

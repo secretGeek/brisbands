@@ -1,5 +1,15 @@
 items:
   - name: "Soldiers of the Sun"
+    extra: |-
+      ## Biography
+
+      > Something was happening, something was different. People would be out on street corners after dark, when only months before, they would hide in their houses too afraid. They laid down their mats with boom boxes blaring, top-rocking, hand glides, windmills, drops and freezes. 3 kick drums and 1 snare to every bar. You couldn’t tell what it was, but you could feel something moving beneath you. You knew the graffiti that covered the walls of every shop and side of every train carriage in town wasn’t the mindless tags of angst ridden teens. You believed the words and lived them like slogans. You knew it wasn’t a phase or a fad, but a movement.
+      >
+      > Blue country roots or poetry with melody; as their funky beats move your feet, their tales will tease your mind. Inspired by artists like Nick Cave, Bob Dylan, Xavier Rudd and The Mountain Goats, together Soldiers of the Sun combine beautiful acoustic melodies with funky rhythms and a modern approach to musical storytelling. From hookers to clowns, homeless fanatics, to a love affair with alcohol, a dog on death row and the boy who collected sound, their songs are stories you will tell your children when they are old enough.
+      >
+      > A regular on Triple J and other national and local radio stations, Soldiers of the Sun have played a consistent string of headline shows in and around Brisbane over the past two years, including the Zoo, The Great Northern, Ric’s Café, The Rev, Grass Roots Music Festival and Roots by the River Festival, supporting a number of national touring bands along the way. In the coming months, their music will feature on a surfing dvd and on Foxtel's sports channel's programming.
+
+      [Biography from Brispop](https://web.archive.org/web/20080724045732id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=672)
     properties:
       - key: "Category"
         value: "Band"
@@ -27,14 +37,6 @@ items:
         value: "672"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=672"
-      - key: "Biography"
-        value: |-
-          Something was happening, something was different. People would be out on street corners after dark, when only months before, they would hide in their houses too afraid. They laid down their mats with boom boxes blaring, top-rocking, hand glides, windmills, drops and freezes. 3 kick drums and 1 snare to every bar. You couldn’t tell what it was, but you could feel something moving beneath you. You knew the graffiti that covered the walls of every shop and side of every train carriage in town wasn’t the mindless tags of angst ridden teens. You believed the words and lived them like slogans. You knew it wasn’t a phase or a fad, but a movement.
-
-          Blue country roots or poetry with melody; as their funky beats move your feet, their tales will tease your mind. Inspired by artists like Nick Cave, Bob Dylan, Xavier Rudd and The Mountain Goats, together Soldiers of the Sun combine beautiful acoustic melodies with funky rhythms and a modern approach to musical storytelling. From hookers to clowns, homeless fanatics, to a love affair with alcohol, a dog on death row and the boy who collected sound, their songs are stories you will tell your children when they are old enough.
-
-          A regular on Triple J and other national and local radio stations, Soldiers of the Sun have played a consistent string of headline shows in and around Brisbane over the past two years, including the Zoo, The Great Northern, Ric’s Café, The Rev, Grass Roots Music Festival and Roots by the River Festival, supporting a number of national touring bands along the way. In the coming months, their music will feature on a surfing dvd and on Foxtel's sports channel's programming.
-        extra: "Brispop biography, archived 2008-07-24"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080724045732id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=672"
         extra: "bio.jpg"

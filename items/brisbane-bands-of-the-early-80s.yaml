@@ -3,7 +3,7 @@ items:
     extra: "BMG catalogue credit: Various Artists"
     properties:
       - key: "Category"
-        value: "Compilation"
+        value: "Release"
       - key: "Source-site"
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
@@ -24,3 +24,5 @@ items:
         value: "The Skeletones"
       - key: "Release-date"
         value: "2006-07-30"
+      - key: "Release-type"
+        value: "Compilation"

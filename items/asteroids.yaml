@@ -1,5 +1,23 @@
 items:
   - name: "Asteroids"
+    extra: |-
+      ## Biography
+
+      > This band broke up in August 2003
+      >
+      > Welcome friend, to the hardest rocking substance known to man: ASTEROIDS.
+      >
+      > United by their love of early 80s personal technologies, the five young men behind Brisbane’s latest teen sensation, the Asteroids have discovered the secret to rock’n roll.
+      >
+      > Combining their tireless wit, shameless sense of timing and unsurparsed knowledge of all things indie pop, this quintuplet of musical justice knows how to rock your world.
+      >
+      > With unparralled expertise in making an audience tick, the Asteroids pride themselves on their live peformances. Following their debut gig in July of 2002, the crowd of the packed out Alley Bar demanded more – and more they got.
+      >
+      > With a range of influences as diverse as Suede, New Order, Mogwai, Custard and Donkey Kong, the only thing predictable about the Asteroid sound is that it’s always a cut above the rest.
+      >
+      > It’s easy to to understand why the Asteroids are no strangers to applause.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916222040id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=202)
     properties:
       - key: "Category"
         value: "Band"
@@ -21,22 +39,6 @@ items:
         value: "202"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=202"
-      - key: "Biography"
-        value: |-
-          This band broke up in August 2003
-
-          Welcome friend, to the hardest rocking substance known to man: ASTEROIDS.
-
-          United by their love of early 80s personal technologies, the five young men behind Brisbane’s latest teen sensation, the Asteroids have discovered the secret to rock’n roll.
-
-          Combining their tireless wit, shameless sense of timing and unsurparsed knowledge of all things indie pop, this quintuplet of musical justice knows how to rock your world.
-
-          With unparralled expertise in making an audience tick, the Asteroids pride themselves on their live peformances. Following their debut gig in July of 2002, the crowd of the packed out Alley Bar demanded more – and more they got.
-
-          With a range of influences as diverse as Suede, New Order, Mogwai, Custard and Donkey Kong, the only thing predictable about the Asteroid sound is that it’s always a cut above the rest.
-
-          It’s easy to to understand why the Asteroids are no strangers to applause.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916222040id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=202"
         extra: "asteroids.jpg"

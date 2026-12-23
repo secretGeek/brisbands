@@ -1,5 +1,33 @@
 items:
   - name: "doogle"
+    extra: |-
+      ## Biography
+
+      > This band broke up in March 2003
+      >
+      > doogle are an energetic, infectious pop rock force with substance, apparently. Formed in early 1999 when song writer Matthew, on lead vocals plus guitars, and brother Liam O’Neill, drums, were joined by bassist and IT man, Glenn Watkins.
+      >
+      > A shitty demo lead to a phone call from a producer too early in the morning after a very big night. A better demo was then recorded and resulted in the Tuesday’s CD in December ‘99 launched to a group of cool elite people in the lounge room of a house with lots of partying and free CD’s to all.
+      >
+      > The first “real” release came on May 17, 2001 with the Into Your Reflection / Happier Single AA side ep, recorded with Mushroom Records Producer Stuart2 and at Sunshine Studios with Mark McElligott. (Powderfinger, Rhubarb) The launch at The Zoo saw Matt perform with a broken foot, “I don’t know how it happened, but that’s what you get for trying to rescue cats”.
+      >
+      > That recording resulted in the No1 downloadmusic.com.au position for 20 weeks with 4000 downloads for Into Your Reflection and the song Happier Single being featured on Channel [v]’s website for 3 months.
+      >
+      > It was a start and the band played numerous shows in Brisbane at places like The Zoo, (8 times), Ric’s Café, Queens Arms, Transcontinental Hotel and The Valley Mall all with surprisingly favourable press and support. Plus radio play from Triple J, Triple M and community stations.
+      >
+      > An offer to be on the Resonate compilation, an all expenses paid affair recorded by Jeff Lovejoy at subtone and a spot in the Valley Fiesta came next. The band chose to do a country version of the single Into Your Reflection calling it (The Zia Country Mix) after Zia from the Dandy Warhols.
+      >
+      > 2002 saw the band launch the second single of the ep Happier Single on Triple M and with a nice packed house at The Zoo, footage from this performance then went on to spawn the live Video CD, a first “711 Ann St” launched with a solid performance at The Healer on a night one year from the release of the debut ep, May 17, 2002.
+      >
+      > So now what? June / July 2002 will see Matt writing and recording demos for the forthcoming release. The band hopes to start recording through July / August and be back for the release in the second half of the year.
+      >
+      > After three and a half years doogle have found their own sound, its flavoured by the UK band scene, but their hearts are in Brisbane and now it is time to solidify the rock elements, with the pop melodies and experiment with different sound palates to come up with something fresh and consistent.
+      >
+      > The initial reaction is usually – you guys are so young! but that’s cause we hang out with veterans. The hair’s getting a little longer and we’re needing to shave our faces, Liam’s looking more rock by the minute, Matt’s nearly got hair on his chest and Glenn isn’t starting to fade either.
+      >
+      > Come check us out next time - it feels like we’re just getting started…
+
+      [Biography from Brispop](https://web.archive.org/web/20090919023052id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=59)
     properties:
       - key: "Category"
         value: "Band"
@@ -37,32 +65,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=22"
         extra: "doogle - Into Your Reflection/Happier Single"
-      - key: "Biography"
-        value: |-
-          This band broke up in March 2003
-
-          doogle are an energetic, infectious pop rock force with substance, apparently. Formed in early 1999 when song writer Matthew, on lead vocals plus guitars, and brother Liam O’Neill, drums, were joined by bassist and IT man, Glenn Watkins.
-
-          A shitty demo lead to a phone call from a producer too early in the morning after a very big night. A better demo was then recorded and resulted in the Tuesday’s CD in December ‘99 launched to a group of cool elite people in the lounge room of a house with lots of partying and free CD’s to all.
-
-          The first “real” release came on May 17, 2001 with the Into Your Reflection / Happier Single AA side ep, recorded with Mushroom Records Producer Stuart2 and at Sunshine Studios with Mark McElligott. (Powderfinger, Rhubarb) The launch at The Zoo saw Matt perform with a broken foot, “I don’t know how it happened, but that’s what you get for trying to rescue cats”.
-
-          That recording resulted in the No1 downloadmusic.com.au position for 20 weeks with 4000 downloads for Into Your Reflection and the song Happier Single being featured on Channel [v]’s website for 3 months.
-
-          It was a start and the band played numerous shows in Brisbane at places like The Zoo, (8 times), Ric’s Café, Queens Arms, Transcontinental Hotel and The Valley Mall all with surprisingly favourable press and support. Plus radio play from Triple J, Triple M and community stations.
-
-          An offer to be on the Resonate compilation, an all expenses paid affair recorded by Jeff Lovejoy at subtone and a spot in the Valley Fiesta came next. The band chose to do a country version of the single Into Your Reflection calling it (The Zia Country Mix) after Zia from the Dandy Warhols.
-
-          2002 saw the band launch the second single of the ep Happier Single on Triple M and with a nice packed house at The Zoo, footage from this performance then went on to spawn the live Video CD, a first “711 Ann St” launched with a solid performance at The Healer on a night one year from the release of the debut ep, May 17, 2002.
-
-          So now what? June / July 2002 will see Matt writing and recording demos for the forthcoming release. The band hopes to start recording through July / August and be back for the release in the second half of the year.
-
-          After three and a half years doogle have found their own sound, its flavoured by the UK band scene, but their hearts are in Brisbane and now it is time to solidify the rock elements, with the pop melodies and experiment with different sound palates to come up with something fresh and consistent.
-
-          The initial reaction is usually – you guys are so young! but that’s cause we hang out with veterans. The hair’s getting a little longer and we’re needing to shave our faces, Liam’s looking more rock by the minute, Matt’s nearly got hair on his chest and Glenn isn’t starting to fade either.
-
-          Come check us out next time - it feels like we’re just getting started…
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "doogle demo"
       - key: "Release"

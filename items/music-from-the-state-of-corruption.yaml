@@ -3,7 +3,7 @@ items:
     extra: "BMG catalogue credit: Various Artists"
     properties:
       - key: "Category"
-        value: "Compilation"
+        value: "Release"
       - key: "Source-site"
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
@@ -30,3 +30,5 @@ items:
         value: "One Big Union"
       - key: "Release-date"
         value: "1989-08-01"
+      - key: "Release-type"
+        value: "Compilation"

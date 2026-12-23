@@ -1,6 +1,19 @@
 items:
   - name: "The Re-Runs"
-    extra: "Pop band."
+    extra: |-
+      Pop band.
+
+      ## Biography
+
+      > The re-runs play really fast, really short pop songs.
+      >
+      > They are a three piece united by their love for television.
+      >
+      > They used to be a four piece called Nice Wig Ted. They played supports for Gerling, Smudge, The Fauves and heaps more.
+      >
+      > Chris and Patrick from The Re-Runs also play in Dollar Bar.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919022640id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=14)
     properties:
       - key: "Category"
         value: "Band"
@@ -50,16 +63,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=44"
         extra: "Pop Factory, Transcontinental Hotel, 04 April 2001"
-      - key: "Biography"
-        value: |-
-          The re-runs play really fast, really short pop songs.
-
-          They are a three piece united by their love for television.
-
-          They used to be a four piece called Nice Wig Ted. They played supports for Gerling, Smudge, The Fauves and heaps more.
-
-          Chris and Patrick from The Re-Runs also play in Dollar Bar.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919022640id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=14"
         extra: "NiceWigTed_Healer2.jpg"

@@ -1,5 +1,29 @@
 items:
   - name: "The Genes"
+    extra: |-
+      ## Biography
+
+      > The Genes played their first gig at the Picasso Bar in Brisbane 1991. They released their first album shortly after.
+      >
+      > After the self titled 8 track CD The Genes was released, Select Magazine (UK) said: "This is the album that the La's spent years failing to make" ... and "Witness the beginnings of a journey for a major musical force."
+      >
+      > Rave Magazine reviewed the same album saying: "If The Genes were in England, they'd be popstars."
+      >
+      > Of A Smile Will Do (single CD and on album Buy a Guitar), Time Off said: "It's as catchy as a supersticky cockroach bait in high summer, with food decomposing in an unclean kitchen!"
+      >
+      > Rave says: "The Genes are touched by the blood of 50s and 60s rockabilly and have been licked by the souls of Gene Vincent and Eddie Cochrane."
+      >
+      > Now The Genes have recently released their 3rd album (not including the rare bootleg album Ocean) entitled The First Person to Wear Black. They have been living in England, France, Sydney, Coffs Harbour and have now moved back to Brisbane.
+      >
+      > The brothers Nolan Angell (lead guitar, harp, vocals) and Morgan Angell (bass guitar, vocals), with drummer Dominic Cutcliffe and guitarist / keyboardist, Daniel Howard, have developed their timeless yet contemporary brand of music to new original heights, adding electric guitar to their recognised acoustic sounds.
+      >
+      > They have toured with some of the best names in Australian and International music - Crowded House, Midnight Oil, Baby Animals, Yothu Yindi, Hoodoo Gurus, Ed Keupper, The Clouds, Henry Rollins, The Cruel Sea, Deborah Conway, Weddings Parties Anything, as well as headlining their own gigs up and down the East Coast. The Genes' new brand of music has supported tours with Custard and Rob Hirst's (Midnight Oil) band Ghostwriters.
+      >
+      > Reviews: > Album review - Barfly Street Press (The First Person To Wear Black) **** 4 stars: "After just one listen to The Genes' third full-length album, The First Person To Wear Black, it's strikingly obvious these guys know how to make good music. It's also pretty clear that between them they probably own hundreds of early 60's folk records and a hearty dose of American rockabilly. But don't worry, this isn't a country record. The music here is closer to Bob Dylan than Garth Brooks..."
+      >
+      > > Demo of the Week @ Half a Cow Records: "The Genes are four Queensland blokes. They sent us a demo cd of 17 tracks, which I revolted against at first, inwardly refusing to listen to it all, but then...well, I listened to it a couple of times, admittedly while cooking dinner. At first, I didn't really know why I liked it. Was it the vocals? Definitely - they have a relaxed, intimate quality, with really delicate phrasing. They sound like they're coming out of a person whom I think I'd like, which, on the most fundamental level, could be what we look for in vocals. Then I realised that their plain, simple electric guitar and drum sounds were satisfying my present (ever-present) hunger for classic old-time rock 'n' roll. I think I might even be coming around to blues, after a decade of dismissing it as mannish self-indulgence. Then, there's the songs, which are subtle (i.e. not trumpeting out their hooks, so at first you don't notice them, then on 3rd listen you think - I know this song!) and well-crafted, arranged just the way I like them (i.e. stopping before I start to twiddle my thumbs). I can almost imagine that they were a power pop band who have stripped their music back to its roots over the years...well, I might be wrong about the nature of their origins, but they do have the confident, laid-back originality of a band who has evolved. Maybe their je-ne-sais-quoi has something to do with the fact that they are not pushing too hard - so the listener is drawn in. Oh, and on their bio, I thought they wrote "You may find it a bit of a groover," which mystified me for a while...can p
+
+      [Biography from Brispop](https://web.archive.org/web/20090919030341id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=220)
     properties:
       - key: "Category"
         value: "Band"
@@ -19,28 +43,6 @@ items:
         value: "220"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=220"
-      - key: "Biography"
-        value: |-
-          The Genes played their first gig at the Picasso Bar in Brisbane 1991. They released their first album shortly after.
-
-          After the self titled 8 track CD The Genes was released, Select Magazine (UK) said: "This is the album that the La's spent years failing to make" ... and "Witness the beginnings of a journey for a major musical force."
-
-          Rave Magazine reviewed the same album saying: "If The Genes were in England, they'd be popstars."
-
-          Of A Smile Will Do (single CD and on album Buy a Guitar), Time Off said: "It's as catchy as a supersticky cockroach bait in high summer, with food decomposing in an unclean kitchen!"
-
-          Rave says: "The Genes are touched by the blood of 50s and 60s rockabilly and have been licked by the souls of Gene Vincent and Eddie Cochrane."
-
-          Now The Genes have recently released their 3rd album (not including the rare bootleg album Ocean) entitled The First Person to Wear Black. They have been living in England, France, Sydney, Coffs Harbour and have now moved back to Brisbane.
-
-          The brothers Nolan Angell (lead guitar, harp, vocals) and Morgan Angell (bass guitar, vocals), with drummer Dominic Cutcliffe and guitarist / keyboardist, Daniel Howard, have developed their timeless yet contemporary brand of music to new original heights, adding electric guitar to their recognised acoustic sounds.
-
-          They have toured with some of the best names in Australian and International music - Crowded House, Midnight Oil, Baby Animals, Yothu Yindi, Hoodoo Gurus, Ed Keupper, The Clouds, Henry Rollins, The Cruel Sea, Deborah Conway, Weddings Parties Anything, as well as headlining their own gigs up and down the East Coast. The Genes' new brand of music has supported tours with Custard and Rob Hirst's (Midnight Oil) band Ghostwriters.
-
-          Reviews: > Album review - Barfly Street Press (The First Person To Wear Black) **** 4 stars: "After just one listen to The Genes' third full-length album, The First Person To Wear Black, it's strikingly obvious these guys know how to make good music. It's also pretty clear that between them they probably own hundreds of early 60's folk records and a hearty dose of American rockabilly. But don't worry, this isn't a country record. The music here is closer to Bob Dylan than Garth Brooks..."
-
-          > Demo of the Week @ Half a Cow Records: "The Genes are four Queensland blokes. They sent us a demo cd of 17 tracks, which I revolted against at first, inwardly refusing to listen to it all, but then...well, I listened to it a couple of times, admittedly while cooking dinner. At first, I didn't really know why I liked it. Was it the vocals? Definitely - they have a relaxed, intimate quality, with really delicate phrasing. They sound like they're coming out of a person whom I think I'd like, which, on the most fundamental level, could be what we look for in vocals. Then I realised that their plain, simple electric guitar and drum sounds were satisfying my present (ever-present) hunger for classic old-time rock 'n' roll. I think I might even be coming around to blues, after a decade of dismissing it as mannish self-indulgence. Then, there's the songs, which are subtle (i.e. not trumpeting out their hooks, so at first you don't notice them, then on 3rd listen you think - I know this song!) and well-crafted, arranged just the way I like them (i.e. stopping before I start to twiddle my thumbs). I can almost imagine that they were a power pop band who have stripped their music back to its roots over the years...well, I might be wrong about the nature of their origins, but they do have the confident, laid-back originality of a band who has evolved. Maybe their je-ne-sais-quoi has something to do with the fact that they are not pushing too hard - so the listener is drawn in. Oh, and on their bio, I thought they wrote "You may find it a bit of a groover," which mystified me for a while...can p
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "The First Person to Wear Black"
       - key: "Release"

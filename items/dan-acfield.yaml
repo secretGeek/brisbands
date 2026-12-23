@@ -1,6 +1,19 @@
 items:
   - name: "Dan Acfield"
-    extra: "Folk band."
+    extra: |-
+      Folk band.
+
+      ## Biography
+
+      > Singer, guitarist and songwriter Dan Acfield's music has been described as "urban folk", yet it is unquestionably more complex and eclectic in nature than this label conveys. Drawing from a myriad of eclectic influences, ranging from world music to progressive rock, Dan's music is a tasteful and distinctive blend of inventive songwriting and accessible music. Accompanied by unadulterated, yet amazing vocals, talented and accomplished band members, as well as melodies that will remain with you for days, Dan Acfield is an upcoming artist to be reckoned with.
+      >
+      > Having gone solo during mid-2006, Dan continues to establish himself as a prominent Brisbane musical artist and performer. As a regular performer around reputable venues in Brisbane, Dan has featured as an artist on rawaudio.net, experienced local airplay and was a finalist for the 2006-2007 Soma Singer-Songwriter Search Competition. Dan's performances are more engaging, entertaining and assured than ever before. Stay tuned for the release of his self-titled EP later in 2007!
+      >
+      > "... (The Dan Acfield Band) projected enough charisma to fill a venue twice the size..." FasterLouder.com.au
+      >
+      > "Great variance, gorgeous voice - well controlled and expressed passionately through the lyrics. I feel like I have been in the experience with you." Soma Singer Songwriter Search
+
+      [Biography from Brispop](https://web.archive.org/web/20090916203708id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=749)
     properties:
       - key: "Category"
         value: "Band"
@@ -25,16 +38,6 @@ items:
         value: "749"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=749"
-      - key: "Biography"
-        value: |-
-          Singer, guitarist and songwriter Dan Acfield's music has been described as "urban folk", yet it is unquestionably more complex and eclectic in nature than this label conveys. Drawing from a myriad of eclectic influences, ranging from world music to progressive rock, Dan's music is a tasteful and distinctive blend of inventive songwriting and accessible music. Accompanied by unadulterated, yet amazing vocals, talented and accomplished band members, as well as melodies that will remain with you for days, Dan Acfield is an upcoming artist to be reckoned with.
-
-          Having gone solo during mid-2006, Dan continues to establish himself as a prominent Brisbane musical artist and performer. As a regular performer around reputable venues in Brisbane, Dan has featured as an artist on rawaudio.net, experienced local airplay and was a finalist for the 2006-2007 Soma Singer-Songwriter Search Competition. Dan's performances are more engaging, entertaining and assured than ever before. Stay tuned for the release of his self-titled EP later in 2007!
-
-          "... (The Dan Acfield Band) projected enough charisma to fill a venue twice the size..." FasterLouder.com.au
-
-          "Great variance, gorgeous voice - well controlled and expressed passionately through the lyrics. I feel like I have been in the experience with you." Soma Singer Songwriter Search
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916203708id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=749"
         extra: "brispop_artistpg.jpg"

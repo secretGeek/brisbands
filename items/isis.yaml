@@ -94,3 +94,6 @@ items:
     properties:
       - key: "Band"
         value: "Isis"
+      - key: "Track-band"
+        value: "Isis"
+        extra: "5"

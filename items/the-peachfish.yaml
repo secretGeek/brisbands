@@ -1,6 +1,25 @@
 items:
   - name: "The PeachFish"
-    extra: "Acoustic band."
+    extra: |-
+      Acoustic band.
+
+      ## Biography
+
+      > If the Peachfish had any philosophy, it’s that music can be most powerful when armed with just an acoustic guitar and a voice.
+      >
+      > The duo formed some 6 years ago, when vocalist Deb Suckling and guitarist Craig Spann decided they needed an outlet for their songwriting apart from rocking out with their main band, Brindle. Thus The Peachfish was born.
+      >
+      > A little bit country, a little bit folk and a little bit rock/n/roll, the past few years has seen The Peachfish tour across the country and overseas and perform alongside the likes of Pete Murray, Deborah Conway, Bill Chambers, The Bluehouse, Diana Ah Naid, Claire Bowditch and many more.
+      >
+      > The pair have also perfomed at The Speigeltent ( 2003, 2005), Valley Fiesta (2003, 2004, 2005) and Woodford Folk Festival (2004/2005).
+      >
+      > Their debut album Roses for June was released in 2004 to rave reviews around the country.
+      >
+      > The next 12 months is set to be an exciting time for the Peachfish.
+      >
+      > Work has begun on their sophomore album Dead Fish Swimming which will be released early 2007 through SugarRush Records/MM/SonyBMG and the recent addition of vocalist/guitarist Vicki Watson (The Aampirellas, The Fondells) has added another dimension to the dark country tones the duo is known for.
+
+      [Biography from Brispop](https://web.archive.org/web/20071022224431id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=276)
     properties:
       - key: "Category"
         value: "Band"
@@ -25,22 +44,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=275"
         extra: "Livespark Photos 2006"
-      - key: "Biography"
-        value: |-
-          If the Peachfish had any philosophy, it’s that music can be most powerful when armed with just an acoustic guitar and a voice.
-
-          The duo formed some 6 years ago, when vocalist Deb Suckling and guitarist Craig Spann decided they needed an outlet for their songwriting apart from rocking out with their main band, Brindle. Thus The Peachfish was born.
-
-          A little bit country, a little bit folk and a little bit rock/n/roll, the past few years has seen The Peachfish tour across the country and overseas and perform alongside the likes of Pete Murray, Deborah Conway, Bill Chambers, The Bluehouse, Diana Ah Naid, Claire Bowditch and many more.
-
-          The pair have also perfomed at The Speigeltent ( 2003, 2005), Valley Fiesta (2003, 2004, 2005) and Woodford Folk Festival (2004/2005).
-
-          Their debut album Roses for June was released in 2004 to rave reviews around the country.
-
-          The next 12 months is set to be an exciting time for the Peachfish.
-
-          Work has begun on their sophomore album Dead Fish Swimming which will be released early 2007 through SugarRush Records/MM/SonyBMG and the recent addition of vocalist/guitarist Vicki Watson (The Aampirellas, The Fondells) has added another dimension to the dark country tones the duo is known for.
-        extra: "Brispop biography, archived 2007-10-22"
       - key: "Release"
         value: "The Peach Fish"
       - key: "Attachment-source-url"

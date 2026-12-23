@@ -1,5 +1,17 @@
 items:
   - name: "Full Fathom Five"
+    extra: |-
+      ## Biography
+
+      > Pictures broadcast on the wall of your mind... subtropical electro weirdness playing havoc with the birds...
+      >
+      > Brisbane 6-piece Full Fathom Five share an encapsulated interest of electronic groove based music... playing mesmerising live sets, eschewing any reliance on sequencing and programming, instead focusing on generating live and organic beats, loops and melodies.
+      >
+      > Commencing late 2000 they recorded their debut album 07 SEVEN in a warehouse in Fortitude Valley, Brisbane, with the assistance of engineer Anthony Childs, on a collection of home recording equipment.
+      >
+      > The single Anxiety (mixed by Magoo) was released in July 2001 to follow on the significant radio success of Who's Your Daddy? on JJJ. The new album is out now.
+
+      [Biography from Brispop](https://web.archive.org/web/20080719182523id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=143)
     properties:
       - key: "Category"
         value: "Band"
@@ -48,16 +60,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=90"
         extra: "Valley Fiesta - Saturday 14 July 2001 - Part 4"
-      - key: "Biography"
-        value: |-
-          Pictures broadcast on the wall of your mind... subtropical electro weirdness playing havoc with the birds...
-
-          Brisbane 6-piece Full Fathom Five share an encapsulated interest of electronic groove based music... playing mesmerising live sets, eschewing any reliance on sequencing and programming, instead focusing on generating live and organic beats, loops and melodies.
-
-          Commencing late 2000 they recorded their debut album 07 SEVEN in a warehouse in Fortitude Valley, Brisbane, with the assistance of engineer Anthony Childs, on a collection of home recording equipment.
-
-          The single Anxiety (mixed by Magoo) was released in July 2001 to follow on the significant radio success of Who's Your Daddy? on JJJ. The new album is out now.
-        extra: "Brispop biography, archived 2008-07-19"
       - key: "Release"
         value: "07 Seven"
       - key: "Release"
@@ -94,7 +96,7 @@ items:
         value: "Robert Mynard"
       - key: "Member"
         value: "James Capt"
-      - key: "Member"
+      - key: "Contributor"
         value: "Christian Ronquillo"
       - key: "Source-url"
         value: "https://en.wikipedia.org/wiki/Full_Fathom_Five_(band)"

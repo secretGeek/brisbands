@@ -20,6 +20,3 @@ items:
       - key: "Attachment-source-site"
         value: "https://www.musiciscrap.com"
         extra: "1990-custard-gun-gig-photo.jpg"
-      - key: "Attachment-dimensions"
-        value: "800 × 498"
-        extra: "1990-custard-gun-gig-photo.jpg"

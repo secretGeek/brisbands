@@ -1,6 +1,13 @@
 items:
   - name: "Quarter Inch Umbilical"
-    extra: "Metal band."
+    extra: |-
+      Metal band.
+
+      ## Biography
+
+      > Quarter Inch Umbilical can not be defined in musical terms. There is no current musical genre that fits The Inch. We are often asked but can not and will not be pigeon-holed. The Inch is a truly unique blend of quirky power pop groove with a true-rock emotion. Based in Brisbane the genesis of QIU stems from our diverse personal and musical backgrounds where influences of pop, punk, dance, hip-hop, jazz, funk, progressive rock, metal, alternative rock all fuse in a polyphonic morph to produce true musical uniqueness and sonic interest. Armed with a classically trained female vocal that is clean as a whistle, has true range and the power to cut through the instrumental melod-o-drama, pop vocal hooks abound.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916225537id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=634)
     properties:
       - key: "Category"
         value: "Band"
@@ -27,9 +34,6 @@ items:
         value: "634"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=634"
-      - key: "Biography"
-        value: "Quarter Inch Umbilical can not be defined in musical terms. There is no current musical genre that fits The Inch. We are often asked but can not and will not be pigeon-holed. The Inch is a truly unique blend of quirky power pop groove with a true-rock emotion. Based in Brisbane the genesis of QIU stems from our diverse personal and musical backgrounds where influences of pop, punk, dance, hip-hop, jazz, funk, progressive rock, metal, alternative rock all fuse in a polyphonic morph to produce true musical uniqueness and sonic interest. Armed with a classically trained female vocal that is clean as a whistle, has true range and the power to cut through the instrumental melod-o-drama, pop vocal hooks abound."
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916225537id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=634"
         extra: "QI_b w 17_50_200_250 pixels wide.jpg"

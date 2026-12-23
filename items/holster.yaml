@@ -1,5 +1,35 @@
 items:
   - name: "Holster"
+    extra: |-
+      ## Biography
+
+      > The Kingdom of Holster.
+      >
+      > Old Testament:
+      >
+      > In the beginning, the land of Holster was primitive and small.
+      >
+      > Only two Brothers ruled over the land at this stage, Brother Lee and Brother Ian. There is little recorded history of this time. The brothers worshipped primitive, yet important gods like Aerosmith & Diesel. Then, as written in ancient lore, a new member wandered into the Holster realm, with the promise of a new sound and direction for the land. It was Brother Conan, a master with the bass. The three brothers combined their strength and it sounded good, until Sister Kerrilee arrived off the high seas.
+      >
+      > Travelling a vast distance from a far away land, she brought the exotic styles of the drum. Previously unheard of in Holster, this new sound completed the old Holster, one that was a powerful force of the old era. The land continued to grow, conquering neighbors and expanding rapidly. Time passed as did the gods the land worshipped, from You Am I, Radiohead and Doves, many influences shaped Holster.
+      >
+      > Then came a dark time for the realm, the Drumless Age. Sister Kerrilee grew tired of this land and decided to return to her homeland. Holster was left drumless and its neighbors grew stronger, while the land was brought closer and closer to extinction. However there was one last chance to save the once proud Kingdom of Holster, thus the New Testament begins.
+      >
+      > New Testament:
+      >
+      > The Kingdom was left without a drumming beat; chaos and disorder fall upon the land. It was during this time that Brother Ian became the "Savior of the Land".
+      >
+      > He hid away in his castle, mastering the art of drumming, while the outside world passed. In his castle he forged a new drumming style for the Kingdom and returned to his brothers with the art. Holster, with a new sound, return to order and fought off neighbors.
+      >
+      > New gods appeared in popular religions. Black Rebel Motorcycle Club, Giants of Science, The Rolling Stones, The Kinks and The Sonics were among the more heavily worshipped. It's popular theory that the Brothers were quite smitten with the Queens of the neighboring land of Stoneage also. Time passed, as did sounds, yet the three rulers weren't satisfied with the direction of the land.
+      >
+      > It was decided that one of the apprentices should be promoted to Brother status to bring Holster back to the power it once was. Brother Pat was chosen. Apprenticing under many masters, including Brother Lee, Brother Pat moved into the role of second guitarist, the position once held by Brother Ian.
+      >
+      > After time, Brother Ian grew tired of his new art and decided to create his own Kingdom of Emerson and return to his original skill. With that, Holster was again drumless. Many would be apprentices tried to prove their worth as a Master of the Drums, but only one apprentice had a true flair for skin-smacking. Alana was promoted to Sisterhood and completed Holster. Now the three brothers and sister set out to rock the world and bring an end to boring bio¹s forever.
+      >
+      > The recorded time of Holster ends here.
+
+      [Biography from Brispop](https://web.archive.org/web/20080818172549id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=176)
     properties:
       - key: "Category"
         value: "Band"
@@ -7,7 +37,7 @@ items:
         value: "Lee Griffin"
         extra: "Guitar, Vocals"
       - key: "Member"
-        value: "Patrick McDermott"
+        value: "Pat McDermott"
         extra: "Guitar, Vocals"
       - key: "Member"
         value: "Alana Skyring"
@@ -36,34 +66,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=215"
         extra: "Doogle VCD Launch @ The Healer, 17 May 2002"
-      - key: "Biography"
-        value: |-
-          The Kingdom of Holster.
-
-          Old Testament:
-
-          In the beginning, the land of Holster was primitive and small.
-
-          Only two Brothers ruled over the land at this stage, Brother Lee and Brother Ian. There is little recorded history of this time. The brothers worshipped primitive, yet important gods like Aerosmith & Diesel. Then, as written in ancient lore, a new member wandered into the Holster realm, with the promise of a new sound and direction for the land. It was Brother Conan, a master with the bass. The three brothers combined their strength and it sounded good, until Sister Kerrilee arrived off the high seas.
-
-          Travelling a vast distance from a far away land, she brought the exotic styles of the drum. Previously unheard of in Holster, this new sound completed the old Holster, one that was a powerful force of the old era. The land continued to grow, conquering neighbors and expanding rapidly. Time passed as did the gods the land worshipped, from You Am I, Radiohead and Doves, many influences shaped Holster.
-
-          Then came a dark time for the realm, the Drumless Age. Sister Kerrilee grew tired of this land and decided to return to her homeland. Holster was left drumless and its neighbors grew stronger, while the land was brought closer and closer to extinction. However there was one last chance to save the once proud Kingdom of Holster, thus the New Testament begins.
-
-          New Testament:
-
-          The Kingdom was left without a drumming beat; chaos and disorder fall upon the land. It was during this time that Brother Ian became the "Savior of the Land".
-
-          He hid away in his castle, mastering the art of drumming, while the outside world passed. In his castle he forged a new drumming style for the Kingdom and returned to his brothers with the art. Holster, with a new sound, return to order and fought off neighbors.
-
-          New gods appeared in popular religions. Black Rebel Motorcycle Club, Giants of Science, The Rolling Stones, The Kinks and The Sonics were among the more heavily worshipped. It's popular theory that the Brothers were quite smitten with the Queens of the neighboring land of Stoneage also. Time passed, as did sounds, yet the three rulers weren't satisfied with the direction of the land.
-
-          It was decided that one of the apprentices should be promoted to Brother status to bring Holster back to the power it once was. Brother Pat was chosen. Apprenticing under many masters, including Brother Lee, Brother Pat moved into the role of second guitarist, the position once held by Brother Ian.
-
-          After time, Brother Ian grew tired of his new art and decided to create his own Kingdom of Emerson and return to his original skill. With that, Holster was again drumless. Many would be apprentices tried to prove their worth as a Master of the Drums, but only one apprentice had a true flair for skin-smacking. Alana was promoted to Sisterhood and completed Holster. Now the three brothers and sister set out to rock the world and bring an end to boring bio¹s forever.
-
-          The recorded time of Holster ends here.
-        extra: "Brispop biography, archived 2008-08-18"
       - key: "Release"
         value: "Four Songs"
       - key: "Release"

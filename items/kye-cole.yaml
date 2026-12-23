@@ -1,6 +1,19 @@
 items:
   - name: "Kye Cole"
-    extra: "Country band."
+    extra: |-
+      Country band.
+
+      ## Biography
+
+      > Kye Cole immigrated to Australia from Canada in late 2003. Since his arrival, he has pursued a music career full time, and has spent the last two years as the frontman of successful Brisbane covers band "V3". Kye also formed their country rock alter ego, "Coal Bucket", who had a very popular holiday engagement at The Australian Outback Spectacular on the Gold Coast last year, and will be returning again later this year.
+      >
+      > "I grew up on a horse farm in Western Canada, and while I've always loved rock 'n' roll, my roots really are in country music. Over the last 16 years I've played everywhere from campfires and house parties, to pubs and weddings"
+      >
+      > Whilst continuing to enjoy the mateship of his band, Kye has decided to pursue a solo career as well, and has began performing songs from his wide collection of original material.
+      >
+      > Kye prides himself on his versatility, and his original songs range from country and blues through to more a commercial pop rock sound. There is sure to be something for everyone in Kye's repetoire!
+
+      [Biography from Brispop](https://web.archive.org/web/20080808154037id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=790)
     properties:
       - key: "Category"
         value: "Band"
@@ -17,16 +30,6 @@ items:
         value: "790"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=790"
-      - key: "Biography"
-        value: |-
-          Kye Cole immigrated to Australia from Canada in late 2003. Since his arrival, he has pursued a music career full time, and has spent the last two years as the frontman of successful Brisbane covers band "V3". Kye also formed their country rock alter ego, "Coal Bucket", who had a very popular holiday engagement at The Australian Outback Spectacular on the Gold Coast last year, and will be returning again later this year.
-
-          "I grew up on a horse farm in Western Canada, and while I've always loved rock 'n' roll, my roots really are in country music. Over the last 16 years I've played everywhere from campfires and house parties, to pubs and weddings"
-
-          Whilst continuing to enjoy the mateship of his band, Kye has decided to pursue a solo career as well, and has began performing songs from his wide collection of original material.
-
-          Kye prides himself on his versatility, and his original songs range from country and blues through to more a commercial pop rock sound. There is sure to be something for everyone in Kye's repetoire!
-        extra: "Brispop biography, archived 2008-08-08"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080808154037id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=790"
         extra: "ACF1B9C.jpg"

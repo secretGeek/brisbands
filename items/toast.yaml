@@ -1,6 +1,17 @@
 items:
   - name: "Toast"
-    extra: "Country band together since 1996."
+    extra: |-
+      Country band together since 1996.
+
+      ## Biography
+
+      > Borne of Queensland's Gold Coast suburbia, three piece Toast blend elements of pop, country and rock 'n' roll to craft their distinctive sound in a dusty universe filled with scratched Beatles vinyl. Comprised of Paul Williams, Melanie Smart and Rob Hawley, the band formed in 1996 out of their mutual love for second hand records and chicken shakers. With warm harmonies and bookish lyrics the young group have perfected the subtle art of three minute pop radio.
+      >
+      > After playing various shows with bands such as Pollen, Watership Down, Webster and Blister, Toast have earnt themselves a reputation in the live music scene that is at once eccentric and lovable. They have ridden the highest peaks and survived the lowest troughs having cut their teeth at venues throughout South East Queensland including The Playroom, The Orient, Twin Towns, The Palladium, Rose 'n' Crown and others.
+      >
+      > Winners of the 1997 Queensland Rock Awards encouragement final, an accolade previously bestowed upon fellow banana benders Custard, Toast have always been regarded as favourites of the critics. Having recently completed the recording of their debut EP, Toast are set to spread their song to audiences nationwide.
+
+      [Biography from Brispop](https://web.archive.org/web/20080820062552id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=111)
     properties:
       - key: "Category"
         value: "Band"
@@ -26,14 +37,6 @@ items:
         value: "111"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=111"
-      - key: "Biography"
-        value: |-
-          Borne of Queensland's Gold Coast suburbia, three piece Toast blend elements of pop, country and rock 'n' roll to craft their distinctive sound in a dusty universe filled with scratched Beatles vinyl. Comprised of Paul Williams, Melanie Smart and Rob Hawley, the band formed in 1996 out of their mutual love for second hand records and chicken shakers. With warm harmonies and bookish lyrics the young group have perfected the subtle art of three minute pop radio.
-
-          After playing various shows with bands such as Pollen, Watership Down, Webster and Blister, Toast have earnt themselves a reputation in the live music scene that is at once eccentric and lovable. They have ridden the highest peaks and survived the lowest troughs having cut their teeth at venues throughout South East Queensland including The Playroom, The Orient, Twin Towns, The Palladium, Rose 'n' Crown and others.
-
-          Winners of the 1997 Queensland Rock Awards encouragement final, an accolade previously bestowed upon fellow banana benders Custard, Toast have always been regarded as favourites of the critics. Having recently completed the recording of their debut EP, Toast are set to spread their song to audiences nationwide.
-        extra: "Brispop biography, archived 2008-08-20"
       - key: "Release"
         value: "Toast (Toast, Brispop release 125)"
       - key: "Attachment-source-url"

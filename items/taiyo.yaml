@@ -25,8 +25,9 @@ items:
         value: "Taiyo"
   - name: "BNE - The Definitive Archive (Compilation)"
     properties:
-      - key: "Band"
+      - key: "Track-band"
         value: "Taiyo"
+        extra: "139"
   - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
     properties:
       - key: "Band"

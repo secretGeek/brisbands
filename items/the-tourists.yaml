@@ -1,6 +1,23 @@
 items:
   - name: "The Tourists"
-    extra: "Country band."
+    extra: |-
+      Country band.
+
+      ## Biography
+
+      > Brisbane has long been regarded as one of the country's foremost breeding grounds for fresh, talented, vibrant young musicians. The Saints, The Go-Betweens, The ' Gurge, The 'Finger - all are familiar entries in the annals of Australian music history. The are about to be joined by a new entry that is currently being written by Brisbane five-piece, The Tourists, as they begin their quest to take their brand of melody-drenched rock to the rest of the nation.
+      >
+      > From the ashes of various covers and campus bands, The Tourists formed in March/April 2002 and, since their first public performance in june that year, have steadily built a strong and enthusiastic following. Playing throughout Brisbane and surrounding suburbs, Sunshine Coast, Gold Coast and Northern NSW, The Tourists have performed around 40 shows in the last twelve months, establishing for themselves a reputation as a dynamic and captivating live act.
+      >
+      > While their shows are sensational, it is the craft of songwriting that is the primary focus of the group. Creating intelligent, beautifully-textured, wonderfully layered works that inspire.
+      >
+      > The Tourists' seminal debut release, Keep Yourself to Yourself, was premiered at the band's soft-release launch at The Healer in Brisbane's Fortitude Valley on Friday, 5 September 2003, a sold-out performance which saw many would-be punters turned away at the door.
+      >
+      > An eclectic mix of slow-burning atmospheria, Keep Yourself to Yourself is distributed nationally through MGM and will be available in all good record stores from 10 November. Select east coast shows are planned for summer '03/'04.
+      >
+      > If you want to know what all the fuss is about, come see for yourself.
+
+      [Biography from Brispop](https://web.archive.org/web/20080804174552id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=274)
     properties:
       - key: "Category"
         value: "Band"
@@ -34,20 +51,6 @@ items:
         value: "274"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=274"
-      - key: "Biography"
-        value: |-
-          Brisbane has long been regarded as one of the country's foremost breeding grounds for fresh, talented, vibrant young musicians. The Saints, The Go-Betweens, The ' Gurge, The 'Finger - all are familiar entries in the annals of Australian music history. The are about to be joined by a new entry that is currently being written by Brisbane five-piece, The Tourists, as they begin their quest to take their brand of melody-drenched rock to the rest of the nation.
-
-          From the ashes of various covers and campus bands, The Tourists formed in March/April 2002 and, since their first public performance in june that year, have steadily built a strong and enthusiastic following. Playing throughout Brisbane and surrounding suburbs, Sunshine Coast, Gold Coast and Northern NSW, The Tourists have performed around 40 shows in the last twelve months, establishing for themselves a reputation as a dynamic and captivating live act.
-
-          While their shows are sensational, it is the craft of songwriting that is the primary focus of the group. Creating intelligent, beautifully-textured, wonderfully layered works that inspire.
-
-          The Tourists' seminal debut release, Keep Yourself to Yourself, was premiered at the band's soft-release launch at The Healer in Brisbane's Fortitude Valley on Friday, 5 September 2003, a sold-out performance which saw many would-be punters turned away at the door.
-
-          An eclectic mix of slow-burning atmospheria, Keep Yourself to Yourself is distributed nationally through MGM and will be available in all good record stores from 10 November. Select east coast shows are planned for summer '03/'04.
-
-          If you want to know what all the fuss is about, come see for yourself.
-        extra: "Brispop biography, archived 2008-08-04"
       - key: "Release"
         value: "The Tourists (demo)"
       - key: "Release"

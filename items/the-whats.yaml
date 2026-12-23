@@ -1,5 +1,31 @@
 items:
   - name: "The Whats"
+    extra: |-
+      ## Biography
+
+      > From Brixton to Brisbane...
+      >
+      > THE WHATS are Tim Steward [guitar / vocals] and Dean Shwereb [the drums].
+      >
+      > Their other band Screamfeeder were on tour in the UK in 2004 when their friend Jane Gazzo (ex recovery / JJJ) called up and said “do you want another gig?”. They agreed to the show [at Ladbroke Grove's The Neighbourhood ] without even thinking that the other half of Screamfeeder were flying home to Australia that very morning.
+      >
+      > However after you’ve been playing in foreign countries for a month anything goes, and it was agreed to do a Screamfeeder show as a 2 piece. Tim and Dean caught the tube from Brixton to Ladbroke Grove with all their gear and had the best gig of their whole tour.
+      >
+      > When they got back to Brisbane they decided it had been too much fun not to do it again. The also realised they’d better write some new songs.
+      >
+      > Unlike most two piece bands who feel the need to play more to make up for their lack of personnel THE WHATS keep the music minimal, tight, economical and punchy, veering sharply towards the "less is more" philosophy.
+      >
+      > Over the following 12 months the duo wrote and recorded their debut 13 track album All Mouth No Trousers.
+      >
+      > Simple repetitive rhythms and melodies dominate, two minute two chord songs, no drum fills, clean dry recordings. The lack of bass and / or any other instrumentation except for a very sparsely used keyboard may deter a few, but The Whats carry on with a minimalist principle and a punk rock foundation paying homage to bands like The Clash.
+      >
+      > Tim, vocalist and guitarist, fails to reserve his honest and deliberate vocal approach. The melodies clearly stem from a lifetime of running home from school with worn-out Chuck Taylors and an unwashed Sex Pistols t-shirt to listen to old punk and indie music through oversized headphones. The lyrics spill out naturally and sometimes rushed, showing that Tim may have more to say than he has time to do so.
+      >
+      > Dean's drum approach mirrors the band’s general mindset - less is more. As the son of an eclectic drummer, he lets a variety of genres seep in during the songwriting process. The amalgamation of the two create a standard that is far too often overlooked in today's music world - three-chord rock can still make for a sound deemed worthy of rock’n’roll.
+      >
+      > The title of their debut album, All Mouth No Trousers, may be all too sarcastic. The band plays with less of a 'no action' mentality and instead substitutes it for a 'shut up and play' attitude that can still reach out to a crowd of new teenagers, still wearing Chucks, still keeping music a secret in their bedroom, still walking, breathing, and rocking out to the music that might just save the world, one disgruntled teenager at a time.
+
+      [Biography from Brispop](https://web.archive.org/web/20080820102914id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=420)
     properties:
       - key: "Category"
         value: "Band"
@@ -21,30 +47,6 @@ items:
         value: "420"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=420"
-      - key: "Biography"
-        value: |-
-          From Brixton to Brisbane...
-
-          THE WHATS are Tim Steward [guitar / vocals] and Dean Shwereb [the drums].
-
-          Their other band Screamfeeder were on tour in the UK in 2004 when their friend Jane Gazzo (ex recovery / JJJ) called up and said “do you want another gig?”. They agreed to the show [at Ladbroke Grove's The Neighbourhood ] without even thinking that the other half of Screamfeeder were flying home to Australia that very morning.
-
-          However after you’ve been playing in foreign countries for a month anything goes, and it was agreed to do a Screamfeeder show as a 2 piece. Tim and Dean caught the tube from Brixton to Ladbroke Grove with all their gear and had the best gig of their whole tour.
-
-          When they got back to Brisbane they decided it had been too much fun not to do it again. The also realised they’d better write some new songs.
-
-          Unlike most two piece bands who feel the need to play more to make up for their lack of personnel THE WHATS keep the music minimal, tight, economical and punchy, veering sharply towards the "less is more" philosophy.
-
-          Over the following 12 months the duo wrote and recorded their debut 13 track album All Mouth No Trousers.
-
-          Simple repetitive rhythms and melodies dominate, two minute two chord songs, no drum fills, clean dry recordings. The lack of bass and / or any other instrumentation except for a very sparsely used keyboard may deter a few, but The Whats carry on with a minimalist principle and a punk rock foundation paying homage to bands like The Clash.
-
-          Tim, vocalist and guitarist, fails to reserve his honest and deliberate vocal approach. The melodies clearly stem from a lifetime of running home from school with worn-out Chuck Taylors and an unwashed Sex Pistols t-shirt to listen to old punk and indie music through oversized headphones. The lyrics spill out naturally and sometimes rushed, showing that Tim may have more to say than he has time to do so.
-
-          Dean's drum approach mirrors the band’s general mindset - less is more. As the son of an eclectic drummer, he lets a variety of genres seep in during the songwriting process. The amalgamation of the two create a standard that is far too often overlooked in today's music world - three-chord rock can still make for a sound deemed worthy of rock’n’roll.
-
-          The title of their debut album, All Mouth No Trousers, may be all too sarcastic. The band plays with less of a 'no action' mentality and instead substitutes it for a 'shut up and play' attitude that can still reach out to a crowd of new teenagers, still wearing Chucks, still keeping music a secret in their bedroom, still walking, breathing, and rocking out to the music that might just save the world, one disgruntled teenager at a time.
-        extra: "Brispop biography, archived 2008-08-20"
       - key: "Release"
         value: "All Mouth No Trousers"
       - key: "Attachment-source-url"

@@ -1,6 +1,19 @@
 items:
   - name: "The Informants"
-    extra: "Reggae band."
+    extra: |-
+      Reggae band.
+
+      ## Biography
+
+      > With a classic blend of old school funk, soul, and roots reggae, The Informants take you on the lounge rollercoaster with style and grace. Not too surprising when you consider the the explosive family tree of the band...groups such as Drag, Broken Head, Resin Dogs, Hudson Lowboy, Fabulous Nobodies and Aquanaught to name but a few of the historical elements that make The Informants a #1 Top Class Act.
+      >
+      > Formed two years ago from a common love for old school sounds and attitude, the band were corralled into a six month residency at Brisbane clubs The Latin and Rics Bar allowing the open format jam sessions to culminate into The Informants sound of today. Able to shift from Lounge to Dance Floor The Informants cross musical boundaries with ease. With a wealth of ideas under their belt, and the experience of steady gigs since their inception, the recording of an all-original CD was inevitable.
+      >
+      > After time spent at the famous Rocking Horse Studios in Byron Bay with local legend Jeff Lovejoy at the controls, the sound of the band has finally been documented into a six track ep simply titled #1.
+      >
+      > For More Info: Gabe Cramb @ Scrabble PR Post: Suite 17, Cameron House, 354 Brunswick St, Fortitude Valley Qld 4006 Australia Phone: (07) 3216 0733 or (0419) 798 995 Fax: (07) 3216 0744 Email: gabe@scrabble.net.au.
+
+      [Biography from Brispop](https://web.archive.org/web/20080724044449id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=212)
     properties:
       - key: "Category"
         value: "Band"
@@ -23,16 +36,6 @@ items:
         value: "212"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=212"
-      - key: "Biography"
-        value: |-
-          With a classic blend of old school funk, soul, and roots reggae, The Informants take you on the lounge rollercoaster with style and grace. Not too surprising when you consider the the explosive family tree of the band...groups such as Drag, Broken Head, Resin Dogs, Hudson Lowboy, Fabulous Nobodies and Aquanaught to name but a few of the historical elements that make The Informants a #1 Top Class Act.
-
-          Formed two years ago from a common love for old school sounds and attitude, the band were corralled into a six month residency at Brisbane clubs The Latin and Rics Bar allowing the open format jam sessions to culminate into The Informants sound of today. Able to shift from Lounge to Dance Floor The Informants cross musical boundaries with ease. With a wealth of ideas under their belt, and the experience of steady gigs since their inception, the recording of an all-original CD was inevitable.
-
-          After time spent at the famous Rocking Horse Studios in Byron Bay with local legend Jeff Lovejoy at the controls, the sound of the band has finally been documented into a six track ep simply titled #1.
-
-          For More Info: Gabe Cramb @ Scrabble PR Post: Suite 17, Cameron House, 354 Brunswick St, Fortitude Valley Qld 4006 Australia Phone: (07) 3216 0733 or (0419) 798 995 Fax: (07) 3216 0744 Email: gabe@scrabble.net.au.
-        extra: "Brispop biography, archived 2008-07-24"
       - key: "Release"
         value: "#1"
       - key: "Attachment-source-url"

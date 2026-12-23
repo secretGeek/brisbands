@@ -1,5 +1,21 @@
 items:
   - name: "Loveless"
+    extra: |-
+      ## Biography
+
+      > Named after their favourite My Bloody Valentine record, Loveless started out as a side project for Quentin & Gillian of popular Australian synth-pop-rock band Genshen (www.genshen.net).
+      >
+      > Loveless was formed from a need for Quentin and Gillian to explore their shoegazey roots more thoroughly, but with a catch... using their current instrument of choice, vintage keyboards!
+      >
+      > In fact, the duo have claimed to have invented a new style - they call it "electro-gaze"... a minimalist new wave style with shoegazey stylings - loveless is a melting pot of 80s new wave and 90s shoegazey stylings...
+      >
+      > Loveless has quickly moved from a kitschy obsession unveiled at parties to being a serious venture playing the hippest venues in their home town of Brisbane, and generating a lot of interest.
+      >
+      > To look at playing live, Loveless are an alien landscape of synths, a drum machine, pedals, innumerable leads and two very busy musos! The duo aim to play everything organically in the live context.
+      >
+      > Loveless have released a live recording of 6 songs.
+
+      [Biography from Brispop](https://web.archive.org/web/20090917000320id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=387)
     properties:
       - key: "Category"
         value: "Band"
@@ -32,20 +48,6 @@ items:
         value: "387"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=387"
-      - key: "Biography"
-        value: |-
-          Named after their favourite My Bloody Valentine record, Loveless started out as a side project for Quentin & Gillian of popular Australian synth-pop-rock band Genshen (www.genshen.net).
-
-          Loveless was formed from a need for Quentin and Gillian to explore their shoegazey roots more thoroughly, but with a catch... using their current instrument of choice, vintage keyboards!
-
-          In fact, the duo have claimed to have invented a new style - they call it "electro-gaze"... a minimalist new wave style with shoegazey stylings - loveless is a melting pot of 80s new wave and 90s shoegazey stylings...
-
-          Loveless has quickly moved from a kitschy obsession unveiled at parties to being a serious venture playing the hippest venues in their home town of Brisbane, and generating a lot of interest.
-
-          To look at playing live, Loveless are an alien landscape of synths, a drum machine, pedals, innumerable leads and two very busy musos! The duo aim to play everything organically in the live context.
-
-          Loveless have released a live recording of 6 songs.
-        extra: "Brispop biography, archived 2009-09-17"
       - key: "Release"
         value: "Live June 2004"
       - key: "Attachment-source-url"
@@ -70,8 +72,12 @@ items:
         value: "Brisbane"
   - name: "BNE - The Definitive Archive (Compilation)"
     properties:
-      - key: "Band"
+      - key: "Track-band"
         value: "Loveless"
+        extra: "170"
+      - key: "Track-band"
+        value: "Loveless"
+        extra: "179"
   - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
     properties:
       - key: "Band"

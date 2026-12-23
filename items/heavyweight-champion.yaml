@@ -1,6 +1,17 @@
 items:
   - name: "Heavyweight Champion"
-    extra: "Reggae band."
+    extra: |-
+      Reggae band.
+
+      ## Biography
+
+      > Spanning nearly 5 years and at times utilising over 20 members, Heavyweight Champion are an institution in Brisbane's burgeoning reggae/dub/dancehall scene. In its present incarnation and ready to release their debut album, HWC bring studio dubs to audiences LIVE.
+      >
+      > Including the use of vintage space echos and a myriad of delays, reverbs and other effects, HWC recreate in their own likeness the sounds of the early dub pioneers- a task rarely attempted live on stage. Whereas most reggae bands commit to dub tracks within a studio environment, HWC have made live dubs an integral part of the show.
+      >
+      > With a mixure of instrumental reggae and bombastic dubs as well as pounding dancehall rhythms, HWC bring elements of soul and grime to define their own brand of Tough Reggae. Alongside vocalists vocalists Dj Ally Cakes and the Lady D'Bre (of Del Toro fame), vocal tracks more from bittersweet love songs to floor stomping dancehall numbers.
+
+      [Biography from Brispop](https://web.archive.org/web/20080724033940id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=880)
     properties:
       - key: "Category"
         value: "Band"
@@ -43,14 +54,6 @@ items:
         value: "880"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=880"
-      - key: "Biography"
-        value: |-
-          Spanning nearly 5 years and at times utilising over 20 members, Heavyweight Champion are an institution in Brisbane's burgeoning reggae/dub/dancehall scene. In its present incarnation and ready to release their debut album, HWC bring studio dubs to audiences LIVE.
-
-          Including the use of vintage space echos and a myriad of delays, reverbs and other effects, HWC recreate in their own likeness the sounds of the early dub pioneers- a task rarely attempted live on stage. Whereas most reggae bands commit to dub tracks within a studio environment, HWC have made live dubs an integral part of the show.
-
-          With a mixure of instrumental reggae and bombastic dubs as well as pounding dancehall rhythms, HWC bring elements of soul and grime to define their own brand of Tough Reggae. Alongside vocalists vocalists Dj Ally Cakes and the Lady D'Bre (of Del Toro fame), vocal tracks more from bittersweet love songs to floor stomping dancehall numbers.
-        extra: "Brispop biography, archived 2008-07-24"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080724033940id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=880"
         extra: "heavyweight.jpg"

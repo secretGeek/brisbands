@@ -1,6 +1,15 @@
 items:
   - name: "Megan Washington"
-    extra: "Folk band."
+    extra: |-
+      Folk band.
+
+      ## Biography
+
+      > At just twenty years, indie-jazz chanteuse Megan Washington has already made quite a splash in the Australian Jazz music scene. Having performed at festivals such as the Woodford Folk Festival, Wangaratta Jazz Festival, the Brisbane Festival, and with artists such as James Morrison, Tony Gould, John Hoffman and Paul Grabowsky, she is also studying at the Qld Conservatorium of Music, majoring in Contemporary voice.
+      >
+      > She has recently completed a collaborative ep with Sean Foran, of Misinterprotato fame, entitled Nightlight, available in Winter 2006. Winner of the James Morrison Generations in Jazz Vocal Scholarship 2004. Finalist in the Wangaratta National Jazz Awards 2005.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919024026id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=592)
     properties:
       - key: "Category"
         value: "Band"
@@ -22,12 +31,6 @@ items:
         value: "592"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=592"
-      - key: "Biography"
-        value: |-
-          At just twenty years, indie-jazz chanteuse Megan Washington has already made quite a splash in the Australian Jazz music scene. Having performed at festivals such as the Woodford Folk Festival, Wangaratta Jazz Festival, the Brisbane Festival, and with artists such as James Morrison, Tony Gould, John Hoffman and Paul Grabowsky, she is also studying at the Qld Conservatorium of Music, majoring in Contemporary voice.
-
-          She has recently completed a collaborative ep with Sean Foran, of Misinterprotato fame, entitled Nightlight, available in Winter 2006. Winner of the James Morrison Generations in Jazz Vocal Scholarship 2004. Finalist in the Wangaratta National Jazz Awards 2005.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "nightlight ep"
       - key: "Attachment-source-url"

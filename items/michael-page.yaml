@@ -1,5 +1,17 @@
 items:
   - name: "Michael Page"
+    extra: |-
+      ## Biography
+
+      > Born in Brisbane, local singer / songwriter Michael Page has a wealth of experience writing in performing in a umber of groups, and the list of people worked and played with reads like a who's who of Australian music.
+      >
+      > INXS, Divinyls, The Whitlams, Jenny Morris, Yothu Yindi, The Laughing Clowns, Chris Bailey, Mental as Anything - the list goes on. Although mainstream success has so far eluded him, Michael Page remains philosophical about his position in the industry and quietly continues to turn over quality songs and performances.
+      >
+      > "I would like this to be something I could dress up or down according to the size of the show, from a string quartet to a full live rock band".
+      >
+      > For bookings call (07) 3281 4942.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919023715id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=114)
     properties:
       - key: "Category"
         value: "Band"
@@ -9,16 +21,6 @@ items:
         value: "114"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=114"
-      - key: "Biography"
-        value: |-
-          Born in Brisbane, local singer / songwriter Michael Page has a wealth of experience writing in performing in a umber of groups, and the list of people worked and played with reads like a who's who of Australian music.
-
-          INXS, Divinyls, The Whitlams, Jenny Morris, Yothu Yindi, The Laughing Clowns, Chris Bailey, Mental as Anything - the list goes on. Although mainstream success has so far eluded him, Michael Page remains philosophical about his position in the industry and quietly continues to turn over quality songs and performances.
-
-          "I would like this to be something I could dress up or down according to the size of the show, from a string quartet to a full live rock band".
-
-          For bookings call (07) 3281 4942.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919023715id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=114"
         extra: "MichaelPage.jpg"

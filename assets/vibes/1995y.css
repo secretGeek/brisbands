@@ -9,7 +9,11 @@
 .vibe-1995y h1{text-shadow:0 0 3px var(--vibe-paper), 0 0 6px var(--vibe-paper), 0 0 1.5px var(--vibe-paper)}
 .vibe-1995y a{color:var(--vibe-accent)}
 .vibe-1995y main,.vibe-1995y footer{position:relative;z-index:1}
-.vibe-1995y .bl-header{position:sticky;top:0;z-index:40;background:var(--vibe-paper)}
+.vibe-1995y .bl-header{position:sticky;top:0;z-index:40;background:color-mix(in srgb, var(--vibe-paper) 28%, transparent);border-bottom-color:transparent;-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px)}
+.vibe-1995y .bl-header a,.vibe-1995y .bl-header .bl-brand{color:var(--vibe-ink);text-shadow:0 0 2px var(--vibe-paper), 0 0 5px var(--vibe-paper), 0 0 10px var(--vibe-paper), 0 0 16px var(--vibe-paper)}
+.vibe-1995y .bl-header a:hover,.vibe-1995y .bl-header a:focus-visible{color:var(--vibe-accent)}
+.vibe-1995y .bl-brand-icon{filter:drop-shadow(0 0 3px var(--vibe-paper)) drop-shadow(0 0 6px var(--vibe-paper))}
+.vibe-1995y .bl-search input{background:var(--vibe-paper);color:var(--vibe-ink);border-color:var(--vibe-ink)}
 .vibe-1995y .bl-results{background:var(--vibe-paper);color:var(--vibe-ink);z-index:41;isolation:isolate}
 .vibe-1995y main{background-color:color-mix(in srgb, var(--vibe-paper) 82%, transparent);backdrop-filter:blur(1px);-webkit-backdrop-filter:blur(1px);border-radius:8px}
 .vibe-decor[data-period="1995y"]{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}

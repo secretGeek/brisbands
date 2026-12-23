@@ -1,6 +1,17 @@
 items:
   - name: "Sarah Haigh"
-    extra: "Pop band."
+    extra: |-
+      Pop band.
+
+      ## Biography
+
+      > Described as "visceral power-pop" by RAVE magazine, Sarah Haigh picks up where bands like Love Outside Andromeda and Howling Bells left off, striking a marriage between rock-noir and pop sensibilities. Sarah combines melodic charm with dark themes and raw energy in her unique brand of indie-rock.
+      >
+      > Sarah’s debut EP ‘Lost Boy’ has received regular airtime on 4ZzZ fm, coming in at no 1 on the station’s top 20 in the week it was launched. Sarah is now in pre-production for her next recording which will be launched toward the end of 2008. Check out www.myspace.com/sarahhaighmusic.
+      >
+      > PRAISE FOR 'LOST BOY': "It’s a powerful and damn catchy slice of debut indie-rock that is proof Sarah’s journey from punter to puntee has been a successful one". Rave Magazine, 28 Aug 07.
+
+      [Biography from Brispop](https://web.archive.org/web/20090917005015id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=948)
     properties:
       - key: "Category"
         value: "Band"
@@ -20,14 +31,6 @@ items:
         value: "948"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=948"
-      - key: "Biography"
-        value: |-
-          Described as "visceral power-pop" by RAVE magazine, Sarah Haigh picks up where bands like Love Outside Andromeda and Howling Bells left off, striking a marriage between rock-noir and pop sensibilities. Sarah combines melodic charm with dark themes and raw energy in her unique brand of indie-rock.
-
-          Sarah’s debut EP ‘Lost Boy’ has received regular airtime on 4ZzZ fm, coming in at no 1 on the station’s top 20 in the week it was launched. Sarah is now in pre-production for her next recording which will be launched toward the end of 2008. Check out www.myspace.com/sarahhaighmusic.
-
-          PRAISE FOR 'LOST BOY': "It’s a powerful and damn catchy slice of debut indie-rock that is proof Sarah’s journey from punter to puntee has been a successful one". Rave Magazine, 28 Aug 07.
-        extra: "Brispop biography, archived 2009-09-17"
       - key: "Release"
         value: "Lost Boy"
       - key: "Attachment-source-url"

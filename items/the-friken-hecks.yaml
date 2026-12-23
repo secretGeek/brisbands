@@ -1,5 +1,15 @@
 items:
   - name: "The Friken Hecks"
+    extra: |-
+      ## Biography
+
+      > LE FRIKEN HECKS
+      >
+      > Four figures under dim lights, really damn cool twangsome desert sound as exemplified by the likes of the brooding 'Control' influenced by The Velvet Underground and early Floyd. All instrumental, all good, a darkly hewn gem." Bugbear. (The Hope and Anchor, London, 2007).
+      >
+      > Guitar, bass, drums, violin and occasional female voice comprise their sound, which flitters curiously between interesting and repetitive. The skeletal rhythm section of Control draws attension to the guitarist's mesmerising progression across twelve odd minutes. Andrew McMillen, Rave Magazine. (The Troubadour, Brisbane 2008).
+
+      [Biography from Brispop](https://web.archive.org/web/20081025141757id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=956)
     properties:
       - key: "Category"
         value: "Band"
@@ -22,14 +32,6 @@ items:
         value: "956"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=956"
-      - key: "Biography"
-        value: |-
-          LE FRIKEN HECKS
-
-          Four figures under dim lights, really damn cool twangsome desert sound as exemplified by the likes of the brooding 'Control' influenced by The Velvet Underground and early Floyd. All instrumental, all good, a darkly hewn gem." Bugbear. (The Hope and Anchor, London, 2007).
-
-          Guitar, bass, drums, violin and occasional female voice comprise their sound, which flitters curiously between interesting and repetitive. The skeletal rhythm section of Control draws attension to the guitarist's mesmerising progression across twelve odd minutes. Andrew McMillen, Rave Magazine. (The Troubadour, Brisbane 2008).
-        extra: "Brispop biography, archived 2008-10-25"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20081025141757id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=956"
         extra: "FranceFrikenHecksBy Beesley.jpg"

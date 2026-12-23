@@ -1,5 +1,25 @@
 items:
   - name: "The Full Colour"
+    extra: |-
+      ## Biography
+
+      > The Full Colour formed in early 2001, bringing together members from such diverse backgrounds as Bulldozer, Toilet, Zoorastia, Pangaea and Feebles Junky. Originally starting out their career as Surya, Josh Cilento (vocals), Fred (guitar), Paulie Bromley (bass) and Steve Pope quickly began creating waves in the Brisbane music scene gigging regularly to appreciative audiences, building a name for themselves with their powerful and emotive live performances.
+      >
+      > Early demos saw the band adopting a sound not dissimilar from Helmet, Sonic Youth, Fugazi, early You Am I and Led Zeppelin. Blazing guitars, a wall of distortion and an emphasis on volume were all essential ingredients of The Full Colour in its embryonic form as Surya.
+      >
+      > Whilst garnering attention and adulation for their playing the band opted for a change in direction which saw them take on a more melodic approach to song writing. The new direction bore immediate results. New material flowed from the rehearsal room to a point where it became necessary to record all rehearsals so that all the songs could be captured. A plethora of demos followed as did an ever growing interest in the bands live shows. A name change then ensued completing the new incarnation of the band.
+      >
+      > Recording of their debut EP Don’t Call commenced in September 2001 in a makeshift studio set up in the home three of the band members were sharing at the time. These sessions produced what is the core of the four tracks on Don’t Call. Mixing was completed by Andrew Dunn at The Hunting Lodge before finishing touches were made by Don Bartley at Studio 301. Shortly after the recording, through touring and recording commitments with his other Brisband George, Paulie Bromley and The Full Colour found it increasingly difficult being in the same city at the same time. A perfect replacement was discovered when Steve Pope approached fellow conservatorium trained Bassist and Transport band member Scott Saunders. The new line up quickly gelled with a renewed energy and turned out some blistering live performances.
+      >
+      > Don’t Call was released in March 2002 through MGM and was well received by both punters and media alike. A pro-cd of Beestings was released to media and received the following coverage:
+      >
+      > ABC Triple J - has been played in all of Richard Kingsmill’s shifts Bondi FM - spot play 2BL - received numerous spins and was a consideration for rotation 4ZZZ - spot play 3MBS - received play in specialist programs 3RRR - spot play in breakfast, on Richard Moffat’s program and other shifts 4MMM - played Bee Sting & Don't Call in Aus music program 2MMM - played in Aus Music Program (East Coast) and more play is in work for when they begin to showcase more unsigned talent in July Radio National - spot play RTRFM - spot play 2SER – spot play Bay FM – spot play 3PBS – spot play ThreeD Radio - played in Aus music and new release programs Alchemy Radio/ SBS – played in Aus music and new release programs 2XX - played in Aus Music & new release programs The Basement.com – spot play 3PBS – played in Lisa Palermo's & Pheona Donahues "Aus Music" programs Noosa FM – spot play Sea FM – played in syndicated Aus music program Qantas Inflight - played 2Vox FM – spot play Revolver - feature article ran to coincide with Sydney trip Drum - single review & live review Scene Magazine – single review Time Off - single review
+      >
+      > May 2002 saw the band enter the recording studio with producer Christian Pyle (Acre) to record the follow up to Don’t Call a six track EP tentatively titled Passport. Recording took place in several locations spanning from a disused warehouse in Brisbane to Byron’s Hinterland. Mixing was completed at Rockinghorse in June under Anthony Lycenko and Pyle’s watchful eye. The sessions were incredibly fruitful and saw the band rise to a new level under the direction of Pyle. Expect to see the results on your desk soon.
+      >
+      > ‘Make
+
+      [Biography from Brispop](https://web.archive.org/web/20090919031434id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=79)
     properties:
       - key: "Category"
         value: "Band"
@@ -18,24 +38,6 @@ items:
         value: "79"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=79"
-      - key: "Biography"
-        value: |-
-          The Full Colour formed in early 2001, bringing together members from such diverse backgrounds as Bulldozer, Toilet, Zoorastia, Pangaea and Feebles Junky. Originally starting out their career as Surya, Josh Cilento (vocals), Fred (guitar), Paulie Bromley (bass) and Steve Pope quickly began creating waves in the Brisbane music scene gigging regularly to appreciative audiences, building a name for themselves with their powerful and emotive live performances.
-
-          Early demos saw the band adopting a sound not dissimilar from Helmet, Sonic Youth, Fugazi, early You Am I and Led Zeppelin. Blazing guitars, a wall of distortion and an emphasis on volume were all essential ingredients of The Full Colour in its embryonic form as Surya.
-
-          Whilst garnering attention and adulation for their playing the band opted for a change in direction which saw them take on a more melodic approach to song writing. The new direction bore immediate results. New material flowed from the rehearsal room to a point where it became necessary to record all rehearsals so that all the songs could be captured. A plethora of demos followed as did an ever growing interest in the bands live shows. A name change then ensued completing the new incarnation of the band.
-
-          Recording of their debut EP Don’t Call commenced in September 2001 in a makeshift studio set up in the home three of the band members were sharing at the time. These sessions produced what is the core of the four tracks on Don’t Call. Mixing was completed by Andrew Dunn at The Hunting Lodge before finishing touches were made by Don Bartley at Studio 301. Shortly after the recording, through touring and recording commitments with his other Brisband George, Paulie Bromley and The Full Colour found it increasingly difficult being in the same city at the same time. A perfect replacement was discovered when Steve Pope approached fellow conservatorium trained Bassist and Transport band member Scott Saunders. The new line up quickly gelled with a renewed energy and turned out some blistering live performances.
-
-          Don’t Call was released in March 2002 through MGM and was well received by both punters and media alike. A pro-cd of Beestings was released to media and received the following coverage:
-
-          ABC Triple J - has been played in all of Richard Kingsmill’s shifts Bondi FM - spot play 2BL - received numerous spins and was a consideration for rotation 4ZZZ - spot play 3MBS - received play in specialist programs 3RRR - spot play in breakfast, on Richard Moffat’s program and other shifts 4MMM - played Bee Sting & Don't Call in Aus music program 2MMM - played in Aus Music Program (East Coast) and more play is in work for when they begin to showcase more unsigned talent in July Radio National - spot play RTRFM - spot play 2SER – spot play Bay FM – spot play 3PBS – spot play ThreeD Radio - played in Aus music and new release programs Alchemy Radio/ SBS – played in Aus music and new release programs 2XX - played in Aus Music & new release programs The Basement.com – spot play 3PBS – played in Lisa Palermo's & Pheona Donahues "Aus Music" programs Noosa FM – spot play Sea FM – played in syndicated Aus music program Qantas Inflight - played 2Vox FM – spot play Revolver - feature article ran to coincide with Sydney trip Drum - single review & live review Scene Magazine – single review Time Off - single review
-
-          May 2002 saw the band enter the recording studio with producer Christian Pyle (Acre) to record the follow up to Don’t Call a six track EP tentatively titled Passport. Recording took place in several locations spanning from a disused warehouse in Brisbane to Byron’s Hinterland. Mixing was completed at Rockinghorse in June under Anthony Lycenko and Pyle’s watchful eye. The sessions were incredibly fruitful and saw the band rise to a new level under the direction of Pyle. Expect to see the results on your desk soon.
-
-          ‘Make
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "Don't Call"
       - key: "Release"

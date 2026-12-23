@@ -1,5 +1,17 @@
 items:
   - name: "Parkertron"
+    extra: |-
+      ## Biography
+
+      > Parkertron's origins began with the advent of winter 2001, with a make shift group forming for a one off recording project. The results of the inital rehearsals of the lineup at the time were pleasing, so an eventual foray into the live arena was intended to supplement the intended recordings. Several additions and subtractions later, Parkertron's current configuration was finalised towards the end of 2001.
+      >
+      > The beginning of 2002 brought about a hectic introduction to the Brisbane live scene for the band. This initiation has thus far included well received appearances at events such as Zednation II and Underneath The Clothesline at venues including The Healer, The Princess Theatre, The Alley, Club Splurt, and The Alliance. These shows have been played alongside bands including Sekiden, Abdoujaparov, Turnpike, Squipplepippy, Cherry Cherry and The Export Data, The Re-Runs and more. From these occasionally chaotic live appearances, comparisons have been made to artists including Pavement, Screamfeeder, Sekiden and The Velvet Underground.
+      >
+      > Parkertron have recently been featured on the Permanent Records Volume One Compilation released by Permanent Records, and in upcoming months will also be included on upcoming compilations on various record labels including those from Infomercial Recordings (Australia), Best Kept Secret Records (Italy), and Evelyn Records (UK). As a result of these compilation appearances, coupled with the completion of the band's limited edition demo CD-R Demotastic, Parkertron has recently been given airplay on several programs on Brisbane's 4ZzZ radio station, and the band's recorded and live output has also been reviewed positively by various media outlets including Scene and Brispop.com.
+      >
+      > Parkertron's guide to easy reviews: poppy, infectious, quirky, eclectic.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916230427id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=142)
     properties:
       - key: "Category"
         value: "Band"
@@ -29,16 +41,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=192"
         extra: "Abdoujaparov, Lancaster, The Re-Runs and Parkertron @ The Healer, Saturday 16 March 2002"
-      - key: "Biography"
-        value: |-
-          Parkertron's origins began with the advent of winter 2001, with a make shift group forming for a one off recording project. The results of the inital rehearsals of the lineup at the time were pleasing, so an eventual foray into the live arena was intended to supplement the intended recordings. Several additions and subtractions later, Parkertron's current configuration was finalised towards the end of 2001.
-
-          The beginning of 2002 brought about a hectic introduction to the Brisbane live scene for the band. This initiation has thus far included well received appearances at events such as Zednation II and Underneath The Clothesline at venues including The Healer, The Princess Theatre, The Alley, Club Splurt, and The Alliance. These shows have been played alongside bands including Sekiden, Abdoujaparov, Turnpike, Squipplepippy, Cherry Cherry and The Export Data, The Re-Runs and more. From these occasionally chaotic live appearances, comparisons have been made to artists including Pavement, Screamfeeder, Sekiden and The Velvet Underground.
-
-          Parkertron have recently been featured on the Permanent Records Volume One Compilation released by Permanent Records, and in upcoming months will also be included on upcoming compilations on various record labels including those from Infomercial Recordings (Australia), Best Kept Secret Records (Italy), and Evelyn Records (UK). As a result of these compilation appearances, coupled with the completion of the band's limited edition demo CD-R Demotastic, Parkertron has recently been given airplay on several programs on Brisbane's 4ZzZ radio station, and the band's recorded and live output has also been reviewed positively by various media outlets including Scene and Brispop.com.
-
-          Parkertron's guide to easy reviews: poppy, infectious, quirky, eclectic.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916230427id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=142"
         extra: "parkertronjuly2002.jpg"

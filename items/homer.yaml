@@ -1,5 +1,19 @@
 items:
   - name: "Homer"
+    extra: |-
+      ## Biography
+
+      > How does one describe the ‘Homer’ experience. Well, it’s guitar, singing, carrying on, fun entertainment. So take a mix of the charisma of Robbie Williams, Frank Sinatra and Freddie Mercury, throw in some wide eyed humility of Garth Brooks, and a ‘reach for the stars’ attitude of Jon Bon Jovi and that’s the mix Homer is striving for. (And often failing to hit, haha)
+      >
+      > Homer started performing when a band called Small Torque used to let him get up and play the one song he knew on guitar with them at their gigs. Since that time Homer has toured, played, drank or hung out with some of the top names in the business. (See the Photo Gallery)
+      >
+      > Since then Homer has played at just about every high (and low) profile venue all over Queensland including a year long residency in Weipa as the town entertainer.
+      >
+      > Supporting some awesome musicians like the Choirboys, The Radiators, Nik Phillips, Phil Emmanuel and others, Homer has never failed to entertain.
+      >
+      > Rock, Country and a Few Laughs !!!
+
+      [Biography from Brispop](https://web.archive.org/web/20080731034014id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=835)
     properties:
       - key: "Category"
         value: "Band"
@@ -16,18 +30,6 @@ items:
         value: "835"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=835"
-      - key: "Biography"
-        value: |-
-          How does one describe the ‘Homer’ experience. Well, it’s guitar, singing, carrying on, fun entertainment. So take a mix of the charisma of Robbie Williams, Frank Sinatra and Freddie Mercury, throw in some wide eyed humility of Garth Brooks, and a ‘reach for the stars’ attitude of Jon Bon Jovi and that’s the mix Homer is striving for. (And often failing to hit, haha)
-
-          Homer started performing when a band called Small Torque used to let him get up and play the one song he knew on guitar with them at their gigs. Since that time Homer has toured, played, drank or hung out with some of the top names in the business. (See the Photo Gallery)
-
-          Since then Homer has played at just about every high (and low) profile venue all over Queensland including a year long residency in Weipa as the town entertainer.
-
-          Supporting some awesome musicians like the Choirboys, The Radiators, Nik Phillips, Phil Emmanuel and others, Homer has never failed to entertain.
-
-          Rock, Country and a Few Laughs !!!
-        extra: "Brispop biography, archived 2008-07-31"
       - key: "Release"
         value: "Coming Out"
       - key: "Attachment-source-url"

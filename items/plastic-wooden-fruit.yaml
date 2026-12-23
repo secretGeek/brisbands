@@ -1,5 +1,27 @@
 items:
   - name: "Plastic Wooden Fruit"
+    extra: |-
+      ## Biography
+
+      > PWF was formed in early '98 by Brett Evans (Sax) and Jeff van Dyck (Keys). In '99 they met James Vincent (Turntables) and the current sound of PWF was formed. PWF won the Triple J Unearthed contest in Brisbane, Australia in 1999 with their song 2 Bloody Sense.
+      >
+      > Currently PWF is giging around Brisbane. Their debut album FULL is being distributed to stores by MGM Distribution (+61 2 9283 8250) and is available at HMV, Butter Beats, Rocking Horse, and Skinny's. It's also available for online purchase through ChaosMusic at www.chaosmusic.com.
+      >
+      > Brett Evans (sax) aurally absorbed an eclectic variety of music while hanging out at his uncle's hi-fi shop. Although classically trained he has always strived for innovation, and enjoys experimenting with a unique style of unconventional techniques and sax sounds. Brett has played with the the Andy McDonnel Contraption, Sean Kelly, Weddy Mathews, Queensland Symphony Orchestra and The Terra Australis Saxophone Quartet. Brett has also recorded with Powderfinger, Dana Lines, and Martin Lee.
+      >
+      > James Vincent (aka DJ Returnagain) has been using the turntable as a musical instrument for over 13 years. He offers an original blend of rhythm, melodies, lyrics, dynamic soundscapes, all in combination with effect units. James's other projects include "Operation Googleplex", "7 Step Fetish" and "P.O.S." James's influences include Thelonious Monk, Igor Stravinsky and Hank Williams.
+      >
+      > James doesn't get sarcasm, but his first memory of the turntable was of his father playing Yellow Submarine and Split Endz and was told not to touch the record.
+      >
+      > In his spare time, James turns tables for the Tivoli and Transcontinental Hotel, enjoys nude rollerball murder, and Alan Clark.
+      >
+      > Jeff Van Dyck (keyboards) is from Vancouver, Canada, and moved to Australia in '98. He has used computers and samplers from their early days. His father Ralph worked for Roland, designing sequencers and synthesizers. For the past 10 years, Jeff has worked as a composer and sound designer on video games. Jeff has worked with Electronic Arts on Need for Speed, NHL 99, AFL 99, Cricket 2000 and Shogun - Total War. For more info on Jeff's video game works, click here.
+      >
+      > On the side, Jeff is also known as Nozehed, and likes to frag everyone on Counterstrike.
+      >
+      > Reviews The Courier Mail "Pulse" - by Noel Mengel It ("2 Bloody Sense") burbles along on a bed of throbbing beats and lurching rhythms, with elements of drum & bass colliding with honking saxes, scratching turntables and a crossfire of dialogue samples. It's so unusual that it makes you laugh out loud.
+
+      [Biography from Brispop](https://web.archive.org/web/20071020124557id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=148)
     properties:
       - key: "Category"
         value: "Band"
@@ -22,26 +44,6 @@ items:
         value: "148"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=148"
-      - key: "Biography"
-        value: |-
-          PWF was formed in early '98 by Brett Evans (Sax) and Jeff van Dyck (Keys). In '99 they met James Vincent (Turntables) and the current sound of PWF was formed. PWF won the Triple J Unearthed contest in Brisbane, Australia in 1999 with their song 2 Bloody Sense.
-
-          Currently PWF is giging around Brisbane. Their debut album FULL is being distributed to stores by MGM Distribution (+61 2 9283 8250) and is available at HMV, Butter Beats, Rocking Horse, and Skinny's. It's also available for online purchase through ChaosMusic at www.chaosmusic.com.
-
-          Brett Evans (sax) aurally absorbed an eclectic variety of music while hanging out at his uncle's hi-fi shop. Although classically trained he has always strived for innovation, and enjoys experimenting with a unique style of unconventional techniques and sax sounds. Brett has played with the the Andy McDonnel Contraption, Sean Kelly, Weddy Mathews, Queensland Symphony Orchestra and The Terra Australis Saxophone Quartet. Brett has also recorded with Powderfinger, Dana Lines, and Martin Lee.
-
-          James Vincent (aka DJ Returnagain) has been using the turntable as a musical instrument for over 13 years. He offers an original blend of rhythm, melodies, lyrics, dynamic soundscapes, all in combination with effect units. James's other projects include "Operation Googleplex", "7 Step Fetish" and "P.O.S." James's influences include Thelonious Monk, Igor Stravinsky and Hank Williams.
-
-          James doesn't get sarcasm, but his first memory of the turntable was of his father playing Yellow Submarine and Split Endz and was told not to touch the record.
-
-          In his spare time, James turns tables for the Tivoli and Transcontinental Hotel, enjoys nude rollerball murder, and Alan Clark.
-
-          Jeff Van Dyck (keyboards) is from Vancouver, Canada, and moved to Australia in '98. He has used computers and samplers from their early days. His father Ralph worked for Roland, designing sequencers and synthesizers. For the past 10 years, Jeff has worked as a composer and sound designer on video games. Jeff has worked with Electronic Arts on Need for Speed, NHL 99, AFL 99, Cricket 2000 and Shogun - Total War. For more info on Jeff's video game works, click here.
-
-          On the side, Jeff is also known as Nozehed, and likes to frag everyone on Counterstrike.
-
-          Reviews The Courier Mail "Pulse" - by Noel Mengel It ("2 Bloody Sense") burbles along on a bed of throbbing beats and lurching rhythms, with elements of drum & bass colliding with honking saxes, scratching turntables and a crossfire of dialogue samples. It's so unusual that it makes you laugh out loud.
-        extra: "Brispop biography, archived 2007-10-20"
       - key: "Release"
         value: "Full"
       - key: "Attachment-source-url"
@@ -64,3 +66,6 @@ items:
     properties:
       - key: "Band"
         value: "Plastic Wooden Fruit"
+      - key: "Track-band"
+        value: "Plastic Wooden Fruit"
+        extra: "9"

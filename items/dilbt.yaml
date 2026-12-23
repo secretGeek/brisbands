@@ -1,5 +1,15 @@
 items:
   - name: "Dilbt"
+    extra: |-
+      ## Biography
+
+      > Dilbt have been together since late 1997. As you can hear from their CD, 'Boo To The Gooses', Dilbt's sound is a unique mixture of varying indie-pop sounds.
+      >
+      > The line up includes Timmy on the Drums, LeBrese on the Guitar and Vocals, Daisuke on the Guitar and Clam on the Bass and Vocals.
+      >
+      > Since forming, Dilbt have played a variety of venues in and around Brisbane. Dilbt have also toured to Sydney to play 2 shows supporting Sydney band Montana. The band has also supported U.S emo-punk band 'Diesel Boy'. They have also played with Ammonia, Downtime, Big Heavy Stuff and Nancy Vandal at the DDU all ages show in Murwillumbah as 'High School Battle of The Bands' winners in which the band got paid with a plastic banana (it was during the Tweed Valley Banana Festival).
+
+      [Biography from Brispop](https://web.archive.org/web/20090917005911id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=123)
     properties:
       - key: "Category"
         value: "Band"
@@ -18,14 +28,6 @@ items:
         value: "123"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=123"
-      - key: "Biography"
-        value: |-
-          Dilbt have been together since late 1997. As you can hear from their CD, 'Boo To The Gooses', Dilbt's sound is a unique mixture of varying indie-pop sounds.
-
-          The line up includes Timmy on the Drums, LeBrese on the Guitar and Vocals, Daisuke on the Guitar and Clam on the Bass and Vocals.
-
-          Since forming, Dilbt have played a variety of venues in and around Brisbane. Dilbt have also toured to Sydney to play 2 shows supporting Sydney band Montana. The band has also supported U.S emo-punk band 'Diesel Boy'. They have also played with Ammonia, Downtime, Big Heavy Stuff and Nancy Vandal at the DDU all ages show in Murwillumbah as 'High School Battle of The Bands' winners in which the band got paid with a plastic banana (it was during the Tweed Valley Banana Festival).
-        extra: "Brispop biography, archived 2009-09-17"
       - key: "Release"
         value: "Boo to the Gooses"
       - key: "Attachment-source-url"

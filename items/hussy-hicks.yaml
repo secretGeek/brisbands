@@ -1,6 +1,13 @@
 items:
   - name: "Hussy Hicks"
-    extra: "Folk band."
+    extra: |-
+      Folk band.
+
+      ## Biography
+
+      > The Hussy Hicks have spent the past years living and playing their brand of funky feel-good folk music all over the globe. The girls, Julz Parker and Leesa Gentz, met in late 2004 and found a musical chemistry that has taken them on a rollercoaster journey - performing on every continent, from the intimate coffeehouse circuit of the USA to major festivals including Glastonbury, UK; The Plateau Festival, NJ America and the Soave International Guitar Festival in Italy. The Hussy Hicks music is flavoured by a unique mix of influences and the girls present their songs in a very tongue in cheek yet beautifully musical way, each supporting the other in their distinctively different styles. With outstanding vocal harmonies their acoustic sound is enhanced by an exotic selection of musical gems collected on their travels (percussion/mandolin/frog/Turkish finger cymbals/Chinese gongs etc). Julz's eclectic approach to the acoustic guitar, rooted in the Emmanuel-esque tradition then inspired by Spanish streets, European gypsies and Arabic intricacies has been celebrated by guitar enthusiasts in all corners of the globe. Leesa, although the best frog player in all the land, is most recognised for her soaring vocals and her ability to express her deepest emotions in every song. Together the girls have found a beautiful balance between raw emotion and an astonishing level of musicality.
+
+      [Biography from Brispop](https://web.archive.org/web/20080724045607id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=725)
     properties:
       - key: "Category"
         value: "Band"
@@ -25,9 +32,6 @@ items:
         value: "725"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=725"
-      - key: "Biography"
-        value: "The Hussy Hicks have spent the past years living and playing their brand of funky feel-good folk music all over the globe. The girls, Julz Parker and Leesa Gentz, met in late 2004 and found a musical chemistry that has taken them on a rollercoaster journey - performing on every continent, from the intimate coffeehouse circuit of the USA to major festivals including Glastonbury, UK; The Plateau Festival, NJ America and the Soave International Guitar Festival in Italy. The Hussy Hicks music is flavoured by a unique mix of influences and the girls present their songs in a very tongue in cheek yet beautifully musical way, each supporting the other in their distinctively different styles. With outstanding vocal harmonies their acoustic sound is enhanced by an exotic selection of musical gems collected on their travels (percussion/mandolin/frog/Turkish finger cymbals/Chinese gongs etc). Julz's eclectic approach to the acoustic guitar, rooted in the Emmanuel-esque tradition then inspired by Spanish streets, European gypsies and Arabic intricacies has been celebrated by guitar enthusiasts in all corners of the globe. Leesa, although the best frog player in all the land, is most recognised for her soaring vocals and her ability to express her deepest emotions in every song. Together the girls have found a beautiful balance between raw emotion and an astonishing level of musicality."
-        extra: "Brispop biography, archived 2008-07-24"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080724045607id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=725"
         extra: "hh5lightsm.jpg"

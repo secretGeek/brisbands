@@ -1,5 +1,13 @@
 items:
   - name: "Cherry Cherry and the Export Data"
+    extra: |-
+      ## Biography
+
+      > Floor tom and snare, delay echoing in my mind, pick scrape noise, wandering bass thudding though the air, yeah, yeah, yeah.
+      >
+      > Cherry Cherry and the Export Data formed early 2001. We have since played shows at The Railway Hotel, Bonaparte's, The Queen's Arms, The Alliance, and youth festival Re:present. Playing with bands such as Turnpike, The Hymies, The Standing Eight Counts, The No Bodies, Verio Air and heaps more. We have received a very good response from local station 4ZZZ, with a live to air spot and regular air play. Most of our music is improvised and incorporates a wide variety of styles and genres.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916234112id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=132)
     properties:
       - key: "Category"
         value: "Band"
@@ -19,12 +27,6 @@ items:
         value: "132"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=132"
-      - key: "Biography"
-        value: |-
-          Floor tom and snare, delay echoing in my mind, pick scrape noise, wandering bass thudding though the air, yeah, yeah, yeah.
-
-          Cherry Cherry and the Export Data formed early 2001. We have since played shows at The Railway Hotel, Bonaparte's, The Queen's Arms, The Alliance, and youth festival Re:present. Playing with bands such as Turnpike, The Hymies, The Standing Eight Counts, The No Bodies, Verio Air and heaps more. We have received a very good response from local station 4ZZZ, with a live to air spot and regular air play. Most of our music is improvised and incorporates a wide variety of styles and genres.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "Forensic Genocidal Maniacs"
       - key: "Release"

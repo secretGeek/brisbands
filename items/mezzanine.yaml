@@ -1,5 +1,29 @@
 items:
   - name: "Mezzanine"
+    extra: |-
+      ## Biography
+
+      > Talk is cheap. Especially in the music industry. Friends often sit around discussing what a fantastic band they could form … if only they had the time, talent or commitment.
+      >
+      > The members of Mezzanine were no different. Growing up on Brisbane’s north side they met when they were still high school students working at Toombul Bi-Lo. They’d always talked about forming a band.
+      >
+      > “We could have sat around on our arses forever just talking about it. But one day we decided we’d had enough talking and we might as well give it a crack,” guitarist Matt Newton says.
+      >
+      > The nucleus of that band are Mick Coffey (vocals), Matt Newton (guitars), Shaun Dundas (guitars) and Craig Mosely (drums). In 2002 they added Andrew Archibald (bass), formerly of Sunday Drive, Doornail, Kaiser Sose and da gindi.
+      >
+      > “Andrew joining the band was a breath of fresh air. We’ve all been friends since high school so he bought with him a whole new musical outlook. And the new input was really inspirational,” Newton says.
+      >
+      > With the whole band contributing to the songwriting process Mezzanine have carved out a rock n roll niche that is unique in a local music scene dominated by punk rock, hip hop and nu-metal. Chunky riffs, melodic vocals, driving rhythms and elliptical lyrics all combine to produce an original polished sound.
+      >
+      > They wear their influences on their sleeves. A quick spin of their latest EP Antiques reveals traces of Seattle stalwarts Pearl Jam and Soundgarden, grunge merchants The Tea Party as well as a more melodic side reminiscent of Radiohead and Coldplay. Coffey’s enigmatic harmonies, in particular, recall Thom Yorke’s searing vocals. You can also hear the healthy influence of modern blues performers like Jeff Lang and Ben Harper.
+      >
+      > “I guess you could say it’s like going back in time. We’re not really into following what a lot of people are doing at the moment. But it’s good, there’s still an audience for our style of music. It’s just that there aren’t too many bands really playing it,” Newtown says.
+      >
+      > The sonic boom of their live shows is undeniable. Their inaugural ‘acoustic’ gig at the Regatta Hotel was called off five songs into the set… for being too loud.
+      >
+      > The band recorded their first demo at Brisbane’s Red Zedz Studios in late 2000 then spent the next two years gigging relentlessly to fine tune their songs and their stage show. The band recorded Antiques with Mark McElligott at Sunshine Studios at the end of 2002 before clinching their deal with Fortune Music in early 2003. Track two Didn’t Know What I’m Sayin' was voted number five as part of MMM Made in Vegas. They were unlucky to miss out on the top spot, edged out by established bands including Speedstar, George and Palladium.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919032321id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=167)
     properties:
       - key: "Category"
         value: "Band"
@@ -22,28 +46,6 @@ items:
         value: "167"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=167"
-      - key: "Biography"
-        value: |-
-          Talk is cheap. Especially in the music industry. Friends often sit around discussing what a fantastic band they could form … if only they had the time, talent or commitment.
-
-          The members of Mezzanine were no different. Growing up on Brisbane’s north side they met when they were still high school students working at Toombul Bi-Lo. They’d always talked about forming a band.
-
-          “We could have sat around on our arses forever just talking about it. But one day we decided we’d had enough talking and we might as well give it a crack,” guitarist Matt Newton says.
-
-          The nucleus of that band are Mick Coffey (vocals), Matt Newton (guitars), Shaun Dundas (guitars) and Craig Mosely (drums). In 2002 they added Andrew Archibald (bass), formerly of Sunday Drive, Doornail, Kaiser Sose and da gindi.
-
-          “Andrew joining the band was a breath of fresh air. We’ve all been friends since high school so he bought with him a whole new musical outlook. And the new input was really inspirational,” Newton says.
-
-          With the whole band contributing to the songwriting process Mezzanine have carved out a rock n roll niche that is unique in a local music scene dominated by punk rock, hip hop and nu-metal. Chunky riffs, melodic vocals, driving rhythms and elliptical lyrics all combine to produce an original polished sound.
-
-          They wear their influences on their sleeves. A quick spin of their latest EP Antiques reveals traces of Seattle stalwarts Pearl Jam and Soundgarden, grunge merchants The Tea Party as well as a more melodic side reminiscent of Radiohead and Coldplay. Coffey’s enigmatic harmonies, in particular, recall Thom Yorke’s searing vocals. You can also hear the healthy influence of modern blues performers like Jeff Lang and Ben Harper.
-
-          “I guess you could say it’s like going back in time. We’re not really into following what a lot of people are doing at the moment. But it’s good, there’s still an audience for our style of music. It’s just that there aren’t too many bands really playing it,” Newtown says.
-
-          The sonic boom of their live shows is undeniable. Their inaugural ‘acoustic’ gig at the Regatta Hotel was called off five songs into the set… for being too loud.
-
-          The band recorded their first demo at Brisbane’s Red Zedz Studios in late 2000 then spent the next two years gigging relentlessly to fine tune their songs and their stage show. The band recorded Antiques with Mark McElligott at Sunshine Studios at the end of 2002 before clinching their deal with Fortune Music in early 2003. Track two Didn’t Know What I’m Sayin' was voted number five as part of MMM Made in Vegas. They were unlucky to miss out on the top spot, edged out by established bands including Speedstar, George and Palladium.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "Mezzanine (Demo)"
       - key: "Release"

@@ -1,6 +1,19 @@
 items:
   - name: "Mahala"
-    extra: "Rock band."
+    extra: |-
+      Rock band.
+
+      ## Biography
+
+      > Fusing heavy grooves, and melodic rock, mahala create a strong original sound that began in the March of 2000 with the recording of a three track EP and before long were taking their diverse collection of original music to the Brisbane music circle.
+      >
+      > The QSM Basement, the Zoo, the Alley and The National Hotel (Toowoomba), as well as the B Lounge, the River Stage (Courtesy of the Brisbane Alive Festival 2000) and the World Environment Day Festival 2001 have been a few notable venues for live performances. And most recently they went in to the studio to record four more tracks with Dave Leonard at Modern Music.
+      >
+      > On the strength of these recordings and live shows, Mahala has garnered the interest and support of music lovers and industry professionals alike, leading to positive feedback and endorsements from fellow artists and organisations such as Mapex & Razemark.
+      >
+      > "This four piece band sure knows how to create a big sound…. an interesting and original sound that is loud and powerful…. the talent with which they play their instruments and the tightness of the band as a whole is very impressive" - The Music Platform, May 2001.
+
+      [Biography from Brispop](https://web.archive.org/web/20080730092434id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=145)
     properties:
       - key: "Category"
         value: "Band"
@@ -26,16 +39,6 @@ items:
         value: "145"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=145"
-      - key: "Biography"
-        value: |-
-          Fusing heavy grooves, and melodic rock, mahala create a strong original sound that began in the March of 2000 with the recording of a three track EP and before long were taking their diverse collection of original music to the Brisbane music circle.
-
-          The QSM Basement, the Zoo, the Alley and The National Hotel (Toowoomba), as well as the B Lounge, the River Stage (Courtesy of the Brisbane Alive Festival 2000) and the World Environment Day Festival 2001 have been a few notable venues for live performances. And most recently they went in to the studio to record four more tracks with Dave Leonard at Modern Music.
-
-          On the strength of these recordings and live shows, Mahala has garnered the interest and support of music lovers and industry professionals alike, leading to positive feedback and endorsements from fellow artists and organisations such as Mapex & Razemark.
-
-          "This four piece band sure knows how to create a big sound…. an interesting and original sound that is loud and powerful…. the talent with which they play their instruments and the tightness of the band as a whole is very impressive" - The Music Platform, May 2001.
-        extra: "Brispop biography, archived 2008-07-30"
       - key: "Release"
         value: "Mahala Demo"
       - key: "Attachment-source-url"

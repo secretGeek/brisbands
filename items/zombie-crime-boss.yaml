@@ -1,6 +1,27 @@
 items:
   - name: "Zombie Crime Boss"
-    extra: "Jazz band."
+    extra: |-
+      Jazz band.
+
+      ## Biography
+
+      > What began earlier this century as an evil experiment in Dirty Voodoo Jazz Rock now continues independent of its maniacal creators. Possessed by their B-grade creation, the evil scientists that concocted ZCB were helpless under its otherworldly control / succumbed to its dirty DIY power.
+      >
+      > Alana Skyring, is now unable to respond to any external stimuli, but for the hip grinding beats of ZCB.
+      >
+      > Lee Fletcher, part of the hare-brain scheme from the start, became enslaved to the heart thumpingly seductive cry of the bass guitar.
+      >
+      > An Innocent mannequin bystander was dismembered by the awesome power and is eternally doomed to be the theremin stand.
+      >
+      > And John Patterson. Poor Johnny. His unseemly attraction to the mannequin at the time of entrapment means that not only is he a slave to both the keys and vocals, but he is also bound to the theremin. He is now incapable of anything but producing the morbid melodies and gruesome grooves of ZCB.
+      >
+      > Not content to settle for merely 3 humans and a leg, the ZCB phenomenon took over a Brisbane lounge room and recorded a self-titled demo EP so that its stereophonic rhythmic bashings could exist in perpetuity independent of its Zombie musician creators.
+      >
+      > The weird science of its dirty voodoo jazz took ZCB to play many gigs, and at the terrifying height of its power, the helpless ZCB musicians are forced to play their addictive melodies to ever-growing crowds of once innocent listeners and even – shock! – horror! – fans!
+      >
+      > BEWARE! TAKE HEED! TAKE NOTICE! For this may be the only notice you get – ZCB will enslave you – its music is not of this world.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916234729id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=228)
     properties:
       - key: "Category"
         value: "Band"
@@ -26,24 +47,6 @@ items:
         value: "228"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=228"
-      - key: "Biography"
-        value: |-
-          What began earlier this century as an evil experiment in Dirty Voodoo Jazz Rock now continues independent of its maniacal creators. Possessed by their B-grade creation, the evil scientists that concocted ZCB were helpless under its otherworldly control / succumbed to its dirty DIY power.
-
-          Alana Skyring, is now unable to respond to any external stimuli, but for the hip grinding beats of ZCB.
-
-          Lee Fletcher, part of the hare-brain scheme from the start, became enslaved to the heart thumpingly seductive cry of the bass guitar.
-
-          An Innocent mannequin bystander was dismembered by the awesome power and is eternally doomed to be the theremin stand.
-
-          And John Patterson. Poor Johnny. His unseemly attraction to the mannequin at the time of entrapment means that not only is he a slave to both the keys and vocals, but he is also bound to the theremin. He is now incapable of anything but producing the morbid melodies and gruesome grooves of ZCB.
-
-          Not content to settle for merely 3 humans and a leg, the ZCB phenomenon took over a Brisbane lounge room and recorded a self-titled demo EP so that its stereophonic rhythmic bashings could exist in perpetuity independent of its Zombie musician creators.
-
-          The weird science of its dirty voodoo jazz took ZCB to play many gigs, and at the terrifying height of its power, the helpless ZCB musicians are forced to play their addictive melodies to ever-growing crowds of once innocent listeners and even – shock! – horror! – fans!
-
-          BEWARE! TAKE HEED! TAKE NOTICE! For this may be the only notice you get – ZCB will enslave you – its music is not of this world.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "Zombie Crime Boss (Zombie Crime Boss, Brispop release 330)"
       - key: "Attachment-source-url"

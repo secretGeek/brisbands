@@ -1,5 +1,17 @@
 items:
   - name: "David Aurora"
+    extra: |-
+      ## Biography
+
+      > I don't do the third person bio thing. That should be reason enough to give my stuff a listen.
+      >
+      > I'm a man in his early 20's who writes songs and plays guitar/sings. I also play a few other instruments in the studio when my insanity and control-freak factor kicks in.
+      >
+      > I listen to all kinds of music and (I hope at least) this is reflected in the music I play. I love being on a stage and going from a gentle flowing melody to a twangy country riff and then straight into a throat tearing scream. Genres only exist to please idiots and I'm not interested in playing a part in it. It's all music. Call it what you will, the next song will be different anyway.
+      >
+      > Honestly I'm not interested in trying to sell myself in a bio. Nobody cares what I had for breakfast or when I first picked up a guitar. You either like the music or you don't. Whatever I'm trying to say is in the songs. If you wanna know something else you're more than welcome to contact me directly and ask away.
+
+      [Biography from Brispop](https://web.archive.org/web/20080731131619id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=832)
     properties:
       - key: "Category"
         value: "Band"
@@ -15,16 +27,6 @@ items:
         value: "832"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=832"
-      - key: "Biography"
-        value: |-
-          I don't do the third person bio thing. That should be reason enough to give my stuff a listen.
-
-          I'm a man in his early 20's who writes songs and plays guitar/sings. I also play a few other instruments in the studio when my insanity and control-freak factor kicks in.
-
-          I listen to all kinds of music and (I hope at least) this is reflected in the music I play. I love being on a stage and going from a gentle flowing melody to a twangy country riff and then straight into a throat tearing scream. Genres only exist to please idiots and I'm not interested in playing a part in it. It's all music. Call it what you will, the next song will be different anyway.
-
-          Honestly I'm not interested in trying to sell myself in a bio. Nobody cares what I had for breakfast or when I first picked up a guitar. You either like the music or you don't. Whatever I'm trying to say is in the songs. If you wanna know something else you're more than welcome to contact me directly and ask away.
-        extra: "Brispop biography, archived 2008-07-31"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080731131619id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=832"
         extra: "pic large.jpg"

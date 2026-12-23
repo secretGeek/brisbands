@@ -1,5 +1,27 @@
 items:
   - name: "Brad McCaw"
+    extra: |-
+      ## Biography
+
+      > Catchy, Passionate and full of Feeling are just a few words I would use to describe Bradley McCaw and his music.
+      >
+      > Having one hell of a voice, being an ace on the Piano and handy with an acoustic Guitar, Brad has the ability to talk straight to your heart and sings with a passion that will take you along for the ride.
+      >
+      > His songs are a simple blend of Pop, Rock & Jazz and he performs them around Brisbane with or without his Backing Band ‘Friends of His.’
+      >
+      > Although only having played sporadically over the last two years, he has already performed alongside such artists as Pete Murray and Candice Alley.
+      >
+      > Brad is also as versatile as he is passionate. Being very committed to performing Theatre, Jazz and Classic works he has had International success as a member of the classical singing group “The Ten Tenors,” and on stage he was a “true stand out” (ABC RADIO) as ‘Roger’ in the Brisbane Premiere Production of RENT the musical.
+      >
+      > Brad has also performed at 2004 AFL Grand Final, 2004 Brisbane Jazz & Blues Festival and at local venues like Brisbane City Mail Stage, Brisbane State Library, Ric’s Bar, The Living Room and Schonell Theatre, Pavilion and Alley Bar.
+      >
+      > In his short years of life Brad has experienced much of life’s ups and downs and shares these experiences in the best way he knows how- through voice and song. His songs are honest, simple and moving. On stage he is energetic, funny and full of life.
+      >
+      > Brad plans to record a new EP later this year and will be competing in various songwriter competitions/showcases like FretFest-Find of The Year at QPAC.
+      >
+      > Presently he is committed to playing as many shows as he can and building not only a fan base, but also his experience in the original music scene.
+
+      [Biography from Brispop](https://web.archive.org/web/20080810121514id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=840)
     properties:
       - key: "Category"
         value: "Band"
@@ -24,26 +46,6 @@ items:
         value: "840"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=840"
-      - key: "Biography"
-        value: |-
-          Catchy, Passionate and full of Feeling are just a few words I would use to describe Bradley McCaw and his music.
-
-          Having one hell of a voice, being an ace on the Piano and handy with an acoustic Guitar, Brad has the ability to talk straight to your heart and sings with a passion that will take you along for the ride.
-
-          His songs are a simple blend of Pop, Rock & Jazz and he performs them around Brisbane with or without his Backing Band ‘Friends of His.’
-
-          Although only having played sporadically over the last two years, he has already performed alongside such artists as Pete Murray and Candice Alley.
-
-          Brad is also as versatile as he is passionate. Being very committed to performing Theatre, Jazz and Classic works he has had International success as a member of the classical singing group “The Ten Tenors,” and on stage he was a “true stand out” (ABC RADIO) as ‘Roger’ in the Brisbane Premiere Production of RENT the musical.
-
-          Brad has also performed at 2004 AFL Grand Final, 2004 Brisbane Jazz & Blues Festival and at local venues like Brisbane City Mail Stage, Brisbane State Library, Ric’s Bar, The Living Room and Schonell Theatre, Pavilion and Alley Bar.
-
-          In his short years of life Brad has experienced much of life’s ups and downs and shares these experiences in the best way he knows how- through voice and song. His songs are honest, simple and moving. On stage he is energetic, funny and full of life.
-
-          Brad plans to record a new EP later this year and will be competing in various songwriter competitions/showcases like FretFest-Find of The Year at QPAC.
-
-          Presently he is committed to playing as many shows as he can and building not only a fan base, but also his experience in the original music scene.
-        extra: "Brispop biography, archived 2008-08-10"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080810121514id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=840"
         extra: "IMG_1055.JPG"

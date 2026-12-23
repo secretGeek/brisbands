@@ -1,6 +1,17 @@
 items:
   - name: "Midway"
-    extra: "Rock band from Brisbane."
+    extra: |-
+      Rock band from Brisbane.
+
+      ## Biography
+
+      > MIDWAY/////// are a four-piece rock band from Brisbane.
+      >
+      > We've played around town at places like Ric's, The Alley and The Zoo.
+      >
+      > Do yourself a favour and drop us a line or catch us next time we play.
+
+      [Biography from Brispop](https://web.archive.org/web/20080821125902id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=121)
     properties:
       - key: "Category"
         value: "Band"
@@ -32,14 +43,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=139"
         extra: "Lancaster & Midway @ The Alley, 19 November 2001"
-      - key: "Biography"
-        value: |-
-          MIDWAY/////// are a four-piece rock band from Brisbane.
-
-          We've played around town at places like Ric's, The Alley and The Zoo.
-
-          Do yourself a favour and drop us a line or catch us next time we play.
-        extra: "Brispop biography, archived 2008-08-21"
       - key: "Release"
         value: "Midway /////////"
       - key: "Attachment-source-url"

@@ -1,5 +1,11 @@
 items:
   - name: "Des De Mona"
+    extra: |-
+      ## Biography
+
+      > Choppy changey music that gets your heart started. Like an intense rockin roller coaster.
+
+      [Biography from Brispop](https://web.archive.org/web/20080810084358id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=953)
     properties:
       - key: "Category"
         value: "Band"
@@ -9,9 +15,6 @@ items:
         value: "953"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=953"
-      - key: "Biography"
-        value: "Choppy changey music that gets your heart started. Like an intense rockin roller coaster."
-        extra: "Brispop biography, archived 2008-08-10"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080810084358id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=953"
         extra: "IMG_0674.JPG"

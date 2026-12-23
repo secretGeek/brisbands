@@ -1,5 +1,17 @@
 items:
   - name: "Melissa J Evans"
+    extra: |-
+      ## Biography
+
+      > Melissa j Evans is a singer/songwriter from South East Queensland, her voice is unique and her music is unforgettable.
+      >
+      > Even though you may not have heard her name until now, you may have heard her intense emo-acoustic originals already, Melissa has been playing around the traps for the past 10 years as a soloist, and with bands such as JUTE and Florence's balcony.
+      >
+      > Melissa has that rate ability to explain a lifetime in 3 minutes, audiences are enthralled with her songs and are hooked on every lyric. Her compostions are beautifully crafted, where her universal these capture the souls of a multitude of listeners, you don't simply listen to these songs you participate in them, they are about you and about me.
+      >
+      > Her new album has a collection of 7 fascinating songs. Each song has a life of its own, but all are strangely connected by a passion for living. Melissa explores the human condition with such care and sensitivity that you will feel that she has reached into your heart, head and life and explained exactly who you are without concious effort. She has the skill to make you believe she is telling your story.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916222815id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=723)
     properties:
       - key: "Category"
         value: "Band"
@@ -11,16 +23,6 @@ items:
         value: "723"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=723"
-      - key: "Biography"
-        value: |-
-          Melissa j Evans is a singer/songwriter from South East Queensland, her voice is unique and her music is unforgettable.
-
-          Even though you may not have heard her name until now, you may have heard her intense emo-acoustic originals already, Melissa has been playing around the traps for the past 10 years as a soloist, and with bands such as JUTE and Florence's balcony.
-
-          Melissa has that rate ability to explain a lifetime in 3 minutes, audiences are enthralled with her songs and are hooked on every lyric. Her compostions are beautifully crafted, where her universal these capture the souls of a multitude of listeners, you don't simply listen to these songs you participate in them, they are about you and about me.
-
-          Her new album has a collection of 7 fascinating songs. Each song has a life of its own, but all are strangely connected by a passion for living. Melissa explores the human condition with such care and sensitivity that you will feel that she has reached into your heart, head and life and explained exactly who you are without concious effort. She has the skill to make you believe she is telling your story.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916222815id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=723"
         extra: "melissa at carlas.JPG"

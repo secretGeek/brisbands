@@ -1,6 +1,17 @@
 items:
   - name: "Swaying Buildings"
-    extra: "Indie rock band."
+    extra: |-
+      Indie rock band.
+
+      ## Biography
+
+      > "Swaying Buildings effortlessly blend the best bits of indie rock from the 1980s to today and produce a sound that hints at a dozen exceptional bands while maintaining their originality. That's talent, folks. The trio give the impression of seasoned musicians, particularly the dynamic between guitarist Marco and drummer Rocco Ilinic. We're engaged by an assortment of tight compositions that encourage reflection on master songwriters past and present: Kilbey, Atkinson, Kuepper, et al. Thrilling and memorable."
+      >
+      > Live review by ANDREW MCMILLEN - RAVE MAGAZINE
+      >
+      > Hailing from Brisbane's southside, the Queensland capital, Australian band Swaying Buildings paint a ringing melodic sound that blends together folk, pop and rock. In 2006 the band self-recorded and released its debut album "Something In My Shoes" on its label Hum & Buzz Records. The album was bravely visionary, rich in reverb, its wall of sound softened by synthesizers, filtered vocals and dreamy chords. The release caught the attention of several promoters in the United States and the band went on to complete a tour of Los Angeles, taking in famed venues such as the Whiskey A Go Go, as well as featuring at the International Pop Overthrow Festival. 2007/08 has seen Swaying Buildings further promote their debut album through continued shows including a slot on Brisbane's famed Valley Fiesta. The band's sophomore album is set for release early 2009.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919022538id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=637)
     properties:
       - key: "Category"
         value: "Band"
@@ -20,14 +31,6 @@ items:
         value: "637"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=637"
-      - key: "Biography"
-        value: |-
-          "Swaying Buildings effortlessly blend the best bits of indie rock from the 1980s to today and produce a sound that hints at a dozen exceptional bands while maintaining their originality. That's talent, folks. The trio give the impression of seasoned musicians, particularly the dynamic between guitarist Marco and drummer Rocco Ilinic. We're engaged by an assortment of tight compositions that encourage reflection on master songwriters past and present: Kilbey, Atkinson, Kuepper, et al. Thrilling and memorable."
-
-          Live review by ANDREW MCMILLEN - RAVE MAGAZINE
-
-          Hailing from Brisbane's southside, the Queensland capital, Australian band Swaying Buildings paint a ringing melodic sound that blends together folk, pop and rock. In 2006 the band self-recorded and released its debut album "Something In My Shoes" on its label Hum & Buzz Records. The album was bravely visionary, rich in reverb, its wall of sound softened by synthesizers, filtered vocals and dreamy chords. The release caught the attention of several promoters in the United States and the band went on to complete a tour of Los Angeles, taking in famed venues such as the Whiskey A Go Go, as well as featuring at the International Pop Overthrow Festival. 2007/08 has seen Swaying Buildings further promote their debut album through continued shows including a slot on Brisbane's famed Valley Fiesta. The band's sophomore album is set for release early 2009.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919022538id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=637"
         extra: "ACFB4DF.jpg"

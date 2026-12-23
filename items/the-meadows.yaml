@@ -1,5 +1,21 @@
 items:
   - name: "The Meadows"
+    extra: |-
+      ## Biography
+
+      > Meeting in the sedate seaside town of Freefernando, at a workshop for gifted sign writers, the future members of the Meadows agreed to set aside their brushes in favour of forming a popular music collective. Their adopted moniker stands in recognition of their mutual weakness for expansive, oil-based landscapes; a love forever at odds with the conservative, minimalist sensibilities of the broader sign-writing community.
+      >
+      > Something of a frustrated chalk-artist myself, my appreciation of the Meadows is nonetheless of a singularly musical inclination. For although they may betray something of their past calling, in their raffish manner of dress and devil-may-care stares, the talent and beauty of these four young men has been most successfully invested in their sincere commitment to their compositions.
+      >
+      > Debut single There's No Place Like Home is a perfect signpost for this band's intentions. With its gentle, insistent piano-march met by intermittent glimpses of Louie’s guitar jangle and the restrained push and pull compliment of rhythm section, Andrew Doonican and Darryl Pynn, the song is typical of the Meadows' persuasive bent.
+      >
+      > This is a band that seeks to appeal via a plea rather than a juvenile demand. Their songs like conversations, move from one place to another, with considered instrumental arrangements directed to this end. Travelling a winding path between a croon and a cry, Greg Cathcart’s tenor is the principal means of communication here. Whether it be sombre, as in the gorgeous, stately Hole in the Wall, or infectiously joyous - Little Star; there is an unrelenting, consistent tone of sincerity belying every word he offers. Met with a similar conviction by his band mates, the performance of these songs serves to compel those, otherwise unfamiliar with the band, to listen a little closer.
+      >
+      > Herein lies the initiation of something real, some manner of conversation between a band and an audience. This idea - of a link between a band and audience, via which something honest might travel, has become increasingly tenuous in recent years. Listen to the Meadows and remember how it is feels to be spoken to in a song.
+      >
+      > Richard Johnston, 2004
+
+      [Biography from Brispop](https://web.archive.org/web/20080719035124id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=383)
     properties:
       - key: "Category"
         value: "Band"
@@ -21,20 +37,6 @@ items:
         value: "383"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=383"
-      - key: "Biography"
-        value: |-
-          Meeting in the sedate seaside town of Freefernando, at a workshop for gifted sign writers, the future members of the Meadows agreed to set aside their brushes in favour of forming a popular music collective. Their adopted moniker stands in recognition of their mutual weakness for expansive, oil-based landscapes; a love forever at odds with the conservative, minimalist sensibilities of the broader sign-writing community.
-
-          Something of a frustrated chalk-artist myself, my appreciation of the Meadows is nonetheless of a singularly musical inclination. For although they may betray something of their past calling, in their raffish manner of dress and devil-may-care stares, the talent and beauty of these four young men has been most successfully invested in their sincere commitment to their compositions.
-
-          Debut single There's No Place Like Home is a perfect signpost for this band's intentions. With its gentle, insistent piano-march met by intermittent glimpses of Louie’s guitar jangle and the restrained push and pull compliment of rhythm section, Andrew Doonican and Darryl Pynn, the song is typical of the Meadows' persuasive bent.
-
-          This is a band that seeks to appeal via a plea rather than a juvenile demand. Their songs like conversations, move from one place to another, with considered instrumental arrangements directed to this end. Travelling a winding path between a croon and a cry, Greg Cathcart’s tenor is the principal means of communication here. Whether it be sombre, as in the gorgeous, stately Hole in the Wall, or infectiously joyous - Little Star; there is an unrelenting, consistent tone of sincerity belying every word he offers. Met with a similar conviction by his band mates, the performance of these songs serves to compel those, otherwise unfamiliar with the band, to listen a little closer.
-
-          Herein lies the initiation of something real, some manner of conversation between a band and an audience. This idea - of a link between a band and audience, via which something honest might travel, has become increasingly tenuous in recent years. Listen to the Meadows and remember how it is feels to be spoken to in a song.
-
-          Richard Johnston, 2004
-        extra: "Brispop biography, archived 2008-07-19"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080719035124id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=383"
         extra: "meadows250.jpg"

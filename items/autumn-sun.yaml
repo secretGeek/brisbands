@@ -1,5 +1,11 @@
 items:
   - name: "Autumn Sun"
+    extra: |-
+      ## Biography
+
+      > If you like rainy days, sand between your toes, sipping on a hot chocolate and the smell of freshly cut grass you'll enjoy the mellow and mysterious sounds of Autumn Sun. Forming on the Sunshine Coast and recently moving their base to Brisbane, Autumn Sun have managed to capture the true essence of raw honesty and unashamed vulnerability. Terry Hesketh's ornate and intricate guitar work superbly complements the velvet vocals and naked poetry of Jana Penshorn. Together the pair create music to uplift, to calm, to provoke thought and to treasure. Joining forces in late 2006,Autumn Sun are fast proving they are an act to watch out for.
+
+      [Biography from Brispop](https://web.archive.org/web/20080810011329id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=881)
     properties:
       - key: "Category"
         value: "Band"
@@ -16,9 +22,6 @@ items:
         value: "881"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=881"
-      - key: "Biography"
-        value: "If you like rainy days, sand between your toes, sipping on a hot chocolate and the smell of freshly cut grass you'll enjoy the mellow and mysterious sounds of Autumn Sun. Forming on the Sunshine Coast and recently moving their base to Brisbane, Autumn Sun have managed to capture the true essence of raw honesty and unashamed vulnerability. Terry Hesketh's ornate and intricate guitar work superbly complements the velvet vocals and naked poetry of Jana Penshorn. Together the pair create music to uplift, to calm, to provoke thought and to treasure. Joining forces in late 2006,Autumn Sun are fast proving they are an act to watch out for."
-        extra: "Brispop biography, archived 2008-08-10"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080810011329id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=881"
         extra: "Giggles.jpg"

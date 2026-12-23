@@ -1,6 +1,17 @@
 items:
   - name: "College Radio Friendly"
-    extra: "Rock band."
+    extra: |-
+      Rock band.
+
+      ## Biography
+
+      > With influences like Blondie, The Pixies and Queens of the Stone Age, its not surprising to hear the unusual twist in College Radio Friendlys’ flavor of rock. Also not surprising is that their name might explain exactly what they are.
+      >
+      > Spurned from the ashes of Lewis (Brisbane based pop punk band) just this year, College Radio Friendly have just finished recording their debut EP 5k fall due for release in the near future (TBA).
+      >
+      > The single, Neil Diamond, has already decided the direction college radio friendly will take in the future. A full-on take on what Lewis began six years ago. Change being as good as a holiday is what made Melanie, Xavier and Mathew introduce Nathan into the equation, with the result being a more mature rush of pop sprinkled with power and an edge that was made available with the freedom of being a four piece band.
+
+      [Biography from Brispop](https://web.archive.org/web/20080721232214id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=139)
     properties:
       - key: "Category"
         value: "Band"
@@ -38,14 +49,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=140"
         extra: "Lewis - Look @ Me .. I'm Spinning!"
-      - key: "Biography"
-        value: |-
-          With influences like Blondie, The Pixies and Queens of the Stone Age, its not surprising to hear the unusual twist in College Radio Friendlys’ flavor of rock. Also not surprising is that their name might explain exactly what they are.
-
-          Spurned from the ashes of Lewis (Brisbane based pop punk band) just this year, College Radio Friendly have just finished recording their debut EP 5k fall due for release in the near future (TBA).
-
-          The single, Neil Diamond, has already decided the direction college radio friendly will take in the future. A full-on take on what Lewis began six years ago. Change being as good as a holiday is what made Melanie, Xavier and Mathew introduce Nathan into the equation, with the result being a more mature rush of pop sprinkled with power and an edge that was made available with the freedom of being a four piece band.
-        extra: "Brispop biography, archived 2008-07-21"
       - key: "Release"
         value: "Snugglebug"
       - key: "Release"

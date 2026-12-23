@@ -1,5 +1,55 @@
 items:
   - name: "Women In Docs"
+    extra: |-
+      ## Biography
+
+      > these boots were made for touring...
+      >
+      > Women in Docs have established themselves as a popular act in Australia and the world. They are regulars on the festival circuit as well as spending a lot of their time touring in their own right around Australia and recently the USA. They are a lively and entertaining acoustic act who appeal to a wide range of people and ages.
+      >
+      > Women in Docs' song Tin Roof, (from their debut EP), was picked up by Australian ABC Radio to be released on a nationwide compilation album, Music From The Far North, for national distribution and airplay.
+      >
+      > Performing at major festivals has also added to women in docs popularity and ever increasing fan base. The duo slayed ‘em at the Australian National Folk Festival, Woodford Folk Festival, and Port Fairy Folk Festival. They have recently blown audiences away at the Famous Spiegel Tent at the Adelaide Fringe Festival and the Melbourne Festival .
+      >
+      > A highlight of their career so far was performing at contemporary music festival, LIVID in Brisbane. Alongside international and nationally known acts such as Green Day, The Living End, No Doubt and The Cure, the docs were thrilled with their first big 'rock' experience.
+      >
+      > The dynamic duo have shared bills with renowned Australian performers such as Mick Thomas (ex-Weddings Parties Anything); Sally Dastey (ex-Tiddas), The John Butler Trio and The Waifs .
+      >
+      > Women in Docs have three EPs to their name: The self titled Women in Docs; www.womenindocs.com and a limited edition Live EP. Sales of these CD's have been impressive for an independent act, with the .com EP charting in the Top 20 of the Australian Independent Record charts during 2001.
+      >
+      > Their very first full length album is due to be released mid-2002. A clear reflection of the powerful vocal harmonies and rhythmic guitars that are unique to Women in Docs - the new album also includes a more produced sound suitable for radio airplay and long-term listening. Supported by independent Sydney label Um & Ah, this record (like the EP's) will be circulated throughout Australia by MGM Distribution..
+      >
+      > Most recently Women in Docs have received airplay on the Australian national Triple J network. Their live concerts have been played on ABC's Radio National Music Deli - in particular their performances from Stage 1 at the Port Fairy Folk Festival, VIC and from the Marquee at Fairbridge Folk Festival, WA.
+      >
+      > Extending their overseas audience is a priority for the duo from 2002 onwards. A tour of the New England region of the USA (New York, Boston area) occurred in May 2002. The pair blew away Boston audiences at the NEMO Music Conference at their showcase gig. They were one of 6 acts chosen to represent Australia at this conference. This trip has resulted in future touring plans and invitations to other festivals and conferences in the USA.
+      >
+      > A trip to Germany is also on the cards for Women in Docs in 2002. They have been invited by ABC Radio National to represent Australia at the European Broadcasting Union International Folk Festival in Moelln (near Hamburg) in June.
+      >
+      > This exciting acoustic duo have been powering through the Australian circuit over the past 4 years. With over 4000 fans on their mailing list, audiences adore their lively and entertaining shows, their inspiring songwriting and warm approach to the world. Women in Docs are one of Australia's hardest working and most popular new acoustic acts.
+      >
+      > Independent Praise for Women in Docs:
+      >
+      > "Women in Docs and their upbeat folk show off perfect melodies and harmonies within their musical storytelling... "- Drum Media
+      >
+      > "... an acoustic duo with big personalities, a great sense of humour..." - Time Off
+      >
+      > "...vibrant live shows, original songs and soaring harmonies..." - The Courier Mail
+      >
+      > "...dynamic acoustic duo...a fine mix of exquisite harmony and subtle humour..." - Rave
+      >
+      > " ...the brilliant duo, Women In Docs..." - Scene
+      >
+      > "...you’ll be seduced by the gorgeous harmonies...Women In Docs are a refreshing change in the North Queensland music world..." - Barfly
+      >
+      > Recent Reviews:
+      >
+      > Album Review - Under a Different Sky - ***1/2: "Women in Docs aren't some publicist's creation or a record company executive's idea of what will get on the radio and therefore make money. These are two women from north Queensland whose great joy in life is making music, building a loyal base of fanswherever they play. It's a road many have taken - although not from Townsville - and those who enjoy Ani Di Franco, The Waifs and other independent spirits will find plenty to admire in the Docs. In concert their ebullient personalities and infectious harmonies carry the day, but on this first full-length album they add some spice in the production without losing the original spirit. Effervescent folk-pop is their trademark sound in songs such as Crown St, with colours added by Silas Palmer's gypsy-flavoured violin, while Fade Away - Palmer gets country this time - wouldn't be out of place on a Dixie Chicks album. They can rock it up, with an '80's punk-pop feel to Noise Pollution, but quietly bruised contemplation is a more natural element for the Docs, and nowhere better than on the I'll-be-feeling-better-any-day-now resolve of the powerful piano ballad, Alright. There is nothing new about what Women In Docs do but there will always be a place for honest emotions and tunes you can hum delivered with such spirit and conviction". - Noel Mengel Courier Mail Fri Aug 23 2002
+      >
+      > Women in Docs @ Adelaide Fringe Festival - The Famous Spiegeltent: "Vibrant Brisbane female duo women in docs built a comfortable rapport with their crowd. Their effortless ability to capture the human condition and celebrate it with energy makes them stars on the rise. Roz and Chanel used their pleasant personalities, well-rehearsed harmonies and subtle humour to express their soft acoustic rock and flavour-filled ballads. ***1/2". - Jon Hart, Adelaide Advertiser.
+      >
+      > Women in Docs @ Club Acoustica CD Launch, The Basement, Sydney: "First act up for me (at the Club Acoustica CD Launch) are the Queenslanders, Women in Docs, and they do their thing - looking like they've been advised of time constraints and they're going to fit in their mini set regardless. It's an energy plus moment in the Club Acoustica spotlight tonight and the tune from the CD, Crown Street (dedicated to the Sydneysiders they stay with) is a doozy". - Neal Hunt, Revolver, Sydney.
+
+      [Biography from Brispop](https://web.archive.org/web/20080724032104id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=51)
     properties:
       - key: "Category"
         value: "Band"
@@ -41,54 +91,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=102"
         extra: "Women in Docs Live CD Launch @ Zoo, Thurs 16 August 2001- pictures"
-      - key: "Biography"
-        value: |-
-          these boots were made for touring...
-
-          Women in Docs have established themselves as a popular act in Australia and the world. They are regulars on the festival circuit as well as spending a lot of their time touring in their own right around Australia and recently the USA. They are a lively and entertaining acoustic act who appeal to a wide range of people and ages.
-
-          Women in Docs' song Tin Roof, (from their debut EP), was picked up by Australian ABC Radio to be released on a nationwide compilation album, Music From The Far North, for national distribution and airplay.
-
-          Performing at major festivals has also added to women in docs popularity and ever increasing fan base. The duo slayed ‘em at the Australian National Folk Festival, Woodford Folk Festival, and Port Fairy Folk Festival. They have recently blown audiences away at the Famous Spiegel Tent at the Adelaide Fringe Festival and the Melbourne Festival .
-
-          A highlight of their career so far was performing at contemporary music festival, LIVID in Brisbane. Alongside international and nationally known acts such as Green Day, The Living End, No Doubt and The Cure, the docs were thrilled with their first big 'rock' experience.
-
-          The dynamic duo have shared bills with renowned Australian performers such as Mick Thomas (ex-Weddings Parties Anything); Sally Dastey (ex-Tiddas), The John Butler Trio and The Waifs .
-
-          Women in Docs have three EPs to their name: The self titled Women in Docs; www.womenindocs.com and a limited edition Live EP. Sales of these CD's have been impressive for an independent act, with the .com EP charting in the Top 20 of the Australian Independent Record charts during 2001.
-
-          Their very first full length album is due to be released mid-2002. A clear reflection of the powerful vocal harmonies and rhythmic guitars that are unique to Women in Docs - the new album also includes a more produced sound suitable for radio airplay and long-term listening. Supported by independent Sydney label Um & Ah, this record (like the EP's) will be circulated throughout Australia by MGM Distribution..
-
-          Most recently Women in Docs have received airplay on the Australian national Triple J network. Their live concerts have been played on ABC's Radio National Music Deli - in particular their performances from Stage 1 at the Port Fairy Folk Festival, VIC and from the Marquee at Fairbridge Folk Festival, WA.
-
-          Extending their overseas audience is a priority for the duo from 2002 onwards. A tour of the New England region of the USA (New York, Boston area) occurred in May 2002. The pair blew away Boston audiences at the NEMO Music Conference at their showcase gig. They were one of 6 acts chosen to represent Australia at this conference. This trip has resulted in future touring plans and invitations to other festivals and conferences in the USA.
-
-          A trip to Germany is also on the cards for Women in Docs in 2002. They have been invited by ABC Radio National to represent Australia at the European Broadcasting Union International Folk Festival in Moelln (near Hamburg) in June.
-
-          This exciting acoustic duo have been powering through the Australian circuit over the past 4 years. With over 4000 fans on their mailing list, audiences adore their lively and entertaining shows, their inspiring songwriting and warm approach to the world. Women in Docs are one of Australia's hardest working and most popular new acoustic acts.
-
-          Independent Praise for Women in Docs:
-
-          "Women in Docs and their upbeat folk show off perfect melodies and harmonies within their musical storytelling... "- Drum Media
-
-          "... an acoustic duo with big personalities, a great sense of humour..." - Time Off
-
-          "...vibrant live shows, original songs and soaring harmonies..." - The Courier Mail
-
-          "...dynamic acoustic duo...a fine mix of exquisite harmony and subtle humour..." - Rave
-
-          " ...the brilliant duo, Women In Docs..." - Scene
-
-          "...you’ll be seduced by the gorgeous harmonies...Women In Docs are a refreshing change in the North Queensland music world..." - Barfly
-
-          Recent Reviews:
-
-          Album Review - Under a Different Sky - ***1/2: "Women in Docs aren't some publicist's creation or a record company executive's idea of what will get on the radio and therefore make money. These are two women from north Queensland whose great joy in life is making music, building a loyal base of fanswherever they play. It's a road many have taken - although not from Townsville - and those who enjoy Ani Di Franco, The Waifs and other independent spirits will find plenty to admire in the Docs. In concert their ebullient personalities and infectious harmonies carry the day, but on this first full-length album they add some spice in the production without losing the original spirit. Effervescent folk-pop is their trademark sound in songs such as Crown St, with colours added by Silas Palmer's gypsy-flavoured violin, while Fade Away - Palmer gets country this time - wouldn't be out of place on a Dixie Chicks album. They can rock it up, with an '80's punk-pop feel to Noise Pollution, but quietly bruised contemplation is a more natural element for the Docs, and nowhere better than on the I'll-be-feeling-better-any-day-now resolve of the powerful piano ballad, Alright. There is nothing new about what Women In Docs do but there will always be a place for honest emotions and tunes you can hum delivered with such spirit and conviction". - Noel Mengel Courier Mail Fri Aug 23 2002
-
-          Women in Docs @ Adelaide Fringe Festival - The Famous Spiegeltent: "Vibrant Brisbane female duo women in docs built a comfortable rapport with their crowd. Their effortless ability to capture the human condition and celebrate it with energy makes them stars on the rise. Roz and Chanel used their pleasant personalities, well-rehearsed harmonies and subtle humour to express their soft acoustic rock and flavour-filled ballads. ***1/2". - Jon Hart, Adelaide Advertiser.
-
-          Women in Docs @ Club Acoustica CD Launch, The Basement, Sydney: "First act up for me (at the Club Acoustica CD Launch) are the Queenslanders, Women in Docs, and they do their thing - looking like they've been advised of time constraints and they're going to fit in their mini set regardless. It's an energy plus moment in the Club Acoustica spotlight tonight and the tune from the CD, Crown Street (dedicated to the Sydneysiders they stay with) is a doozy". - Neal Hunt, Revolver, Sydney.
-        extra: "Brispop biography, archived 2008-07-24"
       - key: "Release"
         value: "Women In Docs (Women In Docs, Brispop release 55)"
       - key: "Release"

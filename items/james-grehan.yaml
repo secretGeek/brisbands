@@ -1,5 +1,23 @@
 items:
   - name: "James Grehan"
+    extra: |-
+      ## Biography
+
+      > James Grehan has been a prominent figure of the Brisbane music scene for the past 3 years.
+      >
+      > His debut album Rather Be a Butterfly was a hit amongst indie circuits with songs What You Wanted and Riddler scoring massive play on Triple J and Rage TV.
+      >
+      > James' blend of acoustic folk rock with electronic textures, distinct vocal timbre and unique guitar technique have won him fans from all over the world.
+      >
+      > In 2005 James released the first single, Code Red, from his second album Chemical Sunsets that was added to the Triple J playlist and within a week had debuted at No.8 on the Triple J net 50, was named the 'Kings Pick' by Triple J music director Richard Kingsmill and had scored airplay on community radio right across Australia.
+      >
+      > Chemical Sunsets was released in September of 2005 receiving rave reviews. James and band Yanto Browning, Chris O'Neill and Jon Riek were interviewed via phone line by Robbie Buck of JJJ at Redstar studio's, Bowen Hills where they performed a live rendition of Staring Down The Sun via a very dodgy vodaphone connection before being faded into the polished version found on Chemical Sunsets.
+      >
+      > In 2006 James Grehan and band have been busy playing interstate and locally. Their last performance at the Zoo night club is being aired on Fox TV along with film clips and interviews with the band.
+      >
+      > James is currently writing material for a new release which fans can expect some time early in 2007.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919023246id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=647)
     properties:
       - key: "Category"
         value: "Band"
@@ -12,22 +30,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=274"
         extra: "Grehan Day"
-      - key: "Biography"
-        value: |-
-          James Grehan has been a prominent figure of the Brisbane music scene for the past 3 years.
-
-          His debut album Rather Be a Butterfly was a hit amongst indie circuits with songs What You Wanted and Riddler scoring massive play on Triple J and Rage TV.
-
-          James' blend of acoustic folk rock with electronic textures, distinct vocal timbre and unique guitar technique have won him fans from all over the world.
-
-          In 2005 James released the first single, Code Red, from his second album Chemical Sunsets that was added to the Triple J playlist and within a week had debuted at No.8 on the Triple J net 50, was named the 'Kings Pick' by Triple J music director Richard Kingsmill and had scored airplay on community radio right across Australia.
-
-          Chemical Sunsets was released in September of 2005 receiving rave reviews. James and band Yanto Browning, Chris O'Neill and Jon Riek were interviewed via phone line by Robbie Buck of JJJ at Redstar studio's, Bowen Hills where they performed a live rendition of Staring Down The Sun via a very dodgy vodaphone connection before being faded into the polished version found on Chemical Sunsets.
-
-          In 2006 James Grehan and band have been busy playing interstate and locally. Their last performance at the Zoo night club is being aired on Fox TV along with film clips and interviews with the band.
-
-          James is currently writing material for a new release which fans can expect some time early in 2007.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919023246id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=647"
         extra: "Brispop2.jpg"

@@ -1,6 +1,15 @@
 items:
   - name: "Patrick Kehoe"
-    extra: "Blues band."
+    extra: |-
+      Blues band.
+
+      ## Biography
+
+      > Young blues & roots musician influenced by contemporary Australian multi-instrumentalist performers including Ash Grunwald, Xavier Rudd, and Jeff Lang. He has created riff driven grooves of his own and accompanies his singing with guitars, box drums, harmonica and didj.
+      >
+      > During the last two years he has performed at various major festivals in Queensland including The Yagubi World Festival 2007 (Hervey Bay), Palm Creek Festival 2006/07/08 (Townsville), CQU Multicultural Festival 2006/07 (Rockhampton), and The Village Festival Yeppoon 2006/07/08 and Woodford Folk Festival 2007.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916232326id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=893)
     properties:
       - key: "Category"
         value: "Band"
@@ -16,12 +25,6 @@ items:
         value: "893"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=893"
-      - key: "Biography"
-        value: |-
-          Young blues & roots musician influenced by contemporary Australian multi-instrumentalist performers including Ash Grunwald, Xavier Rudd, and Jeff Lang. He has created riff driven grooves of his own and accompanies his singing with guitars, box drums, harmonica and didj.
-
-          During the last two years he has performed at various major festivals in Queensland including The Yagubi World Festival 2007 (Hervey Bay), Palm Creek Festival 2006/07/08 (Townsville), CQU Multicultural Festival 2006/07 (Rockhampton), and The Village Festival Yeppoon 2006/07/08 and Woodford Folk Festival 2007.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916232326id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=893"
         extra: "pat1.jpg"

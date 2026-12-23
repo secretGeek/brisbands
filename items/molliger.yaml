@@ -21,8 +21,9 @@ items:
         extra: "56"
   - name: "BNE - The Definitive Archive (Compilation)"
     properties:
-      - key: "Band"
+      - key: "Track-band"
         value: "Molliger"
+        extra: "248"
   - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
     properties:
       - key: "Band"

@@ -1,5 +1,15 @@
 items:
   - name: "Spicer / Drake"
+    extra: |-
+      ## Biography
+
+      > Spicer/Drake : distinctive melodies, raw energy, ambience and superb song craft.
+      >
+      > Born out of a love for all inspired music made in the last fifty years, Spicer/Drake are never boxed in by genre, with live shows that could begin or end with the slightest ambient whisper or sonic explosion remaining true to the song not the style is where their vision lies. New to the scene, they have performed a handle full of shows at The Zoo, The Shag Bar, The Winery and the annual West End festival.
+      >
+      > Spicer/Drake have just completed a six song demo, anyone interested in a copy please follow the contact details.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919024121id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=306)
     properties:
       - key: "Category"
         value: "Band"
@@ -15,14 +25,6 @@ items:
         value: "306"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=306"
-      - key: "Biography"
-        value: |-
-          Spicer/Drake : distinctive melodies, raw energy, ambience and superb song craft.
-
-          Born out of a love for all inspired music made in the last fifty years, Spicer/Drake are never boxed in by genre, with live shows that could begin or end with the slightest ambient whisper or sonic explosion remaining true to the song not the style is where their vision lies. New to the scene, they have performed a handle full of shows at The Zoo, The Shag Bar, The Winery and the annual West End festival.
-
-          Spicer/Drake have just completed a six song demo, anyone interested in a copy please follow the contact details.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "Spicer / Drake (EP)"
       - key: "Attachment-source-url"

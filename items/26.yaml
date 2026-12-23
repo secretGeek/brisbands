@@ -1,6 +1,21 @@
 items:
   - name: "26"
-    extra: "Indie band."
+    extra: |-
+      Indie band.
+
+      ## Biography
+
+      > When music presenter Mary-Lou Stephens of ABC’s Coast FM recently featured the Brisbane alternative rock band 26 on her evening show, Stephens described the title track to 26’s new album ‘Births Deaths & Marriages’ as “absolutely stunning” and “sensational.” Stephens responded strongly to the evocative, emotionally raw track, candidly admitting, “I don’t know if I could live without this song in my life.” Veteran music reviewer Noel Mengel of Brisbane’s The Courier-Mail shared Stephens’ passion for 26’s “British sound,” declaring 26’s founding member and former choir boy Nick O’Donnell to be a “beautiful singer.” He also praised the independently financed album’s high quality production values, suggesting that this up-and-coming Brisbane band is in the same league as the critically acclaimed Coldplay and indie favorite Elbow, and on the world stage deserves the same audience.
+      >
+      > Like other independent bands who are producing and distributing their own albums, 26 is now enjoying a rapidly growing internet following with their Podcasts, mp3 downloads and national airplay. The band’s first album ‘The King Must Die’ was released in Australia through Floodboy Records and MGM Distribution and globally through CD Baby and Apple iTunes in 2005. The album received national airplay on Australia’s popular Triple J and has been on high rotation on Sydney’s FBI 94.5 FM. ‘The King Must Die’ was honored as the FBI’s Album Show feature album. With the band’s growing popularity, 26 toured Australia in 2006 for the release of their single ‘Friendly Fire,’ which went on to win the highly regarded 2006 Queensland Song Award for Best Rock Song and was also a finalist in The Courier-Mail People’s Choice Awards. The single also received airplay on Triple J nationally and FBI 94.5 FM Sydney. With the release of their second album 'Births, Deaths & Marriages' in June 2008 26's track 'Aloha' was featured on the 3 Mobile website which lead to it debuting at No8 on the ARIA Digital Download Charts the following week.
+      >
+      > While O’Donnell is looking forward to 26’s upcoming tour through the U.S. and the U.K., he seems unfazed by the industry buzz that 26’s new album ‘Births Deaths & Marriages’ is now generating. During interviews O’Donnell quickly shifts the focus from his song writing to the synergistic, collaborative process of the band 26 as a whole, and how each individual band member’s contribution helps to create the band’s unique sound. O’Donnell feels deeply connected to his friends and fellow band members Drew Fellows, Ross Duckworth and Iain Wilson who are driven by the same philosophy. They want to write music that is real: meaning music that draws from their personal life experiences and is not afraid to be emotionally honest. Even the title of the album ‘Births, Deaths & Marriages’ is based on life changing events in 2007 which impacted each individual band member and shaped the writing of the album: O’Donnell’s second child was born, Wilson’s father died, the band lost a close friend to cancer, and Duckworth got married.
+      >
+      > The fact that an Australian government department is actually called ‘Births, Deaths & Marriages’ shows the band’s sense of humor, and that in spite of their mandate for total artistic integrity, they don’t always take themselves so seriously. When O’Donnell first met Andrew Fellows mucking around as graphic designers in a Brisbane advertising agency, both shared a love for British music and knew it was the beginning of a musical partnership, with bass player Ross Duckworth and drummer Iain Wilson being recruited soon after. As O’Donnell comments on the back of the album cover, “Making music is great in itself, but making music with friends is what it’s all about.”
+      >
+      > At a time when the internet has radically transformed the corporate music industry and new bands are being overlooked by the major record companies, 26 has already achieved what it set out to do. They have produced two albums that are emotionally raw and real, melancholy yet hopeful, challenging and at the same time cathartic. Through word of mouth 26’s loyal devotees will continue to grow. When music is real and honest and takes listeners on a journey that cannot entirely be described, giving light to the dark places of the soul, it’s only a matter of time before it will find the devoted audience it deserves on the world stage.
+
+      [Biography from Brispop](https://web.archive.org/web/20090917004138id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=415)
     properties:
       - key: "Category"
         value: "Band"
@@ -40,18 +55,6 @@ items:
         value: "415"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=415"
-      - key: "Biography"
-        value: |-
-          When music presenter Mary-Lou Stephens of ABC’s Coast FM recently featured the Brisbane alternative rock band 26 on her evening show, Stephens described the title track to 26’s new album ‘Births Deaths & Marriages’ as “absolutely stunning” and “sensational.” Stephens responded strongly to the evocative, emotionally raw track, candidly admitting, “I don’t know if I could live without this song in my life.” Veteran music reviewer Noel Mengel of Brisbane’s The Courier-Mail shared Stephens’ passion for 26’s “British sound,” declaring 26’s founding member and former choir boy Nick O’Donnell to be a “beautiful singer.” He also praised the independently financed album’s high quality production values, suggesting that this up-and-coming Brisbane band is in the same league as the critically acclaimed Coldplay and indie favorite Elbow, and on the world stage deserves the same audience.
-
-          Like other independent bands who are producing and distributing their own albums, 26 is now enjoying a rapidly growing internet following with their Podcasts, mp3 downloads and national airplay. The band’s first album ‘The King Must Die’ was released in Australia through Floodboy Records and MGM Distribution and globally through CD Baby and Apple iTunes in 2005. The album received national airplay on Australia’s popular Triple J and has been on high rotation on Sydney’s FBI 94.5 FM. ‘The King Must Die’ was honored as the FBI’s Album Show feature album. With the band’s growing popularity, 26 toured Australia in 2006 for the release of their single ‘Friendly Fire,’ which went on to win the highly regarded 2006 Queensland Song Award for Best Rock Song and was also a finalist in The Courier-Mail People’s Choice Awards. The single also received airplay on Triple J nationally and FBI 94.5 FM Sydney. With the release of their second album 'Births, Deaths & Marriages' in June 2008 26's track 'Aloha' was featured on the 3 Mobile website which lead to it debuting at No8 on the ARIA Digital Download Charts the following week.
-
-          While O’Donnell is looking forward to 26’s upcoming tour through the U.S. and the U.K., he seems unfazed by the industry buzz that 26’s new album ‘Births Deaths & Marriages’ is now generating. During interviews O’Donnell quickly shifts the focus from his song writing to the synergistic, collaborative process of the band 26 as a whole, and how each individual band member’s contribution helps to create the band’s unique sound. O’Donnell feels deeply connected to his friends and fellow band members Drew Fellows, Ross Duckworth and Iain Wilson who are driven by the same philosophy. They want to write music that is real: meaning music that draws from their personal life experiences and is not afraid to be emotionally honest. Even the title of the album ‘Births, Deaths & Marriages’ is based on life changing events in 2007 which impacted each individual band member and shaped the writing of the album: O’Donnell’s second child was born, Wilson’s father died, the band lost a close friend to cancer, and Duckworth got married.
-
-          The fact that an Australian government department is actually called ‘Births, Deaths & Marriages’ shows the band’s sense of humor, and that in spite of their mandate for total artistic integrity, they don’t always take themselves so seriously. When O’Donnell first met Andrew Fellows mucking around as graphic designers in a Brisbane advertising agency, both shared a love for British music and knew it was the beginning of a musical partnership, with bass player Ross Duckworth and drummer Iain Wilson being recruited soon after. As O’Donnell comments on the back of the album cover, “Making music is great in itself, but making music with friends is what it’s all about.”
-
-          At a time when the internet has radically transformed the corporate music industry and new bands are being overlooked by the major record companies, 26 has already achieved what it set out to do. They have produced two albums that are emotionally raw and real, melancholy yet hopeful, challenging and at the same time cathartic. Through word of mouth 26’s loyal devotees will continue to grow. When music is real and honest and takes listeners on a journey that cannot entirely be described, giving light to the dark places of the soul, it’s only a matter of time before it will find the devoted audience it deserves on the world stage.
-        extra: "Brispop biography, archived 2009-09-17"
       - key: "Release"
         value: "The King Must Die"
       - key: "Attachment-source-url"
@@ -296,6 +299,27 @@ items:
   - name: "4ZZZ Hot 100 2025"
     properties:
       - key: "Chart"
+        value: "26"
+  - name: "archival and live recordings (Not From There album)"
+    properties:
+      - key: "Track"
+        value: "26"
+  - name: "BNE - The Definitive Archive (Compilation)"
+    properties:
+      - key: "Track"
+        value: "26"
+        extra: "4:51"
+  - name: "Demolition Volume 4 (Screamfeeder album)"
+    properties:
+      - key: "Track"
+        value: "26"
+  - name: "Nothing Less Than Cheap Imitations: Live at The HiFi Melbourne Oct 2012 (Regurgitator album)"
+    properties:
+      - key: "Track"
+        value: "26"
+  - name: "Swots (Screamfeeder album)"
+    properties:
+      - key: "Track"
         value: "26"
   - name: "The Daisycutters"
     properties:

@@ -1,6 +1,23 @@
 items:
   - name: "Greg Nelson"
-    extra: "Rock band."
+    extra: |-
+      Rock band.
+
+      ## Biography
+
+      > The Stink is the second album from Brisbane singer/songwriter Greg Nelson. It is a 13 track CD of upbeat melodic pop/rock multi-instrumentation, with downbeat, introspective lyrics.
+      >
+      > The first single from The Stink is track 2, I Don't Want You to Hear Me Breathing.
+      >
+      > The album is a totally self-produced, self-recorded effort and was made on an analog 8-track. Featured on The Stink are: electric and acoustic guitars, bass, drums, vocals, a toy microphone, organ and keyboards, tape hiss, button accordian, a metronome, and a warehouse rollerdoor.
+      >
+      > Musical influences that inspired this CD include Elliott Smith, The Beatles and Captain Beefheart.
+      >
+      > Greg Nelson's debut album Blinded By Sight was well-received on its release in May 2002. It featured on Melbourne radio RRR's 'Soundscapes' (weekly top ten releases) and received a 3-star review in Brisbane's Time Off magazine. In the words of one radio DJ, "We think it's great!".
+      >
+      > Most of the songs on The Stink were written since the release of Blinded By Sight.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919025740id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=236)
     properties:
       - key: "Category"
         value: "Band"
@@ -18,20 +35,6 @@ items:
         value: "236"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=236"
-      - key: "Biography"
-        value: |-
-          The Stink is the second album from Brisbane singer/songwriter Greg Nelson. It is a 13 track CD of upbeat melodic pop/rock multi-instrumentation, with downbeat, introspective lyrics.
-
-          The first single from The Stink is track 2, I Don't Want You to Hear Me Breathing.
-
-          The album is a totally self-produced, self-recorded effort and was made on an analog 8-track. Featured on The Stink are: electric and acoustic guitars, bass, drums, vocals, a toy microphone, organ and keyboards, tape hiss, button accordian, a metronome, and a warehouse rollerdoor.
-
-          Musical influences that inspired this CD include Elliott Smith, The Beatles and Captain Beefheart.
-
-          Greg Nelson's debut album Blinded By Sight was well-received on its release in May 2002. It featured on Melbourne radio RRR's 'Soundscapes' (weekly top ten releases) and received a 3-star review in Brisbane's Time Off magazine. In the words of one radio DJ, "We think it's great!".
-
-          Most of the songs on The Stink were written since the release of Blinded By Sight.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "Blinded by Sight"
       - key: "Release"

@@ -72,3 +72,11 @@ items:
       - key: "Band"
         value: "Front End Loader"
         extra: "Stage 3 · scheduled 5:15 pm"
+  - name: "The Polaroids at the Annandale Hotel, 2006-06-30 (flyer)"
+    properties:
+      - key: "Band"
+        value: "Front End Loader"
+  - name: "The Polaroids, Smokin' tour, April 2005 (flyer)"
+    properties:
+      - key: "Band"
+        value: "Front End Loader"

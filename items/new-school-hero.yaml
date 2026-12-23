@@ -1,5 +1,27 @@
 items:
   - name: "New School Hero"
+    extra: |-
+      ## Biography
+
+      > Recent winners of the 2002 'Best New Talent', Queensland Recording Association 'Sunnie Award', and featured on Triple J's 2002 'Next Wave' of Australian bands, a young Gold Coast band has drawn on various internationally acclaimed music and Australian art talents to give their music a distinctive edge.
+      >
+      > New School Hero, a five-piece group of recent school leavers whose average age is 18, called on London-based producer, Richard Manwaring, to mix their single, Gotta Go from their recently released self titled interactive EP.
+      >
+      > Manwaring, a leading engineer and producer in the UK for the past 20 years, who has worked with blues legends, Eric Clapton and Van Morrison, and bands such as Human League, OMD, Fine Young Cannibals and Talking Heads, loved New School Hero's material and powerful performances on the recent recordings.
+      >
+      > Gotta Go recorded in Brisbane and featuring lead singer, Alex Dempsey (18), guitarists, Alex Markwell (20) and Adrian Karvinen (18), bassist, Shane O'Keeffe (18), and Elliott Hammond (17) on drums is a standout track combining teen rock with a melodic sensibility.
+      >
+      > 35 Seconds (Tell Someone) addresses the tragedy of teenage suicide, shows strength and maturity in the band¡¦s song writing abilities, and will endure as a classic NSH song. Other tracks - Alright, She Cuts Through and No Reason Why further highlight the bands love of melodic structure and batten down the hatch delivery. She Cuts Through spent 8 weeks at #1 on the MP3.com.au charts and was their 17th highest download of 2002 after only 2 months on the site.
+      >
+      > Young visual artists, attracted by the band's high energy and attitude, also have supported the band's project. Leading art photographer, Shane Fitzgerald, has shot a portfolio of striking visual images of the Gold Coast talents which is on the interactive CD. Fitzgerald, whose work features in upcoming gallery shows in Brisbane and Sydney and was recently acquired by Elton John, has set the young musicians against a series of cosmic backdrops, suggesting the stellar possibilities of these high-octane performers' burgeoning careers.
+      >
+      > The single Gotta Go is also accompanied on the interactive CD by a film clip by Darcy Yuille, which highlights the youthful exuberance of a band in full flight. Yuille, an emerging filmmaker, recently accepted into the exclusive Australian Film and Television School in Sydney, has previously won Best Production and Best Director in the 2000 Queensland New Filmmakers Awards.
+      >
+      > New School Hero formed in August 2000 and first became known on the Gold Coast scene during Schoolies festivities in 2000 and 2001. The current line up formed in December 2001. The band has just completed a successful East Coast tour to Sydney and Melbourne, and in addition to performing at gigs in Queensland and Sydney (with such bands as Sum 41, Agent Felix, The Vandals, The Ataris, Guttermouth & Lucky 7, Killing Heidi, One Dollar Short, Bodyjar), New School Hero has also played the Rapid Festival and Enigma Youth Festival.
+      >
+      > The EP is distributed by Didgeridoo Records and is available at HMV, Sanity and all good music stores. More Information is on the web site www.newschoolhero.net.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919023504id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=305)
     properties:
       - key: "Category"
         value: "Band"
@@ -22,26 +44,6 @@ items:
         value: "305"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=305"
-      - key: "Biography"
-        value: |-
-          Recent winners of the 2002 'Best New Talent', Queensland Recording Association 'Sunnie Award', and featured on Triple J's 2002 'Next Wave' of Australian bands, a young Gold Coast band has drawn on various internationally acclaimed music and Australian art talents to give their music a distinctive edge.
-
-          New School Hero, a five-piece group of recent school leavers whose average age is 18, called on London-based producer, Richard Manwaring, to mix their single, Gotta Go from their recently released self titled interactive EP.
-
-          Manwaring, a leading engineer and producer in the UK for the past 20 years, who has worked with blues legends, Eric Clapton and Van Morrison, and bands such as Human League, OMD, Fine Young Cannibals and Talking Heads, loved New School Hero's material and powerful performances on the recent recordings.
-
-          Gotta Go recorded in Brisbane and featuring lead singer, Alex Dempsey (18), guitarists, Alex Markwell (20) and Adrian Karvinen (18), bassist, Shane O'Keeffe (18), and Elliott Hammond (17) on drums is a standout track combining teen rock with a melodic sensibility.
-
-          35 Seconds (Tell Someone) addresses the tragedy of teenage suicide, shows strength and maturity in the band¡¦s song writing abilities, and will endure as a classic NSH song. Other tracks - Alright, She Cuts Through and No Reason Why further highlight the bands love of melodic structure and batten down the hatch delivery. She Cuts Through spent 8 weeks at #1 on the MP3.com.au charts and was their 17th highest download of 2002 after only 2 months on the site.
-
-          Young visual artists, attracted by the band's high energy and attitude, also have supported the band's project. Leading art photographer, Shane Fitzgerald, has shot a portfolio of striking visual images of the Gold Coast talents which is on the interactive CD. Fitzgerald, whose work features in upcoming gallery shows in Brisbane and Sydney and was recently acquired by Elton John, has set the young musicians against a series of cosmic backdrops, suggesting the stellar possibilities of these high-octane performers' burgeoning careers.
-
-          The single Gotta Go is also accompanied on the interactive CD by a film clip by Darcy Yuille, which highlights the youthful exuberance of a band in full flight. Yuille, an emerging filmmaker, recently accepted into the exclusive Australian Film and Television School in Sydney, has previously won Best Production and Best Director in the 2000 Queensland New Filmmakers Awards.
-
-          New School Hero formed in August 2000 and first became known on the Gold Coast scene during Schoolies festivities in 2000 and 2001. The current line up formed in December 2001. The band has just completed a successful East Coast tour to Sydney and Melbourne, and in addition to performing at gigs in Queensland and Sydney (with such bands as Sum 41, Agent Felix, The Vandals, The Ataris, Guttermouth & Lucky 7, Killing Heidi, One Dollar Short, Bodyjar), New School Hero has also played the Rapid Festival and Enigma Youth Festival.
-
-          The EP is distributed by Didgeridoo Records and is available at HMV, Sanity and all good music stores. More Information is on the web site www.newschoolhero.net.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "New School Hero (EP)"
       - key: "Attachment-source-url"

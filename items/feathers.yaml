@@ -32,6 +32,6 @@ items:
         extra: "33"
   - name: "BNE - The Definitive Archive (Compilation)"
     properties:
-      - key: "Track"
+      - key: "Track-name"
         value: "Feathers"
-        extra: "231; Rose Carrousel; 2:59"
+        extra: "231"

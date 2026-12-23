@@ -1,6 +1,29 @@
 items:
   - name: "Star Sludge"
-    extra: "Punk band."
+    extra: |-
+      Punk band.
+
+      ## Biography
+
+      > Star Sludge is a 4 piece pop punk something.
+      >
+      > Going since 2004.
+      >
+      > We cover Baudelaire by Trail of the Dead and Slide by a mid 90’s NZ band called Superette.
+      >
+      > Cal does vocals and guitar/keyboard.
+      >
+      > Was in Escape from Toytown, Acid World, Mr. Bastard, Queer, Mortis, Surly Girls and Act in the 80’s.
+      >
+      > Doug does guitar and was in Escape from Toytown 95-96.
+      >
+      > Sally drums and was in Black Athena.
+      >
+      > Troy is on bass and was in Pollen and Mickeyflip in the ‘90’s.
+      >
+      > All members are in Alien Virus, our part time band except Sally.
+
+      [Biography from Brispop](https://web.archive.org/web/20080731033843id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=741)
     properties:
       - key: "Category"
         value: "Band"
@@ -31,26 +54,6 @@ items:
         value: "741"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=741"
-      - key: "Biography"
-        value: |-
-          Star Sludge is a 4 piece pop punk something.
-
-          Going since 2004.
-
-          We cover Baudelaire by Trail of the Dead and Slide by a mid 90’s NZ band called Superette.
-
-          Cal does vocals and guitar/keyboard.
-
-          Was in Escape from Toytown, Acid World, Mr. Bastard, Queer, Mortis, Surly Girls and Act in the 80’s.
-
-          Doug does guitar and was in Escape from Toytown 95-96.
-
-          Sally drums and was in Black Athena.
-
-          Troy is on bass and was in Pollen and Mickeyflip in the ‘90’s.
-
-          All members are in Alien Virus, our part time band except Sally.
-        extra: "Brispop biography, archived 2008-07-31"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080731033843id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=741"
         extra: "God is saying Remember the holiday in Vona VonaCD.jpg"

@@ -1,5 +1,17 @@
 items:
   - name: "Hannah Acfield"
+    extra: |-
+      ## Biography
+
+      > With a pocket full of talent and a goose bump inspiring voice that cascades through your senses, Hannah Acfield is a woman for which nothing happens accidentally on purpose. With a grandfather playing tunes with Cat Stevens, and a brother whose music career is soaring, it can be said that Hannah Acfield, is destined for musical success.
+      >
+      > This talented young songstress hails from Rockhampton in regional Queensland, but has a styling that could easily be mistaken for being from more exotic places abroad. Described by peers as "music for the mind - depending on whether you want to contemplate the world or just relax", her lyrics offer an insight into a not so complicated woman living in a very complicated world.
+      >
+      > Hannah has played at many venues around Queensland including the Troubadour, The Arena, Barsoma, Seaworld and Rics. The essence of life and love is captured beautifully through the soulful notes on the track Give and Take. Beautifully written, it's reminiscent of times past with a blend of mocha soul thrown in for good measure, guaranteeing a moment of bliss.
+      >
+      > Hannah has just finished recording her first EP My Tomorrow, so keep your ear out and expect great things.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916223020id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=828)
     properties:
       - key: "Category"
         value: "Band"
@@ -18,16 +30,6 @@ items:
         value: "828"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=828"
-      - key: "Biography"
-        value: |-
-          With a pocket full of talent and a goose bump inspiring voice that cascades through your senses, Hannah Acfield is a woman for which nothing happens accidentally on purpose. With a grandfather playing tunes with Cat Stevens, and a brother whose music career is soaring, it can be said that Hannah Acfield, is destined for musical success.
-
-          This talented young songstress hails from Rockhampton in regional Queensland, but has a styling that could easily be mistaken for being from more exotic places abroad. Described by peers as "music for the mind - depending on whether you want to contemplate the world or just relax", her lyrics offer an insight into a not so complicated woman living in a very complicated world.
-
-          Hannah has played at many venues around Queensland including the Troubadour, The Arena, Barsoma, Seaworld and Rics. The essence of life and love is captured beautifully through the soulful notes on the track Give and Take. Beautifully written, it's reminiscent of times past with a blend of mocha soul thrown in for good measure, guaranteeing a moment of bliss.
-
-          Hannah has just finished recording her first EP My Tomorrow, so keep your ear out and expect great things.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916223020id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=828"
         extra: "IMG_8917.JPG"

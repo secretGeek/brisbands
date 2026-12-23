@@ -1,5 +1,25 @@
 items:
   - name: "Trinkets"
+    extra: |-
+      ## Biography
+
+      > Trinkets formed in April 1999, under the direction of Ben Tolliday and Thomas Madden. Since the group’s inception, emphasis has been placed on developing sounds and grooves to emotionally transport the listener. The interaction of chiming guitars, rich string tones, warm bass and textural drums make up this characteristic Trinkets sound.
+      >
+      > Trinkets plan to convey these sentiments via a series of innovative location field recordings. The importance of Trinkets recording live becomes evident when referring to press clippings, which make note of the unique ambience and sound that Trinkets conjure in a live setting. Whilst it can be more complex and difficult to execute than multi-track studio recording, live recording allows for the natural ambience of the space and the interaction of performers to be captured. Whilst this method is rare amongst contemporary rock outfits, it is the best possible way to capture the natural Trinkets sound.
+      >
+      > Trinkets successfully took the first step in developing these recording ideals in March 2001. Trinkets ventured into the beautiful acoustics of The Old Museum Building to begin a recording odyssey. Here, they performed and recorded live before an invited audience and subsequently produced a highly acclaimed (both for performance and recording concepts) self-funded CD, titled The Old Museum.
+      >
+      > Based on the emotive performance captured by this recording, Trinkets were selected by a music industry panel for Brisbane City Council’s Resonate 2001 project. As part of Resonate, Trinkets worked with sound engineer Jeff Lovejoy to record a track to be released on the Resonate 2001 compilation CD, as well as performing live at an all-ages gig during Valley Fiesta 2001 in July.
+      >
+      > In August, Ben Tolliday produced a 10-minute Trinkets documentary as part of the Noise Festival/Arts Queensland Young Radio Maker’s program. Using the Resonate piece, titled The Rain is My Sunshine, Ben interviewed each band member in order to articulate the inspiration behind the song – the majestic beauty of the Daintree rainforest in far north Queensland. This program was broadcast to over thirty community radio stations via the Community Radio Satellite Network during the Noise Festival last year.
+      >
+      > With the benefit of Resonate’s exposure, Trinkets organised and hosted an all-instrumental showcase at The Healer on September 21. Here they launched The Old Museum to a capacity audience of 250 people, with a performance that was received warmly by both attendees and the press.
+      >
+      > Riding high on this support from the press and audiences, Trinkets secured a coveted spot at the LIVID Festival on October 13. Following on from this opportunity, Trinkets were offered a support slot for tours with gota cola to Sydney and Melbourne in October/November, receiving excellent reviews interstate. This strong interstate press coverage, along with an ever-growing public awareness of The Old Museum, saw Trinkets receive extensive airplay on FM radio: 4ZZZ (Brisbane), Triple J (national), 2SER (Sydney) and 3RRR (Melbourne). Triple J’s Richard Kingsmill invited founding member Ben Tolliday to speak live on-air about the group’s musical intent and direction in late November, whilst 4ZZZ listed The Rain is My Sunshine as part of the station’s Hot 100 songs of 2001, eventually placing it number 14 (by listener requests and voting).
+      >
+      > Trinkets are currently preparing for the second installment in their series of live recordings – a rainforest recording in the beautiful natural surrounds of Mt Glorious by Justin Tressider.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919031733id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=149)
     properties:
       - key: "Category"
         value: "Band"
@@ -26,24 +46,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=137"
         extra: "Trinkets, Brothers Stoney, Native Ryme Syndicate, Gota Cola @ The Zoo October 19 2001"
-      - key: "Biography"
-        value: |-
-          Trinkets formed in April 1999, under the direction of Ben Tolliday and Thomas Madden. Since the group’s inception, emphasis has been placed on developing sounds and grooves to emotionally transport the listener. The interaction of chiming guitars, rich string tones, warm bass and textural drums make up this characteristic Trinkets sound.
-
-          Trinkets plan to convey these sentiments via a series of innovative location field recordings. The importance of Trinkets recording live becomes evident when referring to press clippings, which make note of the unique ambience and sound that Trinkets conjure in a live setting. Whilst it can be more complex and difficult to execute than multi-track studio recording, live recording allows for the natural ambience of the space and the interaction of performers to be captured. Whilst this method is rare amongst contemporary rock outfits, it is the best possible way to capture the natural Trinkets sound.
-
-          Trinkets successfully took the first step in developing these recording ideals in March 2001. Trinkets ventured into the beautiful acoustics of The Old Museum Building to begin a recording odyssey. Here, they performed and recorded live before an invited audience and subsequently produced a highly acclaimed (both for performance and recording concepts) self-funded CD, titled The Old Museum.
-
-          Based on the emotive performance captured by this recording, Trinkets were selected by a music industry panel for Brisbane City Council’s Resonate 2001 project. As part of Resonate, Trinkets worked with sound engineer Jeff Lovejoy to record a track to be released on the Resonate 2001 compilation CD, as well as performing live at an all-ages gig during Valley Fiesta 2001 in July.
-
-          In August, Ben Tolliday produced a 10-minute Trinkets documentary as part of the Noise Festival/Arts Queensland Young Radio Maker’s program. Using the Resonate piece, titled The Rain is My Sunshine, Ben interviewed each band member in order to articulate the inspiration behind the song – the majestic beauty of the Daintree rainforest in far north Queensland. This program was broadcast to over thirty community radio stations via the Community Radio Satellite Network during the Noise Festival last year.
-
-          With the benefit of Resonate’s exposure, Trinkets organised and hosted an all-instrumental showcase at The Healer on September 21. Here they launched The Old Museum to a capacity audience of 250 people, with a performance that was received warmly by both attendees and the press.
-
-          Riding high on this support from the press and audiences, Trinkets secured a coveted spot at the LIVID Festival on October 13. Following on from this opportunity, Trinkets were offered a support slot for tours with gota cola to Sydney and Melbourne in October/November, receiving excellent reviews interstate. This strong interstate press coverage, along with an ever-growing public awareness of The Old Museum, saw Trinkets receive extensive airplay on FM radio: 4ZZZ (Brisbane), Triple J (national), 2SER (Sydney) and 3RRR (Melbourne). Triple J’s Richard Kingsmill invited founding member Ben Tolliday to speak live on-air about the group’s musical intent and direction in late November, whilst 4ZZZ listed The Rain is My Sunshine as part of the station’s Hot 100 songs of 2001, eventually placing it number 14 (by listener requests and voting).
-
-          Trinkets are currently preparing for the second installment in their series of live recordings – a rainforest recording in the beautiful natural surrounds of Mt Glorious by Justin Tressider.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "The Old Museum"
       - key: "Release"

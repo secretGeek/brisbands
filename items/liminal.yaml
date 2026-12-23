@@ -1,5 +1,17 @@
 items:
   - name: "Liminal"
+    extra: |-
+      ## Biography
+
+      > Seldom to three individuals gel in the way the musicians in Liminal have. Displayig a fresh, energetic and individual approach to songwriting and performance, the trio have spent the last six months writing and rehearsing a catalogue that is set to seduce and challenge audiences all at the same time.
+      >
+      > The seeds of Liminal were sewn when singer / guitarist Jeff Moulton [ex Merry Go Down] and bassist Chris Buckridge [ex Trace Element, Bumperscuffs] teamed up to create their own take on pop music. The pair's hopes for a jazzy, eclectic drummer were answered when a chance meeting with multi-talented percussioist Derrin Cason [Lancaster, Bumperscuffs, ex Bottom's Dream] completed the lineup.
+      >
+      > Characterised by the full-bodied sound of twelve-string acoustic guitar, Jeff's mind-bending vocal range and a rhythm section that's as much funk as it is folk, Liminal is a classic example of the age-old trio format - the tight interplay between each member driving each song along.
+      >
+      > In their unplugged momnets, Liminal could well qualify as Brisbane's quietest band and still captivate the audience of a more intimate venue. Their electrified version is just that though; bursting with energy and creativity, certain Liminal songs have been known to elicit loud hoots of appreciation from otherwise sane passers-by. catch a set from Liminal and there's no doubt you'll find the blood pumping through your veins just a little bit faster!
+
+      [Biography from Brispop](https://web.archive.org/web/20090919024339id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=225)
     properties:
       - key: "Category"
         value: "Band"
@@ -15,16 +27,6 @@ items:
         value: "225"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=225"
-      - key: "Biography"
-        value: |-
-          Seldom to three individuals gel in the way the musicians in Liminal have. Displayig a fresh, energetic and individual approach to songwriting and performance, the trio have spent the last six months writing and rehearsing a catalogue that is set to seduce and challenge audiences all at the same time.
-
-          The seeds of Liminal were sewn when singer / guitarist Jeff Moulton [ex Merry Go Down] and bassist Chris Buckridge [ex Trace Element, Bumperscuffs] teamed up to create their own take on pop music. The pair's hopes for a jazzy, eclectic drummer were answered when a chance meeting with multi-talented percussioist Derrin Cason [Lancaster, Bumperscuffs, ex Bottom's Dream] completed the lineup.
-
-          Characterised by the full-bodied sound of twelve-string acoustic guitar, Jeff's mind-bending vocal range and a rhythm section that's as much funk as it is folk, Liminal is a classic example of the age-old trio format - the tight interplay between each member driving each song along.
-
-          In their unplugged momnets, Liminal could well qualify as Brisbane's quietest band and still captivate the audience of a more intimate venue. Their electrified version is just that though; bursting with energy and creativity, certain Liminal songs have been known to elicit loud hoots of appreciation from otherwise sane passers-by. catch a set from Liminal and there's no doubt you'll find the blood pumping through your veins just a little bit faster!
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919024339id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=225"
         extra: "liminal150x250.jpg"

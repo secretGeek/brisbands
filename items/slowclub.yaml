@@ -1,6 +1,19 @@
 items:
   - name: "Slowclub"
-    extra: "Band together since 1998."
+    extra: |-
+      Band together since 1998.
+
+      ## Biography
+
+      > Originally formed in 1998 under a different guise, Michael (vocals/guitars), Marty (bass) and Tony (drums) reformed as Slowclub in January 2001 after a short respite to see and hear the sounds of Europe.
+      >
+      > During this year long break, Michael and Tony worked on a 7-track demo CD recorded in a home studio. This demo is more a work of reference than for release. However, since January with the addition of a third creative voice, Slowclub have written a new set of songs which extend the limitations of rock music and portray the direction that Slowclub currently wish to take.
+      >
+      > Slowclub are very keen to get back into the recording studio with their new material and plan to release a debut E.P. in the near future.
+      >
+      > Having played local Brisbane venues such as The Zoo, Bonaparte's Hotel, Melbourne Hotel, Orient Hotel, Railway Hotel and The Treasury Hotel the first time round, Slowclub is excited about climbing back into the local live scene. With a diverse and dynamic blend of influences ranging from Bowie to Radiohead through to Something For Kate, Slowclub deliver an intoxicating style of original rock music.
+
+      [Biography from Brispop](https://web.archive.org/web/20080814063613id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=131)
     properties:
       - key: "Category"
         value: "Band"
@@ -23,16 +36,6 @@ items:
         value: "131"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=131"
-      - key: "Biography"
-        value: |-
-          Originally formed in 1998 under a different guise, Michael (vocals/guitars), Marty (bass) and Tony (drums) reformed as Slowclub in January 2001 after a short respite to see and hear the sounds of Europe.
-
-          During this year long break, Michael and Tony worked on a 7-track demo CD recorded in a home studio. This demo is more a work of reference than for release. However, since January with the addition of a third creative voice, Slowclub have written a new set of songs which extend the limitations of rock music and portray the direction that Slowclub currently wish to take.
-
-          Slowclub are very keen to get back into the recording studio with their new material and plan to release a debut E.P. in the near future.
-
-          Having played local Brisbane venues such as The Zoo, Bonaparte's Hotel, Melbourne Hotel, Orient Hotel, Railway Hotel and The Treasury Hotel the first time round, Slowclub is excited about climbing back into the local live scene. With a diverse and dynamic blend of influences ranging from Bowie to Radiohead through to Something For Kate, Slowclub deliver an intoxicating style of original rock music.
-        extra: "Brispop biography, archived 2008-08-14"
       - key: "Release"
         value: "Slowclub (demo 2001)"
       - key: "Release"

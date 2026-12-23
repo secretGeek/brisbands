@@ -1,5 +1,15 @@
 items:
   - name: "Floodboy"
+    extra: |-
+      ## Biography
+
+      > This band broke up in December 2002
+      >
+      > 8 years and various line up changes later Floodboy are almost there? We have been hiding for a while.... re-inventing ourselves and getting a record together. You will hear from us in the autumn of 2003.
+      >
+      > Floodboy - drums | bass guitar | double bass | guitar | slide guitar | piano | keyboards | theremin | percussion | vocal | recording | production | design
+
+      [Biography from Brispop](https://web.archive.org/web/20080820062737id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=66)
     properties:
       - key: "Category"
         value: "Band"
@@ -25,14 +35,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=58"
         extra: "OzMusicProject Benefit Gig - 19 May 2001"
-      - key: "Biography"
-        value: |-
-          This band broke up in December 2002
-
-          8 years and various line up changes later Floodboy are almost there? We have been hiding for a while.... re-inventing ourselves and getting a record together. You will hear from us in the autumn of 2003.
-
-          Floodboy - drums | bass guitar | double bass | guitar | slide guitar | piano | keyboards | theremin | percussion | vocal | recording | production | design
-        extra: "Brispop biography, archived 2008-08-20"
       - key: "Release"
         value: "Forthcoming Debut LP"
       - key: "Attachment-source-url"

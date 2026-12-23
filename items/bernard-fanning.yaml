@@ -1,5 +1,27 @@
 items:
   - name: "Bernard Fanning"
+    extra: |-
+      ## Biography
+
+      > Here’s a quick rundown on how the album came about.
+      >
+      > When Powderfinger took a sabbatical in February this year I continued writing and adding to songs that I was putting together from the few months prior.
+      >
+      > There was a bit of a creative burst from March through May, before setting off to record with Tchad Blake, at Real World Studios in the UK. Charming English countryside and a batch of mostly acoustic songs made for great bedfellows during a summery June in Wiltshire. Jerry Marotta (drums), Keith Duffy (bass) and John Bedggood (heaps) all came along for the ride and we had a ball putting the songs together in a very casual way.
+      >
+      > Tchad was twiddling the knobs and, between meals, we managed to get it together and do some recording. The Bristol train was a 6am alarm clock each morning, in an otherwise beautiful studio setting. We laid rhythm beds for a week, tracked for two more, and mixed for a further week before finishing up at the end of June.
+      >
+      > In varying degrees we indulged in local beverages, wandered through some stone walled country lanes, played ping pong and drank Bellini’s at an English garden party, which was lovely! But most of the time was dedicated to recording.
+      >
+      > Ten of the tracks that were laid at Real World are present on Tea & Sympathy with four additional songs, (3,5,7,8) recorded at my home studio in Brisbane, but mixed by Tchad. The band on these songs is a ramshackle bunch of Brisbane musicians that now mostly make up the live band.
+      >
+      > It was a fascinating few months, sometimes deeply personal, occasionally difficult but mostly a thoroughly rewarding time which deepened my love for the song writing process. Can’t wait to do some more!!
+      >
+      > I hope you enjoy the record and that maybe some of you will catch a live show when it rolls through town.
+      >
+      > Cheers, Bernard
+
+      [Biography from Brispop](https://web.archive.org/web/20080801151931id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=587)
     properties:
       - key: "Category"
         value: "Band"
@@ -23,26 +45,6 @@ items:
         value: "587"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=587"
-      - key: "Biography"
-        value: |-
-          Here’s a quick rundown on how the album came about.
-
-          When Powderfinger took a sabbatical in February this year I continued writing and adding to songs that I was putting together from the few months prior.
-
-          There was a bit of a creative burst from March through May, before setting off to record with Tchad Blake, at Real World Studios in the UK. Charming English countryside and a batch of mostly acoustic songs made for great bedfellows during a summery June in Wiltshire. Jerry Marotta (drums), Keith Duffy (bass) and John Bedggood (heaps) all came along for the ride and we had a ball putting the songs together in a very casual way.
-
-          Tchad was twiddling the knobs and, between meals, we managed to get it together and do some recording. The Bristol train was a 6am alarm clock each morning, in an otherwise beautiful studio setting. We laid rhythm beds for a week, tracked for two more, and mixed for a further week before finishing up at the end of June.
-
-          In varying degrees we indulged in local beverages, wandered through some stone walled country lanes, played ping pong and drank Bellini’s at an English garden party, which was lovely! But most of the time was dedicated to recording.
-
-          Ten of the tracks that were laid at Real World are present on Tea & Sympathy with four additional songs, (3,5,7,8) recorded at my home studio in Brisbane, but mixed by Tchad. The band on these songs is a ramshackle bunch of Brisbane musicians that now mostly make up the live band.
-
-          It was a fascinating few months, sometimes deeply personal, occasionally difficult but mostly a thoroughly rewarding time which deepened my love for the song writing process. Can’t wait to do some more!!
-
-          I hope you enjoy the record and that maybe some of you will catch a live show when it rolls through town.
-
-          Cheers, Bernard
-        extra: "Brispop biography, archived 2008-08-01"
       - key: "Release"
         value: "Tea & Sympathy"
       - key: "Attachment-source-url"

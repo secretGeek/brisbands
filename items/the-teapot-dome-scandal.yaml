@@ -1,6 +1,13 @@
 items:
   - name: "The Teapot Dome Scandal"
-    extra: "Indie band from Brisbane."
+    extra: |-
+      Indie band from Brisbane.
+
+      ## Biography
+
+      > We are a band from Brisbane, Australia, descendants of convicts, and we'll steal your purse, your Nanna and her cat in the blink of an eye if you're not paying attention. We formed in April 1999, and have been playing indie alternative type music since then. There's five of us : Natalie on bass; Marjorie on samples and keyboards; Phil on guitar; Todd on drums and Chris sings a bit. We've got our fourth and first full length CD which was released in August, entitled You Ruined my Revolution. And we like small rocks.
+
+      [Biography from Brispop](https://web.archive.org/web/20080821145526id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=320)
     properties:
       - key: "Category"
         value: "Band"
@@ -25,9 +32,6 @@ items:
         value: "320"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=320"
-      - key: "Biography"
-        value: "We are a band from Brisbane, Australia, descendants of convicts, and we'll steal your purse, your Nanna and her cat in the blink of an eye if you're not paying attention. We formed in April 1999, and have been playing indie alternative type music since then. There's five of us : Natalie on bass; Marjorie on samples and keyboards; Phil on guitar; Todd on drums and Chris sings a bit. We've got our fourth and first full length CD which was released in August, entitled You Ruined my Revolution. And we like small rocks."
-        extra: "Brispop biography, archived 2008-08-21"
       - key: "Release"
         value: "Elevator Music"
       - key: "Attachment-source-url"

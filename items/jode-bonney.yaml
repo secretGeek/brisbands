@@ -1,6 +1,13 @@
 items:
   - name: "Jode Bonney"
-    extra: "Rock band."
+    extra: |-
+      Rock band.
+
+      ## Biography
+
+      > This feisty musician lives and breathes music which is evident in her body of work of edgy no bullshit rock songs that are embossed with political and obvious underlying social issues. Solo or with her band Jode Bonney performs with a controlled passion which this little bombshell caps off with her unique raw vocal tone, catching audience off guard and guaranteeing new fans.
+
+      [Biography from Brispop](https://web.archive.org/web/20090917005618id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=875)
     properties:
       - key: "Category"
         value: "Band"
@@ -18,9 +25,6 @@ items:
         value: "875"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=875"
-      - key: "Biography"
-        value: "This feisty musician lives and breathes music which is evident in her body of work of edgy no bullshit rock songs that are embossed with political and obvious underlying social issues. Solo or with her band Jode Bonney performs with a controlled passion which this little bombshell caps off with her unique raw vocal tone, catching audience off guard and guaranteeing new fans."
-        extra: "Brispop biography, archived 2009-09-17"
       - key: "Release"
         value: "Dream of Angels"
       - key: "Attachment-source-url"

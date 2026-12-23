@@ -1,6 +1,37 @@
 items:
   - name: "King Mungi"
-    extra: "Metal band from Gold Coast, Queensland, together since 2000."
+    extra: |-
+      Metal band from Gold Coast, Queensland, together since 2000.
+
+      ## Biography
+
+      > Mungi brings to the stage and stereo a wild ride of metal like no other band. The four piece from Queensland's Gold Coast are Ben Whitecross on Vocals, Corey Absell on bass, Clayton Barnard on drums and Luke (Wolverine) Attrell on guitar.
+      >
+      > The four have been together since 2000 and have built a reputation of being one of the more ferocious performers in this country. This reputation has lead them to great support spots for touring artists such as HED (PE), Devin Townsend, Test Eagles, Superheist and Rollerball amongst others as well as intense performance at the 2003 Big Day Out Festival.
+      >
+      > 2003 also sees the release of the new single Something Nothing out thru MGM and being promoted nationally by Suburban Force. A decisive move in songwriting it showcases a band with so much energy they may internally combust. The single is backed by acoustic tracks Languish and Bozo.
+      >
+      > The bands debut mini album, Fear The Little People was released in February 2002. The lead track Languish and it's accompanying film clip by Rhythm Ace director Lincoln Williams received, great support which lead to interest in overseas distribution deals through Big Scary Monsters in the U.K, where Languish is featured on a compilation also. Also here down under they have been including on the soundtracks to Core TV's "Temple Of The Mental" and "Antherium" as well as being the closing track in the recent celebrity Big Brother series.
+      >
+      > King Mungi is a powerhouse band that is continually growing with creativity in songwriting and deliverance of their material. Ben's vocals have been compared to the likes of Mike Patton with the attack of Rollins, which is something any lover of the finer art of metal cannot miss. King Mungi head into the next phase of their dirty careers with the release of the Something Nothing on 20th Feb 2003 and production to begin on debut album mid 2003. Broken back anyone?
+      >
+      > Press re Fear the Little People:
+      >
+      > > "Indeed, one of the tightest, fattest-sounding bands on the local scene, King Mungi are being groomed for the sort of roller coaster ride to recognition Brisbane's Giants Of Science have booked their seat on. Hard-hat heavy, modern and moody, eclectic yet accessible, King Mungi's sound is very 'now' - but clearly their own." - S. Simonot, Gold Coast Bulletin.
+      >
+      > > "Right from the start, a heightened sense of urgency prevails here, with the big, hulking riffs set to stun but not in a way that interferes with the dynamic rush of tracks like Bozo, Forta-Wan and Foulbody." - Bill Holdsworth, Rave Magazine.
+      >
+      > > "A highly charged attack on the nu-metal style, with lashings of melodic groove and cross-cultural diversity, Fear The Little People, and especially the first single "Languish" will resonate for days. Its a pleasant surprise to discover a band that will give you shivers right from the opening track." - Meg, Tsunami .
+      >
+      > > "There's an unflagging element of cross-cultural diversity melded into the traditional metal musings of King Mungi. The Result? A CD that stands apart from the usual bout of hardcore bands that predominate the scene." - ZZB, Tsunami.
+      >
+      > > "This energetic local four-piece has taken nu-metal and then pulled out the pliers to twist its own off-cuts into the fold. And if being worked like a packhorse is indicative of success, King Mungi may soon need their hooves shod" J. Oxendbrige, Bulletin
+      >
+      > > "Languish and Bozo are fuelled-up songs with an ear for warped melodies and song arrangements, and suggest that once the band adopts more of its own identity, they will be something very special indeed. Watch this space!" Kerrang Mag, Feb 2002
+      >
+      > > "The full frontal blast of the first track 'Languish' isn't really indicative of the whole album, although it shows just what the band is capable of. There's plenty of riffing and meaty bass, but it's Benjamin Whitecross (Vocals) that stands out with his screams towards the end. 'Forta-Wan' chops
+
+      [Biography from Brispop](https://web.archive.org/web/20080817201531id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=207)
     properties:
       - key: "Category"
         value: "Band"
@@ -47,34 +78,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=213"
         extra: "Indie Label Profiles - Part 2: Rhythm Ace Records"
-      - key: "Biography"
-        value: |-
-          Mungi brings to the stage and stereo a wild ride of metal like no other band. The four piece from Queensland's Gold Coast are Ben Whitecross on Vocals, Corey Absell on bass, Clayton Barnard on drums and Luke (Wolverine) Attrell on guitar.
-
-          The four have been together since 2000 and have built a reputation of being one of the more ferocious performers in this country. This reputation has lead them to great support spots for touring artists such as HED (PE), Devin Townsend, Test Eagles, Superheist and Rollerball amongst others as well as intense performance at the 2003 Big Day Out Festival.
-
-          2003 also sees the release of the new single Something Nothing out thru MGM and being promoted nationally by Suburban Force. A decisive move in songwriting it showcases a band with so much energy they may internally combust. The single is backed by acoustic tracks Languish and Bozo.
-
-          The bands debut mini album, Fear The Little People was released in February 2002. The lead track Languish and it's accompanying film clip by Rhythm Ace director Lincoln Williams received, great support which lead to interest in overseas distribution deals through Big Scary Monsters in the U.K, where Languish is featured on a compilation also. Also here down under they have been including on the soundtracks to Core TV's "Temple Of The Mental" and "Antherium" as well as being the closing track in the recent celebrity Big Brother series.
-
-          King Mungi is a powerhouse band that is continually growing with creativity in songwriting and deliverance of their material. Ben's vocals have been compared to the likes of Mike Patton with the attack of Rollins, which is something any lover of the finer art of metal cannot miss. King Mungi head into the next phase of their dirty careers with the release of the Something Nothing on 20th Feb 2003 and production to begin on debut album mid 2003. Broken back anyone?
-
-          Press re Fear the Little People:
-
-          > "Indeed, one of the tightest, fattest-sounding bands on the local scene, King Mungi are being groomed for the sort of roller coaster ride to recognition Brisbane's Giants Of Science have booked their seat on. Hard-hat heavy, modern and moody, eclectic yet accessible, King Mungi's sound is very 'now' - but clearly their own." - S. Simonot, Gold Coast Bulletin.
-
-          > "Right from the start, a heightened sense of urgency prevails here, with the big, hulking riffs set to stun but not in a way that interferes with the dynamic rush of tracks like Bozo, Forta-Wan and Foulbody." - Bill Holdsworth, Rave Magazine.
-
-          > "A highly charged attack on the nu-metal style, with lashings of melodic groove and cross-cultural diversity, Fear The Little People, and especially the first single "Languish" will resonate for days. Its a pleasant surprise to discover a band that will give you shivers right from the opening track." - Meg, Tsunami .
-
-          > "There's an unflagging element of cross-cultural diversity melded into the traditional metal musings of King Mungi. The Result? A CD that stands apart from the usual bout of hardcore bands that predominate the scene." - ZZB, Tsunami.
-
-          > "This energetic local four-piece has taken nu-metal and then pulled out the pliers to twist its own off-cuts into the fold. And if being worked like a packhorse is indicative of success, King Mungi may soon need their hooves shod" J. Oxendbrige, Bulletin
-
-          > "Languish and Bozo are fuelled-up songs with an ear for warped melodies and song arrangements, and suggest that once the band adopts more of its own identity, they will be something very special indeed. Watch this space!" Kerrang Mag, Feb 2002
-
-          > "The full frontal blast of the first track 'Languish' isn't really indicative of the whole album, although it shows just what the band is capable of. There's plenty of riffing and meaty bass, but it's Benjamin Whitecross (Vocals) that stands out with his screams towards the end. 'Forta-Wan' chops
-        extra: "Brispop biography, archived 2008-08-17"
       - key: "Release"
         value: "Fear the Little People"
       - key: "Release"

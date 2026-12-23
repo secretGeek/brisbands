@@ -1,6 +1,27 @@
 items:
   - name: "Misinterprotato"
-    extra: "Jazz band together since 1999."
+    extra: |-
+      Jazz band together since 1999.
+
+      ## Biography
+
+      > Misinterprotato are a Brisbane based Australian piano trio that performs original contemporary improvised music. Formed in 1999 while the members were studying at the QLD Conservatorium of Music, Misinterprotato features Pianist/Keyboardist Sean Foran, Electric Bassist James O'Brien and Drummer/Percussionist John Parker. While priding themselves on their unusual take on the piano trio format, Misinterprotato's emotive sound is still highly accessible to general listeners as well as dedicated jazz fans.
+      >
+      > Misinterprotato originally concentrated on developing unusual arrangements of jazz standards however the group soon shifted focus to the contemplative yet driving compositions of pianist Sean Foran. Misinterprotato's sound was then gradually honed through extensive gigging in the fertile Brisbane jazz scene and they are now one of the only jazz groups in Brisbane to draw consistantly large audiences.
+      >
+      > In 2003 the trio recorded their debut album, Now for the Free. Created amazingly in only one day the album features 8 original pieces that sound "focused and satisfyingly whole". The album was then launched to a sell-out crowd at The Troubadour in Brisbane and has received exceptional response from jazz critics nationwide. The album has recieved airplay on - ABC radio's Jazztrack, Planet and Perspectives programs, PBS FM, Eastside FM, 4MBS FM, 4ZZZ FM, numerous community radio and TV programs as well as Canadian radio. The trio has since performed at the Melbourne International Jazz festival and Valley Jazz festivals in 2004 and are also appearing at the Valley Fiesta and Ambiwerra Festival this year. Misinterprotato will tour Sydney in September and Melbourne in October 2004.
+      >
+      > While having a distinct and strong aesthetic based on the band's appreciation of contemporary European jazz such as Bobo Stenson Trio, Tord Gustavsen and Esbjorn Svennson Trio, Misinterprotato also draws heavily on Australian sounds. The free improvisation and exploration found in the music of The Necks is a strong influence on the group. While Foran's compositions frequently explore dense harmony and odd times signatures Misinterprotato also enjoy the freedom of groove and modal vamp based interaction and 'Minimalist' style free improvisation. The trio present music full of clarity and space with each member of the trio having an equal role in the creation of the music.
+      >
+      > A Misinterprotato performance can range from vividly textured rhythms to ethereal atmospherics but will always maintain the essence of the group - a modern jazz piano trio that strives for originality while embracing mainstream appeal.
+      >
+      > "a polished debut……a finesse not usually found on a first album" - The Age, February 2004
+      >
+      > "a breath of fresh air from Brisbane" - Rhythms, March 2004
+      >
+      > "Misinterprotato not only sound at home in their European-influenced modernism, they are genuinely creative and vital." - Australian Financial Review , 14th Nov
+
+      [Biography from Brispop](https://web.archive.org/web/20080819184559id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=385)
     properties:
       - key: "Category"
         value: "Band"
@@ -34,24 +55,6 @@ items:
         value: "385"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=385"
-      - key: "Biography"
-        value: |-
-          Misinterprotato are a Brisbane based Australian piano trio that performs original contemporary improvised music. Formed in 1999 while the members were studying at the QLD Conservatorium of Music, Misinterprotato features Pianist/Keyboardist Sean Foran, Electric Bassist James O'Brien and Drummer/Percussionist John Parker. While priding themselves on their unusual take on the piano trio format, Misinterprotato's emotive sound is still highly accessible to general listeners as well as dedicated jazz fans.
-
-          Misinterprotato originally concentrated on developing unusual arrangements of jazz standards however the group soon shifted focus to the contemplative yet driving compositions of pianist Sean Foran. Misinterprotato's sound was then gradually honed through extensive gigging in the fertile Brisbane jazz scene and they are now one of the only jazz groups in Brisbane to draw consistantly large audiences.
-
-          In 2003 the trio recorded their debut album, Now for the Free. Created amazingly in only one day the album features 8 original pieces that sound "focused and satisfyingly whole". The album was then launched to a sell-out crowd at The Troubadour in Brisbane and has received exceptional response from jazz critics nationwide. The album has recieved airplay on - ABC radio's Jazztrack, Planet and Perspectives programs, PBS FM, Eastside FM, 4MBS FM, 4ZZZ FM, numerous community radio and TV programs as well as Canadian radio. The trio has since performed at the Melbourne International Jazz festival and Valley Jazz festivals in 2004 and are also appearing at the Valley Fiesta and Ambiwerra Festival this year. Misinterprotato will tour Sydney in September and Melbourne in October 2004.
-
-          While having a distinct and strong aesthetic based on the band's appreciation of contemporary European jazz such as Bobo Stenson Trio, Tord Gustavsen and Esbjorn Svennson Trio, Misinterprotato also draws heavily on Australian sounds. The free improvisation and exploration found in the music of The Necks is a strong influence on the group. While Foran's compositions frequently explore dense harmony and odd times signatures Misinterprotato also enjoy the freedom of groove and modal vamp based interaction and 'Minimalist' style free improvisation. The trio present music full of clarity and space with each member of the trio having an equal role in the creation of the music.
-
-          A Misinterprotato performance can range from vividly textured rhythms to ethereal atmospherics but will always maintain the essence of the group - a modern jazz piano trio that strives for originality while embracing mainstream appeal.
-
-          "a polished debut……a finesse not usually found on a first album" - The Age, February 2004
-
-          "a breath of fresh air from Brisbane" - Rhythms, March 2004
-
-          "Misinterprotato not only sound at home in their European-influenced modernism, they are genuinely creative and vital." - Australian Financial Review , 14th Nov
-        extra: "Brispop biography, archived 2008-08-19"
       - key: "Release"
         value: "Now For the Free"
       - key: "Attachment-source-url"

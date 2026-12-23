@@ -1,6 +1,15 @@
 items:
   - name: "Alysium"
-    extra: "Alternative rock band."
+    extra: |-
+      Alternative rock band.
+
+      ## Biography
+
+      > Alysium are a 4-piece rock outfit for all shapes and sizes. From Bris Vegas this band blends the funkiest of funk with the spiciest of latin grooves mixed with the heavier untertones and overtones all wrapped up in a package we refer to as "Alternative Rock".
+      >
+      > With Kit Bliss on vocals (yes, that is his real name) Bart Stenhouse on guitars and backing vox adding the jazz to the mix along with Nick Quigley on Bass and Dane Pulvirenti on Drums, Alysium will be sure to deliver an atmosphere thick with groove, energy and originality that will have your musical appetites begging for more....
+
+      [Biography from Brispop](https://web.archive.org/web/20090916203509id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=667)
     properties:
       - key: "Category"
         value: "Band"
@@ -27,12 +36,6 @@ items:
         value: "667"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=667"
-      - key: "Biography"
-        value: |-
-          Alysium are a 4-piece rock outfit for all shapes and sizes. From Bris Vegas this band blends the funkiest of funk with the spiciest of latin grooves mixed with the heavier untertones and overtones all wrapped up in a package we refer to as "Alternative Rock".
-
-          With Kit Bliss on vocals (yes, that is his real name) Bart Stenhouse on guitars and backing vox adding the jazz to the mix along with Nick Quigley on Bass and Dane Pulvirenti on Drums, Alysium will be sure to deliver an atmosphere thick with groove, energy and originality that will have your musical appetites begging for more....
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916203509id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=667"
         extra: "MIXED 008.jpg"

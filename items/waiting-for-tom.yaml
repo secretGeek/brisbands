@@ -1,5 +1,19 @@
 items:
   - name: "Waiting For Tom"
+    extra: |-
+      ## Biography
+
+      > Brisbane 5-piece band Waiting for Tom formed in late 2000 and have since released two CDs, played numerous headline and support gigs, and built up a very large local following.
+      >
+      > In two and a half years together, the band has written, recorded and performed its unique brand of sing-along pop-rock tunes, reaching a wide audience in Brisbane and beyond.
+      >
+      > The band's self-titled first EP was released in December 201 to a sold-out Healer. This meant that the band had to find a bigger venue for its second release, The Highway Song single. On 25 January 2003, Waiting for Tom played to a crowd in excess of 400 at the Zoo, a sensational effort for a relatively new local band.
+      >
+      > In recent times, Waiting for Tom has received radio airplay on TripleM, 4ZzZ and BayFM, and has supported bands including The Daisycutters, Jebediah and Skulker.
+      >
+      > The band is set to record its third EP in July with Mark McElligott, with a release later in the year. Waiting for Tom's rise may have been a fairly quiet one so far, but it seems the band is set to make its move in 2003.
+
+      [Biography from Brispop](https://web.archive.org/web/20080724040222id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=264)
     properties:
       - key: "Category"
         value: "Band"
@@ -27,18 +41,6 @@ items:
         value: "264"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=264"
-      - key: "Biography"
-        value: |-
-          Brisbane 5-piece band Waiting for Tom formed in late 2000 and have since released two CDs, played numerous headline and support gigs, and built up a very large local following.
-
-          In two and a half years together, the band has written, recorded and performed its unique brand of sing-along pop-rock tunes, reaching a wide audience in Brisbane and beyond.
-
-          The band's self-titled first EP was released in December 201 to a sold-out Healer. This meant that the band had to find a bigger venue for its second release, The Highway Song single. On 25 January 2003, Waiting for Tom played to a crowd in excess of 400 at the Zoo, a sensational effort for a relatively new local band.
-
-          In recent times, Waiting for Tom has received radio airplay on TripleM, 4ZzZ and BayFM, and has supported bands including The Daisycutters, Jebediah and Skulker.
-
-          The band is set to record its third EP in July with Mark McElligott, with a release later in the year. Waiting for Tom's rise may have been a fairly quiet one so far, but it seems the band is set to make its move in 2003.
-        extra: "Brispop biography, archived 2008-07-24"
       - key: "Release"
         value: "Waiting For Tom (EP)"
       - key: "Release"

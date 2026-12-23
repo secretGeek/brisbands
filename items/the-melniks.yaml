@@ -111,6 +111,10 @@ items:
     properties:
       - key: "Band"
         value: "The Melniks"
+  - name: "Custard, The Melniks and Biro, 1995-09-29 and 30 (flyer)"
+    properties:
+      - key: "Band"
+        value: "The Melniks"
   - name: "Cuszine #2 (zine)"
     properties:
       - key: "Band"

@@ -1,6 +1,15 @@
 items:
   - name: "A Thousand Parks"
-    extra: "Punk band."
+    extra: |-
+      Punk band.
+
+      ## Biography
+
+      > A Thousand Parks evolved from Manic Mailman, an experimental effects-driven sci-fi post punk / rock band formed by Ash, Cam and Al in 1998.
+      >
+      > In October 2002 they recorded their first 5-track demo, and performed a run of shows in Brisbane. The band are now finishing some new material - so stay tuned!
+
+      [Biography from Brispop](https://web.archive.org/web/20080817111618id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=319)
     properties:
       - key: "Category"
         value: "Band"
@@ -26,12 +35,6 @@ items:
         value: "319"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=319"
-      - key: "Biography"
-        value: |-
-          A Thousand Parks evolved from Manic Mailman, an experimental effects-driven sci-fi post punk / rock band formed by Ash, Cam and Al in 1998.
-
-          In October 2002 they recorded their first 5-track demo, and performed a run of shows in Brisbane. The band are now finishing some new material - so stay tuned!
-        extra: "Brispop biography, archived 2008-08-17"
       - key: "Release"
         value: "Dense Residential"
       - key: "Attachment-source-url"

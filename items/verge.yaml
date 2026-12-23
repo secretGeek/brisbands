@@ -1,5 +1,15 @@
 items:
   - name: "Verge"
+    extra: |-
+      ## Biography
+
+      > "Undeniable fans of melody, chorus and bridge. Hmmm, sounds about right."
+      >
+      > Influenced by the indie sounds of the early 90's, the rock of the 70's and the purity of the 60's, Verge never quite know where their next songwriting session will take them. But one thing is assured, as believers of 'keep it simple' (while maintaining a big and interesting sound) it will surely be worth a listen.
+      >
+      > "We actually kind of fell into our sound rather than consciously manufactured it".
+
+      [Biography from Brispop](https://web.archive.org/web/20080821171735id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=4)
     properties:
       - key: "Category"
         value: "Band"
@@ -12,16 +22,16 @@ items:
       - key: "Member"
         value: "Shaun Skuthorpe"
         extra: "Bass"
-      - key: "Member"
+      - key: "Contributor"
         value: "Tim Burton"
         extra: "Backing Vocals, Bass"
-      - key: "Member"
+      - key: "Contributor"
         value: "Peter Clarke"
         extra: "Backing Vocals, Guitar"
-      - key: "Member"
+      - key: "Contributor"
         value: "Geoff McLeod"
         extra: "Bass, Vocals"
-      - key: "Member"
+      - key: "Contributor"
         value: "Mark Moss"
         extra: "Drums"
       - key: "Website"
@@ -40,14 +50,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=21"
         extra: "Verge - Slow Motion"
-      - key: "Biography"
-        value: |-
-          "Undeniable fans of melody, chorus and bridge. Hmmm, sounds about right."
-
-          Influenced by the indie sounds of the early 90's, the rock of the 70's and the purity of the 60's, Verge never quite know where their next songwriting session will take them. But one thing is assured, as believers of 'keep it simple' (while maintaining a big and interesting sound) it will surely be worth a listen.
-
-          "We actually kind of fell into our sound rather than consciously manufactured it".
-        extra: "Brispop biography, archived 2008-08-21"
       - key: "Release"
         value: "Slow Motion"
       - key: "Release"

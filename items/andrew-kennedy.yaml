@@ -1,5 +1,35 @@
 items:
   - name: "Andrew Kennedy"
+    extra: |-
+      ## Biography
+
+      > Andrew Kennedy is a Brisbane singer/songwriter. He has recently completed his debut album, Shrugging it Off, which is slated for release on Thurs Feb 8 at the Living Room, Caxton St, Brisbane..
+      >
+      > At the heart of Andrew's sound lies aggressive guitar playing and honest lyrics. Drawing material from personal experiences, his songs touch upon familiar themes like love, anger and struggle. All with a sense of authenticity that listeners can connect with.
+      >
+      > Andrew's sound is driven by diverse musical influences, generating a fusion of pop, blues and rock themes. His debut album Shrugging it Off visits sounds familiar to fans of Lior, Crowded House and John Mayer.
+      >
+      > With an uncomplicated high-energy sound, Shrugging It Off is an indie-pop reflection on the past few years of Andrew’s life.
+      >
+      > The album was recorded and produced by Andrew who also played most of the instruments.
+      >
+      > Stand out track Driftwood will be promoted as the album’s first single. With frenzied acoustic playing and sensitive arrangements, Driftwood is a touching song describing the heartache of a friendship going through a rough time.
+      >
+      > An advance taste of Driftwood and other selected tracks from Shrugging It Off is available on Andrew's MySpace page.
+      >
+      > Background:
+      >
+      > Having been exposed to music at an early age through weekly piano lessons, music often seemed more of a chore than a passion. However, things changed in high school thanks to a left-of-centre piano teacher who encouraged Andrew to be creative and find his own musical style.
+      >
+      > In 1997, Andrew commenced studies in Jazz at the Qld Conservatorium of Music. While this time helped Andrew to grow as a musician, the rigors of intense training and scrutiny stifled his creativity didn’t allow for individuality.
+      >
+      > In 1998, Andrew started an originals duo with fellow musician Mardi Lumsden called Pseudo Llama. The line-up grew to five members in 2001 and Pseudo Llama began gigging quite frequently in Brisbane. 2002 saw the band reach the semi-finals of the Qld Rock Awards, quite an achievement for an acoustic band. 2003 brought with it the recording and release of Pseudo Llama’s EP Softly Spoken Lies to a sold out audience at The Healer in Brisbane. Unfortunately, the band broke up shortly after.
+      >
+      > In the years that followed, Andrew continued to write and find his own sound. He performed and recorded with a variety of acts around Brisbane including jazz trios, duos and bands in venues all over South East Queensland. And is now on the cusp of Shrugging It Off with a new foray into the world of indie pop.
+      >
+      > Recording Shrugging It Off was a slow process that took place in the spare time between other projects. Hopes are high that listeners will receive the record with as much enthusiasm as recent audiences.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916232420id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=689)
     properties:
       - key: "Category"
         value: "Band"
@@ -15,34 +45,6 @@ items:
         value: "689"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=689"
-      - key: "Biography"
-        value: |-
-          Andrew Kennedy is a Brisbane singer/songwriter. He has recently completed his debut album, Shrugging it Off, which is slated for release on Thurs Feb 8 at the Living Room, Caxton St, Brisbane..
-
-          At the heart of Andrew's sound lies aggressive guitar playing and honest lyrics. Drawing material from personal experiences, his songs touch upon familiar themes like love, anger and struggle. All with a sense of authenticity that listeners can connect with.
-
-          Andrew's sound is driven by diverse musical influences, generating a fusion of pop, blues and rock themes. His debut album Shrugging it Off visits sounds familiar to fans of Lior, Crowded House and John Mayer.
-
-          With an uncomplicated high-energy sound, Shrugging It Off is an indie-pop reflection on the past few years of Andrew’s life.
-
-          The album was recorded and produced by Andrew who also played most of the instruments.
-
-          Stand out track Driftwood will be promoted as the album’s first single. With frenzied acoustic playing and sensitive arrangements, Driftwood is a touching song describing the heartache of a friendship going through a rough time.
-
-          An advance taste of Driftwood and other selected tracks from Shrugging It Off is available on Andrew's MySpace page.
-
-          Background:
-
-          Having been exposed to music at an early age through weekly piano lessons, music often seemed more of a chore than a passion. However, things changed in high school thanks to a left-of-centre piano teacher who encouraged Andrew to be creative and find his own musical style.
-
-          In 1997, Andrew commenced studies in Jazz at the Qld Conservatorium of Music. While this time helped Andrew to grow as a musician, the rigors of intense training and scrutiny stifled his creativity didn’t allow for individuality.
-
-          In 1998, Andrew started an originals duo with fellow musician Mardi Lumsden called Pseudo Llama. The line-up grew to five members in 2001 and Pseudo Llama began gigging quite frequently in Brisbane. 2002 saw the band reach the semi-finals of the Qld Rock Awards, quite an achievement for an acoustic band. 2003 brought with it the recording and release of Pseudo Llama’s EP Softly Spoken Lies to a sold out audience at The Healer in Brisbane. Unfortunately, the band broke up shortly after.
-
-          In the years that followed, Andrew continued to write and find his own sound. He performed and recorded with a variety of acts around Brisbane including jazz trios, duos and bands in venues all over South East Queensland. And is now on the cusp of Shrugging It Off with a new foray into the world of indie pop.
-
-          Recording Shrugging It Off was a slow process that took place in the spare time between other projects. Hopes are high that listeners will receive the record with as much enthusiasm as recent audiences.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916232420id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=689"
         extra: "Andrew_Kennedy.jpg"

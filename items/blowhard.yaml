@@ -158,6 +158,9 @@ items:
     properties:
       - key: "Band"
         value: "Blowhard"
+      - key: "Track-band"
+        value: "Blowhard"
+        extra: "7"
   - name: "Dead of Winter Festival at the Jubilee Hotel (poster)"
     properties:
       - key: "Band"

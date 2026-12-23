@@ -1,5 +1,21 @@
 items:
   - name: "PJ Weston"
+    extra: |-
+      ## Biography
+
+      > An Australian local radio station presenter recently made a comment to PJ Weston that his music reminded her of a mix between Bob Dylan and Paul Kelly – then she pointed out that that was a compliment! It is one PJ will take, as along with Neil Young and more recently Ron Sexsmith, these artists are his primary influences.
+      >
+      > PJ Weston cut his musical teeth playing drums for a rock-n-roll band back in the days when pubs in Brisbane pulsed with the sound of live local music. Before long he was singing and playing guitar and harmonica. From his apprenticeship playing late night gigs three or four nights a week, the past decade has brought studio production and the art of recording to PJ's musical palette. The result is a sound which has maturity, yet the freshness of an artist constantly learning about and from his music.
+      >
+      > Having made several records with bands such as Naked Apes and Poppa Mono over the past 15 years, last year PJ released his debut solo album. A recent review called it “Simple but not simplistic, ‘Songs About Home’ is honest, organic, and straight from the heart.”
+      >
+      > He has assembled "The Precious Few", a selection of musicians who are masters of their craft and share their passion for making music, giving his live performance the depth of instrumentation and great momentum that comes from a polished act. PJ’s years of stage experience give him a presence and confidence, which allows the band to leave the stage during the set while PJ pares it back to just him and his guitar, adding intimacy and appeal to the show.
+      >
+      > So far 2008 has seen PJ’s as yet unreleased song “Fear the Fury of a Patient Man” short listed as a finalist in the Q Song music awards.
+      >
+      > PJ Weston has a deep songbook with which to build his musical footprint - look out for the next release!
+
+      [Biography from Brispop](https://web.archive.org/web/20080728130328id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=849)
     properties:
       - key: "Category"
         value: "Band"
@@ -18,20 +34,6 @@ items:
         value: "849"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=849"
-      - key: "Biography"
-        value: |-
-          An Australian local radio station presenter recently made a comment to PJ Weston that his music reminded her of a mix between Bob Dylan and Paul Kelly – then she pointed out that that was a compliment! It is one PJ will take, as along with Neil Young and more recently Ron Sexsmith, these artists are his primary influences.
-
-          PJ Weston cut his musical teeth playing drums for a rock-n-roll band back in the days when pubs in Brisbane pulsed with the sound of live local music. Before long he was singing and playing guitar and harmonica. From his apprenticeship playing late night gigs three or four nights a week, the past decade has brought studio production and the art of recording to PJ's musical palette. The result is a sound which has maturity, yet the freshness of an artist constantly learning about and from his music.
-
-          Having made several records with bands such as Naked Apes and Poppa Mono over the past 15 years, last year PJ released his debut solo album. A recent review called it “Simple but not simplistic, ‘Songs About Home’ is honest, organic, and straight from the heart.”
-
-          He has assembled "The Precious Few", a selection of musicians who are masters of their craft and share their passion for making music, giving his live performance the depth of instrumentation and great momentum that comes from a polished act. PJ’s years of stage experience give him a presence and confidence, which allows the band to leave the stage during the set while PJ pares it back to just him and his guitar, adding intimacy and appeal to the show.
-
-          So far 2008 has seen PJ’s as yet unreleased song “Fear the Fury of a Patient Man” short listed as a finalist in the Q Song music awards.
-
-          PJ Weston has a deep songbook with which to build his musical footprint - look out for the next release!
-        extra: "Brispop biography, archived 2008-07-28"
       - key: "Release"
         value: "Songs About Home"
       - key: "Attachment-source-url"

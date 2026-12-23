@@ -1,5 +1,15 @@
 items:
   - name: "Divisions"
+    extra: |-
+      ## Biography
+
+      > “The best new band I've seen in ages” -- Kim Benzie, Dead Letter Circus
+      >
+      > A trio originating from Brisbane’s northern suburbs, Divisions are embracing of each other's largely diverse musical and cultural influences.
+      >
+      > Divisions create very melodious music which appeals to both "underground" and mainstream audiences & sub-groups. The trio started together in the later half of 2006 and have since been performing throughout Brisbane. Divisions are actively writing and demo-ing, planning to produce an EP in the coming month to follow up on their well-received single "Witching Hours".
+
+      [Biography from Brispop](https://web.archive.org/web/20080822105918id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=710)
     properties:
       - key: "Category"
         value: "Band"
@@ -25,14 +35,6 @@ items:
         value: "710"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=710"
-      - key: "Biography"
-        value: |-
-          “The best new band I've seen in ages” -- Kim Benzie, Dead Letter Circus
-
-          A trio originating from Brisbane’s northern suburbs, Divisions are embracing of each other's largely diverse musical and cultural influences.
-
-          Divisions create very melodious music which appeals to both "underground" and mainstream audiences & sub-groups. The trio started together in the later half of 2006 and have since been performing throughout Brisbane. Divisions are actively writing and demo-ing, planning to produce an EP in the coming month to follow up on their well-received single "Witching Hours".
-        extra: "Brispop biography, archived 2008-08-22"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080822105918id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=710"
         extra: "DIVISIONS 02.jpg"

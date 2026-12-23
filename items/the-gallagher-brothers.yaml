@@ -1,5 +1,21 @@
 items:
   - name: "The Gallagher Brothers"
+    extra: |-
+      ## Biography
+
+      > The Gallagher Bros - Biography
+      >
+      > Good things come to those who wait - and it’s taken years for brothers Rob and Harry Gallagher (it’s Galla-HER, by the way) to wend their separate ways around the world and back again to Brisbane, and finally unite as a song writers and performers.
+      >
+      > The born and bred Brissie boys, who are the two youngest in family of eight, grew up in a household under the influences of the pop-rock favourites of their older siblings: Neil Young, Bob Dylan, David Bowie, Elvis Costello, the Beatles, the Kinks, and more. Although they both started song writing, individually, during their high school years, they were separated by geography (travelling interstate and abroad) and independent musical pursuits.
+      >
+      > But in a defining moment, each already seasoned and broadly versed in their craft, they found joining forces exponentially increased their writing and performing strength. Rob’s self-trained style, honed through years of song writing and playing with local and Sydney bands, shines through in the simplicity of traditional cords and melodies. While Harry, who was shown a few chords at a young age by one of his older brother’s friends, creates intricate guitar riffs and soaring vocal lines. Together, they have something truly special.
+      >
+      > In January 2005 the boys lost their “studio virginity” to Rockinghorse (Byron Bay). Five tunes were offered as guinea pigs for their debut Ep and the result was more than encouraging. In late 2006 / early 2007 they teamed up with local engineer, Marty Brown at Broadcaster studio in Brisbane, to record their second Ep – The Table. Along with good friends and talented musicians Peter Kenny (guitar), Oliver Hall (bass) and Jeff Hahn (Drums), The Gallagher Brothers have played a string of successful shows in Brisbane and Sydney. The Table is due for release in March 2007 with a much awaited LP earmarked for the end of the year.
+      >
+      > The Gallagher Bros’s music brings the traditional elements of harmonic and melodic pop with a vocally-charged twist on today's sounds. They reveal a vocal unity only brothers can harness, yet their vibrant sound is clearly created by two individuals who bring their own unique ideas to the table. Their growing collection of impressive songs has the ability to hijack emotions and stand the test of time. They’re future classics from a combination of two undeniably pure talents…
+
+      [Biography from Brispop](https://web.archive.org/web/20080804095659id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=427)
     properties:
       - key: "Category"
         value: "Band"
@@ -18,7 +34,7 @@ items:
       - key: "Member"
         value: "Pete Kenny"
         extra: "Guitar"
-      - key: "Member"
+      - key: "Contributor"
         value: "Christian Sargeant"
         extra: "Drums"
       - key: "Management"
@@ -33,20 +49,6 @@ items:
         value: "427"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=427"
-      - key: "Biography"
-        value: |-
-          The Gallagher Bros - Biography
-
-          Good things come to those who wait - and it’s taken years for brothers Rob and Harry Gallagher (it’s Galla-HER, by the way) to wend their separate ways around the world and back again to Brisbane, and finally unite as a song writers and performers.
-
-          The born and bred Brissie boys, who are the two youngest in family of eight, grew up in a household under the influences of the pop-rock favourites of their older siblings: Neil Young, Bob Dylan, David Bowie, Elvis Costello, the Beatles, the Kinks, and more. Although they both started song writing, individually, during their high school years, they were separated by geography (travelling interstate and abroad) and independent musical pursuits.
-
-          But in a defining moment, each already seasoned and broadly versed in their craft, they found joining forces exponentially increased their writing and performing strength. Rob’s self-trained style, honed through years of song writing and playing with local and Sydney bands, shines through in the simplicity of traditional cords and melodies. While Harry, who was shown a few chords at a young age by one of his older brother’s friends, creates intricate guitar riffs and soaring vocal lines. Together, they have something truly special.
-
-          In January 2005 the boys lost their “studio virginity” to Rockinghorse (Byron Bay). Five tunes were offered as guinea pigs for their debut Ep and the result was more than encouraging. In late 2006 / early 2007 they teamed up with local engineer, Marty Brown at Broadcaster studio in Brisbane, to record their second Ep – The Table. Along with good friends and talented musicians Peter Kenny (guitar), Oliver Hall (bass) and Jeff Hahn (Drums), The Gallagher Brothers have played a string of successful shows in Brisbane and Sydney. The Table is due for release in March 2007 with a much awaited LP earmarked for the end of the year.
-
-          The Gallagher Bros’s music brings the traditional elements of harmonic and melodic pop with a vocally-charged twist on today's sounds. They reveal a vocal unity only brothers can harness, yet their vibrant sound is clearly created by two individuals who bring their own unique ideas to the table. Their growing collection of impressive songs has the ability to hijack emotions and stand the test of time. They’re future classics from a combination of two undeniably pure talents…
-        extra: "Brispop biography, archived 2008-08-04"
       - key: "Release"
         value: "The Gallagher Brothers (The Gallagher Brothers, Brispop release 539)"
       - key: "Release"

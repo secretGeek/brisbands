@@ -1,6 +1,17 @@
 items:
   - name: "Disgraceland"
-    extra: "Country band."
+    extra: |-
+      Country band.
+
+      ## Biography
+
+      > Disgraceland formed on the 16th August 1993, on the anniversary of Elvis’ death. The core songwriters, Kym Watling and Steven “Coojee” Timms, were joined by Michael Hiron (Riptides/Pineapples from the Dawn of Time), Tony von Wieldt (Lovs e Blur) and John Willsteed (GoBetweens/Apartments). Their songs told of tragic but ordinary human themes set to a country backdrop, stories of loves lost or misplaced, dark moments of confession - a soundtrack to the tender and sore spots of the heart.
+      >
+      > The band played for a year or so before members ventured down different avenues. Regrouping in 1998, they released an acclaimed independent album 'The Thundering Skies of Disgraceland', receiving a four star review in Rolling Stone Magazine. Sadly and without warning, drummer Michael Hiron passed away in 2001. The band members, stunned and at a loss, returned dazed to their other worlds.
+      >
+      > With a wealth of musical history behind and between them, Disgraceland returned to performance recently as a four piece, to make the most of their regard for one another and taking nothing for granted. The current line up features Kym Watling (vocals, acoustic guitar, fiddle and banjo), Coojee Timms (vocals, drums), Tony Von Wieldt (guitar, lapsteel) and John Willsteed (bass). Willsteed's shed has been the place to revisit some old songs and wrestle some new till they squeal for mercy. An increasing catalogue of songs suggests that a second album release is not far away.
+
+      [Biography from Brispop](https://web.archive.org/web/20080803174729id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=845)
     properties:
       - key: "Category"
         value: "Band"
@@ -44,14 +55,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=299"
         extra: "Live Photos: Disgraceland @ Livespark, 15 July 2007"
-      - key: "Biography"
-        value: |-
-          Disgraceland formed on the 16th August 1993, on the anniversary of Elvis’ death. The core songwriters, Kym Watling and Steven “Coojee” Timms, were joined by Michael Hiron (Riptides/Pineapples from the Dawn of Time), Tony von Wieldt (Lovs e Blur) and John Willsteed (GoBetweens/Apartments). Their songs told of tragic but ordinary human themes set to a country backdrop, stories of loves lost or misplaced, dark moments of confession - a soundtrack to the tender and sore spots of the heart.
-
-          The band played for a year or so before members ventured down different avenues. Regrouping in 1998, they released an acclaimed independent album 'The Thundering Skies of Disgraceland', receiving a four star review in Rolling Stone Magazine. Sadly and without warning, drummer Michael Hiron passed away in 2001. The band members, stunned and at a loss, returned dazed to their other worlds.
-
-          With a wealth of musical history behind and between them, Disgraceland returned to performance recently as a four piece, to make the most of their regard for one another and taking nothing for granted. The current line up features Kym Watling (vocals, acoustic guitar, fiddle and banjo), Coojee Timms (vocals, drums), Tony Von Wieldt (guitar, lapsteel) and John Willsteed (bass). Willsteed's shed has been the place to revisit some old songs and wrestle some new till they squeal for mercy. An increasing catalogue of songs suggests that a second album release is not far away.
-        extra: "Brispop biography, archived 2008-08-03"
       - key: "Release"
         value: "The Thundering Skies of Disgraceland"
       - key: "Attachment-source-url"

@@ -1,5 +1,15 @@
 items:
   - name: "The Buzzeddie Family"
+    extra: |-
+      ## Biography
+
+      > Dave and Ryan formed The Buzzeddie Family in the mid nineties to explore their shared passion for songwriting and original live music.
+      >
+      > Playing largly as a rock band since the late nineties, 2003 witnessed some Buzzeddie revisionism and a return to the bands acoustic roots.
+      >
+      > Musically a vibey blend of melodic rock/pop with a dash of jazz and blues, they've released several demo/EPs and played across Brisbane and Melbourne.
+
+      [Biography from Brispop](https://web.archive.org/web/20080724034119id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=248)
     properties:
       - key: "Category"
         value: "Band"
@@ -18,14 +28,6 @@ items:
         value: "248"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=248"
-      - key: "Biography"
-        value: |-
-          Dave and Ryan formed The Buzzeddie Family in the mid nineties to explore their shared passion for songwriting and original live music.
-
-          Playing largly as a rock band since the late nineties, 2003 witnessed some Buzzeddie revisionism and a return to the bands acoustic roots.
-
-          Musically a vibey blend of melodic rock/pop with a dash of jazz and blues, they've released several demo/EPs and played across Brisbane and Melbourne.
-        extra: "Brispop biography, archived 2008-07-24"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080724034119id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=248"
         extra: "2004buzzeddie150250.jpg"

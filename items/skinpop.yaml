@@ -1,6 +1,21 @@
 items:
   - name: "Skinpop"
-    extra: "Pop band."
+    extra: |-
+      Pop band.
+
+      ## Biography
+
+      > skin: outer covering usually animal or vegetable pop: unexpected explosive sound
+      >
+      > Skinpop mixes lust with imagination, love with meaning, hot wet summers, a little self abuse and long energetic nights to create their provocative edgy sound.
+      >
+      > Skinpop capture raw moments, weave melody through anxious soundscapes and leave the most prudish in a state of arousal.
+      >
+      > Skinpop is the love child of boi and eSKae who have performed as an acoustic duo until now.
+      >
+      > Performances and supports: Big Day Out 2000, Noosa Film Festival, Valley Fiesta, Ausmusic Week '99, Hanson, Roachford, Renee Geyer, Yothu Yindi, Mental As Anything and IOTA.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919033931id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=38)
     properties:
       - key: "Category"
         value: "Band"
@@ -24,18 +39,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=231"
         extra: "Livid 2002 (Brisbane) Part One"
-      - key: "Biography"
-        value: |-
-          skin: outer covering usually animal or vegetable pop: unexpected explosive sound
-
-          Skinpop mixes lust with imagination, love with meaning, hot wet summers, a little self abuse and long energetic nights to create their provocative edgy sound.
-
-          Skinpop capture raw moments, weave melody through anxious soundscapes and leave the most prudish in a state of arousal.
-
-          Skinpop is the love child of boi and eSKae who have performed as an acoustic duo until now.
-
-          Performances and supports: Big Day Out 2000, Noosa Film Festival, Valley Fiesta, Ausmusic Week '99, Hanson, Roachford, Renee Geyer, Yothu Yindi, Mental As Anything and IOTA.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "Skinpop (self-titled EP)"
       - key: "Attachment-source-url"

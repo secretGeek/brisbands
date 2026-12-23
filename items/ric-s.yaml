@@ -19,6 +19,10 @@ items:
       - key: "Source-url"
         value: "https://turnitupto10.blogspot.com/2008/11/nintynine.html"
         extra: "a gig post naming this venue"
+  - name: "Cow at Ric's, 2006-03-26 (flyer)"
+    properties:
+      - key: "Venue"
+        value: "Ric's"
   - name: "Extrafoxx at Ric's (2009-08-29)"
     properties:
       - key: "Venue"

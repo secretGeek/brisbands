@@ -1,6 +1,19 @@
 items:
   - name: "The Internalists"
-    extra: "Rock band."
+    extra: |-
+      Rock band.
+
+      ## Biography
+
+      > The Internalists skirt the fringes of pop, landing somewhere on the eloquent side of rock. Since forming in 2007 out of the remnants of Charley Horse, they've quickly built a solid fan base, playing regularly at Brisbane's favourite venues, including Rics, the Troubadour and the Zoo.
+      >
+      > Songwriter John Meyer's influences range from Neil Finn to Axl Rose and everything in between, but the Internalists sound has recently evolved to sit somewhere in the alternative rock milieu, with echoes of Split Enz, Silverchair, Something for Kate, Muse and the Killers.
+      >
+      > The band will be recording their debut EP in 2008.
+      >
+      > John is also currently recording a solo project at Zero Interference studios; a release is scheduled for September 2008. See www.myspace.com/johnmeyermusic
+
+      [Biography from Brispop](https://web.archive.org/web/20080719183114id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=850)
     properties:
       - key: "Category"
         value: "Band"
@@ -31,16 +44,6 @@ items:
         value: "850"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=850"
-      - key: "Biography"
-        value: |-
-          The Internalists skirt the fringes of pop, landing somewhere on the eloquent side of rock. Since forming in 2007 out of the remnants of Charley Horse, they've quickly built a solid fan base, playing regularly at Brisbane's favourite venues, including Rics, the Troubadour and the Zoo.
-
-          Songwriter John Meyer's influences range from Neil Finn to Axl Rose and everything in between, but the Internalists sound has recently evolved to sit somewhere in the alternative rock milieu, with echoes of Split Enz, Silverchair, Something for Kate, Muse and the Killers.
-
-          The band will be recording their debut EP in 2008.
-
-          John is also currently recording a solo project at Zero Interference studios; a release is scheduled for September 2008. See www.myspace.com/johnmeyermusic
-        extra: "Brispop biography, archived 2008-07-19"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080719183114id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=850"
         extra: "internalists pic brispop.jpg"

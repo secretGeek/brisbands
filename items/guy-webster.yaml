@@ -1,5 +1,25 @@
 items:
   - name: "Guy Webster"
+    extra: |-
+      ## Biography
+
+      > They say the Phoenix rises out of the ashes to live again.
+      >
+      > Brisbane has one such Phoenix, and he goes by the name of Guy Webster.
+      >
+      > He has had many former incarnations including, The Fabulous Nobodies, the Guy Webster Quartet and of course Broken Head (with Ben Ely and Skritch) whose debut album Locarno was released in 2000.
+      >
+      > As one of Brisbane’s most accomplished and respected musicians Webster has recently supported george and Powderfinger. These shows debuted material from his newly released self-titled ep with fantastic responses from critics and audiences alike.
+      >
+      > “While anyone who has seen Webster on stage knows he is a fine singer, this really captures it on record for the first time, a simple, slow-building groove that leaves plenty of room for that soulful voice to soar above.” Noel Mengel – Courier Mail
+      >
+      > “Solo singer/songwriters on the Brisbane circuit are in short supply, and very few seem to possess the passion, beauty and romantic sentiment of a talent such as Guy Webster.” www.ozmusicproject.net
+      >
+      > Guy Webster will draw you into a personal world of melancholy and reflection with his gloriously smooth voice, silence the room, then leave you haunted by the dream-like beauty in his words.
+      >
+      > Prepare to be swept away with…Guy Webster.
+
+      [Biography from Brispop](https://web.archive.org/web/20080803174154id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=193)
     properties:
       - key: "Category"
         value: "Band"
@@ -13,24 +33,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=194"
         extra: "Ric's Unplugged Gigs March, April 2002"
-      - key: "Biography"
-        value: |-
-          They say the Phoenix rises out of the ashes to live again.
-
-          Brisbane has one such Phoenix, and he goes by the name of Guy Webster.
-
-          He has had many former incarnations including, The Fabulous Nobodies, the Guy Webster Quartet and of course Broken Head (with Ben Ely and Skritch) whose debut album Locarno was released in 2000.
-
-          As one of Brisbane’s most accomplished and respected musicians Webster has recently supported george and Powderfinger. These shows debuted material from his newly released self-titled ep with fantastic responses from critics and audiences alike.
-
-          “While anyone who has seen Webster on stage knows he is a fine singer, this really captures it on record for the first time, a simple, slow-building groove that leaves plenty of room for that soulful voice to soar above.” Noel Mengel – Courier Mail
-
-          “Solo singer/songwriters on the Brisbane circuit are in short supply, and very few seem to possess the passion, beauty and romantic sentiment of a talent such as Guy Webster.” www.ozmusicproject.net
-
-          Guy Webster will draw you into a personal world of melancholy and reflection with his gloriously smooth voice, silence the room, then leave you haunted by the dream-like beauty in his words.
-
-          Prepare to be swept away with…Guy Webster.
-        extra: "Brispop biography, archived 2008-08-03"
       - key: "Release"
         value: "Guy Webster (Guy Webster, Brispop release 254)"
       - key: "Attachment-source-url"

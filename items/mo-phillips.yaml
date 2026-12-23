@@ -1,5 +1,17 @@
 items:
   - name: "Mo Phillips"
+    extra: |-
+      ## Biography
+
+      > I've been writing songs for some time now. With all kinds of folks in all kinds of places on all sorts of instruments.
+      >
+      > My woman, she's Aussie. I'm her Yankee man. We brought our boy to Brisbane from Portland, Oregon, which, incidentally, is a righteous town. But lots o' rain....
+      >
+      > The best way to describe my music is by sound. So... www.mophillips.com or www.myspace.com/mophillips.
+      >
+      > Many Blessings Good People. It is lovely to be in this lovely town.
+
+      [Biography from Brispop](https://web.archive.org/web/20080731131748id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=622)
     properties:
       - key: "Category"
         value: "Band"
@@ -16,16 +28,6 @@ items:
         value: "622"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=622"
-      - key: "Biography"
-        value: |-
-          I've been writing songs for some time now. With all kinds of folks in all kinds of places on all sorts of instruments.
-
-          My woman, she's Aussie. I'm her Yankee man. We brought our boy to Brisbane from Portland, Oregon, which, incidentally, is a righteous town. But lots o' rain....
-
-          The best way to describe my music is by sound. So... www.mophillips.com or www.myspace.com/mophillips.
-
-          Many Blessings Good People. It is lovely to be in this lovely town.
-        extra: "Brispop biography, archived 2008-07-31"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080731131748id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=622"
         extra: "IMG_0110.JPG"

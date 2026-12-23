@@ -1,5 +1,15 @@
 items:
   - name: "Megan Shorey"
+    extra: |-
+      ## Biography
+
+      > From the foundations of theatre and classical training, Megan Shorey’s ‘powerful, full-bodied voice’ (time out, 2005) has carved a raw and uncensored path to the newly defined world of Contemporary Cabaret. Megan is no delicate answer to Australian female song-writing, but rather an unequalled performer of the highest vocal quality, skilfully wrapping some of life’s hardest questions in one of the most passionate sounds you’re likely to hear for a long time.
+      >
+      > Programming for 2005/2006 gives evidence of this performers calibre, with residencies and shows (The Lab Bar, The Atrium, The Brisbane Powerhouse, The Spark Bar), Local Festivals (Brisbane Festival, Brisbane Cabaret Festival, Racecourse Rd Festival, Queensland Music Festival), National Festivals (MusiCairns, Uptempo, Melbourne Fringe Festival, Festival Cairns) National Performing Arts Market Showcases (Australian International Music Market, Australian Performing Arts Market) and International shows (Noorderzon Festival – Netherlands, The Edinburgh Fringe Festival - UK) and Touring (Romania, New Zealand and UK, Ireland and Spain) on the agenda.
+      >
+      > Megan’s raw, live EP titled The Live Session, was released at the Cairns leg of her first Nth Qld tour in 2004 (touring again in 2005 with the Megan Shorey Band), with title tracks gaining airplay on Hot FM, 4CA, 4zzz and ABC national, and subsequent interviews being aired on ABC National, Hot FM and 4ZZZ.
+
+      [Biography from Brispop](https://web.archive.org/web/20080724030617id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=660)
     properties:
       - key: "Category"
         value: "Band"
@@ -26,14 +36,6 @@ items:
         value: "660"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=660"
-      - key: "Biography"
-        value: |-
-          From the foundations of theatre and classical training, Megan Shorey’s ‘powerful, full-bodied voice’ (time out, 2005) has carved a raw and uncensored path to the newly defined world of Contemporary Cabaret. Megan is no delicate answer to Australian female song-writing, but rather an unequalled performer of the highest vocal quality, skilfully wrapping some of life’s hardest questions in one of the most passionate sounds you’re likely to hear for a long time.
-
-          Programming for 2005/2006 gives evidence of this performers calibre, with residencies and shows (The Lab Bar, The Atrium, The Brisbane Powerhouse, The Spark Bar), Local Festivals (Brisbane Festival, Brisbane Cabaret Festival, Racecourse Rd Festival, Queensland Music Festival), National Festivals (MusiCairns, Uptempo, Melbourne Fringe Festival, Festival Cairns) National Performing Arts Market Showcases (Australian International Music Market, Australian Performing Arts Market) and International shows (Noorderzon Festival – Netherlands, The Edinburgh Fringe Festival - UK) and Touring (Romania, New Zealand and UK, Ireland and Spain) on the agenda.
-
-          Megan’s raw, live EP titled The Live Session, was released at the Cairns leg of her first Nth Qld tour in 2004 (touring again in 2005 with the Megan Shorey Band), with title tracks gaining airplay on Hot FM, 4CA, 4zzz and ABC national, and subsequent interviews being aired on ABC National, Hot FM and 4ZZZ.
-        extra: "Brispop biography, archived 2008-07-24"
       - key: "Release"
         value: "The Live Session"
       - key: "Attachment-source-url"

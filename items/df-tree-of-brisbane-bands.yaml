@@ -1,16 +1,21 @@
 items:
   - name: "DF tree of Brisbane bands"
+    extra: "DF Hannah (David Hannah) created and maintained this amazing \"Family Tree\" of Brisbane Bands."
     properties:
       - key: "Category"
         value: "Source"
       - key: "Source-site"
-        value: "dj glad rappa"
+        value: "https://gladrappa.wordpress.com/"
       - key: "Attachment"
         value: "df_family_tree_original.jpg"
       - key: "Attachment-source"
         value: "The Spring Hill Clubhouse, Australian Rolling Stone, October 1996"
       - key: "Published-in"
         value: "Cuszine"
+      - key: "Source"
+        value: "https://www.musiciscrap.com/davemccormack/press.html"
+      - key: "Creator"
+        value: "David Hannah"
   - name: "1981 (band)"
     properties:
       - key: "Source"

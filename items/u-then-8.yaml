@@ -1,5 +1,29 @@
 items:
   - name: "u-then 8"
+    extra: |-
+      ## Biography
+
+      > Having supported the likes of Skunk Anansie and K’s Choice and local heroes like Powderfinger and Frenzal Rhomb with his previous band ‘Animal Boy’, Lead Vocalist Ian Pool was gaining a solid reputation with airplay on both JJJ and Rage for the song Nicotine. With the demise of that band Ian has now brought to life a new project - U-THEN8.
+      >
+      > The band now comprises of Ian on vocals, Ollie J on guitars and jumping into the U-then8 world are newcomers Jared, Luke and Dave. The new guys hail from the ashes of former Queensland High School Rock Awards Winners ‘Concubine’ who won the award in 1988, the year after Sunk Loto.
+      >
+      > Now with the line up complete and a with a fresh outlook, the guys bring you their debut single Liar (a). An emotive journey born from a dark period in Ian’s life.
+      >
+      > "It’s awesome for me personally that something so good could come from something so horrible," says Ian.
+      >
+      > The single was produced and recorded by Caleb James (Rhubarb, Leo Nine etc.) One of Brisbane’s most successful producers, who heard the song and just had to record it.
+      >
+      > A dark blend of subtlety and angst, the music is highlighted by the unique and haunting vocals and hypnotic rhythms that make up their sound.
+      >
+      > The combination of accoustica and electronica give U-THEN8 it’s individuality.
+      >
+      > Live, the band is spellbinding and spontaneous, energetically telling their stories from a cynical and witty perspective.
+      >
+      > From the clever anti-drug / anti-death message of ‘Grey Matters...Indeed’ to the dry wit and anti everything song - Liar (a) the band aren’t shy of speaking their mind on any topic. (hence the name)
+      >
+      > Independent Praise "Ian sounds like the result of a cloning of Nick Cave and Alanis Morrisette- Bizarre"
+
+      [Biography from Brispop](https://web.archive.org/web/20090914012054id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=165)
     properties:
       - key: "Category"
         value: "Band"
@@ -20,28 +44,6 @@ items:
         value: "165"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=165"
-      - key: "Biography"
-        value: |-
-          Having supported the likes of Skunk Anansie and K’s Choice and local heroes like Powderfinger and Frenzal Rhomb with his previous band ‘Animal Boy’, Lead Vocalist Ian Pool was gaining a solid reputation with airplay on both JJJ and Rage for the song Nicotine. With the demise of that band Ian has now brought to life a new project - U-THEN8.
-
-          The band now comprises of Ian on vocals, Ollie J on guitars and jumping into the U-then8 world are newcomers Jared, Luke and Dave. The new guys hail from the ashes of former Queensland High School Rock Awards Winners ‘Concubine’ who won the award in 1988, the year after Sunk Loto.
-
-          Now with the line up complete and a with a fresh outlook, the guys bring you their debut single Liar (a). An emotive journey born from a dark period in Ian’s life.
-
-          "It’s awesome for me personally that something so good could come from something so horrible," says Ian.
-
-          The single was produced and recorded by Caleb James (Rhubarb, Leo Nine etc.) One of Brisbane’s most successful producers, who heard the song and just had to record it.
-
-          A dark blend of subtlety and angst, the music is highlighted by the unique and haunting vocals and hypnotic rhythms that make up their sound.
-
-          The combination of accoustica and electronica give U-THEN8 it’s individuality.
-
-          Live, the band is spellbinding and spontaneous, energetically telling their stories from a cynical and witty perspective.
-
-          From the clever anti-drug / anti-death message of ‘Grey Matters...Indeed’ to the dry wit and anti everything song - Liar (a) the band aren’t shy of speaking their mind on any topic. (hence the name)
-
-          Independent Praise "Ian sounds like the result of a cloning of Nick Cave and Alanis Morrisette- Bizarre"
-        extra: "Brispop biography, archived 2009-09-14"
       - key: "Release"
         value: "Demo (u-then 8)"
       - key: "Release"

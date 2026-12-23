@@ -1,5 +1,17 @@
 items:
   - name: "The Incredible Strand"
+    extra: |-
+      ## Biography
+
+      > Do you know that industrial wasteland near the Brisbane airport? Its called Pinkenbah. That's where it was dreamed up. The Incredible Strand.
+      >
+      > It started out as a weird fusion of Franz Ferdinand and The Saints. Clever lyrics and killer riffs. "You're like a complicated math's equation" they sang on I Really Wanna Be Your Man. Rusty (from You Am I) who runs Reverberation put out the first single. Then it was on to Black Box Studios. Over summer they've cut ten songs for their debut album The Name Of This Band Is The Incredible Strand, which will be out in March 2007.
+      >
+      > They received masses of airplay when they sent a burn of their first single You Broke My Heart At The Big Day Out to radio. Next came a cool clip shot by the good folk at Square Eyed, and another for the upcoming radio single, The Girl Who Wants To Be With The Girls. The band have signed to Supa Fury and will be distributed via Modern Music/Sony BMG. Recently The Girl With The Sun In Her Hair featured on surfing champ Kelly Slater's new DVD, Letting Go.
+      >
+      > From the outset it was bass, drums and two guitars. You can call 'em Sean, Jeff, Derek and Scott. The classic line-up. The rest is around the corner ...
+
+      [Biography from Brispop](https://web.archive.org/web/20071024212106id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=788)
     properties:
       - key: "Category"
         value: "Band"
@@ -27,16 +39,6 @@ items:
         value: "788"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=788"
-      - key: "Biography"
-        value: |-
-          Do you know that industrial wasteland near the Brisbane airport? Its called Pinkenbah. That's where it was dreamed up. The Incredible Strand.
-
-          It started out as a weird fusion of Franz Ferdinand and The Saints. Clever lyrics and killer riffs. "You're like a complicated math's equation" they sang on I Really Wanna Be Your Man. Rusty (from You Am I) who runs Reverberation put out the first single. Then it was on to Black Box Studios. Over summer they've cut ten songs for their debut album The Name Of This Band Is The Incredible Strand, which will be out in March 2007.
-
-          They received masses of airplay when they sent a burn of their first single You Broke My Heart At The Big Day Out to radio. Next came a cool clip shot by the good folk at Square Eyed, and another for the upcoming radio single, The Girl Who Wants To Be With The Girls. The band have signed to Supa Fury and will be distributed via Modern Music/Sony BMG. Recently The Girl With The Sun In Her Hair featured on surfing champ Kelly Slater's new DVD, Letting Go.
-
-          From the outset it was bass, drums and two guitars. You can call 'em Sean, Jeff, Derek and Scott. The classic line-up. The rest is around the corner ...
-        extra: "Brispop biography, archived 2007-10-24"
       - key: "Release"
         value: "'You Broke My Heart At The Big Day Out'"
       - key: "Release"

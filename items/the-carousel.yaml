@@ -1,5 +1,25 @@
 items:
   - name: "The Carousel"
+    extra: |-
+      ## Biography
+
+      > Quietly Building an Empire is the second EP from Brisbane four piece The Carousel. The follow up comes just 18 months after their debut but makes the kind of artistic leap that some groups wait ten years for.
+      >
+      > The Carousel’s growing love of the recording studio and depth of songwriting is immediately evident. These factors and the band’s rapidly expanding sonic palette are captured perfectly by producer Caleb James (Leo 9, Rhubarb).
+      >
+      > Forming late in 1997 they released their debut EP If You’ve Been Waiting… in October 1999 causing a very minor fuss in the local Brisbane music press.
+      >
+      > One writer enthused, ‘I could imagine [The Carousel’s ‘Driving Song’] playing on a car stereo compilation tape sandwiched between Go-Betweens’ Streets of Your Town and Triffids’ Wide Open Road’. (Rave Magazine, #401 October 20 1999)
+      >
+      > The Carousel have continued to generate positive reviews, with Half a Cow naming Quiety Building an Empire as demo of the week, saying that "The Umbra and the Penumbra is the best song we've heard in ages".
+      >
+      > The Carousel officially released Quietly Building an Empire with a sold out launch gig at The Healer on Sat 5th May, 2001. The E.P. is distributed in Australia by Pure Pop and in America through Not Lame.
+      >
+      > The band have continued to push their own musical direction expanding upon their love of great melodies and at times a burning desire to make one hell of a racket.
+      >
+      > Members of The Carousel will spend the rest of 2002 writing and demoing new material, and travelling.
+
+      [Biography from Brispop](https://web.archive.org/web/20080822052850id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=8)
     properties:
       - key: "Category"
         value: "Band"
@@ -34,24 +54,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=2"
         extra: "Carousel - If You've Been Waiting"
-      - key: "Biography"
-        value: |-
-          Quietly Building an Empire is the second EP from Brisbane four piece The Carousel. The follow up comes just 18 months after their debut but makes the kind of artistic leap that some groups wait ten years for.
-
-          The Carousel’s growing love of the recording studio and depth of songwriting is immediately evident. These factors and the band’s rapidly expanding sonic palette are captured perfectly by producer Caleb James (Leo 9, Rhubarb).
-
-          Forming late in 1997 they released their debut EP If You’ve Been Waiting… in October 1999 causing a very minor fuss in the local Brisbane music press.
-
-          One writer enthused, ‘I could imagine [The Carousel’s ‘Driving Song’] playing on a car stereo compilation tape sandwiched between Go-Betweens’ Streets of Your Town and Triffids’ Wide Open Road’. (Rave Magazine, #401 October 20 1999)
-
-          The Carousel have continued to generate positive reviews, with Half a Cow naming Quiety Building an Empire as demo of the week, saying that "The Umbra and the Penumbra is the best song we've heard in ages".
-
-          The Carousel officially released Quietly Building an Empire with a sold out launch gig at The Healer on Sat 5th May, 2001. The E.P. is distributed in Australia by Pure Pop and in America through Not Lame.
-
-          The band have continued to push their own musical direction expanding upon their love of great melodies and at times a burning desire to make one hell of a racket.
-
-          Members of The Carousel will spend the rest of 2002 writing and demoing new material, and travelling.
-        extra: "Brispop biography, archived 2008-08-22"
       - key: "Release"
         value: "If You've Been Waiting..."
       - key: "Release"

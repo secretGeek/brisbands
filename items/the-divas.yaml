@@ -1,5 +1,11 @@
 items:
   - name: "The Divas"
+    extra: |-
+      ## Biography
+
+      > The Divas is the vehicle of Damion Young who has dabbled in and out of music for over a decade. Young's own range of styles coupled with his encouragement of the players' individual styles makes The Divas a band which is confident to cross any genre. Their latest release, Goodnight All You Divas, showcases songs ranging from bluesy, rocking tunes to smokey, cocktail lounge numbers.
+
+      [Biography from Brispop](https://web.archive.org/web/20080821130133id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=88)
     properties:
       - key: "Category"
         value: "Band"
@@ -22,9 +28,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=151"
         extra: "Parkland, The Kents & The Divas @ Ja-Ja's, 12 December 2001"
-      - key: "Biography"
-        value: "The Divas is the vehicle of Damion Young who has dabbled in and out of music for over a decade. Young's own range of styles coupled with his encouragement of the players' individual styles makes The Divas a band which is confident to cross any genre. Their latest release, Goodnight All You Divas, showcases songs ranging from bluesy, rocking tunes to smokey, cocktail lounge numbers."
-        extra: "Brispop biography, archived 2008-08-21"
       - key: "Release"
         value: "Tiger bees"
       - key: "Release"

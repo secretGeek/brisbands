@@ -1,5 +1,17 @@
 items:
   - name: "Palo Alto"
+    extra: |-
+      ## Biography
+
+      > Palo Alto are currently based on the North Coast of NSW around the Lismore / Byron area.
+      >
+      > To date, Palo Alto have released one EP (Everything's Under Control), independently with distribution through MGM records. The single, "The World Doesn't Amaze Me Anymore", recieved airplay on numerous radio stations including Triple J. After being acclaimed by Richard Kingsmill, Palo Alto performed a "live at the wireless" performance on The Kings "Aus Music Show" in October 2000.
+      >
+      > While in Sydney the band also played as part of the Pacific Circle Music Expo as part of the "Free For All" gig at the Hordern Pavillon. Previous to this Palo Alto were also invited to represent the North Coast area at the "Kiss My WAMI" festival in Western Australia which was co-sponsered by NCEIA, (North Coast Entertainment Industry Association).
+      >
+      > Palo Alto have yet to do much touring, focusing more attention in the recording arena in the attempt to secure a recording deal. You can be sure however, that you will catch them playing near in the not to distant future.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919025517id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=137)
     properties:
       - key: "Category"
         value: "Band"
@@ -26,16 +38,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=97"
         extra: "Palo Alto - Everything's Under Control"
-      - key: "Biography"
-        value: |-
-          Palo Alto are currently based on the North Coast of NSW around the Lismore / Byron area.
-
-          To date, Palo Alto have released one EP (Everything's Under Control), independently with distribution through MGM records. The single, "The World Doesn't Amaze Me Anymore", recieved airplay on numerous radio stations including Triple J. After being acclaimed by Richard Kingsmill, Palo Alto performed a "live at the wireless" performance on The Kings "Aus Music Show" in October 2000.
-
-          While in Sydney the band also played as part of the Pacific Circle Music Expo as part of the "Free For All" gig at the Hordern Pavillon. Previous to this Palo Alto were also invited to represent the North Coast area at the "Kiss My WAMI" festival in Western Australia which was co-sponsered by NCEIA, (North Coast Entertainment Industry Association).
-
-          Palo Alto have yet to do much touring, focusing more attention in the recording arena in the attempt to secure a recording deal. You can be sure however, that you will catch them playing near in the not to distant future.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "Everything's Under Control (E.P.)"
       - key: "Attachment-source-url"

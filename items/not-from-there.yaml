@@ -152,8 +152,12 @@ items:
         value: "Not From There"
   - name: "Fuck The White Race"
     properties:
-      - key: "Band"
+      - key: "Track-band"
         value: "Not From There"
+        extra: "5"
+      - key: "Track-band"
+        value: "Not From There"
+        extra: "15"
   - name: "Juanita's Cocktail Party (Not From There EP)"
     properties:
       - key: "Band"

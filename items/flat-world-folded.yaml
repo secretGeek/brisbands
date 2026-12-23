@@ -1,5 +1,23 @@
 items:
   - name: "Flat World Folded"
+    extra: |-
+      ## Biography
+
+      > With Squipplepippy disbanding in early 2003, the itchy feet of some members soon began to kick the tyres on a new project. Flat World Folded takes the best parts of the 'pippy sound but now, thankfully, incorporates a 'voice of restraint' in Ex-Adlerseri guitarist Dave Moorhead.
+      >
+      > Moorhead says its been a tough job but is confident he's got control of Squipplepippy's tendency to bust out shlocky 80s cheese-metal. "Yeah, Dan (Timmermans - lead guitar) is a fool, man. I just bring a Tazer to practice and zap him whenever he gets that 'guitar solo time' glint in his eyes! Its great dude, he just cowers in the corner wetting himself!", he says.
+      >
+      > Timmermans certainly seems a broken man. "Dave's been good to me - he's shown me my errors and faults and everything's so clear now. I've cut the tendons in my pinky and ring fingers so even if I get the urge I won't be able to solo very well. It'll just be messy noise, which I understand is what a modern guitar solo should sound like", says Timmermans.
+      >
+      > He continues, "I need to apologise to everyone who suffered me in the past. It was bad enough that I couldn't get over Def Leppard, but I had to do it so publicly. I am so so very sorry."
+      >
+      > Drummer Martin Barnes is very happy with the new band. "I love it! With Dan getting chastised all the time the focus is off of me. They don't make those stupid 'Martin's the Fury' jokes anymore and with Dan's metal-lust out the window this band stands a good chance of finally paying off and getting me a girlfriend. I've put a lot of time into this band, y'know."
+      >
+      > Bassist Peter Graham admits his old band's sound was not all Timmermans' fault. "I was always playing Devil's Advocate. We'd probably have steered clear of all that embarrassing cheese crap if I hadn't kept encouraging Dan. We could have made more money but it was just so funny. It was interesting in the way a car wreck is interesting. Sure, I love rocking out as much as anyone but it was getting ridiculous."
+      >
+      > So, if you like simple, smartly-written indie-rock as well as the breaking of a man's spirit get along to a Flat World Folded gig near you.
+
+      [Biography from Brispop](https://web.archive.org/web/20080809135757id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=370)
     properties:
       - key: "Category"
         value: "Band"
@@ -34,22 +52,6 @@ items:
         value: "370"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=370"
-      - key: "Biography"
-        value: |-
-          With Squipplepippy disbanding in early 2003, the itchy feet of some members soon began to kick the tyres on a new project. Flat World Folded takes the best parts of the 'pippy sound but now, thankfully, incorporates a 'voice of restraint' in Ex-Adlerseri guitarist Dave Moorhead.
-
-          Moorhead says its been a tough job but is confident he's got control of Squipplepippy's tendency to bust out shlocky 80s cheese-metal. "Yeah, Dan (Timmermans - lead guitar) is a fool, man. I just bring a Tazer to practice and zap him whenever he gets that 'guitar solo time' glint in his eyes! Its great dude, he just cowers in the corner wetting himself!", he says.
-
-          Timmermans certainly seems a broken man. "Dave's been good to me - he's shown me my errors and faults and everything's so clear now. I've cut the tendons in my pinky and ring fingers so even if I get the urge I won't be able to solo very well. It'll just be messy noise, which I understand is what a modern guitar solo should sound like", says Timmermans.
-
-          He continues, "I need to apologise to everyone who suffered me in the past. It was bad enough that I couldn't get over Def Leppard, but I had to do it so publicly. I am so so very sorry."
-
-          Drummer Martin Barnes is very happy with the new band. "I love it! With Dan getting chastised all the time the focus is off of me. They don't make those stupid 'Martin's the Fury' jokes anymore and with Dan's metal-lust out the window this band stands a good chance of finally paying off and getting me a girlfriend. I've put a lot of time into this band, y'know."
-
-          Bassist Peter Graham admits his old band's sound was not all Timmermans' fault. "I was always playing Devil's Advocate. We'd probably have steered clear of all that embarrassing cheese crap if I hadn't kept encouraging Dan. We could have made more money but it was just so funny. It was interesting in the way a car wreck is interesting. Sure, I love rocking out as much as anyone but it was getting ridiculous."
-
-          So, if you like simple, smartly-written indie-rock as well as the breaking of a man's spirit get along to a Flat World Folded gig near you.
-        extra: "Brispop biography, archived 2008-08-09"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080809135757id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=370"
         extra: "fwf250.JPG"

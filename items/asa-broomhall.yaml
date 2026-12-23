@@ -1,5 +1,29 @@
 items:
   - name: "Asa Broomhall"
+    extra: |-
+      ## Biography
+
+      > ...Independent Roots Artist
+      >
+      > With a supercharged roots style of guitar playing, soaring voice, thumping stomp box, tasteful blues harp and evoking lyrics, Asa Broomhall is definitely a man to hear and experience.
+      >
+      > His advanced musicianship, powerful delivery and relaxed stage presence continues to enchant audiences everywhere. Asa has performed at Clubs, Concerts and Festivals all over Australia, the UK and North America and has toured with and supported many local and international artists.
+      >
+      > His first release, a self-titled Live EP (Jan 03), was met with great reviews and national airplay. But Asa has since solidified his place in musical history with his follow up debut album; Outside (Sept 04) that has inspired international airplay and critical acclaim. So whether you see him stomping it out solo acoustic or fronting his powerful electric trio, one thing is certain, his music will find your soul.
+      >
+      > Reviews: "Highly entertaining and musically accomplished, Asa is every bit the polished performer." (Tsunami Magazine, May 04)
+      >
+      > "A powerhouse guitar player and singer-songwriter developing a distinctive voice of his own." (Noel Mengel, The Courier Mail, Oct 04)
+      >
+      > "His instrumental prowess is stunning, his lyrics sharp and cutting, presented in a clear vocal style that ranges from talking blues to melodic cadences." (Rhythms Magazine, Jan 05)
+      >
+      > "Asa Broomhall is a seasoned, dynamic performer with blistering, bluesy, riff laden, acoustic songs that incorporate a driving mix of harmonics, overtones and punishing rhythms." Tsunami Mag (March 04)
+      >
+      > If Broomhall keeps this quality and grows more and more his own style and sound he can be one of the best kept secrets of the Australian Singer-songwriter world. ( www.folkworld.de, jun 05)
+      >
+      > Live Lineups: Asa's live show has 3 main formats: > Acoustic Solo - Asa Broomhall - Acoustic Guitar, Vocals, Stompbox, Blues Harp. > Acoustic Duo - Asa Broomhall - Acoustic Guitar, Vocals, Stompbox, Blues Harp. Zoltan Campbell - Bass, Backup Vocals. > Electric Trio - Asa Broomhall - Electric Guitar, Vocals, Blues Harp. Zoltan Campbell - Bass, Backing Vocals. Chris O'Neill - Drums.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916223344id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=198)
     properties:
       - key: "Category"
         value: "Band"
@@ -17,28 +41,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=214"
         extra: "Music For Life - Cancer Research Benefit Gig @ The Zoo, 16 May 2002"
-      - key: "Biography"
-        value: |-
-          ...Independent Roots Artist
-
-          With a supercharged roots style of guitar playing, soaring voice, thumping stomp box, tasteful blues harp and evoking lyrics, Asa Broomhall is definitely a man to hear and experience.
-
-          His advanced musicianship, powerful delivery and relaxed stage presence continues to enchant audiences everywhere. Asa has performed at Clubs, Concerts and Festivals all over Australia, the UK and North America and has toured with and supported many local and international artists.
-
-          His first release, a self-titled Live EP (Jan 03), was met with great reviews and national airplay. But Asa has since solidified his place in musical history with his follow up debut album; Outside (Sept 04) that has inspired international airplay and critical acclaim. So whether you see him stomping it out solo acoustic or fronting his powerful electric trio, one thing is certain, his music will find your soul.
-
-          Reviews: "Highly entertaining and musically accomplished, Asa is every bit the polished performer." (Tsunami Magazine, May 04)
-
-          "A powerhouse guitar player and singer-songwriter developing a distinctive voice of his own." (Noel Mengel, The Courier Mail, Oct 04)
-
-          "His instrumental prowess is stunning, his lyrics sharp and cutting, presented in a clear vocal style that ranges from talking blues to melodic cadences." (Rhythms Magazine, Jan 05)
-
-          "Asa Broomhall is a seasoned, dynamic performer with blistering, bluesy, riff laden, acoustic songs that incorporate a driving mix of harmonics, overtones and punishing rhythms." Tsunami Mag (March 04)
-
-          If Broomhall keeps this quality and grows more and more his own style and sound he can be one of the best kept secrets of the Australian Singer-songwriter world. ( www.folkworld.de, jun 05)
-
-          Live Lineups: Asa's live show has 3 main formats: > Acoustic Solo - Asa Broomhall - Acoustic Guitar, Vocals, Stompbox, Blues Harp. > Acoustic Duo - Asa Broomhall - Acoustic Guitar, Vocals, Stompbox, Blues Harp. Zoltan Campbell - Bass, Backup Vocals. > Electric Trio - Asa Broomhall - Electric Guitar, Vocals, Blues Harp. Zoltan Campbell - Bass, Backing Vocals. Chris O'Neill - Drums.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "Asa Broomhall Live"
       - key: "Release"

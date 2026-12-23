@@ -1,5 +1,25 @@
 items:
   - name: "Retrospect"
+    extra: |-
+      ## Biography
+
+      > This band broke up in January 2004
+      >
+      > Retrospect are a three-piece Melodic Rock band from Brisbane.
+      >
+      > Formed in August, 1999 Retrospect has since been pro-actively building their profile to establish them as a professional act in the Australian music industry.
+      >
+      > The music has been described as a commercial based sound with strong brother/sister harmonies, catchy melodies, and a solid structure developed from different forms of rock. Very tight and energetic, it is guitar driven and diverse from one song to the next.
+      >
+      > Retrospect have been busy this year putting the final touches to their latest release Sent/Hayley which is available through MGM. Recorded with Caleb James (rhubarb, leo-nine) this EP shows the potential of this band and has already gained them considerable media attention. Retrospect’s media highlights include Channel V interview and live performance, MMM interviews as well as articles in Blunt Magazine and Street Press.
+      >
+      > Retrospect have proved themselves by being selected as the major support for Top Australian acts, including, Killing Heidi, Taxiride, Rhubarb, Invertigo, Sunk LOTO, Pollyanna and Jebediah. The diversity of has allowed them to comfortably suit many different acts and perform in some of Brisbane and Gold Coast’s best venues.
+      >
+      > August 2001 saw Retrospect compete against over 190 bands to emerge as winners of the QLD Rock Awards, a prestigious rock band competition now running for over thirty years. Bands such as Powderfinger, Regurgitator, Resin Dogs and Rhubarb have all been a part of this huge event.
+      >
+      > Retrospect have come a long way for a band of their age. Expect them to be around for a long time to come.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916222616id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=69)
     properties:
       - key: "Category"
         value: "Band"
@@ -19,24 +39,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=174"
         extra: "Last House on the Left, Retrospect, The Boat People @ The Waterloo 22 February 2002"
-      - key: "Biography"
-        value: |-
-          This band broke up in January 2004
-
-          Retrospect are a three-piece Melodic Rock band from Brisbane.
-
-          Formed in August, 1999 Retrospect has since been pro-actively building their profile to establish them as a professional act in the Australian music industry.
-
-          The music has been described as a commercial based sound with strong brother/sister harmonies, catchy melodies, and a solid structure developed from different forms of rock. Very tight and energetic, it is guitar driven and diverse from one song to the next.
-
-          Retrospect have been busy this year putting the final touches to their latest release Sent/Hayley which is available through MGM. Recorded with Caleb James (rhubarb, leo-nine) this EP shows the potential of this band and has already gained them considerable media attention. Retrospect’s media highlights include Channel V interview and live performance, MMM interviews as well as articles in Blunt Magazine and Street Press.
-
-          Retrospect have proved themselves by being selected as the major support for Top Australian acts, including, Killing Heidi, Taxiride, Rhubarb, Invertigo, Sunk LOTO, Pollyanna and Jebediah. The diversity of has allowed them to comfortably suit many different acts and perform in some of Brisbane and Gold Coast’s best venues.
-
-          August 2001 saw Retrospect compete against over 190 bands to emerge as winners of the QLD Rock Awards, a prestigious rock band competition now running for over thirty years. Bands such as Powderfinger, Regurgitator, Resin Dogs and Rhubarb have all been a part of this huge event.
-
-          Retrospect have come a long way for a band of their age. Expect them to be around for a long time to come.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "Turn Up Your Radio"
       - key: "Release"

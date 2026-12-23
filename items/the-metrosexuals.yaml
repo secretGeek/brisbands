@@ -1,6 +1,25 @@
 items:
   - name: "The Metrosexuals"
-    extra: "Rock band."
+    extra: |-
+      Rock band.
+
+      ## Biography
+
+      > Metrosexuals are three pop-rock loving can-dos sick to death of a pronounced masculinity in the current rock'n roll climate.
+      >
+      > Nicholas Naughton (drums) utilises a hydrating lotion rather than a drying soap to keep his skin supple while bathing, is a renowned patron of the fine arts and openly admits loving his two cats with equal ardour is "an amorous burden I wouldn't trade for the whole World!"
+      >
+      > Matthew Lobb (bass, vocals) writes rhyming love poetry, is a fervent reader of Woman's Day and concedes, "I balled like a little girl the first few times I saw Tom Hanks die in 'Philadelphia'. And it felt honest."
+      >
+      > Trevor Ludlow (guitar, vocals) occasionally accentuates his fulsome lips with a dark red lipstick, professes a dislike for all sports and has a rather camp way of running. His home-cooked gnocchi has been extolled by Lobb as "divine," and by Naughton as "an exquisite yet inauthentic hotplate that has transformed one Lutwyche household into Sicily's finest trattoria!"
+      >
+      > While these effeminate traits may disgust stereotypical values of most hard-rock fans, the band wishes to remind the wider homophobic music world that all too often, the same Man who sneers at 'Queer Eye For The Straight Guy' commercials will weep openly to the tune of 'I Still Call Australia Home' after a few homoerotic brews with the boys. Right now a father somewhere is thrashing his son like a whipping boy for pausing a secretly taped copy of Aerobics Oz Style to kiss the screen. That same hetero-martinet loves Elton John, Queen and Steve McQueen films without ever once asking himself where their lips have been. Likewise, in a schoolyard somewhere, an unfortunate lad named 'Skye' is being pummelled by a gang of raging skin-youth who are yet to learn the meaning behind so many Husker Du love songs. The point becomes sharp and threatening: instances of hetero-intimidation are many and violent confusion is rife in the community.
+      >
+      > Metrosexuals know that the world is full of contradiction and gross injustice. To think a man cannot partake in a Pilates class without being bastardised by his "friends" in these apparently open-minded times is a tragedy. The hateful trend also applies perplexingly to music. When was the last time Thirty Odd Foot Of Grunt dared cover Wind Beneath My Wings? Metrosexuals exist to put this masculine trend to bed once and for all.
+      >
+      > "When tough guys slow dance with their victims, our job will have been done and we can all get on with our freedom-loving lives," - Metrosexuals.
+
+      [Biography from Brispop](https://web.archive.org/web/20090917012209id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=388)
     properties:
       - key: "Category"
         value: "Band"
@@ -17,22 +36,6 @@ items:
         value: "388"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=388"
-      - key: "Biography"
-        value: |-
-          Metrosexuals are three pop-rock loving can-dos sick to death of a pronounced masculinity in the current rock'n roll climate.
-
-          Nicholas Naughton (drums) utilises a hydrating lotion rather than a drying soap to keep his skin supple while bathing, is a renowned patron of the fine arts and openly admits loving his two cats with equal ardour is "an amorous burden I wouldn't trade for the whole World!"
-
-          Matthew Lobb (bass, vocals) writes rhyming love poetry, is a fervent reader of Woman's Day and concedes, "I balled like a little girl the first few times I saw Tom Hanks die in 'Philadelphia'. And it felt honest."
-
-          Trevor Ludlow (guitar, vocals) occasionally accentuates his fulsome lips with a dark red lipstick, professes a dislike for all sports and has a rather camp way of running. His home-cooked gnocchi has been extolled by Lobb as "divine," and by Naughton as "an exquisite yet inauthentic hotplate that has transformed one Lutwyche household into Sicily's finest trattoria!"
-
-          While these effeminate traits may disgust stereotypical values of most hard-rock fans, the band wishes to remind the wider homophobic music world that all too often, the same Man who sneers at 'Queer Eye For The Straight Guy' commercials will weep openly to the tune of 'I Still Call Australia Home' after a few homoerotic brews with the boys. Right now a father somewhere is thrashing his son like a whipping boy for pausing a secretly taped copy of Aerobics Oz Style to kiss the screen. That same hetero-martinet loves Elton John, Queen and Steve McQueen films without ever once asking himself where their lips have been. Likewise, in a schoolyard somewhere, an unfortunate lad named 'Skye' is being pummelled by a gang of raging skin-youth who are yet to learn the meaning behind so many Husker Du love songs. The point becomes sharp and threatening: instances of hetero-intimidation are many and violent confusion is rife in the community.
-
-          Metrosexuals know that the world is full of contradiction and gross injustice. To think a man cannot partake in a Pilates class without being bastardised by his "friends" in these apparently open-minded times is a tragedy. The hateful trend also applies perplexingly to music. When was the last time Thirty Odd Foot Of Grunt dared cover Wind Beneath My Wings? Metrosexuals exist to put this masculine trend to bed once and for all.
-
-          "When tough guys slow dance with their victims, our job will have been done and we can all get on with our freedom-loving lives," - Metrosexuals.
-        extra: "Brispop biography, archived 2009-09-17"
       - key: "Source"
         value: "Brispop"
       - key: "Source-url"

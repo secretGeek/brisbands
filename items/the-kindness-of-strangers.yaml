@@ -1,5 +1,27 @@
 items:
   - name: "The Kindness of Strangers"
+    extra: |-
+      ## Biography
+
+      > "Hello," says The Kindness of Strangers, "Let us tell you a little about ourselves."
+      >
+      > The four-piece consists of David Killin on electric / acoustic / classical guitar, ukulele and vocals; Brigitte Jean Allen on vocals and flute, Glen Taylor on bass / mandolin/ electric / acoustic guitars and Alice G on drums / percussion.
+      >
+      > The bands sound, although not easy to pigeon-hole, has been described as dark-indie-folk with smoky harmonies and a pleasingly different sound. Loose comparisons have been made with bands such as Bonnie ‘Prince’ Billy, Mazzy Star and The Magnetic Fields.
+      >
+      > Ever since headlining a successful mid-week show at The Zoo last September, The Kindness of Strangers have gone on to play at practically every important venue in Brisbane including: The Rev, The Troubadour, Ric’s Bar, Valley Fiesta, The Alley Bar and more.
+      >
+      > They also headlined another successful ‘fairy-tale’ themed show at The Zoo last January, which consisted of local bands, short films and even burlesque dancing. The whole night was organised by the band themselves.
+      >
+      > In July of 2006, The Kindness launched their debut mini-album Ampersand & Ampersand at The Troubadour. The night was a sold out, french-fueled success and the cd has gone on to make the 4ZZZ top ten.
+      >
+      > 2006 until now have seen them support great international and national acts such as Jose Gonzalez, Vashti Bunyan, Something for Kate and Kathleen Edwards, just to name a few. They've also been invited several times to play in Melbourne alongside acts such as Emma Heeney, Man Bites God and Sophie Koh.
+      >
+      > They also impressed many when late last year the band teamed up with 20-piece orchestra/band 'Noosphere' to perform renditions of TKOS songs at the Zoo.
+      >
+      > Whilst playing regularly around town, TKOS are also currently working on their next release, due later this year.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916223120id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=673)
     properties:
       - key: "Category"
         value: "Band"
@@ -25,26 +47,6 @@ items:
         value: "673"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=673"
-      - key: "Biography"
-        value: |-
-          "Hello," says The Kindness of Strangers, "Let us tell you a little about ourselves."
-
-          The four-piece consists of David Killin on electric / acoustic / classical guitar, ukulele and vocals; Brigitte Jean Allen on vocals and flute, Glen Taylor on bass / mandolin/ electric / acoustic guitars and Alice G on drums / percussion.
-
-          The bands sound, although not easy to pigeon-hole, has been described as dark-indie-folk with smoky harmonies and a pleasingly different sound. Loose comparisons have been made with bands such as Bonnie ‘Prince’ Billy, Mazzy Star and The Magnetic Fields.
-
-          Ever since headlining a successful mid-week show at The Zoo last September, The Kindness of Strangers have gone on to play at practically every important venue in Brisbane including: The Rev, The Troubadour, Ric’s Bar, Valley Fiesta, The Alley Bar and more.
-
-          They also headlined another successful ‘fairy-tale’ themed show at The Zoo last January, which consisted of local bands, short films and even burlesque dancing. The whole night was organised by the band themselves.
-
-          In July of 2006, The Kindness launched their debut mini-album Ampersand & Ampersand at The Troubadour. The night was a sold out, french-fueled success and the cd has gone on to make the 4ZZZ top ten.
-
-          2006 until now have seen them support great international and national acts such as Jose Gonzalez, Vashti Bunyan, Something for Kate and Kathleen Edwards, just to name a few. They've also been invited several times to play in Melbourne alongside acts such as Emma Heeney, Man Bites God and Sophie Koh.
-
-          They also impressed many when late last year the band teamed up with 20-piece orchestra/band 'Noosphere' to perform renditions of TKOS songs at the Zoo.
-
-          Whilst playing regularly around town, TKOS are also currently working on their next release, due later this year.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "ampersand & ampersand"
       - key: "Attachment-source-url"

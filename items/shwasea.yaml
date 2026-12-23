@@ -1,5 +1,17 @@
 items:
   - name: "Shwasea"
+    extra: |-
+      ## Biography
+
+      > Foxy and Cam were best mates in high school and like most teenage boys they sat in class together fantasising about playing to packed audiences of screaming girls, so, after a year of uneventful, boring and tedious university, they decided to learn to play bass and guitar respectively. They formed a band in early 2000 which has slowly evolved over the past 3 years into Shwasea.
+      >
+      > Shwasea recorded a demo in December of 2001 which was well received by their small group of fans and throughout 2002 they worked on increasing their fan base through constant gigging across Brisbane in venues such as The Zoo and The Red Room, playing a regular spot at the Indooroopilly Hotel and events such as The University of Queensland Market Day.
+      >
+      > In the last half of 2002 Shwasea recorded their debut EP Plug Me In with local Brisbane producer Matt Redlich. They recently launched their EP at the Zoo to a full house of 450 fans and so far the feedback has been overwhelmingly positive. They have recently signed a distribution deal for the EP with MGM.
+      >
+      > Shwasea are currently seeking a record label or a management company that has industry contacts and the ability to record and market their music across the country and internationally.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919024211id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=266)
     properties:
       - key: "Category"
         value: "Band"
@@ -28,16 +40,6 @@ items:
         value: "266"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=266"
-      - key: "Biography"
-        value: |-
-          Foxy and Cam were best mates in high school and like most teenage boys they sat in class together fantasising about playing to packed audiences of screaming girls, so, after a year of uneventful, boring and tedious university, they decided to learn to play bass and guitar respectively. They formed a band in early 2000 which has slowly evolved over the past 3 years into Shwasea.
-
-          Shwasea recorded a demo in December of 2001 which was well received by their small group of fans and throughout 2002 they worked on increasing their fan base through constant gigging across Brisbane in venues such as The Zoo and The Red Room, playing a regular spot at the Indooroopilly Hotel and events such as The University of Queensland Market Day.
-
-          In the last half of 2002 Shwasea recorded their debut EP Plug Me In with local Brisbane producer Matt Redlich. They recently launched their EP at the Zoo to a full house of 450 fans and so far the feedback has been overwhelmingly positive. They have recently signed a distribution deal for the EP with MGM.
-
-          Shwasea are currently seeking a record label or a management company that has industry contacts and the ability to record and market their music across the country and internationally.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "Silver Side Up"
       - key: "Release"

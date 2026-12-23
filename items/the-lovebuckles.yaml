@@ -1,5 +1,15 @@
 items:
   - name: "The LoveBuckles"
+    extra: |-
+      ## Biography
+
+      > Springing up from the sprawling industrial wastes of northern Brisbane, The LoveBuckles are the bottled essence of four guys playing music, in a garage, at a party, battling to be heard over the fifty-or-more drunken teenagers stumbling about.
+      >
+      > Starting in 2005, Frank’n’Brady decided to use their combined lyrical and musical powers for good, not lame. Eventually a lineup was settled upon, with local newsagent provocateur Aaron’s guitar lines being deemed awesome, and Matt’s drums being deemed necessary for the band’s survival.
+      >
+      > The LoveBuckles combine funky bass lines and soaring guitar solos with pounding drums and riffs that’ll stick in your head for days (if not months), to create a sound that threatens to shatter your teeth, shake your bones and rupture your kidneys ‘til a smooth vocal line takes charge of this primal energy.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916232517id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=781)
     properties:
       - key: "Category"
         value: "Band"
@@ -26,14 +36,6 @@ items:
         value: "781"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=781"
-      - key: "Biography"
-        value: |-
-          Springing up from the sprawling industrial wastes of northern Brisbane, The LoveBuckles are the bottled essence of four guys playing music, in a garage, at a party, battling to be heard over the fifty-or-more drunken teenagers stumbling about.
-
-          Starting in 2005, Frank’n’Brady decided to use their combined lyrical and musical powers for good, not lame. Eventually a lineup was settled upon, with local newsagent provocateur Aaron’s guitar lines being deemed awesome, and Matt’s drums being deemed necessary for the band’s survival.
-
-          The LoveBuckles combine funky bass lines and soaring guitar solos with pounding drums and riffs that’ll stick in your head for days (if not months), to create a sound that threatens to shatter your teeth, shake your bones and rupture your kidneys ‘til a smooth vocal line takes charge of this primal energy.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916232517id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=781"
         extra: "Band Photosmallerest.jpg"

@@ -1,5 +1,25 @@
 items:
   - name: "Ochre"
+    extra: |-
+      ## Biography
+
+      > Ochre are leading the charge of quality bands emerging from Brisbane and are ready to make an impact with their refreshingly original sound that combines huge slabs of massive riffage, a rhythm section laden with groove and unpredictable momentum, atmospheric keys, samples, thoughtful lyrics and emotive vocals.
+      >
+      > This 4 piece band is set to bring a new sound to the international music scene and with a growing reputation Ochre, has established a loyal and continuously growing fan base throughout Australia. Recent headline performances have proved Ochreas one of Brisbane’s favourite live bands and supports with bands such as Sunk Loto, Superheist, Testeagles, You Am I and The Butterfly Effect have opened them up to new horizons and a whole new legion of supporters.
+      >
+      > The first EP Awakenings was released in 2001 with great from JJJ, particularly on the single Witness. Their new EP Horizon, recorded with David Leonard (The Butterfly Effect, Devolved) is set for release in September with a national launch tour to follow with Sydney favourites COG. The radio focus track RSI has already started turning heads with its crunching guitars and killer hook.
+      >
+      > Ochre has a unique style within their genre. Rather than a new 'take' on what's popular, Ochre have created a new sound through their dedication to original music and to each other. I think that you will agree upon listening, that the chemistry within this band is something to be very excited about.
+      >
+      > "A clean yet mighty and roaring sound topped by searing and soaring vocals" - Rave Magazine
+      >
+      > "This sound will be forever etched in my mind, this is the best live act I have seen since Tool." - Bizzoo
+      >
+      > "A great new direction for Australian music, Ochre convincingly delivers an emotive opinion driven message" - Tonka Tunes
+      >
+      > "Ochre have a sound that is impossible to pigeonhole and look set to take the world by storm." - Tsunami
+
+      [Biography from Brispop](https://web.archive.org/web/20071024211426id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=310)
     properties:
       - key: "Category"
         value: "Band"
@@ -24,24 +44,6 @@ items:
         value: "310"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=310"
-      - key: "Biography"
-        value: |-
-          Ochre are leading the charge of quality bands emerging from Brisbane and are ready to make an impact with their refreshingly original sound that combines huge slabs of massive riffage, a rhythm section laden with groove and unpredictable momentum, atmospheric keys, samples, thoughtful lyrics and emotive vocals.
-
-          This 4 piece band is set to bring a new sound to the international music scene and with a growing reputation Ochre, has established a loyal and continuously growing fan base throughout Australia. Recent headline performances have proved Ochreas one of Brisbane’s favourite live bands and supports with bands such as Sunk Loto, Superheist, Testeagles, You Am I and The Butterfly Effect have opened them up to new horizons and a whole new legion of supporters.
-
-          The first EP Awakenings was released in 2001 with great from JJJ, particularly on the single Witness. Their new EP Horizon, recorded with David Leonard (The Butterfly Effect, Devolved) is set for release in September with a national launch tour to follow with Sydney favourites COG. The radio focus track RSI has already started turning heads with its crunching guitars and killer hook.
-
-          Ochre has a unique style within their genre. Rather than a new 'take' on what's popular, Ochre have created a new sound through their dedication to original music and to each other. I think that you will agree upon listening, that the chemistry within this band is something to be very excited about.
-
-          "A clean yet mighty and roaring sound topped by searing and soaring vocals" - Rave Magazine
-
-          "This sound will be forever etched in my mind, this is the best live act I have seen since Tool." - Bizzoo
-
-          "A great new direction for Australian music, Ochre convincingly delivers an emotive opinion driven message" - Tonka Tunes
-
-          "Ochre have a sound that is impossible to pigeonhole and look set to take the world by storm." - Tsunami
-        extra: "Brispop biography, archived 2007-10-24"
       - key: "Release"
         value: "Horizon"
       - key: "Attachment-source-url"

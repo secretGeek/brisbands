@@ -36,8 +36,12 @@ items:
         value: "D-Ko"
   - name: "BNE - The Definitive Archive (Compilation)"
     properties:
-      - key: "Band"
+      - key: "Track-band"
         value: "D-Ko"
+        extra: "184"
+      - key: "Track-band"
+        value: "D-Ko"
+        extra: "193"
   - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
     properties:
       - key: "Band"

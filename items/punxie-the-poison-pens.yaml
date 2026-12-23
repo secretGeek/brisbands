@@ -1,5 +1,29 @@
 items:
   - name: "Punxie & The Poison Pens"
+    extra: |-
+      ## Biography
+
+      > Every now and then a band comes out of nowhere that makes people turn and look. This brand new Brisbane band is the one that has everyone talking - and they are about to land on the local live gig scene.
+      >
+      > Punxie and The Poison Pens are: Punxie (vocals, being incredibly incredibly good-looking), Matt Poison (musical genius, guitars, bourbon and coke), Brad Cox (drums/ultra-musician/telling Punxie to move more), and Budge (Gary Page) (bass guitar/long walks at sunset).
+      >
+      > Matt, Brad and Budge hail from popular underground Brisbane bands of the Bjelke-Peterson era including Scruff the Cat, The Bystanders, La Fettes, The Dumbshow and The Skeletones to name just a few.
+      >
+      > Punxie and The Poison Pens bring punk back to its roots with authentic Australian guitar driven power-rock and lyrics that have been described as “powerful, deceptively simple”, “catchy, entertaining and socially relevant in the true punk tradition”, and “hilariously offensive”. Punxie began as an amateur stand-up on Brisbane’s open-mic comedy circuit in 2004-5 and quickly made a name for herself as "that girl that does all the arse-fucking jokes".
+      >
+      > In late 2006 Punxie, and super-guitarist Matt Poison combined their talents and released her first single You're My MySpace Friend... on MySpace! Their effort met with an admiring internet audience, shooting Punxie into the Top 10 Comedians on Australian MySpace. Together, the beguiling if quirky plant lady with a green thumb for lyrics, and the has-been 80's rock sensation discovered that if you want to write the perfect love song, it helps to fall in love... hang on, sorry, no, that was Hugh Grant and Drew Barrymore in that movie that really sucked. Punxie and Matt are nothin' like them.
+      >
+      > Anyway, as an aspiring comedian, Punxie’s brand of happy go lucky, in your face comedy soon had her labeled as a ‘socially retarded troublemaker’. “The transition to leading a punk rock band just seemed clear from there on in,” she explains.
+      >
+      > More songs were quickly released within a few months via MySpace to enthusiastic fans worldwide.
+      >
+      > Together with Matt Poison, Brad and later Budge on bass, Punxie’s band The Poison Pens was formed, and yet more excellent punk rock songs emerged.
+      >
+      > Punxie ran for Mayor in the 2008 March 15 local elections in Brisbane, and narrowly missed becoming the ultimate ruler of the city by sweeping the polls with a massive 0.35% of the vote.
+      >
+      > We know our music isn't for everyone. If you like Celine Dion, you probably won't like us. If you like Britney Spears, you'll hate Punxie. Oh, how you will hate her! There is plenty of shite Australian Idol style music out there for those sad sacks already. We're for the other 0.35% of the population.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919031917id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=865)
     properties:
       - key: "Category"
         value: "Band"
@@ -26,28 +50,6 @@ items:
         value: "865"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=865"
-      - key: "Biography"
-        value: |-
-          Every now and then a band comes out of nowhere that makes people turn and look. This brand new Brisbane band is the one that has everyone talking - and they are about to land on the local live gig scene.
-
-          Punxie and The Poison Pens are: Punxie (vocals, being incredibly incredibly good-looking), Matt Poison (musical genius, guitars, bourbon and coke), Brad Cox (drums/ultra-musician/telling Punxie to move more), and Budge (Gary Page) (bass guitar/long walks at sunset).
-
-          Matt, Brad and Budge hail from popular underground Brisbane bands of the Bjelke-Peterson era including Scruff the Cat, The Bystanders, La Fettes, The Dumbshow and The Skeletones to name just a few.
-
-          Punxie and The Poison Pens bring punk back to its roots with authentic Australian guitar driven power-rock and lyrics that have been described as “powerful, deceptively simple”, “catchy, entertaining and socially relevant in the true punk tradition”, and “hilariously offensive”. Punxie began as an amateur stand-up on Brisbane’s open-mic comedy circuit in 2004-5 and quickly made a name for herself as "that girl that does all the arse-fucking jokes".
-
-          In late 2006 Punxie, and super-guitarist Matt Poison combined their talents and released her first single You're My MySpace Friend... on MySpace! Their effort met with an admiring internet audience, shooting Punxie into the Top 10 Comedians on Australian MySpace. Together, the beguiling if quirky plant lady with a green thumb for lyrics, and the has-been 80's rock sensation discovered that if you want to write the perfect love song, it helps to fall in love... hang on, sorry, no, that was Hugh Grant and Drew Barrymore in that movie that really sucked. Punxie and Matt are nothin' like them.
-
-          Anyway, as an aspiring comedian, Punxie’s brand of happy go lucky, in your face comedy soon had her labeled as a ‘socially retarded troublemaker’. “The transition to leading a punk rock band just seemed clear from there on in,” she explains.
-
-          More songs were quickly released within a few months via MySpace to enthusiastic fans worldwide.
-
-          Together with Matt Poison, Brad and later Budge on bass, Punxie’s band The Poison Pens was formed, and yet more excellent punk rock songs emerged.
-
-          Punxie ran for Mayor in the 2008 March 15 local elections in Brisbane, and narrowly missed becoming the ultimate ruler of the city by sweeping the polls with a massive 0.35% of the vote.
-
-          We know our music isn't for everyone. If you like Celine Dion, you probably won't like us. If you like Britney Spears, you'll hate Punxie. Oh, how you will hate her! There is plenty of shite Australian Idol style music out there for those sad sacks already. We're for the other 0.35% of the population.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919031917id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=865"
         extra: "PUNXIE postcard.jpg"

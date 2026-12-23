@@ -1,5 +1,23 @@
 items:
   - name: "St Andrews Fall"
+    extra: |-
+      ## Biography
+
+      > “Surely opening acts aren’t supposed to be this good?” Robert Lukins- Time Off Magazine 13 Oct 04
+      >
+      > The St Andrews Fall history has been relatively short so far, but highly eventful. The old 'four friends mucking around because they were bored' phrase doesn't fit better than with this band.
+      >
+      > Originally conceived as an outlet from the members' other musical projects, it soon became clear that they were onto a good thing with punter numbers growing exponentially each time they played.
+      >
+      > Influenced by bands as diverse as The Shins, Death Cab For Cutie, Art of Fighting, Pretty Girls Make Graves and U2, the St Andrews Fall sound is distinctly different and fresh.
+      >
+      > St Andrews Fall have released two EP's through Shock Records and are currently recording their debut album which is set for a March 2007 release.
+      >
+      > In early 2006, the band recruited a fifth member to the ranks so now does the band not only have four part vocal harmonies and seasoned instrumentation to boot, but now with the added bonus of keyboards and violin.
+      >
+      > So far Brisbane has seen St Andrews Fall play with the cream of Australian music, including Epicure, Sodastream, Gaslight Radio, Love Outside Andromeda and 78 Saab.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916211927id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=612)
     properties:
       - key: "Category"
         value: "Band"
@@ -34,22 +52,6 @@ items:
         value: "612"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=612"
-      - key: "Biography"
-        value: |-
-          “Surely opening acts aren’t supposed to be this good?” Robert Lukins- Time Off Magazine 13 Oct 04
-
-          The St Andrews Fall history has been relatively short so far, but highly eventful. The old 'four friends mucking around because they were bored' phrase doesn't fit better than with this band.
-
-          Originally conceived as an outlet from the members' other musical projects, it soon became clear that they were onto a good thing with punter numbers growing exponentially each time they played.
-
-          Influenced by bands as diverse as The Shins, Death Cab For Cutie, Art of Fighting, Pretty Girls Make Graves and U2, the St Andrews Fall sound is distinctly different and fresh.
-
-          St Andrews Fall have released two EP's through Shock Records and are currently recording their debut album which is set for a March 2007 release.
-
-          In early 2006, the band recruited a fifth member to the ranks so now does the band not only have four part vocal harmonies and seasoned instrumentation to boot, but now with the added bonus of keyboards and violin.
-
-          So far Brisbane has seen St Andrews Fall play with the cream of Australian music, including Epicure, Sodastream, Gaslight Radio, Love Outside Andromeda and 78 Saab.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "Julia Smiles"
       - key: "Release"

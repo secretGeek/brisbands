@@ -1,6 +1,17 @@
 items:
   - name: "The Goodbye Notes"
-    extra: "Pop band."
+    extra: |-
+      Pop band.
+
+      ## Biography
+
+      > The Goodbye Notes specialise in acoustic pop and ballads. Their first album was Tender Document, released in 2000. A lot of it was about breaking up.
+      >
+      > "THE GOODBYE NOTES’ name is intrinsically linked to the subject matter of their songs: if they’re not about nearly finding somebody they’re about losing them. But don’t get the idea this band plays sad songs – their delivery is so positive, there’s no way you can leave with a sinking heart." Live Review Ric’s 6.4.00
+      >
+      > Their long-awaited second album, 'Reasons to Stay' is now released. A lot of it is about staying together. It's available on itunes and emusic.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916205255id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=78)
     properties:
       - key: "Category"
         value: "Band"
@@ -37,14 +48,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=188"
         extra: "Two Roads - Original Soundrack Music Composed and Performed by Brett Collery and David Megarrity"
-      - key: "Biography"
-        value: |-
-          The Goodbye Notes specialise in acoustic pop and ballads. Their first album was Tender Document, released in 2000. A lot of it was about breaking up.
-
-          "THE GOODBYE NOTES’ name is intrinsically linked to the subject matter of their songs: if they’re not about nearly finding somebody they’re about losing them. But don’t get the idea this band plays sad songs – their delivery is so positive, there’s no way you can leave with a sinking heart." Live Review Ric’s 6.4.00
-
-          Their long-awaited second album, 'Reasons to Stay' is now released. A lot of it is about staying together. It's available on itunes and emusic.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "Tender Document"
       - key: "Release"

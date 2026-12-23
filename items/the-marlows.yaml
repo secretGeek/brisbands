@@ -1,6 +1,17 @@
 items:
   - name: "The Marlows"
-    extra: "Rock band."
+    extra: |-
+      Rock band.
+
+      ## Biography
+
+      > The Marlows are a three piece Brisbane rock band. They met while playing in other groups and joined forces in late 2002 hoping to fuse their other bands’ best elements.
+      >
+      > Bass player and sometimes vocalist Michael Pringle (also of Polyvinyl) brings his other outfits’ strong sense of songcraft to the table, drummer Chris Absell of Chevron Blue lays down a solid rhythmic foundation and James Halford, who plays guitar and lead meat whistle, lends a touch of his former band Tmesis’ raucous appeal.
+      >
+      > Together the three make a rather charming racket that updates the sound of classic three-piece rock acts like the Jimi Hendrix Experience and Cream with a much needed self importance bypass and a sense of humour implant. More recent reference points include Something For Kate, Muse, Spiritualized and Augie March. Add a dash of Nick Drake’s melancholy and a dose of Morrissey’s black wit and you have The Marlows, a band who aim to prove rock can be fun and thoughtful at the same time.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916224811id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=338)
     properties:
       - key: "Category"
         value: "Band"
@@ -24,14 +35,6 @@ items:
         value: "338"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=338"
-      - key: "Biography"
-        value: |-
-          The Marlows are a three piece Brisbane rock band. They met while playing in other groups and joined forces in late 2002 hoping to fuse their other bands’ best elements.
-
-          Bass player and sometimes vocalist Michael Pringle (also of Polyvinyl) brings his other outfits’ strong sense of songcraft to the table, drummer Chris Absell of Chevron Blue lays down a solid rhythmic foundation and James Halford, who plays guitar and lead meat whistle, lends a touch of his former band Tmesis’ raucous appeal.
-
-          Together the three make a rather charming racket that updates the sound of classic three-piece rock acts like the Jimi Hendrix Experience and Cream with a much needed self importance bypass and a sense of humour implant. More recent reference points include Something For Kate, Muse, Spiritualized and Augie March. Add a dash of Nick Drake’s melancholy and a dose of Morrissey’s black wit and you have The Marlows, a band who aim to prove rock can be fun and thoughtful at the same time.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "The Marlows (demo, 2003)"
       - key: "Attachment-source-url"

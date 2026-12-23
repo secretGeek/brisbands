@@ -1,5 +1,15 @@
 items:
   - name: "Antibody"
+    extra: |-
+      ## Biography
+
+      > Formed late 1999.
+      >
+      > Antibody recorded their first ever five songs with Matt Grey of Leo Nine/Battered Fish fame and named their little project "Dim Reflections". From here, the three piece played many gigs out and around Brisbane venues, such as- The Alley, The Normanby, The Paddo, and several other private venues. Following some very positive feedback, especially in regard to their more latter gigs, Antibody went into hibernation, added a fourth member, and produced a whole new, more "mature" sound. They recorded a very good "cheap and nasty" demo at Headspace, and are now up and gigging once more.
+      >
+      > Describing their sound as "power ballads", Antibody opt for a "less means more" motto when putting together their tunes, and enjoy carefully crafting each song.
+
+      [Biography from Brispop](https://web.archive.org/web/20080731033730id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=157)
     properties:
       - key: "Category"
         value: "Band"
@@ -25,14 +35,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=227"
         extra: "Antibody, Shifter & The Daybridges @ The Zoo, 28th August 2002"
-      - key: "Biography"
-        value: |-
-          Formed late 1999.
-
-          Antibody recorded their first ever five songs with Matt Grey of Leo Nine/Battered Fish fame and named their little project "Dim Reflections". From here, the three piece played many gigs out and around Brisbane venues, such as- The Alley, The Normanby, The Paddo, and several other private venues. Following some very positive feedback, especially in regard to their more latter gigs, Antibody went into hibernation, added a fourth member, and produced a whole new, more "mature" sound. They recorded a very good "cheap and nasty" demo at Headspace, and are now up and gigging once more.
-
-          Describing their sound as "power ballads", Antibody opt for a "less means more" motto when putting together their tunes, and enjoy carefully crafting each song.
-        extra: "Brispop biography, archived 2008-07-31"
       - key: "Release"
         value: "Dim Reflections"
       - key: "Release"

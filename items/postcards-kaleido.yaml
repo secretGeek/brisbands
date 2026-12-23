@@ -1,5 +1,13 @@
 items:
   - name: "Postcards Kaleido"
+    extra: |-
+      ## Biography
+
+      > A Short History - Novelette
+      >
+      > 5 wannabe expressers residing in Brisbane whos debut LP Wise Old World was released in June 2006 under MGM/Green Distribution. On this day they began their second east coast tour. The track Sitting Pretty made the final of the NCEIA Song of the Year. Formerly residing on the far north coast of NSW, the band's musical birth was initially made possible by Isaac de Heer and Dane Middletons uni procrastination, joined by Brad Dymock and Joel Wright. Postcards Kaleido's 2003 self titled EP was warmly received and spawned the continuation of this project. Dane parted in 2004, thus allowing good friend and music fanatic Chris Lennon to join the ranks. During this time resident musical contributor and part time brother of Isaac, Nathan de Heer, was justly initiated into the fold. Informed by life and various sound wave representations of history; we strive for music that is honest and meaningful.
+
+      [Biography from Brispop](https://web.archive.org/web/20080721232051id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=638)
     properties:
       - key: "Category"
         value: "Band"
@@ -18,7 +26,7 @@ items:
       - key: "Member"
         value: "Joel Wright"
         extra: "Bass"
-      - key: "Member"
+      - key: "Contributor"
         value: "Dane Middleton"
         extra: "Guitar, Vocals"
       - key: "Management"
@@ -42,12 +50,6 @@ items:
         value: "638"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=638"
-      - key: "Biography"
-        value: |-
-          A Short History - Novelette
-
-          5 wannabe expressers residing in Brisbane whos debut LP Wise Old World was released in June 2006 under MGM/Green Distribution. On this day they began their second east coast tour. The track Sitting Pretty made the final of the NCEIA Song of the Year. Formerly residing on the far north coast of NSW, the band's musical birth was initially made possible by Isaac de Heer and Dane Middletons uni procrastination, joined by Brad Dymock and Joel Wright. Postcards Kaleido's 2003 self titled EP was warmly received and spawned the continuation of this project. Dane parted in 2004, thus allowing good friend and music fanatic Chris Lennon to join the ranks. During this time resident musical contributor and part time brother of Isaac, Nathan de Heer, was justly initiated into the fold. Informed by life and various sound wave representations of history; we strive for music that is honest and meaningful.
-        extra: "Brispop biography, archived 2008-07-21"
       - key: "Release"
         value: "Postcards Kaleido (Postcards Kaleido, Brispop release 577)"
       - key: "Release"

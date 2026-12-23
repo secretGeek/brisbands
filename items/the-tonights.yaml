@@ -1,5 +1,15 @@
 items:
   - name: "The Tonights"
+    extra: |-
+      ## Biography
+
+      > Formed out of a desire to have a water-tight creative unit unbounded by genre or fashion, The Tonights’ are built around the core trio of chief songwriter/pianist & bassist Eva Fritz, her guitar & bass playing brother Henry and her husband Christian Paul Sargeant, who fills the role of both drummer & producer. The bands' sound is augmented by multi-instrumentalist Col McIntyre.
+      >
+      > From hooky guitar riffs to atmospheric, piano-led mantras, The Tonights’ charm lies in their diverse yet distinctive sound which journeys from symphonic pop to minimalist balladry; neo-psychedelia to undiluted rock -occasionally within the life of a single song. Always providing the bridge between these sometimes disparate styles is vocalist Eva Fritz-whose warm, melodic voice is at once sultry but vulnerable; reflective but hopeful and can possess an almost hymnal quality suggesting higher powers....
+      >
+      > The Tonights self-titled debut album has received outstanding national and international reviews and airplay. The band take to Australia's highways in 2007 to support the album, (released nationally Nov 2005 through Sun & Air/MGM) and newly released Tiptoes Remix EP.
+
+      [Biography from Brispop](https://web.archive.org/web/20080814043914id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=421)
     properties:
       - key: "Category"
         value: "Band"
@@ -27,14 +37,6 @@ items:
         value: "421"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=421"
-      - key: "Biography"
-        value: |-
-          Formed out of a desire to have a water-tight creative unit unbounded by genre or fashion, The Tonights’ are built around the core trio of chief songwriter/pianist & bassist Eva Fritz, her guitar & bass playing brother Henry and her husband Christian Paul Sargeant, who fills the role of both drummer & producer. The bands' sound is augmented by multi-instrumentalist Col McIntyre.
-
-          From hooky guitar riffs to atmospheric, piano-led mantras, The Tonights’ charm lies in their diverse yet distinctive sound which journeys from symphonic pop to minimalist balladry; neo-psychedelia to undiluted rock -occasionally within the life of a single song. Always providing the bridge between these sometimes disparate styles is vocalist Eva Fritz-whose warm, melodic voice is at once sultry but vulnerable; reflective but hopeful and can possess an almost hymnal quality suggesting higher powers....
-
-          The Tonights self-titled debut album has received outstanding national and international reviews and airplay. The band take to Australia's highways in 2007 to support the album, (released nationally Nov 2005 through Sun & Air/MGM) and newly released Tiptoes Remix EP.
-        extra: "Brispop biography, archived 2008-08-14"
       - key: "Release"
         value: "The Tonights (The Tonights, Brispop release 727)"
       - key: "Release"

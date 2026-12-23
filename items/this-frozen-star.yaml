@@ -1,6 +1,25 @@
 items:
   - name: "This Frozen Star"
-    extra: "Indie rock band."
+    extra: |-
+      Indie rock band.
+
+      ## Biography
+
+      > This Frozen Star was initially a loose collective assembled from the bones of several dead indie projects at the beginning of 2006. They play indie rock, with Frankenstein-like limbs of folk, blues, pop and psychedelia sewn on: A beautiful monster indeed.
+      >
+      > 2006 saw them record an EP at Airlock Studios under the watchful ear of engineer Emerson Bavinton. They also got enough shows behind them to be able to put in a reliably electrifying live performance. 2007 promises to be a big year for all concerned, with plans to reunite with Emo in the first half of the year to begin work on their first album.
+      >
+      > As for modern history, Lawrie and Mark were in a three-piece together during 04/05, but made the decision to part ways with their somewhat under-committed drummer. Together they took a tight hold of the Brisbane grapevine and gave it a mighty shake, causing a drummer by the rather unexpected name of Voitek Biskup to fall out.
+      >
+      > The current band is a bit of a class reunion for Mark and Karl, who were in a couple of groups together in uni - including an industrial project which involved creating music out of things like angle grinders, buckets of spanners and the occasional didgeridoo. The spanners are long gone, but a healthy spirit of experimentation remains in This Frozen Star.
+      >
+      > To date the band's songs have been inspired by predictable things such as doomed and frustrated love, as well as less predictable things like franchise steakhouses and electric grandmothers.
+      >
+      > The results: Nervous rock spliced together with delicate beauty. Psychedelic postcards from the darker side of midnight. Intergalactic gunslingers kicking ass and taking names.
+      >
+      > They say five listens are worth 1000 stupid descriptions.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919031130id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=750)
     properties:
       - key: "Category"
         value: "Band"
@@ -24,22 +43,6 @@ items:
         value: "750"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=750"
-      - key: "Biography"
-        value: |-
-          This Frozen Star was initially a loose collective assembled from the bones of several dead indie projects at the beginning of 2006. They play indie rock, with Frankenstein-like limbs of folk, blues, pop and psychedelia sewn on: A beautiful monster indeed.
-
-          2006 saw them record an EP at Airlock Studios under the watchful ear of engineer Emerson Bavinton. They also got enough shows behind them to be able to put in a reliably electrifying live performance. 2007 promises to be a big year for all concerned, with plans to reunite with Emo in the first half of the year to begin work on their first album.
-
-          As for modern history, Lawrie and Mark were in a three-piece together during 04/05, but made the decision to part ways with their somewhat under-committed drummer. Together they took a tight hold of the Brisbane grapevine and gave it a mighty shake, causing a drummer by the rather unexpected name of Voitek Biskup to fall out.
-
-          The current band is a bit of a class reunion for Mark and Karl, who were in a couple of groups together in uni - including an industrial project which involved creating music out of things like angle grinders, buckets of spanners and the occasional didgeridoo. The spanners are long gone, but a healthy spirit of experimentation remains in This Frozen Star.
-
-          To date the band's songs have been inspired by predictable things such as doomed and frustrated love, as well as less predictable things like franchise steakhouses and electric grandmothers.
-
-          The results: Nervous rock spliced together with delicate beauty. Psychedelic postcards from the darker side of midnight. Intergalactic gunslingers kicking ass and taking names.
-
-          They say five listens are worth 1000 stupid descriptions.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919031130id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=750"
         extra: "Pinstripe.jpg"

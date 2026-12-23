@@ -1,5 +1,19 @@
 items:
   - name: "The Madhappies"
+    extra: |-
+      ## Biography
+
+      > With a brow raising blend of exotic rhythms and spaghetti western twang, The Madhappies infected the local music scene with their tight pants, modern haircuts and suggestive lyrics.
+      >
+      > After an extended hiatus from the Brisbane music scene, and an unholy encounter with the archangel Gabriel, Paul Carbine (guitar/vox) decided it was time to get back to what he did best - creating good music; so in early 2005 Paul called his friend Jerry Barnes (drums) who along with his friend Josh Birtles (bass) have been a tight rhythm section since school music class.
+      >
+      > Paul anxiously asked them if they'd be interested in forming a band, and to his delight the two were more than happy to rock with him and so The Madhappies were born.
+      >
+      > After a few serendipitous events, The Madhappies went from lounge room to the stage to the studio and now finally back to the stage on their mythical journey to deliverance.
+      >
+      > They have just released their debut long play Bad Motivator, an album worthy of high praise and accolades. With a variety of songs ranging from the heartfelt ballad to the soaring epic, this album is a must for any music enthusiast.
+
+      [Biography from Brispop](https://web.archive.org/web/20080808153710id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=594)
     properties:
       - key: "Category"
         value: "Band"
@@ -33,18 +47,6 @@ items:
         value: "594"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=594"
-      - key: "Biography"
-        value: |-
-          With a brow raising blend of exotic rhythms and spaghetti western twang, The Madhappies infected the local music scene with their tight pants, modern haircuts and suggestive lyrics.
-
-          After an extended hiatus from the Brisbane music scene, and an unholy encounter with the archangel Gabriel, Paul Carbine (guitar/vox) decided it was time to get back to what he did best - creating good music; so in early 2005 Paul called his friend Jerry Barnes (drums) who along with his friend Josh Birtles (bass) have been a tight rhythm section since school music class.
-
-          Paul anxiously asked them if they'd be interested in forming a band, and to his delight the two were more than happy to rock with him and so The Madhappies were born.
-
-          After a few serendipitous events, The Madhappies went from lounge room to the stage to the studio and now finally back to the stage on their mythical journey to deliverance.
-
-          They have just released their debut long play Bad Motivator, an album worthy of high praise and accolades. With a variety of songs ranging from the heartfelt ballad to the soaring epic, this album is a must for any music enthusiast.
-        extra: "Brispop biography, archived 2008-08-08"
       - key: "Release"
         value: "Bad Motivator"
       - key: "Attachment-source-url"

@@ -1,5 +1,17 @@
 items:
   - name: "Bec Plath"
+    extra: |-
+      ## Biography
+
+      > Bec Plath is a singer/songwriter from Brisbane. Bec’s music is heart felt, simplistic and sincere.
+      >
+      > After a short period of training by Katie Noonan, Bec completed a Diploma of Music (Performance) and is currently completing a Bachelor of Popular Music at the Conservatorium of Music.
+      >
+      > Bec has performed around Brisbane in venues such as Bar Soma, The Alley Bar, The Pavilion, Calypso Bar, Suncorp Piazza, Queen Street Mall, China Town Mall, Jade Budha, and The Powerhouse. A highlight for 2007 was opening for David Campbell on his Swing Sessions Tour and being one of eight finalists for the Soma Singer Songwriter Competition, which had over 200 entries.
+      >
+      > Bec’s songs draw you in and touch your very soul. Her lyrical approach is direct, and leaves nothing to hide.
+
+      [Biography from Brispop](https://web.archive.org/web/20080812191816id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=925)
     properties:
       - key: "Category"
         value: "Band"
@@ -22,16 +34,6 @@ items:
         value: "925"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=925"
-      - key: "Biography"
-        value: |-
-          Bec Plath is a singer/songwriter from Brisbane. Bec’s music is heart felt, simplistic and sincere.
-
-          After a short period of training by Katie Noonan, Bec completed a Diploma of Music (Performance) and is currently completing a Bachelor of Popular Music at the Conservatorium of Music.
-
-          Bec has performed around Brisbane in venues such as Bar Soma, The Alley Bar, The Pavilion, Calypso Bar, Suncorp Piazza, Queen Street Mall, China Town Mall, Jade Budha, and The Powerhouse. A highlight for 2007 was opening for David Campbell on his Swing Sessions Tour and being one of eight finalists for the Soma Singer Songwriter Competition, which had over 200 entries.
-
-          Bec’s songs draw you in and touch your very soul. Her lyrical approach is direct, and leaves nothing to hide.
-        extra: "Brispop biography, archived 2008-08-12"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080812191816id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=925"
         extra: "RebeccaPlath_QSM_070818_0022.jpg"

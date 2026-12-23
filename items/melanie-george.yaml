@@ -1,5 +1,21 @@
 items:
   - name: "Melanie George"
+    extra: |-
+      ## Biography
+
+      > “It’s all about flying…making somebody feel they can fly when they hear your music…”
+      >
+      > You soar effortlessly into the music of singer/songwriter Melanie George. From the very first note you are captured helplessly by the immediacy of her music. Combining ethereal keyboard caresses with a voice that tastes of honey, Melanie George’s style is both confident and unapologetic. Her music demands your attention.
+      >
+      > The daughter of a singer and writer, the creative urge took a hold of Melanie at a young age. Singing, writing and performing from the age of 5, Melanie studied classical piano for 12 years before venturing into more experimental territory. A passion for the songwriting craft combined with the driving urge to perform has led to the development of a promising solo career.
+      >
+      > Now, backed by a band that's fluid in its own skin, Melanie George brings her classical piano and vocal training to the pot and melts it seamlessly with more contemporary blues, pop and dance grooves. Drawing on influences from Fiona Apple to Portishead and the Beatles, her music is diverse, inspiring and original. The just-released debut EP On My Way is evident of this.
+      >
+      > Produced by both Melanie and Leon Prescott at Brisbane’s Sunshine Studios, the EP features the talents of local lads David Amphlett and Michel Sorbello (drums), Cameron Gray (bass), and Sam Walters and her brother Paul George on guitar. Launched at The Healer, in Brisbane, On My Way is proving to be a favourite with both fans and critics alike. Already the tracks Quickfix, Bitter Wine and Chinese Lanterns have received airplay on Triple J, Triple M’s Made In Vegas and ABC’s Coast FM.
+      >
+      > Melanie continues to develop her fan base with energetic live shows, both solo and with her live band - featuring Sam Walters (guitar), Michael Sorbello (drums) and Cam Gray (bass). Sought after in both Brisbane and on the Gold Coast, Melanie and her band have supported Deborah Conway, Diana Ah Naid, Aneiki, The Sleepy Jackson and The Daisycutters. Appearing regularly at Brisbane and Gold Coast venues including Ric’s Bar, The Healer, The Paddo Tavern, The Hard Rock Café, the Rose and Crown, The Bank, Griffith Uni, The Gold Coast Arts Centre, The Arc and The Troccodero, Melanie and her band are now preparing to head down the east coast on tour early next year.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916220848id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=221)
     properties:
       - key: "Category"
         value: "Band"
@@ -15,20 +31,6 @@ items:
         value: "221"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=221"
-      - key: "Biography"
-        value: |-
-          “It’s all about flying…making somebody feel they can fly when they hear your music…”
-
-          You soar effortlessly into the music of singer/songwriter Melanie George. From the very first note you are captured helplessly by the immediacy of her music. Combining ethereal keyboard caresses with a voice that tastes of honey, Melanie George’s style is both confident and unapologetic. Her music demands your attention.
-
-          The daughter of a singer and writer, the creative urge took a hold of Melanie at a young age. Singing, writing and performing from the age of 5, Melanie studied classical piano for 12 years before venturing into more experimental territory. A passion for the songwriting craft combined with the driving urge to perform has led to the development of a promising solo career.
-
-          Now, backed by a band that's fluid in its own skin, Melanie George brings her classical piano and vocal training to the pot and melts it seamlessly with more contemporary blues, pop and dance grooves. Drawing on influences from Fiona Apple to Portishead and the Beatles, her music is diverse, inspiring and original. The just-released debut EP On My Way is evident of this.
-
-          Produced by both Melanie and Leon Prescott at Brisbane’s Sunshine Studios, the EP features the talents of local lads David Amphlett and Michel Sorbello (drums), Cameron Gray (bass), and Sam Walters and her brother Paul George on guitar. Launched at The Healer, in Brisbane, On My Way is proving to be a favourite with both fans and critics alike. Already the tracks Quickfix, Bitter Wine and Chinese Lanterns have received airplay on Triple J, Triple M’s Made In Vegas and ABC’s Coast FM.
-
-          Melanie continues to develop her fan base with energetic live shows, both solo and with her live band - featuring Sam Walters (guitar), Michael Sorbello (drums) and Cam Gray (bass). Sought after in both Brisbane and on the Gold Coast, Melanie and her band have supported Deborah Conway, Diana Ah Naid, Aneiki, The Sleepy Jackson and The Daisycutters. Appearing regularly at Brisbane and Gold Coast venues including Ric’s Bar, The Healer, The Paddo Tavern, The Hard Rock Café, the Rose and Crown, The Bank, Griffith Uni, The Gold Coast Arts Centre, The Arc and The Troccodero, Melanie and her band are now preparing to head down the east coast on tour early next year.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "On My Way"
       - key: "Release"

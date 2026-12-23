@@ -1,6 +1,21 @@
 items:
   - name: "Weezal"
-    extra: "Pop band."
+    extra: |-
+      Pop band.
+
+      ## Biography
+
+      > Weezal are a Brisbane guitar pop band featuring some old faces and some young tunes.
+      >
+      > Weezal's sound is based on the two 12-string approach to pop. With influences ranging from the Byrds in the 60's to Screamfeeder today, Weezal have put the edge back into harmony pop.
+      >
+      > The combined talents of Mark Batten-O'Donohoe (The Casualtease, Bould, BamBams) J Carr (the Cultured Few, The Beers) Mick Commons (the Panic Merchants) and Tim O'Donohoe (first band) have found an energy they think is worthy of the odd show.
+      >
+      > Originally Weezal were a 3-piece experiment for J, Mark and Tim, following a long lay-off from playing for Mark and J. "I just wanted to start playing again, I was writing and all of a sudden I was in a band again," Mark Says. "It was fun and all, but then one day J, who was drumming, bought a long a sort of mutual friend who wanted a bash at the drums." With Michael pounding the drums, the thicker guitar sound of Weezal soon had the enery levels of the band up.
+      >
+      > Currently recording their third, yet to be titled, CD, Weezal are quietly booking a heavy gig roster around South East Queensland in 2007/8.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916221901id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=265)
     properties:
       - key: "Category"
         value: "Band"
@@ -22,18 +37,6 @@ items:
         value: "265"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=265"
-      - key: "Biography"
-        value: |-
-          Weezal are a Brisbane guitar pop band featuring some old faces and some young tunes.
-
-          Weezal's sound is based on the two 12-string approach to pop. With influences ranging from the Byrds in the 60's to Screamfeeder today, Weezal have put the edge back into harmony pop.
-
-          The combined talents of Mark Batten-O'Donohoe (The Casualtease, Bould, BamBams) J Carr (the Cultured Few, The Beers) Mick Commons (the Panic Merchants) and Tim O'Donohoe (first band) have found an energy they think is worthy of the odd show.
-
-          Originally Weezal were a 3-piece experiment for J, Mark and Tim, following a long lay-off from playing for Mark and J. "I just wanted to start playing again, I was writing and all of a sudden I was in a band again," Mark Says. "It was fun and all, but then one day J, who was drumming, bought a long a sort of mutual friend who wanted a bash at the drums." With Michael pounding the drums, the thicker guitar sound of Weezal soon had the enery levels of the band up.
-
-          Currently recording their third, yet to be titled, CD, Weezal are quietly booking a heavy gig roster around South East Queensland in 2007/8.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "Not Too Serious"
       - key: "Attachment-source-url"

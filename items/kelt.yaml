@@ -1,5 +1,15 @@
 items:
   - name: "Kelt"
+    extra: |-
+      ## Biography
+
+      > Having left the warmth and security of his own bedroom, Kelt is now sharing his tunes with the rest of the world. Though applauded for his vocal melodies, it's the quality of his lyrics that leave you with no doubt you are listening to something very real.
+      >
+      > Ranging from the fragile beauty of "incomplete" to the witty sentiment of "tumble dry", Kelt possesses an obvious love of songwriting and the ability to capture the imagination of those willing to lend him an ear.
+      >
+      > He's Radiohead meets Dr Seuss, yet somehow it all makes perfect sense.
+
+      [Biography from Brispop](https://web.archive.org/web/20080820064740id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=91)
     properties:
       - key: "Category"
         value: "Band"
@@ -31,14 +41,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=29"
         extra: "Kelt - Incomplete"
-      - key: "Biography"
-        value: |-
-          Having left the warmth and security of his own bedroom, Kelt is now sharing his tunes with the rest of the world. Though applauded for his vocal melodies, it's the quality of his lyrics that leave you with no doubt you are listening to something very real.
-
-          Ranging from the fragile beauty of "incomplete" to the witty sentiment of "tumble dry", Kelt possesses an obvious love of songwriting and the ability to capture the imagination of those willing to lend him an ear.
-
-          He's Radiohead meets Dr Seuss, yet somehow it all makes perfect sense.
-        extra: "Brispop biography, archived 2008-08-20"
       - key: "Release"
         value: "Incomplete (EP)"
       - key: "Attachment-source-url"

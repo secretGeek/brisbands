@@ -1,5 +1,15 @@
 items:
   - name: "Lancaster"
+    extra: |-
+      ## Biography
+
+      > Lancaster is Rupert Gilbert, Mark King and Jamie Carruthers. The group formed in May 1998.
+      >
+      > The group as a whole cites influences ranging from swaggering oldschool Britpop, college radio, and the grungier, sonic-terrorist side of shoegazing. Comparisons have been drawn to the likes of Teenage Fanclub, Idlewild, Ride, Swervedriver, Suede, My Bloody Valentine, Depeche Mode, Manic Street Preachers, The Smiths, Gene, and oldschool Radiohead.
+      >
+      > Lancaster has worked hard to earn a reputation as an engaging live act - with warm, engulfing guitar tones, booty-shaking rock grooves, and refreshingly charming, gutsy arrangements.
+
+      [Biography from Brispop](https://web.archive.org/web/20071028042617id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=1)
     properties:
       - key: "Category"
         value: "Band"
@@ -99,14 +109,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=12"
         extra: "Lancaster - Bewilder Me EP"
-      - key: "Biography"
-        value: |-
-          Lancaster is Rupert Gilbert, Mark King and Jamie Carruthers. The group formed in May 1998.
-
-          The group as a whole cites influences ranging from swaggering oldschool Britpop, college radio, and the grungier, sonic-terrorist side of shoegazing. Comparisons have been drawn to the likes of Teenage Fanclub, Idlewild, Ride, Swervedriver, Suede, My Bloody Valentine, Depeche Mode, Manic Street Preachers, The Smiths, Gene, and oldschool Radiohead.
-
-          Lancaster has worked hard to earn a reputation as an engaging live act - with warm, engulfing guitar tones, booty-shaking rock grooves, and refreshingly charming, gutsy arrangements.
-        extra: "Brispop biography, archived 2007-10-28"
       - key: "Release"
         value: "Bewilder Me EP"
       - key: "Release"

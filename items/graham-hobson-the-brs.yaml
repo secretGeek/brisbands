@@ -1,5 +1,43 @@
 items:
   - name: "Graham Hobson & the BRS"
+    extra: |-
+      ## Biography
+
+      > If you like your piano loud, your vocals loaded, your beer cold and your tv 80’s, then let me introduce Graham Hobson & the BRS! Your friendly neighbourhood axe-wielding pianoman and his band of merry minstrels hit the shelves in 2007 with their debut album Hairbrained Scheme; then hit the streets taking their live show across Queensland.
+      >
+      > The recent BRS BUZZ includes:
+      >
+      > - Graham’s ballad ’Townsville’ winning the 2007 International Narrative Song Competition
+      >
+      > - Topping the Triple J Unearthed Pop Chart with ’Chemistry’, ’Waiting For The Sun’ and ’Holiday’ at number 1, 2 and 3 consecutively (18th Nov 2007)
+      >
+      > - Current Indie-Music.com Pop Chart No. 1 ’Chemsitry’
+      >
+      > - Song placements for ’Super Cool’ and ’Human Nature’ in Canadian hit tv show ’Chris and John To The Rescue:Season 3’
+      >
+      > - Artist Spotlight features on Sonicbids in (Dec 2007), Indie-Music.com (March 2008) and a lifetime feature on The MusesMuse.com
+      >
+      > - Huge live shows at the Hairbrained Scheme Album Launch at Barsoma (Brisbane) in August 2007, the Woodford Folk Festival in December 2007 and the Spirit Of A City Celebration Concert at Riverway (Townsville) 8th March 2008. Footage taken from shows is featured in the ’Holiday’ flim clip.
+      >
+      > Described by Faster Louder as a "profound Elton John" and by others as...uh, never mind...Graham’s groovy tunes will have you singing out LOUD! Here’s what the critics have had to say
+      >
+      > "Every song on the album is catchy and easy to get hooked on." - Isys Symes , Townsville Bulletin 27th Sept 2007
+      >
+      > "Once again, I am gobsmacked by the talent sitting in our own backyards...Chemistry is a standout treat that makes me wonder why this guy isn’t signed yet" - Jenliza, Tsunami Magazine Sept 2007
+      >
+      > Graham has cut his teeth playing piano bars for over a decade at Australia’s finest and downright scariest venues. Performing over 150 gigs a year a feature of his shows is a diverse playlist will keep you on the hop from go to whoooooooa!
+      >
+      > "With exquisite showmanship, Hobson masterfully led the band through a composite of original tunes and a few artfully transcribed covers...the audience was held spellbound as the bouncing rhythms and familiar grooves exhorted them to dance dance dance!" -Lady Lex, Faster Louder ’Live Show Review’ 4th Sept 2007
+      >
+      > Myth Busters
+      >
+      > Q. Is it true that Graham’s piano keys are made from unicorn ivory? A. No, but he did once beat Mr T in a backyard cricket match.
+      >
+      > Q. Does BRS stand for Brisbane Riot Squad? A. No, but they have been known to scream violently and throw cocktails at each other.
+      >
+      > Q. Is ‘Graham Hobson & the BRS’ the greatest band of all time? A. No, but they did win the Encouragement Award at the Wattle Creek High School Battle of the Bands in 1992 and 1999.
+
+      [Biography from Brispop](https://web.archive.org/web/20090917005720id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=955)
     properties:
       - key: "Category"
         value: "Band"
@@ -48,42 +86,6 @@ items:
         value: "955"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=955"
-      - key: "Biography"
-        value: |-
-          If you like your piano loud, your vocals loaded, your beer cold and your tv 80’s, then let me introduce Graham Hobson & the BRS! Your friendly neighbourhood axe-wielding pianoman and his band of merry minstrels hit the shelves in 2007 with their debut album Hairbrained Scheme; then hit the streets taking their live show across Queensland.
-
-          The recent BRS BUZZ includes:
-
-          - Graham’s ballad ’Townsville’ winning the 2007 International Narrative Song Competition
-
-          - Topping the Triple J Unearthed Pop Chart with ’Chemistry’, ’Waiting For The Sun’ and ’Holiday’ at number 1, 2 and 3 consecutively (18th Nov 2007)
-
-          - Current Indie-Music.com Pop Chart No. 1 ’Chemsitry’
-
-          - Song placements for ’Super Cool’ and ’Human Nature’ in Canadian hit tv show ’Chris and John To The Rescue:Season 3’
-
-          - Artist Spotlight features on Sonicbids in (Dec 2007), Indie-Music.com (March 2008) and a lifetime feature on The MusesMuse.com
-
-          - Huge live shows at the Hairbrained Scheme Album Launch at Barsoma (Brisbane) in August 2007, the Woodford Folk Festival in December 2007 and the Spirit Of A City Celebration Concert at Riverway (Townsville) 8th March 2008. Footage taken from shows is featured in the ’Holiday’ flim clip.
-
-          Described by Faster Louder as a "profound Elton John" and by others as...uh, never mind...Graham’s groovy tunes will have you singing out LOUD! Here’s what the critics have had to say
-
-          "Every song on the album is catchy and easy to get hooked on." - Isys Symes , Townsville Bulletin 27th Sept 2007
-
-          "Once again, I am gobsmacked by the talent sitting in our own backyards...Chemistry is a standout treat that makes me wonder why this guy isn’t signed yet" - Jenliza, Tsunami Magazine Sept 2007
-
-          Graham has cut his teeth playing piano bars for over a decade at Australia’s finest and downright scariest venues. Performing over 150 gigs a year a feature of his shows is a diverse playlist will keep you on the hop from go to whoooooooa!
-
-          "With exquisite showmanship, Hobson masterfully led the band through a composite of original tunes and a few artfully transcribed covers...the audience was held spellbound as the bouncing rhythms and familiar grooves exhorted them to dance dance dance!" -Lady Lex, Faster Louder ’Live Show Review’ 4th Sept 2007
-
-          Myth Busters
-
-          Q. Is it true that Graham’s piano keys are made from unicorn ivory? A. No, but he did once beat Mr T in a backyard cricket match.
-
-          Q. Does BRS stand for Brisbane Riot Squad? A. No, but they have been known to scream violently and throw cocktails at each other.
-
-          Q. Is ‘Graham Hobson & the BRS’ the greatest band of all time? A. No, but they did win the Encouragement Award at the Wattle Creek High School Battle of the Bands in 1992 and 1999.
-        extra: "Brispop biography, archived 2009-09-17"
       - key: "Release"
         value: "Hairbrained Scheme"
       - key: "Attachment-source-url"

@@ -1,6 +1,17 @@
 items:
   - name: "Dollar Bar"
-    extra: "Indie rock band."
+    extra: |-
+      Indie rock band.
+
+      ## Biography
+
+      > Dollar Bar are an indie rock band. They have been playing shows around Brisbane since 1999.
+      >
+      > Their third recording, Queen Slipper was released in February 2002, grabbing them plenty of airplay for the tracks Red Electric and Impractical.
+      >
+      > 2003 brings the release of their new CD, Journey to the Centre of Attention, and sees the band heading out of town for shows south of the border.
+
+      [Biography from Brispop](https://web.archive.org/web/20080808082934id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=34)
     properties:
       - key: "Category"
         value: "Band"
@@ -50,14 +61,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=41"
         extra: "Permanent Records Boatcruise - Compilation CD"
-      - key: "Biography"
-        value: |-
-          Dollar Bar are an indie rock band. They have been playing shows around Brisbane since 1999.
-
-          Their third recording, Queen Slipper was released in February 2002, grabbing them plenty of airplay for the tracks Red Electric and Impractical.
-
-          2003 brings the release of their new CD, Journey to the Centre of Attention, and sees the band heading out of town for shows south of the border.
-        extra: "Brispop biography, archived 2008-08-08"
       - key: "Release"
         value: "Pet Indifference"
       - key: "Release"

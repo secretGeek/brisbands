@@ -1,6 +1,43 @@
 items:
   - name: "Rollerball"
-    extra: "Rock band."
+    extra: |-
+      Rock band.
+
+      ## Biography
+
+      > Rollerball are a rock band.
+      >
+      > Matt “Tenpin” Boland lives on the Gold Coast and is the Lead Singer. Cam “Cracker” Roach lives in Brisbane and in the Drummer. Stewart “Junior” Maclennan lives in Sydney and is the Bass Player. Dave “Talon” Jackson lives in Surfers Paradise and is the Guitarist.
+      >
+      > Other bands are prettier. Other bands have better hairuts. Other bands follow fashions. Other bands are the next big thing.
+      >
+      > But nobody rocks like Rollerball rock!
+      >
+      > Rollerball, "A maximum volume, low-down ball swinging sonic assault" exploded in 1999 with the release of their highly regarded debut EP Lost in Space [RA101]. Previously known for their work on cult surf flicks Odyssey, Pulse and Supa Doopa, it was the driving fuzz of Jonathon E which splintered eardrums on the eve of the millennium.
+      >
+      > Rollerball cemented their position at the forefront of stoner rock with scorching sets at Homebake and supporting the likes of Monster Magnet, Buckcherry, Grinspoon and the Screaming Jets.
+      >
+      > The year 2000 saw the release of Let Your Hair Hang Down [RA102] which contained their Oz Rock tribute, a cover of Stevie Wrights classic Evie. This EP was the first to feature new drummer Cracker Roach and his tribal percussion piece Knock n the Top Off points to a rhythmic dexterity seldom seen in rock.
+      >
+      > Rollerball played countless shows including Livid, Bathurst, Purga Creek and the Wickid Festivals, headlined the Stonerphonic east coast tour with Thumlock and Bobsledge and supported Queens of the Stoneage, Rollins Band and Nebula.
+      >
+      > Rollerball have grown from strength to strength over the past three years, putting more Oz into Oz Rock than any other band.
+      >
+      > Their debut LP release Superstructure contains 11 ball tearers, highlighted by the first double A single Lifetime/ Looking For The Moon.
+      >
+      > Superstructure was recorded in July 2002 at Rockinghorse Studios in Bryon Bay. It was co-produced by Rollerball and engineer Anthony Lycenko. Assistant engineer Ben McCarthy also played the organ. Mastering was done at Turtlerock Studios in Sydney by Rick O'Neil. All songs were written by Rollerball.
+      >
+      > Reviews for Superstructure have already started rolling in...
+      >
+      > "Rollerball are OZ rock for the new millennium" - Kerrang!
+      >
+      > "With Boland's soulful cigarette-raved rasp set to stoner rock grooves, crashing cymbals and trusty AC/DC style riffing, this rootsy quartet have transported a tiny slice of the Palm Springs desert rock back to the Gold Coast, and called it their own." - Rolling Stone.
+      >
+      > "Superstructure" is in store November 18 with "Lifetime/Looking For The Moon" available now.
+      >
+      > Rollerball will tour throughout the Summer and beyond. Superstructure and Lifetime / Looking for the Moon are available on Compact Disc and vinyl through Rhythm Ace Records (distributed by MGM).
+
+      [Biography from Brispop](https://web.archive.org/web/20080809204200id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=206)
     properties:
       - key: "Category"
         value: "Band"
@@ -34,40 +71,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=213"
         extra: "Indie Label Profiles - Part 2: Rhythm Ace Records"
-      - key: "Biography"
-        value: |-
-          Rollerball are a rock band.
-
-          Matt “Tenpin” Boland lives on the Gold Coast and is the Lead Singer. Cam “Cracker” Roach lives in Brisbane and in the Drummer. Stewart “Junior” Maclennan lives in Sydney and is the Bass Player. Dave “Talon” Jackson lives in Surfers Paradise and is the Guitarist.
-
-          Other bands are prettier. Other bands have better hairuts. Other bands follow fashions. Other bands are the next big thing.
-
-          But nobody rocks like Rollerball rock!
-
-          Rollerball, "A maximum volume, low-down ball swinging sonic assault" exploded in 1999 with the release of their highly regarded debut EP Lost in Space [RA101]. Previously known for their work on cult surf flicks Odyssey, Pulse and Supa Doopa, it was the driving fuzz of Jonathon E which splintered eardrums on the eve of the millennium.
-
-          Rollerball cemented their position at the forefront of stoner rock with scorching sets at Homebake and supporting the likes of Monster Magnet, Buckcherry, Grinspoon and the Screaming Jets.
-
-          The year 2000 saw the release of Let Your Hair Hang Down [RA102] which contained their Oz Rock tribute, a cover of Stevie Wrights classic Evie. This EP was the first to feature new drummer Cracker Roach and his tribal percussion piece Knock n the Top Off points to a rhythmic dexterity seldom seen in rock.
-
-          Rollerball played countless shows including Livid, Bathurst, Purga Creek and the Wickid Festivals, headlined the Stonerphonic east coast tour with Thumlock and Bobsledge and supported Queens of the Stoneage, Rollins Band and Nebula.
-
-          Rollerball have grown from strength to strength over the past three years, putting more Oz into Oz Rock than any other band.
-
-          Their debut LP release Superstructure contains 11 ball tearers, highlighted by the first double A single Lifetime/ Looking For The Moon.
-
-          Superstructure was recorded in July 2002 at Rockinghorse Studios in Bryon Bay. It was co-produced by Rollerball and engineer Anthony Lycenko. Assistant engineer Ben McCarthy also played the organ. Mastering was done at Turtlerock Studios in Sydney by Rick O'Neil. All songs were written by Rollerball.
-
-          Reviews for Superstructure have already started rolling in...
-
-          "Rollerball are OZ rock for the new millennium" - Kerrang!
-
-          "With Boland's soulful cigarette-raved rasp set to stoner rock grooves, crashing cymbals and trusty AC/DC style riffing, this rootsy quartet have transported a tiny slice of the Palm Springs desert rock back to the Gold Coast, and called it their own." - Rolling Stone.
-
-          "Superstructure" is in store November 18 with "Lifetime/Looking For The Moon" available now.
-
-          Rollerball will tour throughout the Summer and beyond. Superstructure and Lifetime / Looking for the Moon are available on Compact Disc and vinyl through Rhythm Ace Records (distributed by MGM).
-        extra: "Brispop biography, archived 2008-08-09"
       - key: "Release"
         value: "Superstructure"
       - key: "Release"

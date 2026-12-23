@@ -1,6 +1,17 @@
 items:
   - name: "Dakuta"
-    extra: "Band from Brisbane."
+    extra: |-
+      Band from Brisbane.
+
+      ## Biography
+
+      > dakuta are a five piece band from Brisbane who have been playing with their current instrumental line up since 2001 . Angela Cundell joined as vocalist in mid 2003, and shortly after dakuta released their self titled EP featuring tracks played nationally on Triple J, as well as other airplay on Triple M and local & community stations around Queensland and New South Wales .
+      >
+      > Angela’s diverse vocal style drives dakuta’s unique sound . The music is a solid combination of acoustic & electric guitars, hip-hop style drum & bass, tribal percussion & more . The band’s influences include Portishead, Gomez, Radiohead, The Tea Party, Morcheeba, DJ Shadow
+      >
+      > The film clip for dakuta’s debut single “The Drum” is being launched at the Globe in Fortitude Valley, Brisbane on Saturday August 12th 2006. Inaddition “The Drum” EP is being released in December and is available through Green Media Distribution.
+
+      [Biography from Brispop](https://web.archive.org/web/20080821043319id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=217)
     properties:
       - key: "Category"
         value: "Band"
@@ -32,14 +43,6 @@ items:
         value: "217"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=217"
-      - key: "Biography"
-        value: |-
-          dakuta are a five piece band from Brisbane who have been playing with their current instrumental line up since 2001 . Angela Cundell joined as vocalist in mid 2003, and shortly after dakuta released their self titled EP featuring tracks played nationally on Triple J, as well as other airplay on Triple M and local & community stations around Queensland and New South Wales .
-
-          Angela’s diverse vocal style drives dakuta’s unique sound . The music is a solid combination of acoustic & electric guitars, hip-hop style drum & bass, tribal percussion & more . The band’s influences include Portishead, Gomez, Radiohead, The Tea Party, Morcheeba, DJ Shadow
-
-          The film clip for dakuta’s debut single “The Drum” is being launched at the Globe in Fortitude Valley, Brisbane on Saturday August 12th 2006. Inaddition “The Drum” EP is being released in December and is available through Green Media Distribution.
-        extra: "Brispop biography, archived 2008-08-21"
       - key: "Release"
         value: "Die Arise"
       - key: "Release"

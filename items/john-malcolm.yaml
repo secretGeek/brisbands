@@ -1,6 +1,13 @@
 items:
   - name: "John Malcolm"
-    extra: "Metal band."
+    extra: |-
+      Metal band.
+
+      ## Biography
+
+      > Although he has played throughout Australia and in Europe, John Malcolm has been based in Brisbane for many years. He writes great songs and is an amazing guitarist, hard to categorize because he explores all styles. He applies classical and flamenco techniques to rock, sounding like more than one guitarist; even more so when he creates loops on the fly and builds up layers of rhythmic sound. 9 appearances at Woodford all resulted in standing ovations! From his array of guitars he extracts all kinds of sounds from acoustic to screaming metal. Definitely NOT another animated jukebox playing the same songs as a hundred others, his act is unique and full of spontaneity. He is currently working on his web site with a view to providing easy direct access to his recorded material. To see him at his best, check him out at intimate venues like Satchmo's, Maleny's UpFront Club, or a festival.
+
+      [Biography from Brispop](https://web.archive.org/web/20080822062914id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=97)
     properties:
       - key: "Category"
         value: "Band"
@@ -23,9 +30,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=45"
         extra: "Pop Factory, Transcontinental Hotel, 11 April 2001"
-      - key: "Biography"
-        value: "Although he has played throughout Australia and in Europe, John Malcolm has been based in Brisbane for many years. He writes great songs and is an amazing guitarist, hard to categorize because he explores all styles. He applies classical and flamenco techniques to rock, sounding like more than one guitarist; even more so when he creates loops on the fly and builds up layers of rhythmic sound. 9 appearances at Woodford all resulted in standing ovations! From his array of guitars he extracts all kinds of sounds from acoustic to screaming metal. Definitely NOT another animated jukebox playing the same songs as a hundred others, his act is unique and full of spontaneity. He is currently working on his web site with a view to providing easy direct access to his recorded material. To see him at his best, check him out at intimate venues like Satchmo's, Maleny's UpFront Club, or a festival."
-        extra: "Brispop biography, archived 2008-08-22"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080822062914id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=97"
         extra: "johnmalcolmprofilephoto.jpg"

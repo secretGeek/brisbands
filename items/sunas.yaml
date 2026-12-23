@@ -1,5 +1,19 @@
 items:
   - name: "Sunas"
+    extra: |-
+      ## Biography
+
+      > Súnas is a fiery four-piece Celtic band featuring multi-instrumentalists and exquisite four-part vocal harmonies. They play a unique and unforgettable blend of original, contemporary and traditional tunes and songs.
+      >
+      > They have recently released their debut album ‘A Breath Away from Shadow’, awarded four out of five stars by the Courier-Mail.
+      >
+      > “The nine songs canvas a wide range of themes and mix tempos to offer a joyful collection” – Courier-Mail (April, 2008).
+      >
+      > Súnas consists of: Sarah Calderwood (vocals, flutes and whistles) Mannie McAllister (bouzouki, mandolin and vocals) Paul Brandon (guitar, bodhrán and vocals) Bridget Masters (fiddle and vocals)
+      >
+      > For more information or to book Súnas, please visit their website www.sunasband.com or email sunasband@optusnet.com.au
+
+      [Biography from Brispop](https://web.archive.org/web/20090917001713id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=967)
     properties:
       - key: "Category"
         value: "Band"
@@ -22,18 +36,6 @@ items:
         value: "967"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=967"
-      - key: "Biography"
-        value: |-
-          Súnas is a fiery four-piece Celtic band featuring multi-instrumentalists and exquisite four-part vocal harmonies. They play a unique and unforgettable blend of original, contemporary and traditional tunes and songs.
-
-          They have recently released their debut album ‘A Breath Away from Shadow’, awarded four out of five stars by the Courier-Mail.
-
-          “The nine songs canvas a wide range of themes and mix tempos to offer a joyful collection” – Courier-Mail (April, 2008).
-
-          Súnas consists of: Sarah Calderwood (vocals, flutes and whistles) Mannie McAllister (bouzouki, mandolin and vocals) Paul Brandon (guitar, bodhrán and vocals) Bridget Masters (fiddle and vocals)
-
-          For more information or to book Súnas, please visit their website www.sunasband.com or email sunasband@optusnet.com.au
-        extra: "Brispop biography, archived 2009-09-17"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917001713id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=967"
         extra: "Sunas_Brispop_Medium_Shot.jpg"

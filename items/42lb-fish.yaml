@@ -1,6 +1,21 @@
 items:
   - name: "42lb Fish"
-    extra: "Band together since 1997."
+    extra: |-
+      Band together since 1997.
+
+      ## Biography
+
+      > "A pretty good catch in anyone's money..." Rave Magazine.
+      >
+      > For fans of "intelligent, high energy indie rock and deliciously sweet guitar pop" this Brisbane-based outfit deliver the goods. Formed in 1997, 42lb Fish have forged a hard-earned reputation within the vibrant and competitive Brisbane music scene with songs featured on major feature films, local productions, national compilations, and radio and television.
+      >
+      > With the classic 4 piece line-up, 42lb Fish have introduced a fresh and engaging brand of rock/pop to audiences throughout their native state of Queensland with numerous headlining performances, major local supports and showcasings at a variety of sporting and cultural events.
+      >
+      > After securing a national distribution deal with Oracle Records in 1997, 42lb Fish's debut EP, "No Play After Sunset" was released to significant critical acclaim and public interest. 3 years later, the EP continues to sell both overseas and locally with on-line distribution channels reaching a public never before accessible. 1999 saw the release of The Fish's first single, "Attention" from the East Coast compilation, "Launchpad Vol 1" and the band continue to produce their own independent productions from their home studio (Meridian Man Productions) in Keperra, Brisbane. Expect a nationally distributed Album sometime in mid 2001.
+      >
+      > 42lb Fish are also aggressive supporters of local original music and along this vein, would ask you to pitch in and support the Valley Music Council (VMC) in its push to save Fortitude Valley's threatened Original Music venues from further inner-city development. Let's keep the music alive.
+
+      [Biography from Brispop](https://web.archive.org/web/20080820103108id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=60)
     properties:
       - key: "Category"
         value: "Band"
@@ -29,18 +44,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=45"
         extra: "Pop Factory, Transcontinental Hotel, 11 April 2001"
-      - key: "Biography"
-        value: |-
-          "A pretty good catch in anyone's money..." Rave Magazine.
-
-          For fans of "intelligent, high energy indie rock and deliciously sweet guitar pop" this Brisbane-based outfit deliver the goods. Formed in 1997, 42lb Fish have forged a hard-earned reputation within the vibrant and competitive Brisbane music scene with songs featured on major feature films, local productions, national compilations, and radio and television.
-
-          With the classic 4 piece line-up, 42lb Fish have introduced a fresh and engaging brand of rock/pop to audiences throughout their native state of Queensland with numerous headlining performances, major local supports and showcasings at a variety of sporting and cultural events.
-
-          After securing a national distribution deal with Oracle Records in 1997, 42lb Fish's debut EP, "No Play After Sunset" was released to significant critical acclaim and public interest. 3 years later, the EP continues to sell both overseas and locally with on-line distribution channels reaching a public never before accessible. 1999 saw the release of The Fish's first single, "Attention" from the East Coast compilation, "Launchpad Vol 1" and the band continue to produce their own independent productions from their home studio (Meridian Man Productions) in Keperra, Brisbane. Expect a nationally distributed Album sometime in mid 2001.
-
-          42lb Fish are also aggressive supporters of local original music and along this vein, would ask you to pitch in and support the Valley Music Council (VMC) in its push to save Fortitude Valley's threatened Original Music venues from further inner-city development. Let's keep the music alive.
-        extra: "Brispop biography, archived 2008-08-20"
       - key: "Release"
         value: "No Play After Sunset"
       - key: "Release"

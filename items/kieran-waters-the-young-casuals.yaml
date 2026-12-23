@@ -1,5 +1,19 @@
 items:
   - name: "Kieran Waters & The Young Casuals"
+    extra: |-
+      ## Biography
+
+      > Singer/songwriter Kieran Waters has made a distinctive mark on the Brisbane band scene since relocating from northern climes in the early 90's.
+      >
+      > As a member if Malekin, Saga Barbies, and most recently Shutterspeed, Kieran developed a uniquely crafted and melodic sense of popular song, and has entertained many audiences with his highly personable, slightly sardonic and always colourful performances.
+      >
+      > For this relatively new outing, Kieran has coerced a motley but able bunch of collaborators travelling under the moniker The Young Casuals. Comprising Leigh Nelson (Pale) on drums, Adrian Waters (Murph) on bass, Alan Sheffield (The Belladonnas, The Embers) on lead guitar, and Marty Moloney (Class One Beater) on keys/guitar, The Young Casuals conjure a densely layered backdrop for Waters' wry lament.
+      >
+      > The songs themselves range from listless piano-driven ballads exploring greyer regions of the heart, to punchy post-punk rock rollicks. Shoegazers they are not... yet.
+      >
+      > "...a unique and classy band..." - Scene Magazine.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916214639id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=335)
     properties:
       - key: "Category"
         value: "Band"
@@ -22,18 +36,6 @@ items:
         value: "335"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=335"
-      - key: "Biography"
-        value: |-
-          Singer/songwriter Kieran Waters has made a distinctive mark on the Brisbane band scene since relocating from northern climes in the early 90's.
-
-          As a member if Malekin, Saga Barbies, and most recently Shutterspeed, Kieran developed a uniquely crafted and melodic sense of popular song, and has entertained many audiences with his highly personable, slightly sardonic and always colourful performances.
-
-          For this relatively new outing, Kieran has coerced a motley but able bunch of collaborators travelling under the moniker The Young Casuals. Comprising Leigh Nelson (Pale) on drums, Adrian Waters (Murph) on bass, Alan Sheffield (The Belladonnas, The Embers) on lead guitar, and Marty Moloney (Class One Beater) on keys/guitar, The Young Casuals conjure a densely layered backdrop for Waters' wry lament.
-
-          The songs themselves range from listless piano-driven ballads exploring greyer regions of the heart, to punchy post-punk rock rollicks. Shoegazers they are not... yet.
-
-          "...a unique and classy band..." - Scene Magazine.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "Demister EP"
       - key: "Attachment-source-url"

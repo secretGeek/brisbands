@@ -1,6 +1,17 @@
 items:
   - name: "Gift Horse"
-    extra: "Pop band."
+    extra: |-
+      Pop band.
+
+      ## Biography
+
+      > Raised on a strict diet of guitar pop and armed with an undying belief in melody, the three members of Gift Horse have spent the last few months locked away in a little room nurturing the lost art of songwriting. The result is a set of pop gems which is bound to melt the hearts of even the coldest cynics.
+      >
+      > In the tradition of much loved three piece bands who have gone before (The Jam, The Police, You Am I), Gift Horse is all about crafting songs rather than playing 'look-ma-no-hands' solos. The band is eagerly anticipating strong audience reaction to these songs.
+      >
+      > A six track EP titled Lullaby is available at Rocking Horse Records. A follow up EP is due for release by the end of the year. Catch them soon at your favourite Brisvegas venue.
+
+      [Biography from Brispop](https://web.archive.org/web/20080802103300id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=166)
     properties:
       - key: "Category"
         value: "Band"
@@ -23,14 +34,6 @@ items:
         value: "166"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=166"
-      - key: "Biography"
-        value: |-
-          Raised on a strict diet of guitar pop and armed with an undying belief in melody, the three members of Gift Horse have spent the last few months locked away in a little room nurturing the lost art of songwriting. The result is a set of pop gems which is bound to melt the hearts of even the coldest cynics.
-
-          In the tradition of much loved three piece bands who have gone before (The Jam, The Police, You Am I), Gift Horse is all about crafting songs rather than playing 'look-ma-no-hands' solos. The band is eagerly anticipating strong audience reaction to these songs.
-
-          A six track EP titled Lullaby is available at Rocking Horse Records. A follow up EP is due for release by the end of the year. Catch them soon at your favourite Brisvegas venue.
-        extra: "Brispop biography, archived 2008-08-02"
       - key: "Release"
         value: "Lullaby"
       - key: "Release"

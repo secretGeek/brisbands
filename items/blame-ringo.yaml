@@ -1,6 +1,23 @@
 items:
   - name: "Blame Ringo!"
-    extra: "Indie band."
+    extra: |-
+      Indie band.
+
+      ## Biography
+
+      > Blame Ringo! is an indie band that was born out of a desire to emulate relevant musical heroes and provide a solution to depressingly average popular music.
+      >
+      > Originally billed as “Goodnight Vienna”, the band had to change it's name in late 2007 after being threatened with legal action by a Mr Richard Starkey Jr. Apparently "Goodnight Vienna" was the name of Ringo Starr’s forth studio album and although Ringo “thoroughly enjoyed the music” he was “regrettably obligated to dissuade any profiteering which resulted from the use of his intellectual property.”
+      >
+      > Unwilling to upset the the man who invented the "peace" sign, the band changed its name and got on with the job.
+      >
+      > *********
+      >
+      > Since their run-in with the the second most famous musician on earth, Blame Ringo! has taken to the studio to record their tentatively self-titled debut album. With a little help from their friends and the production skill of local legend Jeff Lovejoy, the 2008 release is shaping up to be a special collection of music.
+      >
+      > BAND BIO PROPAGANDA COMPLETE
+
+      [Biography from Brispop](https://web.archive.org/web/20080821043501id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=906)
     properties:
       - key: "Category"
         value: "Band"
@@ -17,20 +34,6 @@ items:
         value: "906"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=906"
-      - key: "Biography"
-        value: |-
-          Blame Ringo! is an indie band that was born out of a desire to emulate relevant musical heroes and provide a solution to depressingly average popular music.
-
-          Originally billed as “Goodnight Vienna”, the band had to change it's name in late 2007 after being threatened with legal action by a Mr Richard Starkey Jr. Apparently "Goodnight Vienna" was the name of Ringo Starr’s forth studio album and although Ringo “thoroughly enjoyed the music” he was “regrettably obligated to dissuade any profiteering which resulted from the use of his intellectual property.”
-
-          Unwilling to upset the the man who invented the "peace" sign, the band changed its name and got on with the job.
-
-          *********
-
-          Since their run-in with the the second most famous musician on earth, Blame Ringo! has taken to the studio to record their tentatively self-titled debut album. With a little help from their friends and the production skill of local legend Jeff Lovejoy, the 2008 release is shaping up to be a special collection of music.
-
-          BAND BIO PROPAGANDA COMPLETE
-        extra: "Brispop biography, archived 2008-08-21"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080821043501id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=906"
         extra: "main photo brispop.jpg"

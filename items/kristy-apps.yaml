@@ -1,5 +1,49 @@
 items:
   - name: "Kristy Apps"
+    extra: |-
+      ## Biography
+
+      > “Kristy Apps' purely unrestrained vocal tone makes the most jaded of listeners sit up, take notice and be moved” Nikki Bignol Q News
+      >
+      > Kristy is definitely not your run of the mill singer/songwriter, her music has a sense of recklessness that ignores all boundaries and makes it very difficult to define her sound. She uses a blend of rock, folk and country but often colours outside of the lines. She delivers her songs, as she was hand delivering you a telegraph, written for you or for someone you know.
+      >
+      > Kristy’s first recorded offering was the folk infused Hey Mr Lion, released in 2001 through Funk Folk Records and distributed nationally through MGM. After a national tour, Kristy jumped on a plane and headed to the U.S. for a 2-month promo tour. She played numerous folk festivals including Susquehanna Music and Arts Festival playing alongside SONiA and Caroline Aiken – artists who have inspired and influenced her journey since the tender age of 17. Other highlights of the tour include being invited to a prestigious singer/songwriter showcase at the Philadelphia Entertainment Centre, playing Atlanta’s infamous Eddies Attic and appearing on a sampler with Michelle Malone.
+      >
+      > Kristy has since returned to Australia where she’s worked tirelessly in the local Brisbane and national music scene. She’s appeared at the Woodford Folk Festival, a sell-out performance at OUTSKIRTS in Sydney, the Brisbane and Sydney Pride Festivals and a special appearance at ‘In the Pink’ Cabaret, in the premier Brisbane venue the Judith Wright Centre of Contemporary Arts. While this seems like success enough – she also found herself the winning recipient of Brisbane’s esteemed ‘Virginia Woolf Award’ for her contribution to the Arts scene.
+      >
+      > 2007 saw the release of her sophomore album ‘STRANGER IN THE DIVIDE’ bringing Kristy back to her rock roots. Stranger in the Divide is a shot to the heart – a stripped bare and ‘honest to a fault’ representation of pure Kristy Apps. The album received rave reviews and was regularly featured on Brisbane’s independent 4ZzZfm.
+      >
+      > Still touring and performing locally Kristy spent much of 2008 and 2009 creating her next release ‘Pour Me Out’ with 2009 ARIA nominee, Producer Anthony Lycenko ( Pete Murray, Women in Docs, Giants of Science). Due for release in August 2009, Pour Me Out was recorded and mixed in The Backroom 301, The Ranch and Rockinghorse Studios. Kristy wanted this album to capture the intensity of her live performance – and so invited her friends to contribute to the creation of the album. The result is an exciting journey that has a sense of immediacy while being breathtakingly honest and universal, Kristy’s most mature offering to date.
+      >
+      > Kristy’s unique balance of power and sensitivity ignores conventional boundaries of song writing – inviting you to live through her music. One minute you’re ten feet tall and bullet proof – the next naked, vulnerable and as raw as her remarkable and unforgettable voice.
+      >
+      > Here’s what others say about Kristy Apps:
+      >
+      > “To see Kristy Apps perform is like seeing someone channel the spirit of Janis Joplin” – Craig Spann Courier Mail
+      >
+      > “Kristy Apps’ purely unrestrained vocal tone makes the most jaded of listeners sit up, take notice and be moved” - Nikki Bignol Q News
+      >
+      > “Great voice!” Emily Saliors - Indigo Girls
+      >
+      > “ Her 2 Woodford shows on new years day further solidified her reputation as a powerhouse live performer” – Time Off, Brisbane
+      >
+      > “Kristy Apps has power in every move she makes. Known for her 12 string attitude, insightful lyrics and voice that is soul stirring, she is definitely making waves around the country” – Sunshine Coast Daily
+      >
+      > “Kristy doesn’t play music, it plays her. She takes you on a journey to a place it’s hard to get back from. I would like to describe her music but compared to the real experience, words won’t do it justice” - D -Wise Brisbane
+      >
+      > “Her original lyrics reflect different modes and life experiences. There is a balance between the emotional and the social issues Kristy is passionate about” – Juli Grant Qld Pride
+      >
+      > “ Once again the voice of this years festival” Kaylene Hunter, Producer - Singin Up the Women Concert, Woodford Folk Festival.
+      >
+      > “Kristy is the boldest young women songwriter that I have heard in my years in the music business” Bobbie Casey, City Hub Sydney
+      >
+      > Other albums by Kristy Apps:
+      >
+      > ‘Stranger in the Divide’ – 2007
+      >
+      > ‘Hey Mr Lion’ – 2001
+
+      [Biography from Brispop](https://web.archive.org/web/20090916230643id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=144)
     properties:
       - key: "Category"
         value: "Band"
@@ -18,48 +62,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=193"
         extra: "Valley Mall Gigs - March, April 2002"
-      - key: "Biography"
-        value: |-
-          “Kristy Apps' purely unrestrained vocal tone makes the most jaded of listeners sit up, take notice and be moved” Nikki Bignol Q News
-
-          Kristy is definitely not your run of the mill singer/songwriter, her music has a sense of recklessness that ignores all boundaries and makes it very difficult to define her sound. She uses a blend of rock, folk and country but often colours outside of the lines. She delivers her songs, as she was hand delivering you a telegraph, written for you or for someone you know.
-
-          Kristy’s first recorded offering was the folk infused Hey Mr Lion, released in 2001 through Funk Folk Records and distributed nationally through MGM. After a national tour, Kristy jumped on a plane and headed to the U.S. for a 2-month promo tour. She played numerous folk festivals including Susquehanna Music and Arts Festival playing alongside SONiA and Caroline Aiken – artists who have inspired and influenced her journey since the tender age of 17. Other highlights of the tour include being invited to a prestigious singer/songwriter showcase at the Philadelphia Entertainment Centre, playing Atlanta’s infamous Eddies Attic and appearing on a sampler with Michelle Malone.
-
-          Kristy has since returned to Australia where she’s worked tirelessly in the local Brisbane and national music scene. She’s appeared at the Woodford Folk Festival, a sell-out performance at OUTSKIRTS in Sydney, the Brisbane and Sydney Pride Festivals and a special appearance at ‘In the Pink’ Cabaret, in the premier Brisbane venue the Judith Wright Centre of Contemporary Arts. While this seems like success enough – she also found herself the winning recipient of Brisbane’s esteemed ‘Virginia Woolf Award’ for her contribution to the Arts scene.
-
-          2007 saw the release of her sophomore album ‘STRANGER IN THE DIVIDE’ bringing Kristy back to her rock roots. Stranger in the Divide is a shot to the heart – a stripped bare and ‘honest to a fault’ representation of pure Kristy Apps. The album received rave reviews and was regularly featured on Brisbane’s independent 4ZzZfm.
-
-          Still touring and performing locally Kristy spent much of 2008 and 2009 creating her next release ‘Pour Me Out’ with 2009 ARIA nominee, Producer Anthony Lycenko ( Pete Murray, Women in Docs, Giants of Science). Due for release in August 2009, Pour Me Out was recorded and mixed in The Backroom 301, The Ranch and Rockinghorse Studios. Kristy wanted this album to capture the intensity of her live performance – and so invited her friends to contribute to the creation of the album. The result is an exciting journey that has a sense of immediacy while being breathtakingly honest and universal, Kristy’s most mature offering to date.
-
-          Kristy’s unique balance of power and sensitivity ignores conventional boundaries of song writing – inviting you to live through her music. One minute you’re ten feet tall and bullet proof – the next naked, vulnerable and as raw as her remarkable and unforgettable voice.
-
-          Here’s what others say about Kristy Apps:
-
-          “To see Kristy Apps perform is like seeing someone channel the spirit of Janis Joplin” – Craig Spann Courier Mail
-
-          “Kristy Apps’ purely unrestrained vocal tone makes the most jaded of listeners sit up, take notice and be moved” - Nikki Bignol Q News
-
-          “Great voice!” Emily Saliors - Indigo Girls
-
-          “ Her 2 Woodford shows on new years day further solidified her reputation as a powerhouse live performer” – Time Off, Brisbane
-
-          “Kristy Apps has power in every move she makes. Known for her 12 string attitude, insightful lyrics and voice that is soul stirring, she is definitely making waves around the country” – Sunshine Coast Daily
-
-          “Kristy doesn’t play music, it plays her. She takes you on a journey to a place it’s hard to get back from. I would like to describe her music but compared to the real experience, words won’t do it justice” - D -Wise Brisbane
-
-          “Her original lyrics reflect different modes and life experiences. There is a balance between the emotional and the social issues Kristy is passionate about” – Juli Grant Qld Pride
-
-          “ Once again the voice of this years festival” Kaylene Hunter, Producer - Singin Up the Women Concert, Woodford Folk Festival.
-
-          “Kristy is the boldest young women songwriter that I have heard in my years in the music business” Bobbie Casey, City Hub Sydney
-
-          Other albums by Kristy Apps:
-
-          ‘Stranger in the Divide’ – 2007
-
-          ‘Hey Mr Lion’ – 2001
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "Hey Mr Lion"
       - key: "Attachment-source-url"

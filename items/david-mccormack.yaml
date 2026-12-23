@@ -19,6 +19,10 @@ items:
       - key: "Chart-Band"
         value: "David McCormack"
         extra: "77"
+  - name: "Astro Tabasco with Dave McCormack, 13 February (flyer)"
+    properties:
+      - key: "Band"
+        value: "David McCormack"
   - name: "Clag"
     properties:
       - key: "Member"
@@ -43,6 +47,10 @@ items:
   - name: "Dave McCormack & The Polaroids"
     properties:
       - key: "Member"
+        value: "David McCormack"
+  - name: "David McCormack at Manning Bar, 2006-08-22 (flyer)"
+    properties:
+      - key: "Band"
         value: "David McCormack"
   - name: "Frank'n'Stein"
     properties:

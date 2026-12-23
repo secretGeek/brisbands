@@ -1,6 +1,15 @@
 items:
   - name: "Jimmy Styles & The Easy Company"
-    extra: "Indie pop band."
+    extra: |-
+      Indie pop band.
+
+      ## Biography
+
+      > Take four classically trained musicians, add five original indie pop artists and you get some incredible tensions. A little dangerous? Perhaps. A little chaotic? Most definitely. But it's just this kind of eccentric mayhem driven by the energy and passion of performance that is the catalyst for change.
+      >
+      > Jimmy Styles heralds the creation of a new musical movement that audiences are ready for. The only problem is, what do you call it?? "If you take Count Basie and blend it with the Beastie Boys, you get Jimmy Styles and the Easy Company"
+
+      [Biography from Brispop](https://web.archive.org/web/20080107060446id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=894)
     properties:
       - key: "Category"
         value: "Band"
@@ -40,12 +49,6 @@ items:
         value: "894"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=894"
-      - key: "Biography"
-        value: |-
-          Take four classically trained musicians, add five original indie pop artists and you get some incredible tensions. A little dangerous? Perhaps. A little chaotic? Most definitely. But it's just this kind of eccentric mayhem driven by the energy and passion of performance that is the catalyst for change.
-
-          Jimmy Styles heralds the creation of a new musical movement that audiences are ready for. The only problem is, what do you call it?? "If you take Count Basie and blend it with the Beastie Boys, you get Jimmy Styles and the Easy Company"
-        extra: "Brispop biography, archived 2008-01-07"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080107060446id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=894"
         extra: "action shot.jpg"

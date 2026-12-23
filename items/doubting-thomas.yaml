@@ -1,5 +1,21 @@
 items:
   - name: "Doubting Thomas"
+    extra: |-
+      ## Biography
+
+      > Doubting Thomas is a four-piece Brisbane band determined to connect with as many people as possible. The band already has two independent CDs under their belt, receiving airplay on TripleJ as well as community radio and TV.
+      >
+      > Their latest release, and EP called If You Find Me Send Me Home is the band's most accomplished recording to date, and the next year will see them promoting it all over the country. The band is extremely proud of this CD as it edges them closer soncially to where they want to be.
+      >
+      > Daniel Grant's songs are filled with both power and melody and tie together perfectly. They form the structure of a great full length album the band is determined to make in the future.
+      >
+      > Midway through 1999 after writing many songs, Dan teamed up with the other driving member of the band, Ben Mallon, to produce the first Doubting Thomas album Crying Out Loud. Crying Out Loud is an outstanding first album, produced and recorded by the band. The album has a maturity and sound that belies the fact that it was recorded in Ben's house. Touring this album saw the band perform everywhere from Brisbane to Melbourne.
+      >
+      > Daniel and Ben then went on to hone the band in preparation for the second album. Two members of the band were replaced and this new lineup brings and incredible energy and vitality to the band's performances.
+      >
+      > The right songs combined with the right people has created a feeling of momentum which is impossible to contain, and Doubting Thomas has no intention of giving in.
+
+      [Biography from Brispop](https://web.archive.org/web/20080730092612id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=327)
     properties:
       - key: "Category"
         value: "Band"
@@ -24,20 +40,6 @@ items:
         value: "327"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=327"
-      - key: "Biography"
-        value: |-
-          Doubting Thomas is a four-piece Brisbane band determined to connect with as many people as possible. The band already has two independent CDs under their belt, receiving airplay on TripleJ as well as community radio and TV.
-
-          Their latest release, and EP called If You Find Me Send Me Home is the band's most accomplished recording to date, and the next year will see them promoting it all over the country. The band is extremely proud of this CD as it edges them closer soncially to where they want to be.
-
-          Daniel Grant's songs are filled with both power and melody and tie together perfectly. They form the structure of a great full length album the band is determined to make in the future.
-
-          Midway through 1999 after writing many songs, Dan teamed up with the other driving member of the band, Ben Mallon, to produce the first Doubting Thomas album Crying Out Loud. Crying Out Loud is an outstanding first album, produced and recorded by the band. The album has a maturity and sound that belies the fact that it was recorded in Ben's house. Touring this album saw the band perform everywhere from Brisbane to Melbourne.
-
-          Daniel and Ben then went on to hone the band in preparation for the second album. Two members of the band were replaced and this new lineup brings and incredible energy and vitality to the band's performances.
-
-          The right songs combined with the right people has created a feeling of momentum which is impossible to contain, and Doubting Thomas has no intention of giving in.
-        extra: "Brispop biography, archived 2008-07-30"
       - key: "Release"
         value: "Crying Out Loud"
       - key: "Release"

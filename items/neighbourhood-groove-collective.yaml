@@ -20,6 +20,9 @@ items:
     properties:
       - key: "Band"
         value: "Neighbourhood Groove Collective"
+      - key: "Track-band"
+        value: "Neighbourhood Groove Collective"
+        extra: "8"
   - name: "Volume 1"
     properties:
       - key: "Band"

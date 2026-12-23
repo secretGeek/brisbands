@@ -1,6 +1,17 @@
 items:
   - name: "Delpino"
-    extra: "Band from Brisbane."
+    extra: |-
+      Band from Brisbane.
+
+      ## Biography
+
+      > Delpino are a five piece band from Brisbane, formed in April 2001. We draw inspiration from such acts as Stereolab, The Carpenters, Red House Painters, Cat Power, Art of Fighting, Sea Life Park and the contemporary Brisbane music scene.
+      >
+      > We have been involved separately in other projects over the last few years and feature members of other Brisbane bands Ctrl Alt Delete, D-Ko, Solotaro and Doch.
+      >
+      > Late 2002 and 2003 have been exciting times for the Delpino posse - with recording, rehearsals and supporting gigs with the creme de la creme of the Brisbane 'music scene' - Shuriken, Iron On, Ctrl Alt Delete, Cunningham, The Zebras....at venues such as Rics, The Alley Bar, The Melbourne Hotel.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916230131id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=367)
     properties:
       - key: "Category"
         value: "Band"
@@ -27,14 +38,6 @@ items:
         value: "367"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=367"
-      - key: "Biography"
-        value: |-
-          Delpino are a five piece band from Brisbane, formed in April 2001. We draw inspiration from such acts as Stereolab, The Carpenters, Red House Painters, Cat Power, Art of Fighting, Sea Life Park and the contemporary Brisbane music scene.
-
-          We have been involved separately in other projects over the last few years and feature members of other Brisbane bands Ctrl Alt Delete, D-Ko, Solotaro and Doch.
-
-          Late 2002 and 2003 have been exciting times for the Delpino posse - with recording, rehearsals and supporting gigs with the creme de la creme of the Brisbane 'music scene' - Shuriken, Iron On, Ctrl Alt Delete, Cunningham, The Zebras....at venues such as Rics, The Alley Bar, The Melbourne Hotel.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916230131id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=367"
         extra: "delpino250.jpg"

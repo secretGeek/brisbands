@@ -1,6 +1,23 @@
 items:
   - name: "Wesley Davidson"
-    extra: "Pop band."
+    extra: |-
+      Pop band.
+
+      ## Biography
+
+      > Wesley Davidson writes catchy, lyric based pop songs. He can often be found in the spare room at home in inner suburban Brisbane, blocking out the noise of renovating neighbours to work at his song writing project. It could be that the suburban surroundings and the sound of his industrious neighbours rubbed off on him, because the songs have turned out sounding kind of shabby chic.
+      >
+      > In fact the whole project reeks of a messy spare room and and some very dirty fingernails. Even so, each song has emerged from the room with the amazing ability to seem half sanded and rough around the edges, but also perfectly finished.
+      >
+      > Wesley has furnished himself with a very nice 4 piece band to complement him in the live setting. Guitarist Neal Harvey, bassist Carl Roosmale-Cocq (Six in a Box) and drummer Ben Carstens (Mexico City) look forward to recording the debut album this year. Wesley's entry for the recent Queensland Unearthed competition All Kinds Of Trouble has been played very regularly on Triple J, and he has recently returned from a well received, 6 week run of shows in Melbourne, his second jaunt to the southern city this year. Over these travels he has supported acts such as The Guild League, Gorgeous and Richard Easton.
+      >
+      > Wesley is yet to have any formal release, though one of the songs has been featured on the Candle Records Feast compilation. He looks forward to recording a debut album this year.
+      >
+      > Wesley's previous band Weave had released two EPs through indie label Candle Records. His song Blanket from the EP Party on the Sideline received airplay on TripleJ in 2001. The band had enjoyed many East coast tours as well as a spot at the Livid Festival, and supports wuth the likes of Pollyanna and The Whitlams.
+      >
+      > You can keep up to date with Wesley's current gigs by joining the e-mail list. Just send your name as well as your location (eg Bris/Syd/Melb) to: wesleydavidson11@yahoo.com.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916203004id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=389)
     properties:
       - key: "Category"
         value: "Band"
@@ -19,20 +36,6 @@ items:
         value: "389"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=389"
-      - key: "Biography"
-        value: |-
-          Wesley Davidson writes catchy, lyric based pop songs. He can often be found in the spare room at home in inner suburban Brisbane, blocking out the noise of renovating neighbours to work at his song writing project. It could be that the suburban surroundings and the sound of his industrious neighbours rubbed off on him, because the songs have turned out sounding kind of shabby chic.
-
-          In fact the whole project reeks of a messy spare room and and some very dirty fingernails. Even so, each song has emerged from the room with the amazing ability to seem half sanded and rough around the edges, but also perfectly finished.
-
-          Wesley has furnished himself with a very nice 4 piece band to complement him in the live setting. Guitarist Neal Harvey, bassist Carl Roosmale-Cocq (Six in a Box) and drummer Ben Carstens (Mexico City) look forward to recording the debut album this year. Wesley's entry for the recent Queensland Unearthed competition All Kinds Of Trouble has been played very regularly on Triple J, and he has recently returned from a well received, 6 week run of shows in Melbourne, his second jaunt to the southern city this year. Over these travels he has supported acts such as The Guild League, Gorgeous and Richard Easton.
-
-          Wesley is yet to have any formal release, though one of the songs has been featured on the Candle Records Feast compilation. He looks forward to recording a debut album this year.
-
-          Wesley's previous band Weave had released two EPs through indie label Candle Records. His song Blanket from the EP Party on the Sideline received airplay on TripleJ in 2001. The band had enjoyed many East coast tours as well as a spot at the Livid Festival, and supports wuth the likes of Pollyanna and The Whitlams.
-
-          You can keep up to date with Wesley's current gigs by joining the e-mail list. Just send your name as well as your location (eg Bris/Syd/Melb) to: wesleydavidson11@yahoo.com.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "Wesley Davidson (demo)"
       - key: "Attachment-source-url"

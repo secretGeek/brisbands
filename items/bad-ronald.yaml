@@ -19,3 +19,6 @@ items:
     properties:
       - key: "Band"
         value: "Bad Ronald"
+      - key: "Track-band"
+        value: "Bad Ronald"
+        extra: "17"

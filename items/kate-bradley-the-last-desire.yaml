@@ -1,6 +1,29 @@
 items:
   - name: "Kate Bradley & The Last Desire"
-    extra: "Rock band."
+    extra: |-
+      Rock band.
+
+      ## Biography
+
+      > Kate Bradley’s music touches o­n the foundations of edgy avant-garde pop and rock styles.
+      >
+      > Despite performing in bands for almost a decade, Kate decided in 2005 to go solo. Upon commencing her solo project in January 2005, Kate immediately caused an impressive stir amongst fellow Brisbane musicians, critics and audiences for her exceptional lyrical delivery and guitar playing.
+      >
+      > In July, Kate was selected to perform at Big Sound 2005, which ran jointly with Brisbane’s Valley Fiesta, and was prominently featured in The Courier Mail’s Fiesta highlights feature by Noel Mengel. In reviewing Kate’s demo CD Bedroom Recordings, the Senior Music Writer commented
+      >
+      > "There's nothing about her music that fits into a box. But she writes great songs, performs them with conviction, has a voice that can stop you in your tracks, make you believe. " - Noel Mengel, The Courier Mail: July 2, 2005.
+      >
+      > Her chugging guitar riffs, haunting and intriguing melodies are complimented by rich, enigmatic imagery, articulated by Kate’s often undressed style of singing and hypnotic use of words and phrasing.
+      >
+      > Currently Kate is performing locally on a regular basis solo and accompanied by her band, the Last Desire.
+      >
+      > Kate’s has performed with artists including, Shifter, Young Eleanor, Halfday, Fourth Floor Collapse, Tim Steward, Brindle, Women In Docs, Loveless, Chris Pickering, Polyvinyl, Love Lies Bleeding, Charles Foster Kane.
+      >
+      > Kate celebrated a sold out EP launch for Don't You Choose Me and has recently been featured on Triple J, 4 ZZZ, and ABC radio.
+      >
+      > Her EP, Don't You Choose Me was produced by Nathan Lockwood from Halfday and mastered at 301 Studios in Sydney by Steve Smart. Distributed through MGM, Don't You Choose Me is available in all good record stores.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919032634id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=419)
     properties:
       - key: "Category"
         value: "Band"
@@ -34,26 +57,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=278"
         extra: "Brispop PR Photos"
-      - key: "Biography"
-        value: |-
-          Kate Bradley’s music touches o­n the foundations of edgy avant-garde pop and rock styles.
-
-          Despite performing in bands for almost a decade, Kate decided in 2005 to go solo. Upon commencing her solo project in January 2005, Kate immediately caused an impressive stir amongst fellow Brisbane musicians, critics and audiences for her exceptional lyrical delivery and guitar playing.
-
-          In July, Kate was selected to perform at Big Sound 2005, which ran jointly with Brisbane’s Valley Fiesta, and was prominently featured in The Courier Mail’s Fiesta highlights feature by Noel Mengel. In reviewing Kate’s demo CD Bedroom Recordings, the Senior Music Writer commented
-
-          "There's nothing about her music that fits into a box. But she writes great songs, performs them with conviction, has a voice that can stop you in your tracks, make you believe. " - Noel Mengel, The Courier Mail: July 2, 2005.
-
-          Her chugging guitar riffs, haunting and intriguing melodies are complimented by rich, enigmatic imagery, articulated by Kate’s often undressed style of singing and hypnotic use of words and phrasing.
-
-          Currently Kate is performing locally on a regular basis solo and accompanied by her band, the Last Desire.
-
-          Kate’s has performed with artists including, Shifter, Young Eleanor, Halfday, Fourth Floor Collapse, Tim Steward, Brindle, Women In Docs, Loveless, Chris Pickering, Polyvinyl, Love Lies Bleeding, Charles Foster Kane.
-
-          Kate celebrated a sold out EP launch for Don't You Choose Me and has recently been featured on Triple J, 4 ZZZ, and ABC radio.
-
-          Her EP, Don't You Choose Me was produced by Nathan Lockwood from Halfday and mastered at 301 Studios in Sydney by Steve Smart. Distributed through MGM, Don't You Choose Me is available in all good record stores.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Release"
         value: "Don't You Choose Me"
       - key: "Attachment-source-url"

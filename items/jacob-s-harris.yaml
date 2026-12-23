@@ -1,5 +1,25 @@
 items:
   - name: "Jacob S Harris"
+    extra: |-
+      ## Biography
+
+      > Jacob S Harris is a Brisbane-based purveyor of murder ballads and other fine yet disturbing olde worlde tunes.
+      >
+      > His debut EP, Shackles & Chains is an independent and limited edition CD, produced by well-loved Brisbane popmeister Wesley Davidson (ex Weave).
+      >
+      > Harris’ songs are ripping yarns arranged with warm tones and elegant melodies - a study in honest simplicity and pure escapism.
+      >
+      > Featuring a combination of studio and live recordings, the EP is an earthy exploration of dark, anachronistic themes, performed on a suitably battered vintage semi-acoustic guitar with wit and sincerity.
+      >
+      > Shackles & Chains features the live favourite songs Caroline May and The Abacus (which will appear on Harris’ forthcoming album Cold Lake), as well as a number of bonus tracks which will only appear on this EP.
+      >
+      > Guest performers on the recording include Jane Elliott (The Gin Club, The Jennys, Ed Kuepper), Chris Pickering, Helen Franzmann (Redbreast), Jamie Trevaskis (A Fleeting Glimpse), Mark Woodward (Man Bites God), and Wesley Davidson.
+      >
+      > Harris plays solo shows regularly at east coast indie-sized venues. He is also a member of Brisbane‘s folk hooligan collective The Gin Club, and has received national airplay (Triplej) for his song I’ve Been Waiting (the opening track of the new Gin Club album Fear of the Sea).
+      >
+      > Harris is undertaking a conscientious investigation of Australia’s finer watering holes to celebrate the release of Shackles & Chains.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916234824id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=403)
     properties:
       - key: "Category"
         value: "Band"
@@ -29,24 +49,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=275"
         extra: "Livespark Photos 2006"
-      - key: "Biography"
-        value: |-
-          Jacob S Harris is a Brisbane-based purveyor of murder ballads and other fine yet disturbing olde worlde tunes.
-
-          His debut EP, Shackles & Chains is an independent and limited edition CD, produced by well-loved Brisbane popmeister Wesley Davidson (ex Weave).
-
-          Harris’ songs are ripping yarns arranged with warm tones and elegant melodies - a study in honest simplicity and pure escapism.
-
-          Featuring a combination of studio and live recordings, the EP is an earthy exploration of dark, anachronistic themes, performed on a suitably battered vintage semi-acoustic guitar with wit and sincerity.
-
-          Shackles & Chains features the live favourite songs Caroline May and The Abacus (which will appear on Harris’ forthcoming album Cold Lake), as well as a number of bonus tracks which will only appear on this EP.
-
-          Guest performers on the recording include Jane Elliott (The Gin Club, The Jennys, Ed Kuepper), Chris Pickering, Helen Franzmann (Redbreast), Jamie Trevaskis (A Fleeting Glimpse), Mark Woodward (Man Bites God), and Wesley Davidson.
-
-          Harris plays solo shows regularly at east coast indie-sized venues. He is also a member of Brisbane‘s folk hooligan collective The Gin Club, and has received national airplay (Triplej) for his song I’ve Been Waiting (the opening track of the new Gin Club album Fear of the Sea).
-
-          Harris is undertaking a conscientious investigation of Australia’s finer watering holes to celebrate the release of Shackles & Chains.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "Shackles & Chains"
       - key: "Attachment-source-url"

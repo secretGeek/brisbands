@@ -1,6 +1,25 @@
 items:
   - name: "Denvar"
-    extra: "BMG catalogue credit: Denvar"
+    extra: |-
+      BMG catalogue credit: Denvar
+
+      ## Biography
+
+      > Emerging from the veritable hotbed that was the Brisbane music scene of the late 90’s, Denvar rose to prominence with their much lauded, debut long player, released in the twighlight of 2001.
+      >
+      > “Whether it’s dense pop, arresting atmospheres or slide guitar based melancholy, this album gets better with every listening. ***1/2” - David Olivetti (Rolling Stone Magazine).
+      >
+      > On the heels of four tracks receiving lavish national airplay, the Brisbane four-piece took their brand of powerful, atmospheric, pop rock to audiences around the country. Standout, emotion driven performances at festival outings including Livid, and supporting the likes of You Am I and The Strokes, strengthened the view that Denvar were a rising talent to be watched.
+      >
+      > “Denvar provided an excellent set of cool indie riffage. This band provide a more muscular take on the sort of atmospheric guitar pop mastered by the likes of Underground Lovers.” - Matt Thrower (Rave Magazine).
+      >
+      > Late 2003 offerred a sneak peak of the much anticipated new material with the release of single Square One, once again reaching audiences nationally through high rotation on Triple J across the summer.
+      >
+      > Denvar returned to the studio in the early months of 2004, fine tuning the completion of their forthcoming extended player Work Sleep Die.
+      >
+      > Denvar are set to close out the year with outings around the country.
+
+      [Biography from Brispop](https://web.archive.org/web/20080820102659id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=46)
     properties:
       - key: "Category"
         value: "Band"
@@ -16,7 +35,7 @@ items:
       - key: "Member"
         value: "Jason Seymour"
         extra: "Bass, Vocals"
-      - key: "Member"
+      - key: "Contributor"
         value: "Bryce Moorhead"
         extra: "Guitar, Keyboards, Vocals"
       - key: "Management"
@@ -49,22 +68,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=49"
         extra: "Pete Murray, Denvar, Palladium @ The Healer"
-      - key: "Biography"
-        value: |-
-          Emerging from the veritable hotbed that was the Brisbane music scene of the late 90’s, Denvar rose to prominence with their much lauded, debut long player, released in the twighlight of 2001.
-
-          “Whether it’s dense pop, arresting atmospheres or slide guitar based melancholy, this album gets better with every listening. ***1/2” - David Olivetti (Rolling Stone Magazine).
-
-          On the heels of four tracks receiving lavish national airplay, the Brisbane four-piece took their brand of powerful, atmospheric, pop rock to audiences around the country. Standout, emotion driven performances at festival outings including Livid, and supporting the likes of You Am I and The Strokes, strengthened the view that Denvar were a rising talent to be watched.
-
-          “Denvar provided an excellent set of cool indie riffage. This band provide a more muscular take on the sort of atmospheric guitar pop mastered by the likes of Underground Lovers.” - Matt Thrower (Rave Magazine).
-
-          Late 2003 offerred a sneak peak of the much anticipated new material with the release of single Square One, once again reaching audiences nationally through high rotation on Triple J across the summer.
-
-          Denvar returned to the studio in the early months of 2004, fine tuning the completion of their forthcoming extended player Work Sleep Die.
-
-          Denvar are set to close out the year with outings around the country.
-        extra: "Brispop biography, archived 2008-08-20"
       - key: "Release"
         value: "Denvar (Denvar, Brispop release 64)"
       - key: "Release"

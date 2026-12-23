@@ -1,5 +1,25 @@
 items:
   - name: "George"
+    extra: |-
+      ## Biography
+
+      > It may have taken george six years to release their first album, but when they did they made history. Polyserena rocketed to the number one position on the national ARIA charts in its first week, becoming only the 10th Australian band to do so with a debut album. Within 10 days Polyserena had been certified Gold (35,000 copies) and was still selling strongly. A month later, the album had gone platinum (70,000 copies).
+      >
+      > That's not bad by anybody's standards, but when you consider the group only formed in order to have some fun and enter a university band competition in 1996, the achievement is even more astounding. These days of course, there's not much time for clowning around.
+      >
+      > Since signing to Festival Mushroom Records mid 2001, Katie, Tyrone, Paulie, Geoff, and Nick have toured constantly, playing to sell out crowds across the country. Prior to this they released three independent EP's - george (1998), You Can Take What's Mine (1999), and Bastard Son/Holiday (2000). Special Ones was the first single released on Festival (June 2001), followed by Run (October 2001), and Breathe In Now (Feb 2002) just weeks before the album hit the shelves.
+      >
+      > Siblings Katie and Tyrone Noonan form the nucleus of george, sharing vocal and keyboard duties, as well as the principal song writing credits. Guitarist Nick Stewart also contributes to many of the band's tunes.
+      >
+      > To attempt to pigeon-hole george's music would be to insult them. They pride themselves on their ability to blend elements of classical, jazz, funk, rock, folk, and electronic music, and produce work that's both challenging and accessible to fans of contemporary music.
+      >
+      > Katie and Tyrone both draw on their classical background (mother Maggie is a renowned soprano singer and Katie studied opera and jazz at the Queensland Conservatorium of Music), Stewart grew up listening to guitar-driven rock bands, Paulie cut his teeth playing in underground Brisbane outfit Pangaea alongside Regurgitator's Ben Ely, while drummer Geoff Green has been hitting all manner of objects for 17 years.
+      >
+      > Perhaps the best example of george's musicianship came in February 2002 when they teamed up for two nights with The Queensland Orchestra to perform Jon Lord's Concerto For Group. It was the first occasion in the piece's 33 year history that it had been performed by any band other than Deep Purple. To say george pulled it off is a gross understatement.
+      >
+      > The next chapter in the george saga has yet to be written, but if history repeats, whatever is in store is bound to exceed our expectations. For now, as Oasis songwriter Noel Gallagher once wrote, all we know is that we don't know. So breathe in now and enjoy the moment because music has never sounded so good.
+
+      [Biography from Brispop](https://web.archive.org/web/20080818074731id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=25)
     properties:
       - key: "Category"
         value: "Band"
@@ -40,24 +60,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=134"
         extra: "Livid 2001 - Darren Hanlon, George, Evan Dando"
-      - key: "Biography"
-        value: |-
-          It may have taken george six years to release their first album, but when they did they made history. Polyserena rocketed to the number one position on the national ARIA charts in its first week, becoming only the 10th Australian band to do so with a debut album. Within 10 days Polyserena had been certified Gold (35,000 copies) and was still selling strongly. A month later, the album had gone platinum (70,000 copies).
-
-          That's not bad by anybody's standards, but when you consider the group only formed in order to have some fun and enter a university band competition in 1996, the achievement is even more astounding. These days of course, there's not much time for clowning around.
-
-          Since signing to Festival Mushroom Records mid 2001, Katie, Tyrone, Paulie, Geoff, and Nick have toured constantly, playing to sell out crowds across the country. Prior to this they released three independent EP's - george (1998), You Can Take What's Mine (1999), and Bastard Son/Holiday (2000). Special Ones was the first single released on Festival (June 2001), followed by Run (October 2001), and Breathe In Now (Feb 2002) just weeks before the album hit the shelves.
-
-          Siblings Katie and Tyrone Noonan form the nucleus of george, sharing vocal and keyboard duties, as well as the principal song writing credits. Guitarist Nick Stewart also contributes to many of the band's tunes.
-
-          To attempt to pigeon-hole george's music would be to insult them. They pride themselves on their ability to blend elements of classical, jazz, funk, rock, folk, and electronic music, and produce work that's both challenging and accessible to fans of contemporary music.
-
-          Katie and Tyrone both draw on their classical background (mother Maggie is a renowned soprano singer and Katie studied opera and jazz at the Queensland Conservatorium of Music), Stewart grew up listening to guitar-driven rock bands, Paulie cut his teeth playing in underground Brisbane outfit Pangaea alongside Regurgitator's Ben Ely, while drummer Geoff Green has been hitting all manner of objects for 17 years.
-
-          Perhaps the best example of george's musicianship came in February 2002 when they teamed up for two nights with The Queensland Orchestra to perform Jon Lord's Concerto For Group. It was the first occasion in the piece's 33 year history that it had been performed by any band other than Deep Purple. To say george pulled it off is a gross understatement.
-
-          The next chapter in the george saga has yet to be written, but if history repeats, whatever is in store is bound to exceed our expectations. For now, as Oasis songwriter Noel Gallagher once wrote, all we know is that we don't know. So breathe in now and enjoy the moment because music has never sounded so good.
-        extra: "Brispop biography, archived 2008-08-18"
       - key: "Release"
         value: "george EP"
       - key: "Release"
@@ -94,9 +96,9 @@ items:
         value: "(Reunions: 2016–2017"
       - key: "Years active"
         value: "2021)"
-      - key: "Member"
+      - key: "Contributor"
         value: "Geoff Hooton"
-      - key: "Member"
+      - key: "Contributor"
         value: "James Stewart"
       - key: "Source-url"
         value: "https://en.wikipedia.org/wiki/George_(band)"

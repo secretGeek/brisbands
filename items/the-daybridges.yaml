@@ -1,6 +1,31 @@
 items:
   - name: "The Daybridges"
-    extra: "Rock band."
+    extra: |-
+      Rock band.
+
+      ## Biography
+
+      > The latest band to have the music industry buzzing hail from a small town on the northern outskirts of Brisbane. If you haven't heard of The Daybridges (or the dbs, as the kids call them) then you've definately been living under a rock.
+      >
+      > The db's love the blues and they sure as hell love Rock n Roll. The sonic fury of their pscedellic blues-rock infects the very soul of the listner...and converts them.
+      >
+      > In the past 6 months The dbs have played with some pretty impressive acts. The Hoodoo Gurus, Spiderbait, The Datsuns, You Am I, The Spazzys, The Cops, just to name a few.
+      >
+      > They have just released one of the hippest rock and roll EPs of the year through Russell Hopkinson's boutique distro label Reverberation. Here's what the industry is saying:
+      >
+      > "Dirty blues-rock in excelsis...Brisbane’s Daybridges mix Jon Spencer with AC/DC with the 13th Floor Elevators with the Stooges with Funkadelic, and damn if it isn’t about the most potent rock & roll cocktail you’ve downed this year...The Daybridges certainly walk it like the talk it." - Rave Magazine Sep 04
+      >
+      > "And Brisbane bands don't rock much harder than The Daybridges, who patrol the raw edges of blues-powered rock. Their new single, She's a Liar, might be mistaken for Iggy Pop competing for oxygen with The White Stripes" - Courier Mail Jul 04.
+      >
+      > "The ‘Bridges have continued their path toward being a hard and fast blues band...The women are doing them wrong –same as it is ever was, and ever will be – and they’re expressing it by taking it out on their instruments (including Theremin!). It’s mean, exhorting music, and works. What else is there to say? Oh, I know: Yeah." - Drum Media Sep 04
+      >
+      > If you haven't heard The Daybridges, get there EP!
+      >
+      > If you haven't seen The Daybridges, See them!
+      >
+      > You'll be kicking your self!
+
+      [Biography from Brispop](https://web.archive.org/web/20090917004727id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=89)
     properties:
       - key: "Category"
         value: "Band"
@@ -43,28 +68,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=54"
         extra: "Pop Factory, Transcontinental Hotel, 16 May 2001"
-      - key: "Biography"
-        value: |-
-          The latest band to have the music industry buzzing hail from a small town on the northern outskirts of Brisbane. If you haven't heard of The Daybridges (or the dbs, as the kids call them) then you've definately been living under a rock.
-
-          The db's love the blues and they sure as hell love Rock n Roll. The sonic fury of their pscedellic blues-rock infects the very soul of the listner...and converts them.
-
-          In the past 6 months The dbs have played with some pretty impressive acts. The Hoodoo Gurus, Spiderbait, The Datsuns, You Am I, The Spazzys, The Cops, just to name a few.
-
-          They have just released one of the hippest rock and roll EPs of the year through Russell Hopkinson's boutique distro label Reverberation. Here's what the industry is saying:
-
-          "Dirty blues-rock in excelsis...Brisbane’s Daybridges mix Jon Spencer with AC/DC with the 13th Floor Elevators with the Stooges with Funkadelic, and damn if it isn’t about the most potent rock & roll cocktail you’ve downed this year...The Daybridges certainly walk it like the talk it." - Rave Magazine Sep 04
-
-          "And Brisbane bands don't rock much harder than The Daybridges, who patrol the raw edges of blues-powered rock. Their new single, She's a Liar, might be mistaken for Iggy Pop competing for oxygen with The White Stripes" - Courier Mail Jul 04.
-
-          "The ‘Bridges have continued their path toward being a hard and fast blues band...The women are doing them wrong –same as it is ever was, and ever will be – and they’re expressing it by taking it out on their instruments (including Theremin!). It’s mean, exhorting music, and works. What else is there to say? Oh, I know: Yeah." - Drum Media Sep 04
-
-          If you haven't heard The Daybridges, get there EP!
-
-          If you haven't seen The Daybridges, See them!
-
-          You'll be kicking your self!
-        extra: "Brispop biography, archived 2009-09-17"
       - key: "Release"
         value: "Valiant Safari"
       - key: "Release"

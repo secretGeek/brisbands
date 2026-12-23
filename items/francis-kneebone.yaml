@@ -1,5 +1,21 @@
 items:
   - name: "Francis Kneebone"
+    extra: |-
+      ## Biography
+
+      > Francis Kneebone has been making music in the Brisbane scene since 1996.
+      >
+      > Originally from Melbourne, his strong and emotive vocals color his jazz laden tunes with full heart and honest sounds. Now 28 years old, his songs are maturing into something special and anyone who stops to listen closely to his dynamic live performances is left wanting more.
+      >
+      > Often compared to Jeff Buckley, Francis has found his own voice with influences ranging from PJ Harvey, Vince Jones and the ultimate Irish band 'The Frames'.
+      >
+      > Francis is currently drifting down a folk like river at night, looking up, waiting for the next shooting star. His new EP 'Only Abandoned' has captured the true soul of his voice thanks to the work of producer Caleb James.
+      >
+      > For a good time;), listen in at:
+      >
+      > www.myspace.com/franciskneebone.
+
+      [Biography from Brispop](https://web.archive.org/web/20090917005815id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=684)
     properties:
       - key: "Category"
         value: "Band"
@@ -15,20 +31,6 @@ items:
         value: "684"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=684"
-      - key: "Biography"
-        value: |-
-          Francis Kneebone has been making music in the Brisbane scene since 1996.
-
-          Originally from Melbourne, his strong and emotive vocals color his jazz laden tunes with full heart and honest sounds. Now 28 years old, his songs are maturing into something special and anyone who stops to listen closely to his dynamic live performances is left wanting more.
-
-          Often compared to Jeff Buckley, Francis has found his own voice with influences ranging from PJ Harvey, Vince Jones and the ultimate Irish band 'The Frames'.
-
-          Francis is currently drifting down a folk like river at night, looking up, waiting for the next shooting star. His new EP 'Only Abandoned' has captured the true soul of his voice thanks to the work of producer Caleb James.
-
-          For a good time;), listen in at:
-
-          www.myspace.com/franciskneebone.
-        extra: "Brispop biography, archived 2009-09-17"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917005815id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=684"
         extra: "mespace.jpg"

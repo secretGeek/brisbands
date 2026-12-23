@@ -1,0 +1,34 @@
+items:
+  - name: "Cow at Hotel Bondi (flyer)"
+    extra: |-
+      > "The bloated beast returns from the fattening paddock." 
+      > 8.30 Frank Bennett, 9.30 Cow, 10.30 Love Shark. 
+      > $10.
+
+      ![_mccormackcowposter05.jpg](attachment:_mccormackcowposter05.jpg)
+    properties:
+      - key: "Category"
+        value: "Flyer"
+      - key: "Band"
+        value: "Cow"
+      - key: "Band"
+        value: "Frank Bennett"
+      - key: "Band"
+        value: "Love Shark"
+      - key: "Date"
+        value: "yyyy-08-13"
+      - key: "Venue"
+        value: "Hotel Bondi"
+        extra: "178 Campbell Parade, Bondi Beach"
+      - key: "Source"
+        value: "Music is crap (website)"
+      - key: "Source-url"
+        value: "https://www.musiciscrap.com/davemccormack/press.html"
+      - key: "Attachment"
+        value: "_mccormackcowposter05.jpg"
+      - key: "Attachment-source-site"
+        value: "Music is crap (website)"
+        extra: "_mccormackcowposter05.jpg"
+      - key: "Attachment-source-url"
+        value: "https://www.musiciscrap.com/davemccormack/press.html"
+        extra: "_mccormackcowposter05.jpg"

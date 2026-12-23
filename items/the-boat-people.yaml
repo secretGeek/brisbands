@@ -1,5 +1,45 @@
 items:
   - name: "The Boat People"
+    extra: |-
+      ## Biography
+
+      > Ears. You can put them to the ground. They can prick up.
+      >
+      > Since 2000, The Boat People have been causing the latter to occur on anyone who engaged in the former.
+      >
+      > Formed in highschool, the Boat People have since developed a solid repertoire and strong live following releasing four CDs to date, The Boat People EP (2001), Squeaky Clean EP (2002), Three Pieces For Small Ensemble EP (2003) and Tell Someone Who Cares (2004), as well as touring the east coast 12 times in the last four years.
+      >
+      > Appearances at the Big Day Out, Woodford Folk Festival, live to air on Triple J and supports with many of Australia’s most talented artists such as george, Pete Murray, Missy Higgins, Little Birdy, The Whitlams, David Bridie, Motorace and Dallas Crane, have galvanised the band’s full potential and has taken them to new levels.
+      >
+      > But 2005 was the year that everyone (even the clean-eared) found out who The Boat People are. For the band, it could not have been bigger, including supports with The Shins, Dogs Die in Hot Cars, Idlewild and David Byrne and the recording and release of their debut album, yesyesyesyesyes.
+      >
+      > With yesyesyesyesyes, The Boat People delivered what has been hailed across the country as one of 2005's best Home-Grown releases, a loaf of A-grade indie-pop which illuminates a different Australian creative outlook, usuallyconcealed beneath the midden of dredged pub-rock nostalgia. So far it has provided three Triple J high-rotators with still more up its sleeve.
+      >
+      > After spending the last two months on the road (including stints with Drag and Alex Lloyd) and with another tour coming up in December, things show no sign of slowing down.
+      >
+      > yesyesyesyesyes is now available at a special, reduced price at all good record stores
+      >
+      > Reviews:
+      >
+      > "One of the best home-grown releases of the year? Yesyesyesyesyes." **** The Daily Telegraph
+      >
+      > "The most sparkling and vibrant Australian Record in years... yesyesyesyesyes has made the world a conspicuously better place." ****1/2 Time Off Magazine
+      >
+      > "The Boat People have steadily moved to the forefront of Aussie indie-pop." Rolling Stone Magazine
+      >
+      > "A carefully crafted and musical first album running over with ideas." The Weekend Australian
+      >
+      > "Yesyesyesyesyes is not just good for an Australian indie release, but a strong record by any measure...there is little else like them in 2005." **** The Courier Mail
+      >
+      > "The back half of the album is just as brilliant as the front...Just say 'Yesyesyesyesyes.' DB (Adelaide)
+      >
+      > "If there was a book on how to write the consummate pop-rock song, Tell Someone Who Cares would have an entire chapter dedicated to it." Beat Magazine
+      >
+      > "A bold assertion of The Boat People's originality and lyrical flare." Drummedia
+      >
+      > "Ambitious, focussed and quite wonderful... One of the great Australian album releases of the year." ****1/2 Rave Magazine
+
+      [Biography from Brispop](https://web.archive.org/web/20080820062930id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=96)
     properties:
       - key: "Category"
         value: "Band"
@@ -15,7 +55,7 @@ items:
       - key: "Member"
         value: "Robin Waters"
         extra: "Keyboards, Vocals"
-      - key: "Member"
+      - key: "Contributor"
         value: "Chris Pickering"
         extra: "Drums, Vocals"
       - key: "Management"
@@ -53,44 +93,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=33"
         extra: "Boat People - The Boat People"
-      - key: "Biography"
-        value: |-
-          Ears. You can put them to the ground. They can prick up.
-
-          Since 2000, The Boat People have been causing the latter to occur on anyone who engaged in the former.
-
-          Formed in highschool, the Boat People have since developed a solid repertoire and strong live following releasing four CDs to date, The Boat People EP (2001), Squeaky Clean EP (2002), Three Pieces For Small Ensemble EP (2003) and Tell Someone Who Cares (2004), as well as touring the east coast 12 times in the last four years.
-
-          Appearances at the Big Day Out, Woodford Folk Festival, live to air on Triple J and supports with many of Australia’s most talented artists such as george, Pete Murray, Missy Higgins, Little Birdy, The Whitlams, David Bridie, Motorace and Dallas Crane, have galvanised the band’s full potential and has taken them to new levels.
-
-          But 2005 was the year that everyone (even the clean-eared) found out who The Boat People are. For the band, it could not have been bigger, including supports with The Shins, Dogs Die in Hot Cars, Idlewild and David Byrne and the recording and release of their debut album, yesyesyesyesyes.
-
-          With yesyesyesyesyes, The Boat People delivered what has been hailed across the country as one of 2005's best Home-Grown releases, a loaf of A-grade indie-pop which illuminates a different Australian creative outlook, usuallyconcealed beneath the midden of dredged pub-rock nostalgia. So far it has provided three Triple J high-rotators with still more up its sleeve.
-
-          After spending the last two months on the road (including stints with Drag and Alex Lloyd) and with another tour coming up in December, things show no sign of slowing down.
-
-          yesyesyesyesyes is now available at a special, reduced price at all good record stores
-
-          Reviews:
-
-          "One of the best home-grown releases of the year? Yesyesyesyesyes." **** The Daily Telegraph
-
-          "The most sparkling and vibrant Australian Record in years... yesyesyesyesyes has made the world a conspicuously better place." ****1/2 Time Off Magazine
-
-          "The Boat People have steadily moved to the forefront of Aussie indie-pop." Rolling Stone Magazine
-
-          "A carefully crafted and musical first album running over with ideas." The Weekend Australian
-
-          "Yesyesyesyesyes is not just good for an Australian indie release, but a strong record by any measure...there is little else like them in 2005." **** The Courier Mail
-
-          "The back half of the album is just as brilliant as the front...Just say 'Yesyesyesyesyes.' DB (Adelaide)
-
-          "If there was a book on how to write the consummate pop-rock song, Tell Someone Who Cares would have an entire chapter dedicated to it." Beat Magazine
-
-          "A bold assertion of The Boat People's originality and lyrical flare." Drummedia
-
-          "Ambitious, focussed and quite wonderful... One of the great Australian album releases of the year." ****1/2 Rave Magazine
-        extra: "Brispop biography, archived 2008-08-20"
       - key: "Release"
         value: "The Boat People (self-titled debut EP)"
       - key: "Release"
@@ -150,7 +152,7 @@ items:
         value: "Brisbane"
       - key: "Member"
         value: "John Parker"
-      - key: "Member"
+      - key: "Contributor"
         value: "Geoff Green"
       - key: "Member"
         value: "Joe Tilbrook"

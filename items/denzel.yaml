@@ -1,6 +1,13 @@
 items:
   - name: "Denzel"
-    extra: "Grunge band."
+    extra: |-
+      Grunge band.
+
+      ## Biography
+
+      > Denzel is a new breed of sound born from that of the old. Consisting of just two singer/guitarists and drums the band still is able to create a huge wall of thick sound. This sound that they produce is that of grunge rock brought into the now with the aid of delays, phasers and other modulations to add an extra element of space and ambience into their music.
+
+      [Biography from Brispop](https://web.archive.org/web/20090917012021id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=770)
     properties:
       - key: "Category"
         value: "Band"
@@ -22,9 +29,6 @@ items:
         value: "770"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=770"
-      - key: "Biography"
-        value: "Denzel is a new breed of sound born from that of the old. Consisting of just two singer/guitarists and drums the band still is able to create a huge wall of thick sound. This sound that they produce is that of grunge rock brought into the now with the aid of delays, phasers and other modulations to add an extra element of space and ambience into their music."
-        extra: "Brispop biography, archived 2009-09-17"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917012021id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=770"
         extra: "denzel.jpg"

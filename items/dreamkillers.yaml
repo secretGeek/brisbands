@@ -137,6 +137,9 @@ items:
     properties:
       - key: "Band"
         value: "Dreamkillers"
+      - key: "Track-band"
+        value: "Dreamkillers"
+        extra: "9"
   - name: "Dreamkillers recollection 110"
     properties:
       - key: "Band"

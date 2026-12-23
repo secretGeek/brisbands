@@ -1,6 +1,21 @@
 items:
   - name: "Royal Engineers"
-    extra: "Rock band."
+    extra: |-
+      Rock band.
+
+      ## Biography
+
+      > The Royal Engineers music is a debaucherous coupling of British rock influences and gritty Australian bravado. It is honest, arrogant and most importantly, damn good rock n roll.
+      >
+      > Brought up on a healthy diet of the Beatles, the Stones, Led Zep as well as contemporary influences such as Oasis and Wolfmother, they digest it into a sound that is both relevant and exhilarating. They mix two part harmonies, loud as f#@k guitars with confident and assured song-writing, that is all made apparent in their brazenly delivered live shows.
+      >
+      > Royal Engineers have stunned audiences at The Globe, Waterloo Hotel, Griffith University Bar - Nathan Campus, the Depot, 610 Ann St, QUT Guild Bar, The Metro, The Troubadour and are just finalizing the details for their spot at the Valley Fiesta. An east coast tour is also planned to coincide with release of their debut EP.
+      >
+      > The four key ingredients in the Royal Engineers are Jon Weber: Guitar/Vocals, Darryl Ephraums: Bass/Vocals, Dan Niedermeyer: Drums, Paul Christensen: Lead Guitar.
+      >
+      > Recorded at Psi Fi in Brisbane by upcoming producer Miro Mackie and mastered at Turtlerock in Sydney by Kirk Harmer, Royal Engineers debut self titled EP will hit shelves August 5th 2006 thru FourTrack Records/MRA.
+
+      [Biography from Brispop](https://web.archive.org/web/20080814085850id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=613)
     properties:
       - key: "Category"
         value: "Band"
@@ -32,18 +47,6 @@ items:
         value: "613"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=613"
-      - key: "Biography"
-        value: |-
-          The Royal Engineers music is a debaucherous coupling of British rock influences and gritty Australian bravado. It is honest, arrogant and most importantly, damn good rock n roll.
-
-          Brought up on a healthy diet of the Beatles, the Stones, Led Zep as well as contemporary influences such as Oasis and Wolfmother, they digest it into a sound that is both relevant and exhilarating. They mix two part harmonies, loud as f#@k guitars with confident and assured song-writing, that is all made apparent in their brazenly delivered live shows.
-
-          Royal Engineers have stunned audiences at The Globe, Waterloo Hotel, Griffith University Bar - Nathan Campus, the Depot, 610 Ann St, QUT Guild Bar, The Metro, The Troubadour and are just finalizing the details for their spot at the Valley Fiesta. An east coast tour is also planned to coincide with release of their debut EP.
-
-          The four key ingredients in the Royal Engineers are Jon Weber: Guitar/Vocals, Darryl Ephraums: Bass/Vocals, Dan Niedermeyer: Drums, Paul Christensen: Lead Guitar.
-
-          Recorded at Psi Fi in Brisbane by upcoming producer Miro Mackie and mastered at Turtlerock in Sydney by Kirk Harmer, Royal Engineers debut self titled EP will hit shelves August 5th 2006 thru FourTrack Records/MRA.
-        extra: "Brispop biography, archived 2008-08-14"
       - key: "Release"
         value: "ROYAL ENGINEERS EP"
       - key: "Attachment-source-url"

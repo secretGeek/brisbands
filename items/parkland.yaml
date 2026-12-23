@@ -1,5 +1,17 @@
 items:
   - name: "Parkland"
+    extra: |-
+      ## Biography
+
+      > Few acts have the ability to entertain the public and inspire their fellow musicians at the same time. Parkland is one of those remarkable bands.
+      >
+      > Consisting of some of South East Queensland's most experienced and versatile musicians, Parkland collaborated in late 2000, with the intention of showcasing the group's impressive songwriting talents. Since their formation the Brisbane based four pieces continue to enhance their reputation as one of the city's freshest new original talents. Parkland is textured guitars, poetic vocals and gentle melodies that move and captivate any listener.
+      >
+      > Live performances are a fusion of raw emotion and introspective beauty that grab the hearts and minds of their audience with a captivating stage presence and powerful live show.
+      >
+      > Drawing inspiration from the likes of U2 and Dave Mathews and the compelling vocals of Neil Finn, Parkland continue to unleash their brilliant rock-pop sensibility. The addictive quality of their acoustic abilities makes Parkland a band worth knowing intimately.
+
+      [Biography from Brispop](https://web.archive.org/web/20080812124544id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=164)
     properties:
       - key: "Category"
         value: "Band"
@@ -15,10 +27,10 @@ items:
       - key: "Member"
         value: "Iain Wilson"
         extra: "Drums, Vocals"
-      - key: "Member"
+      - key: "Contributor"
         value: "Chris Garrett"
         extra: "Bass"
-      - key: "Member"
+      - key: "Contributor"
         value: "Tony Garrett"
         extra: "Drums"
       - key: "Website"
@@ -31,16 +43,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=151"
         extra: "Parkland, The Kents & The Divas @ Ja-Ja's, 12 December 2001"
-      - key: "Biography"
-        value: |-
-          Few acts have the ability to entertain the public and inspire their fellow musicians at the same time. Parkland is one of those remarkable bands.
-
-          Consisting of some of South East Queensland's most experienced and versatile musicians, Parkland collaborated in late 2000, with the intention of showcasing the group's impressive songwriting talents. Since their formation the Brisbane based four pieces continue to enhance their reputation as one of the city's freshest new original talents. Parkland is textured guitars, poetic vocals and gentle melodies that move and captivate any listener.
-
-          Live performances are a fusion of raw emotion and introspective beauty that grab the hearts and minds of their audience with a captivating stage presence and powerful live show.
-
-          Drawing inspiration from the likes of U2 and Dave Mathews and the compelling vocals of Neil Finn, Parkland continue to unleash their brilliant rock-pop sensibility. The addictive quality of their acoustic abilities makes Parkland a band worth knowing intimately.
-        extra: "Brispop biography, archived 2008-08-12"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080812124544id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=164"
         extra: "2005parkland250.jpg"

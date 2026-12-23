@@ -1,5 +1,25 @@
 items:
   - name: "The Stress of Leisure"
+    extra: |-
+      ## Biography
+
+      > In a post-postmodern world, it's a bit of an ask to make the most of one's spare time. Where does life end and art begin?
+      >
+      > It would seem that those of us with creative urges (and a penchant for things like eating and having a roof over our heads) are expected to cram our hopes and dreams somewhere between the rush hour commute and the 9 o'clock news.
+      >
+      > And so, in a modest New Farm apartment, the stress of leisure begat The Stress of Leisure, a recording project by indie songsmith Ian Powne.
+      >
+      > Since 2003, Powne has been quietly incubating an arsenal of indie pop gems. His opening salvo appears on the Stress of Leisure's 2006 debut (self-titled, with mandarine) long player, and a second album is already in the pipeline.
+      >
+      > The debut album, The Stress of Leisure, is an unpretentious record, quirky (in the endearing and entertaining, not the "half-arsed" sense) with moments of true brilliance.
+      >
+      > Comparisons will depend on one's frame of reference - for those who get "that striped sunlight sound", and remember fondly a generation's worth of iconic pop tunes that were the staple diet of PopScene-sters, this record will feel like home. For those to whom that means nothing, well - ok, imagine a little bit of Bowie, lashings of Robert Smith, and a little hat-tipping in the directions of Lou Reed and Stephen Malkmus. Fans of acts like The Dandy Warhols, The Pastels, Pale Saints, Pulp and The Flaming Lips will also find much to love in this record.
+      >
+      > From the toe-tapping Calm it Down to the iconic Jennifer Sharp, The Stress of Leisure explores a distinctly Brisbane-laddish worldview, the extraordinary thoughts of an ordinary dude. A healthy blend of art-school cynicism, wit and a healthy respect for themes involving girls, thinking, and walking.
+      >
+      > The Stress of Leisure "mandarine-CD" is an independent release, available now from www.cdbaby.com.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916235435id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=737)
     properties:
       - key: "Category"
         value: "Band"
@@ -20,24 +40,6 @@ items:
         value: "737"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=737"
-      - key: "Biography"
-        value: |-
-          In a post-postmodern world, it's a bit of an ask to make the most of one's spare time. Where does life end and art begin?
-
-          It would seem that those of us with creative urges (and a penchant for things like eating and having a roof over our heads) are expected to cram our hopes and dreams somewhere between the rush hour commute and the 9 o'clock news.
-
-          And so, in a modest New Farm apartment, the stress of leisure begat The Stress of Leisure, a recording project by indie songsmith Ian Powne.
-
-          Since 2003, Powne has been quietly incubating an arsenal of indie pop gems. His opening salvo appears on the Stress of Leisure's 2006 debut (self-titled, with mandarine) long player, and a second album is already in the pipeline.
-
-          The debut album, The Stress of Leisure, is an unpretentious record, quirky (in the endearing and entertaining, not the "half-arsed" sense) with moments of true brilliance.
-
-          Comparisons will depend on one's frame of reference - for those who get "that striped sunlight sound", and remember fondly a generation's worth of iconic pop tunes that were the staple diet of PopScene-sters, this record will feel like home. For those to whom that means nothing, well - ok, imagine a little bit of Bowie, lashings of Robert Smith, and a little hat-tipping in the directions of Lou Reed and Stephen Malkmus. Fans of acts like The Dandy Warhols, The Pastels, Pale Saints, Pulp and The Flaming Lips will also find much to love in this record.
-
-          From the toe-tapping Calm it Down to the iconic Jennifer Sharp, The Stress of Leisure explores a distinctly Brisbane-laddish worldview, the extraordinary thoughts of an ordinary dude. A healthy blend of art-school cynicism, wit and a healthy respect for themes involving girls, thinking, and walking.
-
-          The Stress of Leisure "mandarine-CD" is an independent release, available now from www.cdbaby.com.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "The Stress of Leisure (LP)"
       - key: "Attachment-source-url"

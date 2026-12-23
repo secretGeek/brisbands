@@ -1,5 +1,19 @@
 items:
   - name: "Glockenspiel"
+    extra: |-
+      ## Biography
+
+      > Described as Beastie Boys crossed with Primus, Glockenspiel feel that the phrase "Oh Yeah Oh Yeah" from their memorable song 'Buttcrack' sums up their vibe. When they perform, they get everyone involved and have a good time.
+      >
+      > The Glock is made up of four of Brisbane's best young musicians, and is already receiving attention from Rave, Time Off, Nuwave and Drum Scene magazines. They've done support slots for Steve Vai, Nancy Vandal, Resin Dogs, Frenzal Rhomb and The Screaming Jets.
+      >
+      > The boys have played just about every original venue in Brisbane, including The Arena, The Zoo, Ric's Bar, The Moon Bar, The Waterloo, Her Majesty's, QUT, Griffith University - plus the Amity Stock festival.
+      >
+      > In the band's two years together, they've clocked up over 130 gigs and released a 12 track demo album (over 300 sold). They are currently working on a second album.
+      >
+      > If you want to book the Glock, email them or call Rohan on [+61] (0413) 659 855.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916231110id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=106)
     properties:
       - key: "Category"
         value: "Band"
@@ -42,18 +56,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=106"
         extra: "Glockenspiel 'Blumph' CD Launch"
-      - key: "Biography"
-        value: |-
-          Described as Beastie Boys crossed with Primus, Glockenspiel feel that the phrase "Oh Yeah Oh Yeah" from their memorable song 'Buttcrack' sums up their vibe. When they perform, they get everyone involved and have a good time.
-
-          The Glock is made up of four of Brisbane's best young musicians, and is already receiving attention from Rave, Time Off, Nuwave and Drum Scene magazines. They've done support slots for Steve Vai, Nancy Vandal, Resin Dogs, Frenzal Rhomb and The Screaming Jets.
-
-          The boys have played just about every original venue in Brisbane, including The Arena, The Zoo, Ric's Bar, The Moon Bar, The Waterloo, Her Majesty's, QUT, Griffith University - plus the Amity Stock festival.
-
-          In the band's two years together, they've clocked up over 130 gigs and released a 12 track demo album (over 300 sold). They are currently working on a second album.
-
-          If you want to book the Glock, email them or call Rohan on [+61] (0413) 659 855.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "Glockenspiel - Self-titled demo album"
       - key: "Release"

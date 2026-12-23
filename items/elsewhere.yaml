@@ -1,5 +1,17 @@
 items:
   - name: "Elsewhere"
+    extra: |-
+      ## Biography
+
+      > This band broke up in January 2004
+      >
+      > Elsewhere develop and perform accoustic pop/folk melodies that showcase the sonic ability of award winning vocalist Kate Miller-Heidke.The intricate weaving of accoustic guitars lasy a bed for witty sensative lyrics that are best described as insightful.
+      >
+      > The recent release of the debut, self-titled EP has been followed by a string of well received performances at festivals and venues around south-east Queensland.
+      >
+      > Elsewhere have drawn such comparisons as Joni Mitchell, Sarah McLaughlin and Dar Williams, but Elsewhere have bought a raw, energetic tenacity to this style that they can truly call their own.
+
+      [Biography from Brispop](https://web.archive.org/web/20080820102451id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=124)
     properties:
       - key: "Category"
         value: "Band"
@@ -26,16 +38,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=176"
         extra: "Elsewhere @ The Valley Mall 24 February 2002"
-      - key: "Biography"
-        value: |-
-          This band broke up in January 2004
-
-          Elsewhere develop and perform accoustic pop/folk melodies that showcase the sonic ability of award winning vocalist Kate Miller-Heidke.The intricate weaving of accoustic guitars lasy a bed for witty sensative lyrics that are best described as insightful.
-
-          The recent release of the debut, self-titled EP has been followed by a string of well received performances at festivals and venues around south-east Queensland.
-
-          Elsewhere have drawn such comparisons as Joni Mitchell, Sarah McLaughlin and Dar Williams, but Elsewhere have bought a raw, energetic tenacity to this style that they can truly call their own.
-        extra: "Brispop biography, archived 2008-08-20"
       - key: "Release"
         value: "Elsewhere (self-titled EP)"
       - key: "Attachment-source-url"
@@ -62,6 +64,6 @@ items:
         value: "John Turnbull"
   - name: "Portal"
     properties:
-      - key: "Member"
+      - key: "Contributor"
         value: "Elsewhere"
         extra: "bass (2006)"

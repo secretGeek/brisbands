@@ -1,6 +1,31 @@
 items:
   - name: "Ange Takats"
-    extra: "Folk band."
+    extra: |-
+      Folk band.
+
+      ## Biography
+
+      > Winner of the 2008 Lis Johnston Award at the National Folk Festival in Canberra.
+      >
+      > Taught by Buddhist folk musicians with big hearts in Bangkok, this artist’s colourful and intriguing lyrics take you to far off lands while her captivating and honest vocals cause a shift in your soul.
+      >
+      > Ange’s songwriting is very much story-based and carries her audience on a journey – whether it’s up to the 28th floor of her Bangkok apartment building, or driving down a country road with Barry the Irish nudist.
+      >
+      > Born in Sydney but now based on the Sunshine Coast, the singer songwriter began her musical journey singing Joni Mitchell songs in a small folk bar in Bangkok, Thailand. After several months playing solo she was asked to join a folk rock band, teaming up with some of the country's top musicians to perform four gigs a week at several pubs and bars in the city.
+      >
+      > Singing hippy songs from the early 70s, drinking sweet Thai whiskey and playing with Buddhist musicians with big hearts, Ange experienced a steep learning curve during her two years in Asia and credits her Thai friends for teaching her all she knows about music.
+      >
+      > Following her adventures in Asia, Ange enjoyed four years of chasing summer around the globe – spending time in the Middle East, Canada, Ireland, Spain and getting back to her Hungarian heritage in Eastern Europe.
+      >
+      > After releasing her first EP in 2007, Ange has played support for Kristina Olsen, Bobby Flynn, Andrew Morris and Abby Dobson and performed at the Woodford Folk Festival, National Folk Festival, Peregian Originals, The Upfront Club and The Troubadour.
+      >
+      > “I see many world class performers and up there with the best is Ange Takats. She has played here several times as a support act and never fails to command the absolute attention of the crowd and touch them with that voice - a voice that can’t be ignored and refuses to be. Great songs, stage presence, humor and future. Her next gig is a headliner” - Dan Lyons, Venue Manager Live @ Joe’s Waterhole, Eumundi
+      >
+      > “Ange Takats captivated the audience with her simple but perfectly crafted songs and I must admit her voice is truly one of the most beautiful and powerful female voices I have ever heard, bestowing goose bumps on me throughout the evening,” - Polly, Tsunami Music Magazine
+      >
+      > “Ange Takats has a way of singing directly into my soul, beautifully delivered with strength yet exquisite vulnerability. Her voice needs little accompaniment” - Kelley Stewart – Judge, National Folk Festival Lis Johnston Award
+
+      [Biography from Brispop](https://web.archive.org/web/20090919033408id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=833)
     properties:
       - key: "Category"
         value: "Band"
@@ -21,28 +46,6 @@ items:
         value: "833"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=833"
-      - key: "Biography"
-        value: |-
-          Winner of the 2008 Lis Johnston Award at the National Folk Festival in Canberra.
-
-          Taught by Buddhist folk musicians with big hearts in Bangkok, this artist’s colourful and intriguing lyrics take you to far off lands while her captivating and honest vocals cause a shift in your soul.
-
-          Ange’s songwriting is very much story-based and carries her audience on a journey – whether it’s up to the 28th floor of her Bangkok apartment building, or driving down a country road with Barry the Irish nudist.
-
-          Born in Sydney but now based on the Sunshine Coast, the singer songwriter began her musical journey singing Joni Mitchell songs in a small folk bar in Bangkok, Thailand. After several months playing solo she was asked to join a folk rock band, teaming up with some of the country's top musicians to perform four gigs a week at several pubs and bars in the city.
-
-          Singing hippy songs from the early 70s, drinking sweet Thai whiskey and playing with Buddhist musicians with big hearts, Ange experienced a steep learning curve during her two years in Asia and credits her Thai friends for teaching her all she knows about music.
-
-          Following her adventures in Asia, Ange enjoyed four years of chasing summer around the globe – spending time in the Middle East, Canada, Ireland, Spain and getting back to her Hungarian heritage in Eastern Europe.
-
-          After releasing her first EP in 2007, Ange has played support for Kristina Olsen, Bobby Flynn, Andrew Morris and Abby Dobson and performed at the Woodford Folk Festival, National Folk Festival, Peregian Originals, The Upfront Club and The Troubadour.
-
-          “I see many world class performers and up there with the best is Ange Takats. She has played here several times as a support act and never fails to command the absolute attention of the crowd and touch them with that voice - a voice that can’t be ignored and refuses to be. Great songs, stage presence, humor and future. Her next gig is a headliner” - Dan Lyons, Venue Manager Live @ Joe’s Waterhole, Eumundi
-
-          “Ange Takats captivated the audience with her simple but perfectly crafted songs and I must admit her voice is truly one of the most beautiful and powerful female voices I have ever heard, bestowing goose bumps on me throughout the evening,” - Polly, Tsunami Music Magazine
-
-          “Ange Takats has a way of singing directly into my soul, beautifully delivered with strength yet exquisite vulnerability. Her voice needs little accompaniment” - Kelley Stewart – Judge, National Folk Festival Lis Johnston Award
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919033408id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=833"
         extra: "_MG_1570bnbetrouge_29cm copie.jpg"

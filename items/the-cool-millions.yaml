@@ -1,6 +1,15 @@
 items:
   - name: "The Cool Millions"
-    extra: "Rock and roll band."
+    extra: |-
+      Rock and roll band.
+
+      ## Biography
+
+      > The Cool Millions are two fillies and one fella who swing loosely, wildly and suavely between the two finest styles of music, Rock AND Roll! Taking a broad sweep of cool sounds from anywhere and anytime, mashing 'em up and bashing them out with a nod to the past, a stumble forward and a trip to the bar. Smart enough to spice up a simple and winning formula with their own life stories, dumb enough to carry it off with aplomb.
+      >
+      > Gigs in Brisbane have seen full pubs keen to witness their feathered exploits, while prestigious support slots tackled under the influence of a hearty Sunday afternoon's hangover have brought the most out of The Fiddler's tales of alienation, desperation and inebriation. Befuddle the squares, miss the stairs!
+
+      [Biography from Brispop](https://web.archive.org/web/20090917000417id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=17)
     properties:
       - key: "Category"
         value: "Band"
@@ -20,12 +29,6 @@ items:
         value: "17"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=17"
-      - key: "Biography"
-        value: |-
-          The Cool Millions are two fillies and one fella who swing loosely, wildly and suavely between the two finest styles of music, Rock AND Roll! Taking a broad sweep of cool sounds from anywhere and anytime, mashing 'em up and bashing them out with a nod to the past, a stumble forward and a trip to the bar. Smart enough to spice up a simple and winning formula with their own life stories, dumb enough to carry it off with aplomb.
-
-          Gigs in Brisbane have seen full pubs keen to witness their feathered exploits, while prestigious support slots tackled under the influence of a hearty Sunday afternoon's hangover have brought the most out of The Fiddler's tales of alienation, desperation and inebriation. Befuddle the squares, miss the stairs!
-        extra: "Brispop biography, archived 2009-09-17"
       - key: "Release"
         value: "Feelin' Single Seein' Double"
       - key: "Attachment-source-url"

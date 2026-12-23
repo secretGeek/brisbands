@@ -33,8 +33,12 @@ items:
         extra: "93"
   - name: "BNE - The Definitive Archive (Compilation)"
     properties:
-      - key: "Band"
+      - key: "Track-band"
         value: "Hunz"
+        extra: "210"
+      - key: "Track-band"
+        value: "Hunz"
+        extra: "223"
   - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
     properties:
       - key: "Band"

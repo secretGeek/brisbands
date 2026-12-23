@@ -1,5 +1,15 @@
 items:
   - name: "11 Hour Limit"
+    extra: |-
+      ## Biography
+
+      > Formed in mid-October 2002, Eleven Hour Limit consists of Dave V (ex Shin Ki Row), Peter Jones (ex General Produkts), Col McIntyre (session, Pete Murray Band) and DCE (Miss Brown / DCE & The Missus).
+      >
+      > Eleven Hour Limit is a blend of grooves from the organic to the mutated, smooth beats, layered basslines, a touch of flute and turntables all combined to convey their unique sound.
+      >
+      > Drawing from years of experience on the local Brisbane music scene, Eleven Hour Limit's style moves between hip hop, funk and acid jazz. With Dave V's multi-effected, multi-looped basslines, Pete Jones in command of the hip hop, funk, groove and jazz beats, DCE on decks and all glossed over in a shine of flute, alto sax and baritone sax from Col McIntyre, Eleven's approach is of simple melodies, grooves and beats.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916204328id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=330)
     properties:
       - key: "Category"
         value: "Band"
@@ -21,14 +31,6 @@ items:
         value: "330"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=330"
-      - key: "Biography"
-        value: |-
-          Formed in mid-October 2002, Eleven Hour Limit consists of Dave V (ex Shin Ki Row), Peter Jones (ex General Produkts), Col McIntyre (session, Pete Murray Band) and DCE (Miss Brown / DCE & The Missus).
-
-          Eleven Hour Limit is a blend of grooves from the organic to the mutated, smooth beats, layered basslines, a touch of flute and turntables all combined to convey their unique sound.
-
-          Drawing from years of experience on the local Brisbane music scene, Eleven Hour Limit's style moves between hip hop, funk and acid jazz. With Dave V's multi-effected, multi-looped basslines, Pete Jones in command of the hip hop, funk, groove and jazz beats, DCE on decks and all glossed over in a shine of flute, alto sax and baritone sax from Col McIntyre, Eleven's approach is of simple melodies, grooves and beats.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "11 Hour Limit (demo 2003)"
       - key: "Attachment-source-url"

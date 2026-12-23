@@ -1,6 +1,23 @@
 items:
   - name: "Vegas Kings"
-    extra: "Blues band."
+    extra: |-
+      Blues band.
+
+      ## Biography
+
+      > “…from dirty dirges to sweat soaked stompers, Vegas Kings put a fresh twist on everything the blues ever stood for – 9 out of 10” - Australian Guitar Magazine (album review).
+      >
+      > An ear-splitting, guitar drenched, grimy swamp, fucked up, bleeding fingers, stomach wrenching, writhing, kicking, pissing, moaning, foot stomping all blues, all booze, short fuse three piece band from Brisbane, Australia.
+      >
+      > Vegas Kings recent album release, For Those Who Came in Late... (released August 2003 through MereNoiseRecords and MGM), has received a swag of kick-arse reviews throughout Australia. With Melbourne’s Beat Magazine naming it “Album Of The Week” and praise from national music magazines such as BLUNT and Australian Guitar Magazine, the album has increased the exposure of this Brisbane band.
+      >
+      > “A raw and raucous, down and dirty, swamp rock debut from this Brisbane band who know how to play it sweaty, loud and mean (8/10) – BLUNT Magazine (Issue 22).
+      >
+      > The singles, Goddamn and It’s Alright, both gained rotation on national radio through JJJ and played regularly on stations such as 4ZZZ in Brisbane, 3PBS and RRR in Melbourne and Sydney’s Fbi Radio. Vegas Kings inclusion in the Black Market Music’ Young Riders Compilation has seen the song Ain’t Got No Soul played on radio around Australia and overseas.
+      >
+      > The band has completed numerous tours from Brisbane through to Melbourne with a relentless gigging and festival schedule helping to spread the Vegas Kings sound to audiences throughout Australia. Vegas Kings’ appearance at the 2003 East Coast Blues & Roots Festival in Byron Bay and supporting bands such as Bob Log III (USA), G Love & Special Sauce (USA), Slick 57 (USA), The Mess Hall, Screamfeeder, The Tremors and Sixfthick have helped cement the band a growing interest from punters and industry alike.
+
+      [Biography from Brispop](https://web.archive.org/web/20080724034501id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=240)
     properties:
       - key: "Category"
         value: "Band"
@@ -16,7 +33,7 @@ items:
       - key: "Member"
         value: "Christian Jones"
         extra: "Drums"
-      - key: "Member"
+      - key: "Contributor"
         value: "Danny Beeching"
         extra: "Drums"
       - key: "Management"
@@ -28,20 +45,6 @@ items:
         value: "240"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=240"
-      - key: "Biography"
-        value: |-
-          “…from dirty dirges to sweat soaked stompers, Vegas Kings put a fresh twist on everything the blues ever stood for – 9 out of 10” - Australian Guitar Magazine (album review).
-
-          An ear-splitting, guitar drenched, grimy swamp, fucked up, bleeding fingers, stomach wrenching, writhing, kicking, pissing, moaning, foot stomping all blues, all booze, short fuse three piece band from Brisbane, Australia.
-
-          Vegas Kings recent album release, For Those Who Came in Late... (released August 2003 through MereNoiseRecords and MGM), has received a swag of kick-arse reviews throughout Australia. With Melbourne’s Beat Magazine naming it “Album Of The Week” and praise from national music magazines such as BLUNT and Australian Guitar Magazine, the album has increased the exposure of this Brisbane band.
-
-          “A raw and raucous, down and dirty, swamp rock debut from this Brisbane band who know how to play it sweaty, loud and mean (8/10) – BLUNT Magazine (Issue 22).
-
-          The singles, Goddamn and It’s Alright, both gained rotation on national radio through JJJ and played regularly on stations such as 4ZZZ in Brisbane, 3PBS and RRR in Melbourne and Sydney’s Fbi Radio. Vegas Kings inclusion in the Black Market Music’ Young Riders Compilation has seen the song Ain’t Got No Soul played on radio around Australia and overseas.
-
-          The band has completed numerous tours from Brisbane through to Melbourne with a relentless gigging and festival schedule helping to spread the Vegas Kings sound to audiences throughout Australia. Vegas Kings’ appearance at the 2003 East Coast Blues & Roots Festival in Byron Bay and supporting bands such as Bob Log III (USA), G Love & Special Sauce (USA), Slick 57 (USA), The Mess Hall, Screamfeeder, The Tremors and Sixfthick have helped cement the band a growing interest from punters and industry alike.
-        extra: "Brispop biography, archived 2008-07-24"
       - key: "Release"
         value: "John Wayne Said..."
       - key: "Release"

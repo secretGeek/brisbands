@@ -15,5 +15,6 @@ items:
         value: "Strontium Dog"
   - name: "Fuck The White Race"
     properties:
-      - key: "Band"
+      - key: "Track-band"
         value: "Strontium Dog"
+        extra: "2"

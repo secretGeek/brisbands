@@ -1,6 +1,21 @@
 items:
   - name: "Raven Mad"
-    extra: "Pop rock band."
+    extra: |-
+      Pop rock band.
+
+      ## Biography
+
+      > Raven Mad are a four piece Brisvegas pop rock band with a great female vocalist.
+      >
+      > "Raven Mad blend acoustic and electric elements with great success. At times extremely atmospheric, but never afraid to rock out." (Rave Magazine)
+      >
+      > Kelly fronts the band with lead vocals and acoustic guitar, with Ray on electric guitar, Bernie on bass guitar and Christian playing drums.
+      >
+      > Raven Mad captivated audiences through a variety of original songs and dynamic stage presence.
+      >
+      > For further details or bookings please call Ray Goodwin on (07) 3379 6112.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916220310id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=68)
     properties:
       - key: "Category"
         value: "Band"
@@ -20,18 +35,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=45"
         extra: "Pop Factory, Transcontinental Hotel, 11 April 2001"
-      - key: "Biography"
-        value: |-
-          Raven Mad are a four piece Brisvegas pop rock band with a great female vocalist.
-
-          "Raven Mad blend acoustic and electric elements with great success. At times extremely atmospheric, but never afraid to rock out." (Rave Magazine)
-
-          Kelly fronts the band with lead vocals and acoustic guitar, with Ray on electric guitar, Bernie on bass guitar and Christian playing drums.
-
-          Raven Mad captivated audiences through a variety of original songs and dynamic stage presence.
-
-          For further details or bookings please call Ray Goodwin on (07) 3379 6112.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "Raven Mad (demo)"
       - key: "Attachment-source-url"

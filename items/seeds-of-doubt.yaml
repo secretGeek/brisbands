@@ -1,5 +1,23 @@
 items:
   - name: "Seeds of Doubt"
+    extra: |-
+      ## Biography
+
+      > Would you entrust your or your family's health care to four musicians? Conversely, do you believe four medical professionals could enthral your musical senses?
+      >
+      > "Seeds of Doubt" were planted after a doctor, nurse, therapist and wardsman met nearly two years ago in a Brisbane hospital. Melding their friendship, an always mischievous sense of fun, and many pints of “your finest thanks Publican”, Seeds of Doubt - with their songwriter/vocalist triumvirate plus drummer line-up - suggest you leave your preconceptions at the door, and see for yourself what it’s all about!!!
+      >
+      > Independently releasing their debut single Turn Me On in August 2001, Seeds of Doubt are ready to send their new EP, Subtle Anatomy out into the big bad world.
+      >
+      > No longer needing to conquer the world - (in their own minds) they've already done more than that! Now, Seeds of Doubt simply want everyone to experience the music they've cultivated and have as much fun as they do (and maybe for you to buy them a drink afterwards)! With performances at such seminal Brisbane venues such as the Zoo, the Healer, the Alley, Ekka and on 4ZZZ and Triple M Radio, and with fantastic artists like Retrospect, Jilted, The Boat People, Ant McKenna and Great Ocean Drift, just face it – they’re here to stay!
+      >
+      > So reconsider: is your music worth the attention of four medics? Seeds of Doubt - "rock out for your curative medical needs".
+      >
+      > Reviews: Local Living™ Valley Centre Plaza Newspaper (July 2002) - 'Medicos Lead Double Lives' - "Cast away any doubts you have about new musical talent in Brisbane. Local band Seeds of Doubt have sown their roots and are here to stay. The four-piece outfit formed in April 2000 have played a successful string of gigs around town at venues including The Healer, The Zoo and JaJa’s Lounge. The band has also been interviewed on 4ZZZ (and as a consequence were given an hour of Live to Air playing) and have received airplay on MMM’s “Live in Vegas” show. In their “normal” lives, these musos are all medicos – a nurse, an occupational therapist, a doctor and a wardsman. Good to know you’re in safe hands at their gigs! A six song CD is currently in production with an anticipated release date of October 2002. Check local gig guides for performance details, or log on to www.go.to/seedsofdoubt."
+      >
+      > Time Off Magazine Single Review (31 Oct 2001) 'Seeds of Doubt – Turn Me On' - "Mature, epic and superbly delivered contemporary rock from these relatively new locals and oughta be supported by the likes of you. Go buy it and go see ‘em." - Richard Kwong.
+
+      [Biography from Brispop](https://web.archive.org/web/20080724044633id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=163)
     properties:
       - key: "Category"
         value: "Band"
@@ -22,22 +40,6 @@ items:
         value: "163"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=163"
-      - key: "Biography"
-        value: |-
-          Would you entrust your or your family's health care to four musicians? Conversely, do you believe four medical professionals could enthral your musical senses?
-
-          "Seeds of Doubt" were planted after a doctor, nurse, therapist and wardsman met nearly two years ago in a Brisbane hospital. Melding their friendship, an always mischievous sense of fun, and many pints of “your finest thanks Publican”, Seeds of Doubt - with their songwriter/vocalist triumvirate plus drummer line-up - suggest you leave your preconceptions at the door, and see for yourself what it’s all about!!!
-
-          Independently releasing their debut single Turn Me On in August 2001, Seeds of Doubt are ready to send their new EP, Subtle Anatomy out into the big bad world.
-
-          No longer needing to conquer the world - (in their own minds) they've already done more than that! Now, Seeds of Doubt simply want everyone to experience the music they've cultivated and have as much fun as they do (and maybe for you to buy them a drink afterwards)! With performances at such seminal Brisbane venues such as the Zoo, the Healer, the Alley, Ekka and on 4ZZZ and Triple M Radio, and with fantastic artists like Retrospect, Jilted, The Boat People, Ant McKenna and Great Ocean Drift, just face it – they’re here to stay!
-
-          So reconsider: is your music worth the attention of four medics? Seeds of Doubt - "rock out for your curative medical needs".
-
-          Reviews: Local Living™ Valley Centre Plaza Newspaper (July 2002) - 'Medicos Lead Double Lives' - "Cast away any doubts you have about new musical talent in Brisbane. Local band Seeds of Doubt have sown their roots and are here to stay. The four-piece outfit formed in April 2000 have played a successful string of gigs around town at venues including The Healer, The Zoo and JaJa’s Lounge. The band has also been interviewed on 4ZZZ (and as a consequence were given an hour of Live to Air playing) and have received airplay on MMM’s “Live in Vegas” show. In their “normal” lives, these musos are all medicos – a nurse, an occupational therapist, a doctor and a wardsman. Good to know you’re in safe hands at their gigs! A six song CD is currently in production with an anticipated release date of October 2002. Check local gig guides for performance details, or log on to www.go.to/seedsofdoubt."
-
-          Time Off Magazine Single Review (31 Oct 2001) 'Seeds of Doubt – Turn Me On' - "Mature, epic and superbly delivered contemporary rock from these relatively new locals and oughta be supported by the likes of you. Go buy it and go see ‘em." - Richard Kwong.
-        extra: "Brispop biography, archived 2008-07-24"
       - key: "Release"
         value: "Turn Me On"
       - key: "Release"

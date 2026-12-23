@@ -1,5 +1,21 @@
 items:
   - name: "Skippy"
+    extra: |-
+      ## Biography
+
+      > Ah, Skippy, the band of a thousand incarnations. A Brisbane institution.
+      >
+      > Famous for its long-standing Saturday afternoon residency at Ric's Bar ("The Cheese Board"), Skippy features some of Brisbane's most seasoned performers.
+      >
+      > At the Skippy core is singer/guitarist Dylan McCormack (of the Custard, COW and Titanics McCormacks) and ubiquitous drummer Nick "El Norto" Naughton, together with Trevor Ludlow (B-Sides) on bass and vocals. They are joined from time to time (usually when they least expect it) by Tam Patton on magical melodica and keys.
+      >
+      > Occasionally, the Skippy crew hook up with Brisbane's most mild-mannered raucous rocker "Gentle" Ben Corbett (6ftHick) on vocals, to perform his more moody country and soul numbers. On such auspicious occasions, they use the moniker Gentle Ben Corbett and His Sensitive Side.
+      >
+      > When the Skippy and Gentle Ben experiences hit the road, the whole shebang is mushed together to form The Skippy Showband, performing both Skippy sparkle and Gentle Ben swoon.
+      >
+      > Despite the multiple names and modular structure, the Skippy concept is simple, really: Dedicated musicians with a devilishly country sense of humour, a rock ethos, a spontaneous and ramshackle energy, and a genetic mastery of quirky guitar pop.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919030816id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=128)
     properties:
       - key: "Category"
         value: "Band"
@@ -29,20 +45,6 @@ items:
         value: "128"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=128"
-      - key: "Biography"
-        value: |-
-          Ah, Skippy, the band of a thousand incarnations. A Brisbane institution.
-
-          Famous for its long-standing Saturday afternoon residency at Ric's Bar ("The Cheese Board"), Skippy features some of Brisbane's most seasoned performers.
-
-          At the Skippy core is singer/guitarist Dylan McCormack (of the Custard, COW and Titanics McCormacks) and ubiquitous drummer Nick "El Norto" Naughton, together with Trevor Ludlow (B-Sides) on bass and vocals. They are joined from time to time (usually when they least expect it) by Tam Patton on magical melodica and keys.
-
-          Occasionally, the Skippy crew hook up with Brisbane's most mild-mannered raucous rocker "Gentle" Ben Corbett (6ftHick) on vocals, to perform his more moody country and soul numbers. On such auspicious occasions, they use the moniker Gentle Ben Corbett and His Sensitive Side.
-
-          When the Skippy and Gentle Ben experiences hit the road, the whole shebang is mushed together to form The Skippy Showband, performing both Skippy sparkle and Gentle Ben swoon.
-
-          Despite the multiple names and modular structure, the Skippy concept is simple, really: Dedicated musicians with a devilishly country sense of humour, a rock ethos, a spontaneous and ramshackle energy, and a genetic mastery of quirky guitar pop.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919030816id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=128"
         extra: "Skippy250x150.jpg"

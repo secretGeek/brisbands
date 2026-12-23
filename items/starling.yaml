@@ -1,6 +1,17 @@
 items:
   - name: "Starling"
-    extra: "Rock band together since 2001."
+    extra: |-
+      Rock band together since 2001.
+
+      ## Biography
+
+      > Starling was formed in 2001 in a garage in Indooroopilly, Brisbane. What started out as a couple of friends mucking around with little to no equipment exploded into a tight 5-piece. Never ones to settle with second best, the band has worked hard over the last two years to develop their own style of pop/rock.
+      >
+      > All the lads met one another at Queensland University of Technology, with Craig, Alex and Guy studying acting, James studying music production, and Damian, secondary education. The high level of creativity and diversity of the five saw them draw from different backgrounds, with influences ranging from Powderfinger, Gomez, Pink Floyd, Dave Mathews Band and the Red Hot Chilli Peppers.
+      >
+      > The band has stepped up its live shows, with regular gigs around a host of Brisbane venues. With their debut EP Mat and Jac Save the World receiving the final touches, and with a bag of 16 originals ready and raring to go, Starling is having a great time just playing live. In fact, that's what they love best.
+
+      [Biography from Brispop](https://web.archive.org/web/20090917011321id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=275)
     properties:
       - key: "Category"
         value: "Band"
@@ -27,14 +38,6 @@ items:
         value: "275"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=275"
-      - key: "Biography"
-        value: |-
-          Starling was formed in 2001 in a garage in Indooroopilly, Brisbane. What started out as a couple of friends mucking around with little to no equipment exploded into a tight 5-piece. Never ones to settle with second best, the band has worked hard over the last two years to develop their own style of pop/rock.
-
-          All the lads met one another at Queensland University of Technology, with Craig, Alex and Guy studying acting, James studying music production, and Damian, secondary education. The high level of creativity and diversity of the five saw them draw from different backgrounds, with influences ranging from Powderfinger, Gomez, Pink Floyd, Dave Mathews Band and the Red Hot Chilli Peppers.
-
-          The band has stepped up its live shows, with regular gigs around a host of Brisbane venues. With their debut EP Mat and Jac Save the World receiving the final touches, and with a bag of 16 originals ready and raring to go, Starling is having a great time just playing live. In fact, that's what they love best.
-        extra: "Brispop biography, archived 2009-09-17"
       - key: "Release"
         value: "Starling (PreRelease Demo)"
       - key: "Attachment-source-url"

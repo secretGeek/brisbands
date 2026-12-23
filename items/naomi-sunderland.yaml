@@ -1,6 +1,15 @@
 items:
   - name: "Naomi Sunderland"
-    extra: "Folk band."
+    extra: |-
+      Folk band.
+
+      ## Biography
+
+      > Naomi Sunderland’s debut album, Red Dirt Road is a delicate and powerful album that combines all the elements of the “new folk” movement emerging in Brisbane.
+      >
+      > Sunderland’s songwriting and performance style is a unique fusion of folk, pop, jazz, and country that is both insightful and inspiring. It is an album that provides “music to nourish the soul”.
+
+      [Biography from Brispop](https://web.archive.org/web/20090919025351id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=944)
     properties:
       - key: "Category"
         value: "Band"
@@ -16,12 +25,6 @@ items:
         value: "944"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=944"
-      - key: "Biography"
-        value: |-
-          Naomi Sunderland’s debut album, Red Dirt Road is a delicate and powerful album that combines all the elements of the “new folk” movement emerging in Brisbane.
-
-          Sunderland’s songwriting and performance style is a unique fusion of folk, pop, jazz, and country that is both insightful and inspiring. It is an album that provides “music to nourish the soul”.
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919025351id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=944"
         extra: "naomi 043_crop_250 wide.png"

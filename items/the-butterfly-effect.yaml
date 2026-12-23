@@ -1,6 +1,31 @@
 items:
   - name: "The Butterfly Effect"
-    extra: "Alternative rock band."
+    extra: |-
+      Alternative rock band.
+
+      ## Biography
+
+      > The Butterfly Effect is an extremely powerful and polished four-piece Brisbane based band that evolved in 1999. Drawing influences from various alternative rock acts from the 80's and 90's The Butterfly Effect has formulated a sound that is musically fresh, energetic and vocally outstanding. Their repertoire includes power, passion, conviction and takes all who listen on a journey of emotional discovery.
+      >
+      > Live: The Butterfly Effect started the year by performing at The Big Day Out 2002 on the Gold Coast to a capacity crowd. Since February the band has been touring relentlessly along-side acts such as Grinspoon, Killing Heidi, Pacifier (aka Shihad) and Superheist. The Butterfly Effect has established a strong and continuously growing fan base and is touring constantly throughout 2002. They have just been confirmed to perform at three of the four major festivals in Australia this summer.
+      >
+      > "One can't help pitying any band who has to perform after The Butterfly Effect." -Time Off Magazine
+      >
+      > The Debut EP: The debut 6 track EP has far exceeded all expectations set by the band and Modern Music. It has been widely received all around the nation and continues to sell strongly in all territories. The EP was released nationally through Modern Music and MGM Distribution in November 2001 and has since in May 2002 been exclusively licensed to Roadshow Music for distribution through Sony Music in Australia and New Zealand. The EP was recorded in April 2001 with engineer/producer Dave Leonard at Modern Music Studios, Brisbane. The EP was mastered by Steve Smart at Studios 301.
+      >
+      > "This six track EP fairly bristles with intensity and ingenuity. Spectacular!" -Rave
+      >
+      > On Radio: The new single Crave from The Butterfly Effect has hit No. 11 on the Triple J net50 in only it¡¦s second week since being released. It has been added to rotation on Triple J and Triple M and has gained a healthy chart position in November 2002.
+      >
+      > The Cell was the first killer track from The Butterfly Effect's debut self-titled EP that hit rotation on Triple J in Nov 2001. While added, The Cell climbed to No.10 in the Net50 and enjoyed 15 weeks in the chart. The songs Black Lung, Sweet and Low and Take It Away are also being played on Triple J.
+      >
+      > Commercial radio network Triple M has recently adopted The Butterfly Effect as it's unsigned find for 2002. The single Take It Away has been added to rotation nationally and is featured on the Triple M New Stuff Vol 3 Compilation CD out now. Take It Away was voted No.16 in the top 20 most requested Australian songs on Triple M for 2002.
+      >
+      > "Big vocals, big chords, big promise! I can't get this CD out of my player." -Costa Zouliou, Triple J
+      >
+      > The Future: > The Butterfly Effect are touring the nation in Nov / Dec / Jan to support the release of their new single Crave. > Performing at Homebake and Falls Festivals 2002. > Recording remainder of album in Dec / Jan 2002. > Release EP in the US, UK and Europe, January 2003. > Release second single in Australia, February 2003 > Release album in Australia, April 2003. > Release album in US, UK and Europe June 2003. > Tour US, UK and Europe May-Sept 2003.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916224315id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=170)
     properties:
       - key: "Category"
         value: "Band"
@@ -67,28 +92,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=208"
         extra: "The Butterfly Effect @ The Evelyn Hotel, Fitzroy - 9 May 2002"
-      - key: "Biography"
-        value: |-
-          The Butterfly Effect is an extremely powerful and polished four-piece Brisbane based band that evolved in 1999. Drawing influences from various alternative rock acts from the 80's and 90's The Butterfly Effect has formulated a sound that is musically fresh, energetic and vocally outstanding. Their repertoire includes power, passion, conviction and takes all who listen on a journey of emotional discovery.
-
-          Live: The Butterfly Effect started the year by performing at The Big Day Out 2002 on the Gold Coast to a capacity crowd. Since February the band has been touring relentlessly along-side acts such as Grinspoon, Killing Heidi, Pacifier (aka Shihad) and Superheist. The Butterfly Effect has established a strong and continuously growing fan base and is touring constantly throughout 2002. They have just been confirmed to perform at three of the four major festivals in Australia this summer.
-
-          "One can't help pitying any band who has to perform after The Butterfly Effect." -Time Off Magazine
-
-          The Debut EP: The debut 6 track EP has far exceeded all expectations set by the band and Modern Music. It has been widely received all around the nation and continues to sell strongly in all territories. The EP was released nationally through Modern Music and MGM Distribution in November 2001 and has since in May 2002 been exclusively licensed to Roadshow Music for distribution through Sony Music in Australia and New Zealand. The EP was recorded in April 2001 with engineer/producer Dave Leonard at Modern Music Studios, Brisbane. The EP was mastered by Steve Smart at Studios 301.
-
-          "This six track EP fairly bristles with intensity and ingenuity. Spectacular!" -Rave
-
-          On Radio: The new single Crave from The Butterfly Effect has hit No. 11 on the Triple J net50 in only it¡¦s second week since being released. It has been added to rotation on Triple J and Triple M and has gained a healthy chart position in November 2002.
-
-          The Cell was the first killer track from The Butterfly Effect's debut self-titled EP that hit rotation on Triple J in Nov 2001. While added, The Cell climbed to No.10 in the Net50 and enjoyed 15 weeks in the chart. The songs Black Lung, Sweet and Low and Take It Away are also being played on Triple J.
-
-          Commercial radio network Triple M has recently adopted The Butterfly Effect as it's unsigned find for 2002. The single Take It Away has been added to rotation nationally and is featured on the Triple M New Stuff Vol 3 Compilation CD out now. Take It Away was voted No.16 in the top 20 most requested Australian songs on Triple M for 2002.
-
-          "Big vocals, big chords, big promise! I can't get this CD out of my player." -Costa Zouliou, Triple J
-
-          The Future: > The Butterfly Effect are touring the nation in Nov / Dec / Jan to support the release of their new single Crave. > Performing at Homebake and Falls Festivals 2002. > Recording remainder of album in Dec / Jan 2002. > Release EP in the US, UK and Europe, January 2003. > Release second single in Australia, February 2003 > Release album in Australia, April 2003. > Release album in US, UK and Europe June 2003. > Tour US, UK and Europe May-Sept 2003.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "The Butterfly Effect (EP)"
       - key: "Attachment-source-url"
@@ -132,10 +135,10 @@ items:
       - key: "Member"
         value: "Glenn Esmond"
         extra: "bass guitar, backing vocals (2002–2016, 2017–present)"
-      - key: "Member"
+      - key: "Contributor"
         value: "Michael Cavendish"
         extra: "bass guitar (1999–2002)"
-      - key: "Member"
+      - key: "Contributor"
         value: "Paul Gallagher"
         extra: "lead vocals (2013–2016)"
       - key: "Source-url"

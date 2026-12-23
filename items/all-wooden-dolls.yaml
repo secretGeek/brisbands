@@ -1,6 +1,15 @@
 items:
   - name: "All Wooden Dolls"
-    extra: "Punk band."
+    extra: |-
+      Punk band.
+
+      ## Biography
+
+      > With a love of all music and a passion to play, All wooden dolls combine sax, guitar, bass, kit and vocals for a mix of funk, pop/punk and rock.
+      >
+      > Having played at parties, fund raisers, uni gigs and band comps they have just recorded their three track demo so stay tuned for more gig details.
+
+      [Biography from Brispop](https://web.archive.org/web/20080821032212id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=882)
     properties:
       - key: "Category"
         value: "Band"
@@ -31,12 +40,6 @@ items:
         value: "882"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=882"
-      - key: "Biography"
-        value: |-
-          With a love of all music and a passion to play, All wooden dolls combine sax, guitar, bass, kit and vocals for a mix of funk, pop/punk and rock.
-
-          Having played at parties, fund raisers, uni gigs and band comps they have just recorded their three track demo so stay tuned for more gig details.
-        extra: "Brispop biography, archived 2008-08-21"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080821032212id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=882"
         extra: "ACF1622.jpg"

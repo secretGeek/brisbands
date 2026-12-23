@@ -1,5 +1,15 @@
 items:
   - name: "Dumpster"
+    extra: |-
+      ## Biography
+
+      > Formed March 1996.
+      >
+      > Dumpster’s debut album See Through Me... was recorded in Sydney with Greg Wales (Snout/Even/Sandpit), and was released August 1998 in the USA/Canada (Bulletproof Music), and November 1998 in Australia/NZ (Toupee Records).
+      >
+      > Dumpster have played with bands such as Superjesus, Pollyanna, Sidewinder, Even, Sandpit, Screamfeeder and more!
+
+      [Biography from Brispop](https://web.archive.org/web/20090917011918id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=28)
     properties:
       - key: "Category"
         value: "Band"
@@ -22,14 +32,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=162"
         extra: "Dumpster, Rhubarb, Tim Steward @ The Zoo, 25 January 2002"
-      - key: "Biography"
-        value: |-
-          Formed March 1996.
-
-          Dumpster’s debut album See Through Me... was recorded in Sydney with Greg Wales (Snout/Even/Sandpit), and was released August 1998 in the USA/Canada (Bulletproof Music), and November 1998 in Australia/NZ (Toupee Records).
-
-          Dumpster have played with bands such as Superjesus, Pollyanna, Sidewinder, Even, Sandpit, Screamfeeder and more!
-        extra: "Brispop biography, archived 2009-09-17"
       - key: "Release"
         value: "See Through Me"
       - key: "Release"

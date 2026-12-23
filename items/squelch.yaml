@@ -49,8 +49,12 @@ items:
         value: "Squelch"
   - name: "BNE - The Definitive Archive (Compilation)"
     properties:
-      - key: "Band"
+      - key: "Track-band"
         value: "Squelch"
+        extra: "113"
+      - key: "Track-band"
+        value: "Squelch"
+        extra: "131"
   - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
     properties:
       - key: "Band"

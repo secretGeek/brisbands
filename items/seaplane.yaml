@@ -1,6 +1,23 @@
 items:
   - name: "Seaplane"
-    extra: "Indie band."
+    extra: |-
+      Indie band.
+
+      ## Biography
+
+      > Improvisational post-rock trio SEAPLANE features the duelling guitars of Dale Peachey (Dollarbar and Gin Club) and Stirling Bartlam, supported by the rock-solid Conwae Burrell on drums. Regulars on the Brisbane indie scene, SEAPLANE's angular and energetic rock songs are a combination of huge instrumentals and vocal tracks.
+      >
+      > Seaplane recorded their first EP "Love your Driveway" within the first 6 months of the bands inception. In March 2002 they launched their second EP "Twisted Hero" which presented a slicker and more assured Seaplane sound. The EP was reviewed as single of the week by local streetpress Rave Magazine and the title track "Twisted Hero" was flogged on Brisbane community radio 4ZZZ.
+      >
+      > Recordings for Seaplane's debut album "Technical Difficulties" commenced in the second half of 2004. They rapidly recorded 16 songs - with half of the album recorded live in one day. Producer Quentin Brown used a minimalist production approach to add value to the songs, dragging the band in occasionally to add a guitar part or vocal line. His sympathetic ear for the character of the songs in the mixing process resulted in the retention of the Seaplane character, while providing a more polished and accessible feel than on their previous recordings.
+      >
+      > The album's eleven tracks reflect Seaplane's varied personal tastes and range from indie flavour of the title track, Technical Difficulties, rockin' riffs and snaking lead of I'm Awake, to the slowly building and atmospheric (Red Bones). The album also features four instrumentals that include the energy of Driving the Dynamite Truck to the blissful last track, Sleeping Injury.
+      >
+      > The album has featured heavily on Brisbane's 4ZZZ since its release in October 2005 and in the 4ZZZ annual Hot 100 listeners poll published on New Years Day, the title track crashed into the top 10 at number 7.
+      >
+      > "In a nutshell, Technical Difficulties exudes quality and and self respecting indie-rock fan needs to find a place for this disc in their collection." Brett Collingwood - Rave Magazine 10/1/06.
+
+      [Biography from Brispop](https://web.archive.org/web/20090916215742id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=33)
     properties:
       - key: "Category"
         value: "Band"
@@ -33,20 +50,6 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=41"
         extra: "Permanent Records Boatcruise - Compilation CD"
-      - key: "Biography"
-        value: |-
-          Improvisational post-rock trio SEAPLANE features the duelling guitars of Dale Peachey (Dollarbar and Gin Club) and Stirling Bartlam, supported by the rock-solid Conwae Burrell on drums. Regulars on the Brisbane indie scene, SEAPLANE's angular and energetic rock songs are a combination of huge instrumentals and vocal tracks.
-
-          Seaplane recorded their first EP "Love your Driveway" within the first 6 months of the bands inception. In March 2002 they launched their second EP "Twisted Hero" which presented a slicker and more assured Seaplane sound. The EP was reviewed as single of the week by local streetpress Rave Magazine and the title track "Twisted Hero" was flogged on Brisbane community radio 4ZZZ.
-
-          Recordings for Seaplane's debut album "Technical Difficulties" commenced in the second half of 2004. They rapidly recorded 16 songs - with half of the album recorded live in one day. Producer Quentin Brown used a minimalist production approach to add value to the songs, dragging the band in occasionally to add a guitar part or vocal line. His sympathetic ear for the character of the songs in the mixing process resulted in the retention of the Seaplane character, while providing a more polished and accessible feel than on their previous recordings.
-
-          The album's eleven tracks reflect Seaplane's varied personal tastes and range from indie flavour of the title track, Technical Difficulties, rockin' riffs and snaking lead of I'm Awake, to the slowly building and atmospheric (Red Bones). The album also features four instrumentals that include the energy of Driving the Dynamite Truck to the blissful last track, Sleeping Injury.
-
-          The album has featured heavily on Brisbane's 4ZZZ since its release in October 2005 and in the 4ZZZ annual Hot 100 listeners poll published on New Years Day, the title track crashed into the top 10 at number 7.
-
-          "In a nutshell, Technical Difficulties exudes quality and and self respecting indie-rock fan needs to find a place for this disc in their collection." Brett Collingwood - Rave Magazine 10/1/06.
-        extra: "Brispop biography, archived 2009-09-16"
       - key: "Release"
         value: "Love Your Driveway"
       - key: "Release"

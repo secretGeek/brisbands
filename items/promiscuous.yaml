@@ -20,6 +20,9 @@ items:
     properties:
       - key: "Band"
         value: "Promiscuous"
+      - key: "Track-band"
+        value: "Promiscuous"
+        extra: "5"
   - name: "4ZZZ Hot 100 2002"
     properties:
       - key: "Chart-Band"

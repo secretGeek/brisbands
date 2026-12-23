@@ -1,6 +1,17 @@
 items:
   - name: "Bic Benedict"
-    extra: "Country band from Brisvegas."
+    extra: |-
+      Country band from Brisvegas.
+
+      ## Biography
+
+      > Bic Benedict was a key character (played by Rock Hudson) in the movie 'Giant' also starring James Dean. Bic Benedict is also a 3-5 piece outfit from Brisvegas delivering a unique blend of classic and contemporary powerpop with an occasional touch of country.
+      >
+      > Focusing on melodic riffs and hooks combined with a roots rock sound that intensifies dynamically through the stylish lead guitars, grooving bass, soaring vocals and lush harmonies.
+      >
+      > With a repertoire that suits most venues, large or small, Bic Benedict can produce a set to have patrons and loyal fans shouting for more.
+
+      [Biography from Brispop](https://web.archive.org/web/20080719035001id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=988)
     properties:
       - key: "Category"
         value: "Band"
@@ -37,14 +48,6 @@ items:
         value: "988"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=988"
-      - key: "Biography"
-        value: |-
-          Bic Benedict was a key character (played by Rock Hudson) in the movie 'Giant' also starring James Dean. Bic Benedict is also a 3-5 piece outfit from Brisvegas delivering a unique blend of classic and contemporary powerpop with an occasional touch of country.
-
-          Focusing on melodic riffs and hooks combined with a roots rock sound that intensifies dynamically through the stylish lead guitars, grooving bass, soaring vocals and lush harmonies.
-
-          With a repertoire that suits most venues, large or small, Bic Benedict can produce a set to have patrons and loyal fans shouting for more.
-        extra: "Brispop biography, archived 2008-07-19"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080719035001id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=988"
         extra: "ACFAF7B.jpg"

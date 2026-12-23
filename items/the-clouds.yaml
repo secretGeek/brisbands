@@ -15,6 +15,9 @@ items:
         value: "Jody"
   - name: "Discrespective"
     properties:
+      - key: "Track-band"
+        value: "The Clouds"
+        extra: "2-12"
       - key: "Band"
         value: "The Clouds"
         extra: "Disc 2, track 12"

@@ -50,8 +50,12 @@ items:
         extra: "Boiler Room, scheduled 11:45 am"
   - name: "BNE - The Definitive Archive (Compilation)"
     properties:
-      - key: "Band"
+      - key: "Track-band"
         value: "Ponyloaf"
+        extra: "154"
+      - key: "Track-band"
+        value: "Ponyloaf"
+        extra: "169"
   - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
     properties:
       - key: "Band"

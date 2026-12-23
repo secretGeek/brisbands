@@ -1,5 +1,15 @@
 items:
   - name: "The Brunswicks"
+    extra: |-
+      ## Biography
+
+      > The Brunswicks are a five piece outfit who sprang from various leafy suburbs of Brisbane in late 2007. They serve up a delicious mix of vibrant alt-pop-rock sounds perfect for self-indulgent shower soloists, lounge room choreographers, and everyone in between.
+      >
+      > They’re currently working hard on their debut album, and in their spare time they like to experiment with illicit time signatures (don’t try this at home, kids).
+      >
+      > Send all enquiries, gratuitous praise and marriage proposals via Bluetooth enabled homing pigeon to info@thebrunswicks.com.au
+
+      [Biography from Brispop](https://web.archive.org/web/20090919023154id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=964)
     properties:
       - key: "Category"
         value: "Band"
@@ -32,14 +42,6 @@ items:
         value: "964"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=964"
-      - key: "Biography"
-        value: |-
-          The Brunswicks are a five piece outfit who sprang from various leafy suburbs of Brisbane in late 2007. They serve up a delicious mix of vibrant alt-pop-rock sounds perfect for self-indulgent shower soloists, lounge room choreographers, and everyone in between.
-
-          They’re currently working hard on their debut album, and in their spare time they like to experiment with illicit time signatures (don’t try this at home, kids).
-
-          Send all enquiries, gratuitous praise and marriage proposals via Bluetooth enabled homing pigeon to info@thebrunswicks.com.au
-        extra: "Brispop biography, archived 2009-09-19"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919023154id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=964"
         extra: "the brunswicks 250 x 250.jpg"
