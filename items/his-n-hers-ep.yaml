@@ -1,6 +1,6 @@
 items:
   - name: "His 'n' Hers [EP]"
-    extra: "BMG catalogue credit: Cunningham"
+    extra: "BMG catalogue credit: [[Cunningham]]"
     properties:
       - key: "Category"
         value: "Release"

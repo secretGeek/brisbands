@@ -76,3 +76,11 @@ items:
       - key: "Chart-Band"
         value: "Squipplepippy"
         extra: "82"
+  - name: "Flat World Folded"
+    properties:
+      - key: "Mention"
+        value: "Squipplepippy"
+  - name: "Parkertron"
+    properties:
+      - key: "Mention"
+        value: "Squipplepippy"

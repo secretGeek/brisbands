@@ -7,7 +7,7 @@ items:
       >
       > Showing promise from the age of three, Emma began her ‘studies’ at the Stoliarsky School Of Music and this is where she started playing the violin and amongst other things, learnt quite quickly “Who took the cookie from the cookie jar?”! Not long after, an upright piano became an added piece of furniture in the Dean household and before long, Emma was writing songs.
       >
-      > In 2005, after playing in the duo Bittersuite for three years, Emma began an exciting solo career with the release of her debut EP Hanging Out The Washing. In reviewing the EP, Time Off wrote: “When has this inventive singer/songwriter ever put a foot wrong? Retiring her folk-pop duo Bittersuite to strike out on her own, 21-year-old Dean continues to take risks with her solo work and still pulls off every lilted note with absolute class and chilling intuitiveness.”
+      > In 2005, after playing in the duo [[Bittersuite]] for three years, Emma began an exciting solo career with the release of her debut EP Hanging Out The Washing. In reviewing the EP, Time Off wrote: “When has this inventive singer/songwriter ever put a foot wrong? Retiring her folk-pop duo [[Bittersuite]] to strike out on her own, 21-year-old Dean continues to take risks with her solo work and still pulls off every lilted note with absolute class and chilling intuitiveness.”
       >
       > Since her solo debut Emma has performed in many original music venues around Brisbane (Troubadour, Spark Bar) and at venues along the Australian east coast (The Vanguard Sydney, Cornish Arms Melbourne). She has also performed at festivals (Groove & Grape Festival, 2 High Festival) and corporate events (Australian Of The Year Awards – Qld).
       >
@@ -72,6 +72,8 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090916235544id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=648"
         extra: "Archived 2009-09-16"
+      - key: "Mention"
+        value: "Bittersuite"
   - name: "Bittersuite"
     properties:
       - key: "Member"
@@ -80,4 +82,12 @@ items:
   - name: "Emma Dean recollection 2407"
     properties:
       - key: "Band"
+        value: "Emma Dean"
+  - name: "Emma Heeney"
+    properties:
+      - key: "Mention"
+        value: "Emma Dean"
+  - name: "Jacob Diefenbach"
+    properties:
+      - key: "Mention"
         value: "Emma Dean"

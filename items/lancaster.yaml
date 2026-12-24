@@ -133,3 +133,7 @@ items:
     properties:
       - key: "Band"
         value: "Lancaster"
+  - name: "Liminal"
+    properties:
+      - key: "Mention"
+        value: "Lancaster"

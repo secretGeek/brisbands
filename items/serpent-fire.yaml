@@ -1,6 +1,6 @@
 items:
   - name: "Serpent Fire"
-    extra: "BMG catalogue credit: Pangaea"
+    extra: "BMG catalogue credit: [[Pangaea]]"
     properties:
       - key: "Category"
         value: "Release"

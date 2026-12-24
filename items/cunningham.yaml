@@ -5,11 +5,11 @@ items:
 
       ## Biography
 
-      > Cunningham formed in early 1996 with the intention of learning new instruments and writing pop songs. The original line up featured Brett Buckley on guitar whos "no effects pedals" policy won the admiration of the other members. Greg had just returned from an overseas journey wanting to take up guitar and sing and Cass and Trent were both playing in The Melniks but looking to play new instruments.
+      > Cunningham formed in early 1996 with the intention of learning new instruments and writing pop songs. The original line up featured Brett Buckley on guitar whos "no effects pedals" policy won the admiration of the other members. Greg had just returned from an overseas journey wanting to take up guitar and sing and Cass and Trent were both playing in [[The Melniks]] but looking to play new instruments.
       >
       > Brett played on the version of Capo Song that featured on Antfarm's No Guts, No Glory compilation CD. This was recorded on a 4 track by Terry Melnik in the practice room. Brett then moved to London on a research assignment in April 97.
       >
-      > Looking for a replacement the name Jeremy Marshall kept coming up. Having previous form playing with Greg in various Toowoomba bands and Brisbane band Hugbubble, he filled the vacant boots comfortably.
+      > Looking for a replacement the name Jeremy Marshall kept coming up. Having previous form playing with Greg in various Toowoomba bands and Brisbane band [[Hugbubble]], he filled the vacant boots comfortably.
 
       [Biography from Brispop](https://web.archive.org/web/20090919030556id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=24)
     properties:
@@ -87,6 +87,10 @@ items:
       - key: "Geocities-fan-url"
         value: "https://web.archive.org/web/19991018223015/http://www.geocities.com/SunsetStrip/Club/4117/cunningham.html"
         extra: "Archive of a DF Hannah page"
+      - key: "Mention"
+        value: "The Melniks"
+      - key: "Mention"
+        value: "Hugbubble"
   - name: "4ZZZ Market Day (17 October 1998)"
     properties:
       - key: "Band"
@@ -94,6 +98,10 @@ items:
   - name: "4ZZZ Market Day (7 October 2000)"
     properties:
       - key: "Band"
+        value: "Cunningham"
+  - name: "Delpino"
+    properties:
+      - key: "Mention"
         value: "Cunningham"
   - name: "H*A*M*S [EP]"
     properties:
@@ -106,6 +114,10 @@ items:
   - name: "Live At Ric's"
     properties:
       - key: "Band"
+        value: "Cunningham"
+  - name: "Tuffnel"
+    properties:
+      - key: "Mention"
         value: "Cunningham"
   - name: "Very Cunningham [EP]"
     properties:

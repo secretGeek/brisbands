@@ -15,9 +15,9 @@ items:
       >
       > Come Sweet Bullets:
       >
-      > Recorded in Brisbane at the home studio of good friend Darren Middleton of Powderfinger fame (...Darren also snuck in guest appearances on a couple of tracks...), Come Sweet Bullets reflects a refining and maturing of the band's sound.
+      > Recorded in Brisbane at the home studio of good friend Darren Middleton of [[Powderfinger]] fame (...Darren also snuck in guest appearances on a couple of tracks...), Come Sweet Bullets reflects a refining and maturing of the band's sound.
       >
-      > Produced by the band and two of Brisbane's brightest stars - Jeff Lovejoy (Midnight Oil, Cruel Sea) and Mark McElligott (Powderfinger), the album draws from many classic influences and expands the band's ever growing musical palette with a liberal splashing of piano, organ and vintage mellotron added into the mix. These new colours are a perfect garnish to singer/songwriter Cameron Wilson's heartfelt 'kitchen sink dramas' - a murky world of late drunken nights, retrospective hangovers, hangups, hookups and breakups. Always the observer, the voyeur - always the bridesmaid, never the bride!
+      > Produced by the band and two of Brisbane's brightest stars - Jeff Lovejoy (Midnight Oil, Cruel Sea) and Mark McElligott ([[Powderfinger]]), the album draws from many classic influences and expands the band's ever growing musical palette with a liberal splashing of piano, organ and vintage mellotron added into the mix. These new colours are a perfect garnish to singer/songwriter Cameron Wilson's heartfelt 'kitchen sink dramas' - a murky world of late drunken nights, retrospective hangovers, hangups, hookups and breakups. Always the observer, the voyeur - always the bridesmaid, never the bride!
       >
       > "The Daisycutters... are perhaps this country's most under-rated band!" - The Courier Mail.
       >
@@ -31,7 +31,7 @@ items:
       >
       > The blistering opening track We Don't Need Ya set radios alight around the country, and filmclips for three songs enjoyed rotation on Rage, MTV and Channel V.
       >
-      > The success of Awake Among the Sleepers saw the band touring relentlessly, wowing crowds with electrifying live shows alongside the likes of The Hellacopters, The Living End, You Am I, Eskimo Joe, Shihad, Rocket Science, Killing Heidi, The Whitlams and many more - as well as several Big Days Out.
+      > The success of Awake Among the Sleepers saw the band touring relentlessly, wowing crowds with electrifying live shows alongside the likes of The Hellacopters, The Living End, [[You Am I]], Eskimo Joe, Shihad, Rocket Science, Killing Heidi, The Whitlams and many more - as well as several Big Days Out.
       >
       > As with all great bands, success for The Daisycutters has been a while coming. After bursting onto the Brisbane music scene in the late 90s, the band soon garnered a reputation as a formidable live act.
       >
@@ -107,3 +107,23 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080924163744id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=26"
         extra: "Archived 2008-09-24"
+      - key: "Mention"
+        value: "Powderfinger"
+      - key: "Mention"
+        value: "You Am I"
+  - name: "Function"
+    properties:
+      - key: "Mention"
+        value: "The Daisycutters"
+  - name: "Melanie George"
+    properties:
+      - key: "Mention"
+        value: "The Daisycutters"
+  - name: "semicolon"
+    properties:
+      - key: "Mention"
+        value: "The Daisycutters"
+  - name: "Waiting For Tom"
+    properties:
+      - key: "Mention"
+        value: "The Daisycutters"

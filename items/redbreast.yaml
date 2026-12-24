@@ -66,3 +66,11 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919053621id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=433"
         extra: "Archived 2009-09-19"
+  - name: "Jacob S Harris"
+    properties:
+      - key: "Mention"
+        value: "Redbreast"
+  - name: "Lost Of Love"
+    properties:
+      - key: "Mention"
+        value: "Redbreast"

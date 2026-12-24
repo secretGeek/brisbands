@@ -39,6 +39,18 @@ items:
       - key: "Source-revision-url"
         value: "https://en.wikipedia.org/w/index.php?title=Savage_Garden&oldid=1387980454"
         extra: "Wikipedia revision used"
+  - name: "Bands and Brisbane Music Culture recollection 20"
+    properties:
+      - key: "Mention"
+        value: "Savage Garden"
+  - name: "Christy Kilpatrick"
+    properties:
+      - key: "Mention"
+        value: "Savage Garden"
+  - name: "Ecliptic"
+    properties:
+      - key: "Mention"
+        value: "Savage Garden"
   - name: "Pig City: From the Saints to Savage Garden"
     properties:
       - key: "Band"

@@ -7,9 +7,9 @@ items:
 
       I play in a band called GEORGE which has been around since 1996, having held out independence till recently, and in our time we have topped the AIR Independent charts for all our releases, scored top 30 of the hottest 100 and also topped the net 50 online request show. Recently had a top hit in the national ARIA charts, high rotation video on Rage, Channel V etc, toured with Macy Gray, The Whitlams, Midnight Oil, Christine Anu, Livid, Big Day Out, Splendour in the Grass etc.
 
-      I've been playing in bands since the late 1980's in and out of Brisbane. The other guys are a bit younger, but Pauly our bass player was also a member of Pangea featuring Ben from Regurgitator.
+      I've been playing in bands since the late 1980's in and out of Brisbane. The other guys are a bit younger, but Pauly our bass player was also a member of Pangea featuring Ben from [[Regurgitator]].
 
-      Tyrone Noonan
+      [[Tyrone Noonan]]
     properties:
       - key: "Category"
         value: "Recollection"
@@ -31,3 +31,5 @@ items:
         value: "http://web.revolutionrock.com.au"
       - key: "Source-url"
         value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=82"
+      - key: "Mention"
+        value: "Regurgitator"

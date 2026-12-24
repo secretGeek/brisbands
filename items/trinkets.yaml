@@ -89,8 +89,20 @@ items:
       - key: "Chart-Band"
         value: "Trinkets"
         extra: "86"
+  - name: "Breathing Autumn"
+    properties:
+      - key: "Mention"
+        value: "Trinkets"
+  - name: "Emma Heeney"
+    properties:
+      - key: "Mention"
+        value: "Trinkets"
   - name: "Livid (2001)"
     properties:
       - key: "Band"
         value: "Trinkets"
         extra: "Zoo Stage · scheduled 11:00 am"
+  - name: "Rival Flight"
+    properties:
+      - key: "Mention"
+        value: "Trinkets"

@@ -137,6 +137,10 @@ items:
     properties:
       - key: "Festival-Series"
         value: "4ZZZ Market Day"
+  - name: "More Brisbane bands"
+    properties:
+      - key: "Mention"
+        value: "4ZZZ Market Day"
   - name: "Sekiden at 4ZZZ Market Day 2005 (gig photo)"
     properties:
       - key: "Event"

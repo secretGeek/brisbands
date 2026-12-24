@@ -244,6 +244,10 @@ items:
       - key: "Band"
         value: "You Am I"
         extra: "Essential Stage, scheduled 9:30 pm"
+  - name: "Denvar"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
   - name: "Discrespective"
     properties:
       - key: "Track-band"
@@ -252,6 +256,14 @@ items:
       - key: "Band"
         value: "You Am I"
         extra: "Disc 2, track 10"
+  - name: "Drag"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
+  - name: "Elroy"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
   - name: "Falls Festival 1997"
     properties:
       - key: "Played"
@@ -282,6 +294,14 @@ items:
       - key: "Played"
         value: "You Am I"
         extra: "Source: https://en.wikipedia.org/wiki/Falls_Festival"
+  - name: "Gift Horse"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
+  - name: "Holster"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
   - name: "Livid (1992)"
     properties:
       - key: "Band"
@@ -300,6 +320,54 @@ items:
       - key: "Band"
         value: "You Am I"
         extra: "Big Top · scheduled 8:45 pm"
+  - name: "Mexico City"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
+  - name: "Ochre"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
+  - name: "Palladium"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
+  - name: "Rhubarb"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
+  - name: "Son of Sea"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
+  - name: "The Daisycutters"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
+  - name: "The Daybridges"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
+  - name: "The Full Colour"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
+  - name: "The Gin Club"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
+  - name: "The Incredible Strand"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
+  - name: "The Jake"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
+  - name: "The Sunburys"
+    properties:
+      - key: "Mention"
+        value: "You Am I"
   - name: "You Am I at Ric's Big Back Yard Festival (2011-03-26)"
     properties:
       - key: "Band"

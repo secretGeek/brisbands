@@ -1,8 +1,10 @@
 items:
   - name: "Brunswick Street 3.31am [Single]"
-    extra: "BMG catalogue credit: Jimmy Styles & The Easy Company"
+    extra: "BMG catalogue credit: [[Jimmy Styles & The Easy Company]]"
     properties:
       - key: "Category"
+        value: "Release"
+      - key: "Release-type"
         value: "Single"
       - key: "Source-site"
         value: "Brisbane Music Graveyard (Bandcamp)"

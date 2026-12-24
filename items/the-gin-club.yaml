@@ -5,9 +5,9 @@ items:
 
       ## Biography
 
-      > Since forming in Brisbane in 2003, The Gin Club have quickly garnered a reputation as one of Australia's finest ensembles. Their sound is an eclectic mix of traditional folk, blues and country styles, featuring five distinctive song-writing voices backed by cello, accordion, piano, acoustic and electric guitar, drums, harmonica and saxophone. Their influences include The Band, Bob Dylan, Crowded House, and Neil Young.
+      > Since forming in Brisbane in 2003, The Gin Club have quickly garnered a reputation as one of Australia's finest ensembles. Their sound is an eclectic mix of traditional folk, blues and country styles, featuring five distinctive song-writing voices backed by cello, accordion, piano, acoustic and electric guitar, drums, harmonica and saxophone. Their influences include The Band, Bob Dylan, [[Crowded House]], and Neil Young.
       >
-      > The Gin Club have performed extensively throughout Brisbane, and their reputation as a powerful live act has seen them tour throughout Australia with acts including Youth Group, Tim Rogers & The Temperance Union, Sydney's theredsunband, and gain supports for international artists Papa M, Iron & Wine, Lamb Chop, Tony Joe White, Kevin Montgomery, Laura Veirs, and Australian artists Paul Kelly, You Am I, Pete Murray, Andrew Morris and various others. They were featured in TripleJ's Aus Music month program as part of the 'next crop' of Australian artists in 2004.
+      > The Gin Club have performed extensively throughout Brisbane, and their reputation as a powerful live act has seen them tour throughout Australia with acts including Youth Group, Tim Rogers & The Temperance Union, Sydney's theredsunband, and gain supports for international artists Papa M, Iron & Wine, Lamb Chop, Tony Joe White, Kevin Montgomery, Laura Veirs, and Australian artists Paul Kelly, [[You Am I]], [[Pete Murray]], [[Andrew Morris]] and various others. They were featured in TripleJ's Aus Music month program as part of the 'next crop' of Australian artists in 2004.
       >
       > 2005 saw The Gin Club release their sophomore album 'Fear of the Sea', which has received strong support as a follow-up to their widely acclaimed debut self-titled album in 2004 (a fixture in the Australian Independent Record charts for 4 months). Fear of the Sea features 'Drugflowers', which peaked at No.3 on the Triple J Net 50, and added to high rotation nationally. 2005 was rounded off with a national tour with club patron Tim Rogers & The Temperance Union.
       >
@@ -154,6 +154,14 @@ items:
       - key: "Archive-url"
         value: "https://web.archive.org/web/20170628143116/http://www.theginclub.com.au/"
         extra: "Snapshot 2017-06-28 of http://www.theginclub.com.au (site now: no answer ([Errno 11001] getaddrinfo failed)); Source: Wayback Machine"
+      - key: "Mention"
+        value: "Crowded House"
+      - key: "Mention"
+        value: "You Am I"
+      - key: "Mention"
+        value: "Pete Murray"
+      - key: "Mention"
+        value: "Andrew Morris"
   - name: "4ZZZ Hot 100 2005"
     properties:
       - key: "Chart-Band"
@@ -184,11 +192,23 @@ items:
     properties:
       - key: "Band"
         value: "The Gin Club"
+  - name: "A Fleeting Glimpse"
+    properties:
+      - key: "Mention"
+        value: "The Gin Club"
   - name: "Big Day Out (Gold Coast, 2008)"
     properties:
       - key: "Band"
         value: "The Gin Club"
         extra: "Green Stage, scheduled 11:00 am"
+  - name: "Cameron Elliott"
+    properties:
+      - key: "Mention"
+        value: "The Gin Club"
+  - name: "Chris Pickering"
+    properties:
+      - key: "Mention"
+        value: "The Gin Club"
   - name: "Gin Club at The Valley Fiesta (2008-09-13)"
     properties:
       - key: "Band"
@@ -196,4 +216,16 @@ items:
   - name: "Gin Club at The Zoo (2008-10-25)"
     properties:
       - key: "Band"
+        value: "The Gin Club"
+  - name: "Jacob S Harris"
+    properties:
+      - key: "Mention"
+        value: "The Gin Club"
+  - name: "Kristy London & The Other Halves"
+    properties:
+      - key: "Mention"
+        value: "The Gin Club"
+  - name: "Mary Trembles"
+    properties:
+      - key: "Mention"
         value: "The Gin Club"

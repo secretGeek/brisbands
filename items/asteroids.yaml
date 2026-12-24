@@ -13,7 +13,7 @@ items:
       >
       > With unparralled expertise in making an audience tick, the Asteroids pride themselves on their live peformances. Following their debut gig in July of 2002, the crowd of the packed out Alley Bar demanded more – and more they got.
       >
-      > With a range of influences as diverse as Suede, New Order, Mogwai, Custard and Donkey Kong, the only thing predictable about the Asteroid sound is that it’s always a cut above the rest.
+      > With a range of influences as diverse as Suede, New Order, Mogwai, [[Custard]] and Donkey Kong, the only thing predictable about the Asteroid sound is that it’s always a cut above the rest.
       >
       > It’s easy to to understand why the Asteroids are no strangers to applause.
 
@@ -55,3 +55,5 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090916222040id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=202"
         extra: "Archived 2009-09-16"
+      - key: "Mention"
+        value: "Custard"

@@ -1,6 +1,6 @@
 items:
   - name: "Things [EP]"
-    extra: "BMG catalogue credit: Fuscia"
+    extra: "BMG catalogue credit: [[Fuscia]]"
     properties:
       - key: "Category"
         value: "Release"

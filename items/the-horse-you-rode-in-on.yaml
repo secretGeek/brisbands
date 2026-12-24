@@ -5,7 +5,7 @@ items:
 
       ## Biography
 
-      > The Horse (as they are affectionately known) is the brainchild of former Elsewhere bass player and drummer John Turnbull and was born out of a genuine love for Elvis and a desire to play some good old fashioned country music, straight from the heart.
+      > The Horse (as they are affectionately known) is the brainchild of former [[Elsewhere]] bass player and drummer John Turnbull and was born out of a genuine love for Elvis and a desire to play some good old fashioned country music, straight from the heart.
       >
       > John had been talking up the idea of forming a country originals outfit for years, but had never actually gotten around to doing so. After returning home from his second overseas tour playing bass for the Ten Tenors, John knew the time was right to form The Horse and launch all those tunes he’d been dreaming up into the great unknown. Being fully aware that necessity is the mother of invention, a gig was booked in order to give to whole process a sense of urgency, and Brisbane's newest original country music offering was born.
       >
@@ -69,3 +69,5 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
+      - key: "Mention"
+        value: "Elsewhere"

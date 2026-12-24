@@ -149,6 +149,10 @@ items:
     properties:
       - key: "Band"
         value: "Women in Docs"
+  - name: "Kate Bradley & The Last Desire"
+    properties:
+      - key: "Mention"
+        value: "Women In Docs"
   - name: "Livid (2000)"
     properties:
       - key: "Band"

@@ -3,7 +3,7 @@ items:
     extra: |-
       Queensland-based, not-for-profit community radio station, broadcasting on 102.1 FM and streaming online.
 
-      4ZZZ organize many community events including the [[4ZZZ Hot 100]] and the [[4ZZZ Market Days]].
+      4ZZZ organize many community events including the [[4ZZZ Hot 100]] and the legendary [[4ZZZ Market Day]] series of events.
 
       Subscribe at <https://4zzz.org.au/support> and participate at <https://4zzz.org.au/participate>
     properties:
@@ -336,6 +336,14 @@ items:
       - key: "Topic"
         value: "4ZZZ"
   - name: "Pig City: From the Saints to Savage Garden"
+    properties:
+      - key: "Topic"
+        value: "4ZZZ"
+  - name: "The Institutionalization of Community Radio as a Social Movement Organization: 4ZZZ as a Radical Case Study"
+    properties:
+      - key: "Topic"
+        value: "4ZZZ"
+  - name: "Whose riot? Collective memory of an iconic event in a local music scene"
     properties:
       - key: "Topic"
         value: "4ZZZ"

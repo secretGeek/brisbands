@@ -9,7 +9,7 @@ items:
       >
       > Biography
       >
-      > Black Mustang have quickly established themselves as one of Brisbane’s most undeniably exhilarating new bands. Having developed an explosive live set with teenage kicks and manic pop thrills, their sound veers from rambunctious garage rock n roll to grungy blues-infected dynamos. Black mustangs sheer sonic momentum combined with their intelligent use of melody displays a maturity far beyond the band's tender years. Powerful emotions, spanning from love and lust to fear and frustration are ever present. In short, Black Mustang provides a roller coaster ride of unashamed, delirious rock n roll. With the bands line up only being finalised with drummer Joe Hemingway in April 2006, the band soon found themselves in the studio working on their debut e.p with producer/engineer Jeff Lovejoy at Black Box (home to recordings such as Spiderbait, Regurgitator, Intercooler and Powderfinger.) The release has now been mastered at Sterling Sound (New York) with Gregg Calbi, who has worked with artists such as The Strokes, The Ramones, John Lennon, Lenny Kravitz and David Bowie.
+      > Black Mustang have quickly established themselves as one of Brisbane’s most undeniably exhilarating new bands. Having developed an explosive live set with teenage kicks and manic pop thrills, their sound veers from rambunctious garage rock n roll to grungy blues-infected dynamos. Black mustangs sheer sonic momentum combined with their intelligent use of melody displays a maturity far beyond the band's tender years. Powerful emotions, spanning from love and lust to fear and frustration are ever present. In short, Black Mustang provides a roller coaster ride of unashamed, delirious rock n roll. With the bands line up only being finalised with drummer Joe Hemingway in April 2006, the band soon found themselves in the studio working on their debut e.p with producer/engineer Jeff Lovejoy at Black Box (home to recordings such as Spiderbait, [[Regurgitator]], [[Intercooler]] and [[Powderfinger]].) The release has now been mastered at Sterling Sound (New York) with Gregg Calbi, who has worked with artists such as The Strokes, The Ramones, John Lennon, Lenny Kravitz and David Bowie.
       >
       > Instrumentation
       >
@@ -85,3 +85,9 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919031541id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=595"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Regurgitator"
+      - key: "Mention"
+        value: "Intercooler"
+      - key: "Mention"
+        value: "Powderfinger"

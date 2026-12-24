@@ -146,6 +146,10 @@ items:
       - key: "Band"
         value: "Not From There"
         extra: "Essential Stage"
+  - name: "Billy Thorpe recollection 111"
+    properties:
+      - key: "Mention"
+        value: "Not From There"
   - name: "Frisco Disco (Not From There EP)"
     properties:
       - key: "Band"
@@ -158,6 +162,10 @@ items:
       - key: "Track-band"
         value: "Not From There"
         extra: "15"
+  - name: "Gota Cola"
+    properties:
+      - key: "Mention"
+        value: "Not From There"
   - name: "Juanita's Cocktail Party (Not From There EP)"
     properties:
       - key: "Band"
@@ -184,6 +192,10 @@ items:
     properties:
       - key: "Band"
         value: "Not From There"
+  - name: "Rival Flight"
+    properties:
+      - key: "Mention"
+        value: "Not From There"
   - name: "Sand on Seven (Not From There album)"
     properties:
       - key: "Band"
@@ -195,6 +207,10 @@ items:
   - name: "Sticky Wes (Not From There EP)"
     properties:
       - key: "Band"
+        value: "Not From There"
+  - name: "Tylea"
+    properties:
+      - key: "Mention"
         value: "Not From There"
   - name: "Valid to 06/95 (Not From There album)"
     properties:

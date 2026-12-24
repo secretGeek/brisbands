@@ -45,6 +45,10 @@ items:
     properties:
       - key: "Band"
         value: "Sandpit"
+  - name: "Dumpster"
+    properties:
+      - key: "Mention"
+        value: "Sandpit"
   - name: "Early Demos (Pre-Fellaheen) (Sandpit EP)"
     properties:
       - key: "Band"

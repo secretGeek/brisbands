@@ -142,7 +142,59 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080823065554id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=47"
         extra: "Archived 2008-08-23"
+  - name: "11 Hour Limit"
+    properties:
+      - key: "Mention"
+        value: "Pete Murray"
+  - name: "Brad McCaw"
+    properties:
+      - key: "Mention"
+        value: "Pete Murray"
+  - name: "Brant Ward"
+    properties:
+      - key: "Mention"
+        value: "Pete Murray"
+  - name: "Christy Kilpatrick"
+    properties:
+      - key: "Mention"
+        value: "Pete Murray"
+  - name: "Danny Widdicombe"
+    properties:
+      - key: "Mention"
+        value: "Pete Murray"
+  - name: "Emma Heeney"
+    properties:
+      - key: "Mention"
+        value: "Pete Murray"
+  - name: "Fi Claus"
+    properties:
+      - key: "Mention"
+        value: "Pete Murray"
+  - name: "Gorgeous"
+    properties:
+      - key: "Mention"
+        value: "Pete Murray"
+  - name: "Kristy Apps"
+    properties:
+      - key: "Mention"
+        value: "Pete Murray"
+  - name: "Polaroid Fame"
+    properties:
+      - key: "Mention"
+        value: "Pete Murray"
   - name: "Red Cross Live Band Session at Viva2000 (handbill)"
     properties:
       - key: "Band"
+        value: "Pete Murray"
+  - name: "The Boat People"
+    properties:
+      - key: "Mention"
+        value: "Pete Murray"
+  - name: "The Gin Club"
+    properties:
+      - key: "Mention"
+        value: "Pete Murray"
+  - name: "The PeachFish"
+    properties:
+      - key: "Mention"
         value: "Pete Murray"

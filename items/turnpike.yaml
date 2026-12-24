@@ -118,3 +118,15 @@ items:
       - key: "Band"
         value: "Turnpike"
         extra: "Sunday 29 October"
+  - name: "Cherry Cherry and the Export Data"
+    properties:
+      - key: "Mention"
+        value: "Turnpike"
+  - name: "Parkertron"
+    properties:
+      - key: "Mention"
+        value: "Turnpike"
+  - name: "semicolon"
+    properties:
+      - key: "Mention"
+        value: "Turnpike"

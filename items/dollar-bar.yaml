@@ -149,3 +149,7 @@ items:
     properties:
       - key: "Band"
         value: "Dollar Bar"
+  - name: "The Re-Runs"
+    properties:
+      - key: "Mention"
+        value: "Dollar Bar"

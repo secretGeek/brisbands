@@ -6,8 +6,10 @@ items:
         extra: "Release artwork for Melodophobia [EP]"
       - key: "Attachment-source-url"
         value: "https://thebmg.bandcamp.com/album/melodophobia-ep"
+        extra: "hugbubble-artwork.jpg"
       - key: "Attachment-source-site"
         value: "https://thebmg.bandcamp.com"
+        extra: "hugbubble-artwork.jpg"
       - key: "Category"
         value: "Band"
       - key: "Source"
@@ -36,6 +38,10 @@ items:
     properties:
       - key: "Band"
         value: "HUGbubble"
+  - name: "Cunningham"
+    properties:
+      - key: "Mention"
+        value: "Hugbubble"
   - name: "Melodophobia [EP]"
     properties:
       - key: "Band"

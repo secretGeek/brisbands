@@ -1,6 +1,6 @@
 items:
   - name: "Better Music Through Mathematics [EP]"
-    extra: "BMG catalogue credit: Sekiden"
+    extra: "BMG catalogue credit: [[Sekiden]]"
     properties:
       - key: "Category"
         value: "Release"

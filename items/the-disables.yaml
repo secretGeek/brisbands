@@ -51,3 +51,7 @@ items:
       - key: "Band"
         value: "The Disables"
         extra: "Loudmouth Stage · scheduled 12:00 pm"
+  - name: "Sonic Porno"
+    properties:
+      - key: "Mention"
+        value: "The Disables"

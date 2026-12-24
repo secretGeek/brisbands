@@ -9,7 +9,7 @@ items:
       >
       > In fact the whole project reeks of a messy spare room and and some very dirty fingernails. Even so, each song has emerged from the room with the amazing ability to seem half sanded and rough around the edges, but also perfectly finished.
       >
-      > Wesley has furnished himself with a very nice 4 piece band to complement him in the live setting. Guitarist Neal Harvey, bassist Carl Roosmale-Cocq (Six in a Box) and drummer Ben Carstens (Mexico City) look forward to recording the debut album this year. Wesley's entry for the recent Queensland Unearthed competition All Kinds Of Trouble has been played very regularly on Triple J, and he has recently returned from a well received, 6 week run of shows in Melbourne, his second jaunt to the southern city this year. Over these travels he has supported acts such as The Guild League, Gorgeous and Richard Easton.
+      > Wesley has furnished himself with a very nice 4 piece band to complement him in the live setting. Guitarist Neal Harvey, bassist Carl Roosmale-Cocq ([[Six in a Box]]) and drummer Ben Carstens ([[Mexico City]]) look forward to recording the debut album this year. Wesley's entry for the recent Queensland Unearthed competition All Kinds Of Trouble has been played very regularly on Triple J, and he has recently returned from a well received, 6 week run of shows in Melbourne, his second jaunt to the southern city this year. Over these travels he has supported acts such as The Guild League, [[Gorgeous]] and Richard Easton.
       >
       > Wesley is yet to have any formal release, though one of the songs has been featured on the Candle Records Feast compilation. He looks forward to recording a debut album this year.
       >
@@ -54,3 +54,13 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919040739id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=389"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Six in a Box"
+      - key: "Mention"
+        value: "Mexico City"
+      - key: "Mention"
+        value: "Gorgeous"
+  - name: "Jacob S Harris"
+    properties:
+      - key: "Mention"
+        value: "Wesley Davidson"

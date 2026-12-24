@@ -1,6 +1,5 @@
 items:
   - name: "Moonjuice at Live Lab, Sly Fox (flyer)"
-    extra: "![1995-10-29-moonjuice-live-lab-flyer.jpg](attachment:1995-10-29-moonjuice-live-lab-flyer.jpg)"
     properties:
       - key: "Category"
         value: "Flyer"

@@ -1,6 +1,5 @@
 items:
   - name: "The Indie Temple at the Embassy Hotel (flyer)"
-    extra: "![1998-02-28-indie-temple-flyer.jpg](attachment:1998-02-28-indie-temple-flyer.jpg)"
     properties:
       - key: "Category"
         value: "Flyer"
@@ -28,9 +27,6 @@ items:
         value: "Australia"
       - key: "Collection"
         value: "Moonjuice band archive"
-      - key: "Rights"
-        value: "No reuse licence identified on the band archive item."
-        extra: "1998-02-28-indie-temple-flyer.jpg"
       - key: "Attachment"
         value: "1998-02-28-indie-temple-flyer.jpg"
         extra: "Flyer for a free Saturday night of live music across two stages."

@@ -9,7 +9,7 @@ items:
       >
       > Independently releasing their debut single Turn Me On in August 2001, Seeds of Doubt are ready to send their new EP, Subtle Anatomy out into the big bad world.
       >
-      > No longer needing to conquer the world - (in their own minds) they've already done more than that! Now, Seeds of Doubt simply want everyone to experience the music they've cultivated and have as much fun as they do (and maybe for you to buy them a drink afterwards)! With performances at such seminal Brisbane venues such as the Zoo, the Healer, the Alley, Ekka and on 4ZZZ and Triple M Radio, and with fantastic artists like Retrospect, Jilted, The Boat People, Ant McKenna and Great Ocean Drift, just face it – they’re here to stay!
+      > No longer needing to conquer the world - (in their own minds) they've already done more than that! Now, Seeds of Doubt simply want everyone to experience the music they've cultivated and have as much fun as they do (and maybe for you to buy them a drink afterwards)! With performances at such seminal Brisbane venues such as the Zoo, the Healer, the Alley, Ekka and on 4ZZZ and Triple M Radio, and with fantastic artists like [[Retrospect]], [[Jilted]], [[The Boat People]], Ant McKenna and Great Ocean Drift, just face it – they’re here to stay!
       >
       > So reconsider: is your music worth the attention of four medics? Seeds of Doubt - "rock out for your curative medical needs".
       >
@@ -60,3 +60,9 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080823123710id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=163"
         extra: "Archived 2008-08-23"
+      - key: "Mention"
+        value: "Retrospect"
+      - key: "Mention"
+        value: "Jilted"
+      - key: "Mention"
+        value: "The Boat People"

@@ -1,6 +1,6 @@
 items:
   - name: "Live At Ric's"
-    extra: "BMG catalogue credit: Cunningham"
+    extra: "BMG catalogue credit: [[Cunningham]]"
     properties:
       - key: "Category"
         value: "Release"

@@ -3,7 +3,7 @@ items:
     extra: |-
       ## Biography
 
-      > special branch were a Brisbane indie pop band active in the early-mid 2000's, whose members were brought together by their love of the band Custard. They played mostly at Ric's and in loungerooms, but were occasionally invited to play bigger venues with bands like Screamfeeder and The Grates. Their album Time To Go Home was recorded over a long period by the ever-patient Bryce Moorhead @ Zero Interference, and released in late 2005, topping the 4zzz 'most played' chart for several weeks. It's launch gig was messy, fun, and the band's last.
+      > special branch were a Brisbane indie pop band active in the early-mid 2000's, whose members were brought together by their love of the band [[Custard]]. They played mostly at Ric's and in loungerooms, but were occasionally invited to play bigger venues with bands like [[Screamfeeder]] and [[The Grates]]. Their album Time To Go Home was recorded over a long period by the ever-patient Bryce Moorhead @ Zero Interference, and released in late 2005, topping the 4zzz 'most played' chart for several weeks. It's launch gig was messy, fun, and the band's last.
       >
       > &mdash; [special branch bandcamp](https://special-branch.bandcamp.com/album/time-to-go-home)
     properties:
@@ -30,6 +30,12 @@ items:
         value: "Jessica Sichter"
       - key: "Website"
         value: "https://special-branch.bandcamp.com/"
+      - key: "Mention"
+        value: "Custard"
+      - key: "Mention"
+        value: "Screamfeeder"
+      - key: "Mention"
+        value: "The Grates"
   - name: "time to go home (album)"
     properties:
       - key: "Band"

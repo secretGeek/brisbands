@@ -164,6 +164,18 @@ items:
       - key: "Band"
         value: "Shutterspeed"
         extra: "Java Java Stage, scheduled 11:00 am"
+  - name: "Elroy"
+    properties:
+      - key: "Mention"
+        value: "Shutterspeed"
+  - name: "Function"
+    properties:
+      - key: "Mention"
+        value: "Shutterspeed"
+  - name: "Kieran Waters & The Young Casuals"
+    properties:
+      - key: "Mention"
+        value: "Shutterspeed"
   - name: "Livid (2001)"
     properties:
       - key: "Band"
@@ -174,3 +186,7 @@ items:
       - key: "Band"
         value: "Shutterspeed"
         extra: "Big Top · scheduled 12:00 pm"
+  - name: "Love Lies Bleeding"
+    properties:
+      - key: "Mention"
+        value: "Shutterspeed"

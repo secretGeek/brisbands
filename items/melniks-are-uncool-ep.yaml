@@ -1,6 +1,6 @@
 items:
   - name: "Melniks Are Uncool! [EP]"
-    extra: "BMG catalogue credit: The Melniks"
+    extra: "BMG catalogue credit: [[The Melniks]]"
     properties:
       - key: "Category"
         value: "Release"

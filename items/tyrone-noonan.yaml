@@ -15,7 +15,7 @@ items:
       >
       > Tyrone is a multi-faceted musician and entertainer at home on stage or the studio, taking on the role(s) of singer, songwriter, keyboardist, guitarist, soundtrack composer/sound designer, arranger, engineer, producer or DJ.
       >
-      > His jazz side project, Palimpsest, released its debut album in 2004 and entered the AIR charts in the top 10, conducting a successful Australian tour and earning huge praise in reviews throughout the national media.
+      > His jazz side project, [[Palimpsest]], released its debut album in 2004 and entered the AIR charts in the top 10, conducting a successful Australian tour and earning huge praise in reviews throughout the national media.
 
       [Biography from Brispop](https://web.archive.org/web/20090919030036id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=570)
     properties:
@@ -57,6 +57,12 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919030036id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=570"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Palimpsest"
+  - name: "Chris Brady"
+    properties:
+      - key: "Mention"
+        value: "Tyrone Noonan"
   - name: "George"
     properties:
       - key: "Member"
@@ -65,6 +71,10 @@ items:
   - name: "George recollection 82"
     properties:
       - key: "Author"
+        value: "Tyrone Noonan"
+  - name: "Kristy London & The Other Halves"
+    properties:
+      - key: "Mention"
         value: "Tyrone Noonan"
   - name: "Palimpsest"
     properties:

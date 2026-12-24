@@ -9,11 +9,11 @@ items:
       >
       > Combining a playing style garnered from greats such as Joni Mitchell, Neil Young, and Nick Drake and a rich, laid back vocal quality evocative of Jim Croce, Cameron has forged a sound all of his own. He is the archetypal seeker, searching for solutions through poetry and music to most if not all of life's little puzzles and relaying them back to anyone who cares to listen.
       >
-      > Cameron began playing solo around Brisbane in mid 2004 and has since had the pleasure to play with many brilliant Australian artists such as The Boat People, The Gin Club, Loren, Halfday, Jackie Marshall, Tom Cooney, and Carus. He has performed at venues such as The Troubadour, Rics Cafe, Judith Wright Centre, The Powerhouse, The Zoo, and The Alley Bar.
+      > Cameron began playing solo around Brisbane in mid 2004 and has since had the pleasure to play with many brilliant Australian artists such as [[The Boat People]], [[The Gin Club]], Loren, [[Halfday]], Jackie Marshall, Tom Cooney, and Carus. He has performed at venues such as The Troubadour, Rics Cafe, Judith Wright Centre, The Powerhouse, The Zoo, and The Alley Bar.
       >
       > Over the past year, he received his first airplay on Triple J (All Aboard was featured on Roots and All), completed a tour of New Zealand, and recorded his first official release entitled Witches and Pilgrims. This four track EP is scheduled to be released through Television Records on the 26th of June following its launch at the Troubadour on June 25th 2006. It will be available to purchase in all good record stores and online at Music Plug.
       >
-      > In the past, Cameron has been involved in various collaborations such as providing backing vocals for Jackie Marshall and Galleons Lap. He was also involved with Opera Queensland as a teenager, singing in 1995’s production of Carmen.
+      > In the past, Cameron has been involved in various collaborations such as providing backing vocals for Jackie Marshall and [[Galleons Lap]]. He was also involved with Opera Queensland as a teenager, singing in 1995’s production of Carmen.
       >
       > Reviews:
       >
@@ -56,3 +56,15 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090921080729id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=410"
         extra: "Archived 2009-09-21"
+      - key: "Mention"
+        value: "The Boat People"
+      - key: "Mention"
+        value: "The Gin Club"
+      - key: "Mention"
+        value: "Halfday"
+      - key: "Mention"
+        value: "Galleons Lap"
+  - name: "Suzanne Conroy"
+    properties:
+      - key: "Mention"
+        value: "Cameron Elliott"

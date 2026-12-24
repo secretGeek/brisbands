@@ -1,6 +1,6 @@
 items:
   - name: "Have You Ever Noticed That Gordon From Sesame St Looks Exactly Like Errol From Hot Chocolate?"
-    extra: "BMG catalogue credit: The Melniks"
+    extra: "BMG catalogue credit: [[The Melniks]]"
     properties:
       - key: "Category"
         value: "Release"

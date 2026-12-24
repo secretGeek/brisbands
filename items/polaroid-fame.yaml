@@ -5,7 +5,7 @@ items:
 
       ## Biography
 
-      > A recent with Pete Murray in Melbourne’s The Age newspaper featured a pic of ‘what’s on Pete Murray’s ipod’. First on the list, just above Credence Clearwater Revival, was a band called The Frankie Band (now Polaroid Fame) – with the words “Young exciting indie band from the Byron Bay area (of NSW)”.
+      > A recent with [[Pete Murray]] in Melbourne’s The Age newspaper featured a pic of ‘what’s on [[Pete Murray]]’s ipod’. First on the list, just above Credence Clearwater Revival, was a band called The Frankie Band (now Polaroid Fame) – with the words “Young exciting indie band from the Byron Bay area (of NSW)”.
       >
       > Byron Bay quintet Polaroid Fame are proud to announce the release of their debut single ‘Facing Extinction’ – and to celebrate are hitting the bitumen on the Facing Extinction east-coast tour. The tour will see them yo-yoing up and down the eastern seaboard throughout June, July and August.
       >
@@ -17,7 +17,7 @@ items:
       >
       > Frankie acknowledges that soon after the band formed he discovered a chorus pedal. As a child Frankie would often arrive home from school to his mum pumping ‘chorus’ drenched Prince and The Police on vinyl until the cops came to shut it down. To Frankie, stumbling across the Chorus pedal was the defining moment when he realised the bands musical direction. A name change ensured, and Polaroid Fame was born.
       >
-      > Polaroid Fame’s passion and drive has seen the band build a steady fan base in the local music scene, with their music gaining rotation on community and national radio stations. Renowned producer Anthony Lycenko (Pete Murray, The Beautiful Girls, Elvis Costello) produced their last EP ‘Another Place To Live’, and has returned once again to co-produce Polaroid Fame’s new single ‘Facing Extinction’.
+      > Polaroid Fame’s passion and drive has seen the band build a steady fan base in the local music scene, with their music gaining rotation on community and national radio stations. Renowned producer Anthony Lycenko ([[Pete Murray]], The Beautiful Girls, Elvis Costello) produced their last EP ‘Another Place To Live’, and has returned once again to co-produce Polaroid Fame’s new single ‘Facing Extinction’.
       >
       > Now, with their new single ‘Facing Extinction’ firmly tucked under their arm, Polaroid Frame are set to colonise the country with their warm-hearted tunes.
 
@@ -70,3 +70,5 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20081025141737id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=602"
         extra: "Archived 2008-10-25"
+      - key: "Mention"
+        value: "Pete Murray"

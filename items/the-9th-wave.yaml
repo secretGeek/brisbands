@@ -5,15 +5,15 @@ items:
 
       > As the lights dim over the smoky stage, the singer is perched upon her stool, glass of red wine in hand. Her crystal clear vocals gently fill the room, lulling the gathered crowd to a hush. Letting the music wash over them, the audience soon discover themselves on a journey, floating along with the ebbs and flows of The 9th Wave.
       >
-      > Rising from the ashes of Tangled, one of Brisbane’s fondly remembered guitar pop bands from the nineties, The 9th Wave was founded in 2002 by Rachael (vocalist and songwriter) and Mark (guitarist and songwriter). The acoustic duo were soon joined by drummer Stuart (ex King Lear, Capital Y) who shared their desire to develop a sound filled with a sense of space and freedom, akin to songwriters such as Suzanne Vega, Grant Lee Philips and Neil Young.
+      > Rising from the ashes of Tangled, one of Brisbane’s fondly remembered guitar pop bands from the nineties, The 9th Wave was founded in 2002 by Rachael (vocalist and songwriter) and Mark (guitarist and songwriter). The acoustic duo were soon joined by drummer Stuart (ex King Lear, [[Capital]] Y) who shared their desire to develop a sound filled with a sense of space and freedom, akin to songwriters such as Suzanne Vega, Grant Lee Philips and Neil Young.
       >
       > While the band takes their name from the title of the second side of Kate Bush’s Hounds Of Love album, the 9th Wave was originally a powerful aspect of Celtic history, representing the mystical boundary the soul passes to reach the Otherworld. According to Celtic tradition, passing over the 9th Wave was the point at which the soul became free, a feeling echoed by singer Rachael when describing the experience of performing live.
       >
       > “What I love about The 9th Wave is that we kind of switch off from the world and go into our own when we play” says Rachael. “We find that we need the live arena to create the magic. Our audience seems to relate to that. When you finish a show on those terms you feel like you’ve just come back from a holiday. It’s very good for the soul.”
       >
-      > The 9th Wave have built a solid reputation on the Brisbane live scene over the past two years, with intimate shows at The Troubadour, The Zoo, Rics Café, The Alley and The Healer earning rave reviews. The band perform regularly alongside the likes of The Peachfish, Daniel Hack (Lovejoy) and Tyrone Wright, while maintaining very close ties with perennial live favourites Charles Foster Kane. Highlights for The 9th Wave thus far include shows with Mick Hart, Jodi Phillis, Gorgeous and Tylea.
+      > The 9th Wave have built a solid reputation on the Brisbane live scene over the past two years, with intimate shows at The Troubadour, The Zoo, Rics Café, The Alley and The Healer earning rave reviews. The band perform regularly alongside the likes of The Peachfish, Daniel Hack ([[Lovejoy]]) and [[Tyrone Wright]], while maintaining very close ties with perennial live favourites [[Charles Foster Kane]]. Highlights for The 9th Wave thus far include shows with Mick Hart, Jodi Phillis, [[Gorgeous]] and [[Tylea]].
       >
-      > Capturing the essence of The 9th Wave’s magic in the live arena was crucial to the band when the time came to finally enter the studio. Working with long time favourite Jeff Lovejoy (Tex Perkins’ Dark Horses), the band’s initial recordings soon caught the ear of Powderfinger guitarist Darren Middleton.
+      > Capturing the essence of The 9th Wave’s magic in the live arena was crucial to the band when the time came to finally enter the studio. Working with long time favourite Jeff Lovejoy (Tex Perkins’ Dark Horses), the band’s initial recordings soon caught the ear of [[Powderfinger]] guitarist Darren Middleton.
       >
       > “His new home studio had just been completed and he was itching to christen it” says Rachael. “We started talking about working together and he suggested we come out to the studio to do a song with him. That song was (opening track) Signed & Sealed which Darren didn’t hear until the day in the studio, because we’d literally finished it the night before. It was meant to be a demo, but we all just loved the results and so he said ‘let’s do an EP’. Of course we couldn’t say no…”
       >
@@ -70,6 +70,20 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923105909id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=277"
         extra: "Archived 2009-09-23"
+      - key: "Mention"
+        value: "Capital"
+      - key: "Mention"
+        value: "Lovejoy"
+      - key: "Mention"
+        value: "Tyrone Wright"
+      - key: "Mention"
+        value: "Charles Foster Kane"
+      - key: "Mention"
+        value: "Gorgeous"
+      - key: "Mention"
+        value: "Tylea"
+      - key: "Mention"
+        value: "Powderfinger"
   - name: "Falling From A Cliff [EP]"
     properties:
       - key: "Band"

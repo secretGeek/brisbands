@@ -34,3 +34,7 @@ items:
     properties:
       - key: "Band"
         value: "Shuriken"
+  - name: "Delpino"
+    properties:
+      - key: "Mention"
+        value: "Shuriken"

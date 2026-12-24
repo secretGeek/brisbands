@@ -1,6 +1,5 @@
 items:
   - name: "Cuszine #3 (zine)"
-    extra: "![cuszine3-cover.jpg](attachment:cuszine3-cover.jpg)"
     properties:
       - key: "Category"
         value: "Zine"

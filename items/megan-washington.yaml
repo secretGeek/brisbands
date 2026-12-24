@@ -7,7 +7,7 @@ items:
 
       > At just twenty years, indie-jazz chanteuse Megan Washington has already made quite a splash in the Australian Jazz music scene. Having performed at festivals such as the Woodford Folk Festival, Wangaratta Jazz Festival, the Brisbane Festival, and with artists such as James Morrison, Tony Gould, John Hoffman and Paul Grabowsky, she is also studying at the Qld Conservatorium of Music, majoring in Contemporary voice.
       >
-      > She has recently completed a collaborative ep with Sean Foran, of Misinterprotato fame, entitled Nightlight, available in Winter 2006. Winner of the James Morrison Generations in Jazz Vocal Scholarship 2004. Finalist in the Wangaratta National Jazz Awards 2005.
+      > She has recently completed a collaborative ep with Sean Foran, of [[Misinterprotato]] fame, entitled Nightlight, available in Winter 2006. Winner of the James Morrison Generations in Jazz Vocal Scholarship 2004. Finalist in the Wangaratta National Jazz Awards 2005.
 
       [Biography from Brispop](https://web.archive.org/web/20090919024026id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=592)
     properties:
@@ -49,8 +49,14 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919024026id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=592"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Misinterprotato"
   - name: "4ZZZ Hot 100 2014"
     properties:
       - key: "Chart-Band"
         value: "Megan Washington"
         extra: "66"
+  - name: "Chris Pickering"
+    properties:
+      - key: "Mention"
+        value: "Megan Washington"

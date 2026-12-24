@@ -15,7 +15,7 @@ items:
       >
       > Their musical resume has expanded to include events such as Valley Fiesta (2001 & 2002), New Year's Eve at Family nightclub (2002 & 2003), The Soul Jazz Sound System, Woodford Folk Festival and a continuing Sunday night residency at the GPO Hotel.
       >
-      > Pty Ltd has also supported acts including Dmitri from Paris, JJ Hernandez, The Resin Dogs, Sonic Animation, Pre-Shrunk and Endorphin.
+      > Pty Ltd has also supported acts including Dmitri from Paris, JJ Hernandez, The [[Resin Dogs]], Sonic Animation, Pre-Shrunk and Endorphin.
       >
       > Things You Should Know About Pty Ltd:
       >
@@ -70,3 +70,9 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090916222902id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=203"
         extra: "Archived 2009-09-16"
+      - key: "Mention"
+        value: "Resin Dogs"
+  - name: "Christy Kilpatrick"
+    properties:
+      - key: "Mention"
+        value: "Pty Ltd"

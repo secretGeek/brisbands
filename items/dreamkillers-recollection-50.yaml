@@ -1,7 +1,7 @@
 items:
   - name: "Dreamkillers recollection 50"
     extra: |-
-      A few friends and I went out to see this band "The Dreamkillers" at the Metropolis.  We managed to buy a large bottle of cinzano from the old Treasury Hotel and just about drank most of it on the stairs between George and William St (which was quite an effort)before the show started .
+      A few friends and I went out to see this band "The [[Dreamkillers]]" at the Metropolis.  We managed to buy a large bottle of cinzano from the old Treasury Hotel and just about drank most of it on the stairs between [[George]] and William St (which was quite an effort)before the show started .
 
       I was only 16 and didnt know what to expect. There was this "old style" aussie public bar with lots of old diggers having a few beers situated right next to the metropolis which gave the place a funny sort of character.
 
@@ -29,3 +29,5 @@ items:
         value: "http://web.revolutionrock.com.au"
       - key: "Source-url"
         value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=50"
+      - key: "Mention"
+        value: "George"

@@ -15,7 +15,7 @@ items:
       >
       > Going is Finding reached #5 on the 4ZZZfm Radio Most Played New Releases chart and also did well on the TripleJ Radio Unearthed charts.
       >
-      > The Rising Seas include Andrew Pennay (The Australian Voices), David Callanan (Cloud Run, The Hopesmiths Project), Jane McEniery (Doch), and Anthony Lawrence (Rialto Decibel Choir, Hanabi).
+      > The Rising Seas include Andrew Pennay (The Australian Voices), David Callanan (Cloud Run, The Hopesmiths Project), Jane McEniery ([[Doch]]), and Anthony Lawrence (Rialto Decibel Choir, Hanabi).
       >
       > 2008 started with a bang for Mardi with a mini international tour and performances in London and Dublin.
       >
@@ -71,3 +71,9 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090925134030id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=868"
         extra: "Archived 2009-09-25"
+      - key: "Mention"
+        value: "Doch"
+  - name: "Andrew Kennedy"
+    properties:
+      - key: "Mention"
+        value: "Mardi Lumsden"

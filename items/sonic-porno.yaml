@@ -13,7 +13,7 @@ items:
       >
       > CAREER HIGHLIGHTS
       >
-      > -Opening Slot on Global Warming Tour -Headline shows at "The Zoo", "The Jubilee" and "Ric's", Fortitude Valley -Live perfomances on "Tattu TV" and "Alive in Brisbane" TV shows -Opening slot at "Wynnum Bay Wave Youth Festival" 2007 -House band "Bar Burlesque" 2006-2007 -Opening and support slots at PUNKFEST shows 2006-2007 -Support slot for The Black Market CD Launch -Opening slot for The Disables -Soundtrack on Australian Surf Movie Festival film Surf Video "Big Teahupoo" -Number #1 JJJ Unearthed Punk track in opening month of JJJ Unearthed -Number 2 album on 4ZzZ charts January 2007 -Reason Festival opening slot -Welkin Entertainment compilation release -Support slos for Mouthguard, The Black Stars and Spank Sinatra
+      > -Opening Slot on Global Warming Tour -Headline shows at "The Zoo", "The Jubilee" and "Ric's", Fortitude Valley -Live perfomances on "Tattu TV" and "Alive in Brisbane" TV shows -Opening slot at "Wynnum Bay Wave Youth Festival" 2007 -House band "Bar Burlesque" 2006-2007 -Opening and support slots at PUNKFEST shows 2006-2007 -Support slot for The Black Market CD Launch -Opening slot for [[The Disables]] -Soundtrack on Australian Surf Movie Festival film Surf Video "Big Teahupoo" -Number #1 JJJ Unearthed Punk track in opening month of JJJ Unearthed -Number 2 album on 4ZzZ charts January 2007 -Reason Festival opening slot -Welkin Entertainment compilation release -Support slos for [[Mouthguard]], The Black Stars and Spank Sinatra
       >
       > MEDIA REVIEWS
       >
@@ -106,6 +106,10 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923104107id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=780"
         extra: "Archived 2009-09-23"
+      - key: "Mention"
+        value: "The Disables"
+      - key: "Mention"
+        value: "Mouthguard"
   - name: "4ZZZ Hot 100 2007"
     properties:
       - key: "Chart-Band"

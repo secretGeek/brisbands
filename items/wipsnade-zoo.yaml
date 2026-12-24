@@ -78,3 +78,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090925133707id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=103"
         extra: "Archived 2009-09-25"
+  - name: "Fasttrak to Euphoria"
+    properties:
+      - key: "Mention"
+        value: "Wipsnade Zoo"

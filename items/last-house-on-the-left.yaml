@@ -5,7 +5,7 @@ items:
 
       > Last House on the Left formed in January 1998 when Vanessa and Kathy met Joscelyn through an advertisement in a local music store, which was placed there by a musically frustrated Vanessa.
       >
-      > Since that date they have not stopped playing. Travelling from Sydney to Cairns and many towns in between. Including shows with bands including Lavish, Daisycutters, Frenzal Rhomb, Matt Walker and Ashley Davies, Phillipa Nihill (Underground Lovers). 78 Saab, Skulker, Dianah Ah Naid, Tumbleweed, The Titanics, Sunk Loto, Machine Gun Falatio, Nokturnl and more.
+      > Since that date they have not stopped playing. Travelling from Sydney to Cairns and many towns in between. Including shows with bands including Lavish, Daisycutters, Frenzal Rhomb, Matt Walker and Ashley Davies, Phillipa Nihill (Underground Lovers). 78 Saab, Skulker, Dianah Ah Naid, Tumbleweed, [[The Titanics]], Sunk Loto, Machine Gun Falatio, Nokturnl and more.
       >
       > Last House On The Lefts self titled debut EP is available in selected stores now (and online), and it is receiving a great response from radio and media. Last House On The Left have received airplay on many local radio stations including Triple M, Bay Fm, 2BBB, 2UNE, 3PBS and 4zzz. The songs 'Wasted' and 'Freak Magnet' reached 31 and 48 respectively in the 4zzzfm Top 100 for the year 2000.
       >
@@ -59,6 +59,8 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919081002id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=31"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "The Titanics"
   - name: "4ZZZ Hot 100 2000"
     properties:
       - key: "Chart-Band"

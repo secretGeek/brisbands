@@ -122,3 +122,7 @@ items:
       - key: "Band"
         value: "Mouthguard"
         extra: "Loudmouth Stage · scheduled 11:10 am"
+  - name: "Sonic Porno"
+    properties:
+      - key: "Mention"
+        value: "Mouthguard"

@@ -9,7 +9,7 @@ items:
       >
       > Leaping to fame with their surprise 1999 hit Exersizer, Rhubarb entered the top 20 of Triple J's Hottest 100, cementing over 15,000 sales and counting, of their debut album Kamikaze. The album was released on the band's own independent label Toupee Records, adding further weight to what was a phenomenal achievement. With Triple J hits from Kamikaze including Zero, Pennywise and the title track, the band proved they were far from a one hit wonder, becoming live favourites and playing at The Big Day Out, Offshore and The Falls Festival.
       >
-      > Their second album Slow Motion was greeted with critical acclaim in 2002, with radio hits like Light on Your Shoulder, New York, and the title track all showing a massive growth in the band's songwriting which displayed a subtlety and style of international ranking. A string of national tours solidified their live following, growing the depth and breadth of their fan base and playing with bands including Creed, The Whitlams, You Am I, Spiderbait, The Cruel Sea and Killing Heidi. The Australian and Courier Mail both listed Slow Motion in their Top 10 Albums For 2002, while Rolling Stone claimed it "totally irresistible".
+      > Their second album Slow Motion was greeted with critical acclaim in 2002, with radio hits like Light on Your Shoulder, New York, and the title track all showing a massive growth in the band's songwriting which displayed a subtlety and style of international ranking. A string of national tours solidified their live following, growing the depth and breadth of their fan base and playing with bands including Creed, The Whitlams, [[You Am I]], Spiderbait, The Cruel Sea and Killing Heidi. The Australian and Courier Mail both listed Slow Motion in their Top 10 Albums For 2002, while Rolling Stone claimed it "totally irresistible".
       >
       > Completing the Slow Motion period in late 2003 with another successful national tour, Rhubarb went to ground, writing, rehearsing and testing out material live for their third album. With Caleb James once again filling the producer's shoes, START AGAIN and the soon-to-be-released new album, was created throughout 2004, with the result a great progression into a record that redefines the band's rock edge while keeping the emotional depth of Slow Motion and hook-laden style of Kamikaze.
       >
@@ -105,8 +105,42 @@ items:
       - key: "Source-revision-url"
         value: "https://en.wikipedia.org/w/index.php?title=Rhubarb_(band)&oldid=1365378471"
         extra: "Wikipedia revision used"
+      - key: "Mention"
+        value: "You Am I"
   - name: "Big Day Out (Gold Coast, 2000)"
     properties:
       - key: "Band"
         value: "Rhubarb"
         extra: "Essential Stage, scheduled 7:00 pm"
+  - name: "doogle"
+    properties:
+      - key: "Mention"
+        value: "Rhubarb"
+  - name: "Grand Atlantic"
+    properties:
+      - key: "Mention"
+        value: "Rhubarb"
+  - name: "MoonJuice"
+    properties:
+      - key: "Mention"
+        value: "Rhubarb"
+  - name: "Retrospect"
+    properties:
+      - key: "Mention"
+        value: "Rhubarb"
+  - name: "Telegram Sam"
+    properties:
+      - key: "Mention"
+        value: "Rhubarb"
+  - name: "The Carousel"
+    properties:
+      - key: "Mention"
+        value: "Rhubarb"
+  - name: "The Jake"
+    properties:
+      - key: "Mention"
+        value: "Rhubarb"
+  - name: "u-then 8"
+    properties:
+      - key: "Mention"
+        value: "Rhubarb"

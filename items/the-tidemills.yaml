@@ -7,7 +7,7 @@ items:
       >
       > Their demo was recorded in one day and in many cases one take, the aim was to capture a live sound. The Tidemills first EP is due out in early 2003.
       >
-      > The Brisbane three piece is made up of two of the founding members of Brisvegas indie popsters Cloudland, along with Steve Farry from Canvas.
+      > The Brisbane three piece is made up of two of the founding members of Brisvegas indie popsters Cloudland, along with Steve Farry from [[Canvas]].
       >
       > As part of Cloudland the band has played gigs at the Healer, Rics and The Alley.
       >
@@ -53,3 +53,5 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
+      - key: "Mention"
+        value: "Canvas"

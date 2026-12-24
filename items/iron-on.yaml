@@ -139,6 +139,14 @@ items:
       - key: "Band"
         value: "Iron On"
         extra: "Local Stage, scheduled 5:00 pm"
+  - name: "Chris Pickering"
+    properties:
+      - key: "Mention"
+        value: "Iron On"
+  - name: "Delpino"
+    properties:
+      - key: "Mention"
+        value: "Iron On"
   - name: "Everybody Calm Down (Iron On EP)"
     properties:
       - key: "Band"
@@ -146,6 +154,10 @@ items:
   - name: "Livid (2003)"
     properties:
       - key: "Band"
+        value: "Iron On"
+  - name: "Mary Trembles"
+    properties:
+      - key: "Mention"
         value: "Iron On"
   - name: "Oh The Romance (Iron On album)"
     properties:

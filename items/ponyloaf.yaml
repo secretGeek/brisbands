@@ -60,6 +60,10 @@ items:
     properties:
       - key: "Band"
         value: "Ponyloaf"
+  - name: "Dizzygotheca"
+    properties:
+      - key: "Mention"
+        value: "Ponyloaf"
   - name: "Roshambo at The Rev on Easter Saturday (flyer)"
     properties:
       - key: "Band"

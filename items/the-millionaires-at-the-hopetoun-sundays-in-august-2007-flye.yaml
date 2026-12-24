@@ -1,6 +1,6 @@
 items:
   - name: "The Millionaires at the Hopetoun, Sundays in August 2007 (flyer)"
-    extra: "\"We're gonna be rich!\" Sundays in August, 6-10pm, free. Line-up on the flyer: Dave McCormack (Custard, The Polaroids), Jim Elliott (The Cruel Sea), Michael Galeazzi and Brendan Gallagher (Karma County). The flyer gives no year; 2007 is taken from the matching flyer for Sunday 26 August."
+    extra: "\"We're gonna be rich!\" Sundays in August, 6-10pm, free. Line-up on the flyer: Dave McCormack ([[Custard]], The Polaroids), Jim Elliott (The Cruel Sea), Michael Galeazzi and Brendan Gallagher (Karma County). The flyer gives no year; 2007 is taken from the matching flyer for Sunday 26 August."
     properties:
       - key: "Category"
         value: "Flyer"
@@ -22,3 +22,5 @@ items:
       - key: "Attachment-source-url"
         value: "https://www.musiciscrap.com/davemccormack/press.html"
         extra: "_millionaires_image.jpg"
+      - key: "Mention"
+        value: "Custard"

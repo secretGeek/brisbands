@@ -19,3 +19,7 @@ items:
       - key: "Chart-Band"
         value: "The Hymies"
         extra: "17"
+  - name: "Cherry Cherry and the Export Data"
+    properties:
+      - key: "Mention"
+        value: "The Hymies"

@@ -19,3 +19,7 @@ items:
         value: "Tim Steward"
       - key: "Member"
         value: "Tony Blades"
+  - name: "Screamfeeder"
+    properties:
+      - key: "Mention"
+        value: "The Madmen"

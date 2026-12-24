@@ -1,6 +1,5 @@
 items:
   - name: "Moonjuice at Crash & Burn (flyer)"
-    extra: "![1995-11-01-moonjuice-crash-and-burn-flyer.jpg](attachment:1995-11-01-moonjuice-crash-and-burn-flyer.jpg)"
     properties:
       - key: "Category"
         value: "Flyer"
@@ -20,9 +19,6 @@ items:
         value: "Australia"
       - key: "Collection"
         value: "Moonjuice band archive"
-      - key: "Rights"
-        value: "No reuse licence identified on the band archive item."
-        extra: "1995-11-01-moonjuice-crash-and-burn-flyer.jpg"
       - key: "Attachment"
         value: "1995-11-01-moonjuice-crash-and-burn-flyer.jpg"
         extra: "Hand-lettered flyer using the Only One Way Up artwork. Advertises a 9:30 pm set."

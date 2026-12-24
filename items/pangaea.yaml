@@ -76,6 +76,14 @@ items:
       - key: "Band"
         value: "Pangaea"
         extra: "Listed by Wikipedia for this city. Performance unconfirmed."
+  - name: "Cartel"
+    properties:
+      - key: "Mention"
+        value: "Pangaea"
+  - name: "George"
+    properties:
+      - key: "Mention"
+        value: "Pangaea"
   - name: "Livid (1994)"
     properties:
       - key: "Band"
@@ -95,4 +103,8 @@ items:
   - name: "Six Ft Hick recollection 2406"
     properties:
       - key: "Band"
+        value: "Pangaea"
+  - name: "The Full Colour"
+    properties:
+      - key: "Mention"
         value: "Pangaea"

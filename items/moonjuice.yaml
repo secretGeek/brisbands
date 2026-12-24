@@ -15,9 +15,9 @@ items:
       >
       > Armed with an EP and a fistful of 70's sounding highway rock tunes, they conjure memories of Led Zeppelin, and even today, have been compared with The Kings of Leon and the Sights. Moonjuice write shimmering hook-laden rock with sweet west coast harmonies and rock out with a solid-as-hell Detroit style rhythm section.
       >
-      > Moonjuice's first EP Sed Sed Serio was released through MGM in May 2003. The aptly named title translates in English as "Late, But in Earnest" and was produced by award-winning producer, Caleb James (Rhubarb, Leo Nine, Genshen) and recorded in Brisbane's Psi-Fi Studios (ex Dirty Room / Regurgitator).
+      > Moonjuice's first EP Sed Sed Serio was released through MGM in May 2003. The aptly named title translates in English as "Late, But in Earnest" and was produced by award-winning producer, Caleb James ([[Rhubarb]], [[Leo Nine]], [[Genshen]]) and recorded in Brisbane's Psi-Fi Studios (ex Dirty Room / [[Regurgitator]]).
       >
-      > Moonjuice have returned to the live fray with an insatiable appetite. Their 2003 gig circuit has included venues such as The Troubadour, Ric's, The Zoo, The Healer, and the legendary Tivoli as part of a showcase incorporating Psi-Fi's very own Love Lies Bleeding and Polyvinyl.
+      > Moonjuice have returned to the live fray with an insatiable appetite. Their 2003 gig circuit has included venues such as The Troubadour, Ric's, The Zoo, The Healer, and the legendary Tivoli as part of a showcase incorporating Psi-Fi's very own [[Love Lies Bleeding]] and [[Polyvinyl]].
       >
       > The bands are currently in the studio working with Jeff Lovejoy on new material due for release in 2004.
 
@@ -87,6 +87,20 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080822165622id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=101"
         extra: "Archived 2008-08-22"
+      - key: "Also known as"
+        value: "Münjuice"
+      - key: "Mention"
+        value: "Rhubarb"
+      - key: "Mention"
+        value: "Leo Nine"
+      - key: "Mention"
+        value: "Genshen"
+      - key: "Mention"
+        value: "Regurgitator"
+      - key: "Mention"
+        value: "Love Lies Bleeding"
+      - key: "Mention"
+        value: "Polyvinyl"
   - name: "Moonjuice at Crash & Burn (flyer)"
     properties:
       - key: "Band"

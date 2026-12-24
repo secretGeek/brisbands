@@ -1,6 +1,6 @@
 items:
   - name: "Hold The Meat!? [EP]"
-    extra: "BMG catalogue credit: Godnose"
+    extra: "BMG catalogue credit: [[Godnose]]"
     properties:
       - key: "Category"
         value: "Release"

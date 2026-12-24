@@ -1,0 +1,17 @@
+items:
+  - name: "More Brisbane bands"
+    extra: |-
+      There's many bands that are mentioned on this site, but about which I have no information at all. For example, they played at a [[4ZZZ Market Day]], but that's all we know currently. So I'm going to methodically track down extra information about all such bands.
+
+      I've realised that what I'm after for this site is **the most obscure bands**. There's no danger that [[Powderfinger]] or [[The Saints]] will be lost from history &mdash; it's the long tail of minor acts, the ones that never made it, the ones that never had a chance, that I'm most interested in preserving.
+    properties:
+      - key: "Category"
+        value: "Blogpost"
+      - key: "Published"
+        value: "2026-12-24"
+      - key: "Mention"
+        value: "4ZZZ Market Day"
+      - key: "Mention"
+        value: "Powderfinger"
+      - key: "Mention"
+        value: "The Saints"

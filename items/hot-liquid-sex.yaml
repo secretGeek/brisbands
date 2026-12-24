@@ -63,3 +63,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080825004946id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=866"
         extra: "Archived 2008-08-25"
+  - name: "Kristy London & The Other Halves"
+    properties:
+      - key: "Mention"
+        value: "Hot Liquid Sex"

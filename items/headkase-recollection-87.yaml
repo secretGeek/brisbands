@@ -1,6 +1,6 @@
 items:
   - name: "Headkase recollection 87"
-    extra: "Headkase are an original 6-piece band from Brisbane, often described as \"industrial/techno flavoured circus-metal\" because of the many musical genres they combine with their principal genre of heavy metal. They're often compared to similar acts such as Mr. Bungle (USA), Dog Fashion Disco (USA) and Sydney's Vicious Hairy Mary (defunct). They formed in early 2001, and have been performing regularly ever since. Members are known to dress up and put on colourful stage shows to accompany their unusual music. People generally either really love them or really hate them. Headkase have performed with such high profile acts as Skinlab (USA), Killing Joke (UK), Suns Owl (Japan), 8 Foot Sativa (NZ), and Australia's own Magic Dirt, Testeagles, Jerk, Full Scale, The Butterfly Effect, Devolved, Alchemist, Mortal Sin, COG, Japunga and Fort, to name just a few."
+    extra: "[[Headkase]] are an original 6-piece band from Brisbane, often described as \"industrial/techno flavoured circus-metal\" because of the many musical genres they combine with their principal genre of heavy metal. They're often compared to similar acts such as Mr. Bungle (USA), Dog Fashion Disco (USA) and Sydney's Vicious Hairy Mary (defunct). They formed in early 2001, and have been performing regularly ever since. Members are known to dress up and put on colourful stage shows to accompany their unusual music. People generally either really love them or really hate them. [[Headkase]] have performed with such high profile acts as Skinlab (USA), Killing Joke (UK), Suns Owl (Japan), 8 Foot Sativa (NZ), and Australia's own Magic Dirt, Testeagles, Jerk, Full Scale, [[The Butterfly Effect]], Devolved, Alchemist, Mortal Sin, COG, Japunga and Fort, to name just a few."
     properties:
       - key: "Category"
         value: "Recollection"
@@ -20,3 +20,5 @@ items:
         value: "http://web.revolutionrock.com.au"
       - key: "Source-url"
         value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=87"
+      - key: "Mention"
+        value: "The Butterfly Effect"

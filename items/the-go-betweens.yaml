@@ -264,6 +264,10 @@ items:
     properties:
       - key: "Band"
         value: "The Go-Betweens"
+  - name: "Grant & I"
+    properties:
+      - key: "Mention"
+        value: "The Go-Betweens"
   - name: "Indie Brisbane"
     properties:
       - key: "Band"
@@ -275,6 +279,14 @@ items:
   - name: "Livid (January 1989)"
     properties:
       - key: "Band"
+        value: "The Go-Betweens"
+  - name: "Love Lies Bleeding"
+    properties:
+      - key: "Mention"
+        value: "The Go-Betweens"
+  - name: "Lovejoy"
+    properties:
+      - key: "Mention"
         value: "The Go-Betweens"
   - name: "My Rock ’n’ Roll Friend"
     properties:
@@ -313,6 +325,14 @@ items:
   - name: "The Go-Betweens onstage at The Zoo (gig photo)"
     properties:
       - key: "Band"
+        value: "The Go-Betweens"
+  - name: "The Tourists"
+    properties:
+      - key: "Mention"
+        value: "The Go-Betweens"
+  - name: "The Zoo"
+    properties:
+      - key: "Mention"
         value: "The Go-Betweens"
   - name: "X-Men recollection 61"
     properties:

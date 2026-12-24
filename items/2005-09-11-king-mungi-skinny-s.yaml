@@ -1,6 +1,6 @@
 items:
   - name: "2005-09-11 - King Mungi - Skinny's"
-    extra: "King Mungi instore @ Skinny's. 1.30pm. All ages & free."
+    extra: "[[King Mungi]] instore @ Skinny's. 1.30pm. All ages & free."
     properties:
       - key: "Category"
         value: "Gig"

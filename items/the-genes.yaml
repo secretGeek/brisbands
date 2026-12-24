@@ -17,7 +17,7 @@ items:
       >
       > The brothers Nolan Angell (lead guitar, harp, vocals) and Morgan Angell (bass guitar, vocals), with drummer Dominic Cutcliffe and guitarist / keyboardist, Daniel Howard, have developed their timeless yet contemporary brand of music to new original heights, adding electric guitar to their recognised acoustic sounds.
       >
-      > They have toured with some of the best names in Australian and International music - Crowded House, Midnight Oil, Baby Animals, Yothu Yindi, Hoodoo Gurus, Ed Keupper, The Clouds, Henry Rollins, The Cruel Sea, Deborah Conway, Weddings Parties Anything, as well as headlining their own gigs up and down the East Coast. The Genes' new brand of music has supported tours with Custard and Rob Hirst's (Midnight Oil) band Ghostwriters.
+      > They have toured with some of the best names in Australian and International music - [[Crowded House]], Midnight Oil, Baby Animals, Yothu Yindi, Hoodoo Gurus, Ed Keupper, [[The Clouds]], Henry Rollins, The Cruel Sea, Deborah Conway, Weddings Parties Anything, as well as headlining their own gigs up and down the East Coast. The Genes' new brand of music has supported tours with [[Custard]] and Rob Hirst's (Midnight Oil) band Ghostwriters.
       >
       > Reviews: > Album review - Barfly Street Press (The First Person To Wear Black) **** 4 stars: "After just one listen to The Genes' third full-length album, The First Person To Wear Black, it's strikingly obvious these guys know how to make good music. It's also pretty clear that between them they probably own hundreds of early 60's folk records and a hearty dose of American rockabilly. But don't worry, this isn't a country record. The music here is closer to Bob Dylan than Garth Brooks..."
       >
@@ -69,3 +69,9 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919030341id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=220"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Crowded House"
+      - key: "Mention"
+        value: "The Clouds"
+      - key: "Mention"
+        value: "Custard"

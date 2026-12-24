@@ -1,6 +1,6 @@
 items:
   - name: "Footprints"
-    extra: "Powderfinger biography."
+    extra: "[[Powderfinger]] biography."
     properties:
       - key: "Category"
         value: "Book"
@@ -10,3 +10,5 @@ items:
         value: "2011"
       - key: "Topic"
         value: "Brisbane cultural history"
+      - key: "Mention"
+        value: "Powderfinger"

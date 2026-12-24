@@ -1,6 +1,6 @@
 items:
   - name: "Bride In A Red Dress [Live]"
-    extra: "BMG catalogue credit: Doch"
+    extra: "BMG catalogue credit: [[Doch]]"
     properties:
       - key: "Category"
         value: "Release"

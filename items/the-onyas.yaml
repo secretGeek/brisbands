@@ -69,3 +69,7 @@ items:
     properties:
       - key: "Band"
         value: "The Onyas"
+  - name: "Giants of Science"
+    properties:
+      - key: "Mention"
+        value: "The Onyas"

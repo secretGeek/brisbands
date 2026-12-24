@@ -149,6 +149,10 @@ items:
     properties:
       - key: "Band"
         value: "Blowhard"
+  - name: "Bad Ronald recollection 40"
+    properties:
+      - key: "Mention"
+        value: "Blowhard"
   - name: "Big Day Out (Gold Coast, 1996)"
     properties:
       - key: "Band"

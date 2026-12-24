@@ -11,9 +11,9 @@ items:
       >
       > Just over a year since the release of their debut album Sister Flute and the Sunday Best, Brisbane-based rock four-piece Palladium have fired a fresh salvo of new compositions, five urgent rockers in the form of EP Everybody Loves New Fashion.
       >
-      > From the opening refrain of first track Butterflies, it’s apparent Palladium know their Charles Darwin – there’s evolution aplenty here, a mighty progression from their debut honed by the sharp end of life on the road. In the short space of a year, Palladium toured with the likes of You Am I, Midnight Oil, The Superjesus and Motor Ace. Members Andrew Morris (vocals/guitar), Brant Ward (vocals/guitar), Justin Sykes (bass) and Chris Chalk (drums) admit it’s definitely made a difference to Palladium’s sound and future direction.
+      > From the opening refrain of first track Butterflies, it’s apparent Palladium know their Charles Darwin – there’s evolution aplenty here, a mighty progression from their debut honed by the sharp end of life on the road. In the short space of a year, Palladium toured with the likes of [[You Am I]], Midnight Oil, The Superjesus and Motor Ace. Members [[Andrew Morris]] (vocals/guitar), [[Brant Ward]] (vocals/guitar), Justin Sykes (bass) and Chris Chalk (drums) admit it’s definitely made a difference to Palladium’s sound and future direction.
       >
-      > “Having a year of touring under your belt is definitely a progression for any band,” Andrew Morris says. “We’re what we consider a young band still. When you’re a bit younger you tend to wear your influences more on your sleeve and it does take a while to develop your own sound. I think that’s just a natural progression and we’re definitely defining that as a band and as songwriters developing our own style. That was our main focus of the EP – to present something new that reflected the sound of Palladium -– unquestionably.
+      > “Having a year of touring under your belt is definitely a progression for any band,” [[Andrew Morris]] says. “We’re what we consider a young band still. When you’re a bit younger you tend to wear your influences more on your sleeve and it does take a while to develop your own sound. I think that’s just a natural progression and we’re definitely defining that as a band and as songwriters developing our own style. That was our main focus of the EP – to present something new that reflected the sound of Palladium -– unquestionably.
       >
       > “A lot of the songs on Sister Flute… were fairly old so it was good to get them out of the way. Touring and supporting that album, we didn’t really get a chance to write terribly much together as a band – we had touring commitments. It was good to be able to put those behind us and sit down and say ‘What are we going to write now?’. I think we came up with some interesting stuff.”
       >
@@ -25,7 +25,7 @@ items:
       >
       > “We wrote that together in the band room,” Morris says of Ocean Lane. “It was quite good to get one of those on there -– a good rockin’ Neil Young-esque rumbler.”
       >
-      > One from the pen of Brant Ward, title track Everybody Loves New Fashion, reveals Palladium’s more esoteric side with a song open to interpretation. “Definitely with the title, there’s some sort of irony with fashion and music and new rock – but you can read into that as much as or as little as you like: that was just Brant writing a hot riff and some good melody. We wanted to turn it around and make a really tough, odd rhythmic verse and the chorus to drop into quite a sweet melodic sounding piece. It was a very contrasting song.”
+      > One from the pen of [[Brant Ward]], title track Everybody Loves New Fashion, reveals Palladium’s more esoteric side with a song open to interpretation. “Definitely with the title, there’s some sort of irony with fashion and music and new rock – but you can read into that as much as or as little as you like: that was just Brant writing a hot riff and some good melody. We wanted to turn it around and make a really tough, odd rhythmic verse and the chorus to drop into quite a sweet melodic sounding piece. It was a very contrasting song.”
       >
       > Throw in the grunting stomp and sweet melody of So Useful – inspired by an impossible long-distance relationship – and the Kinks-inspired This Violence, and you’ve got one tasty little rattler.
       >
@@ -39,11 +39,11 @@ items:
       >
       > > Chris Chalk
       >
-      > > Andrew Morris ,
+      > > [[Andrew Morris]] ,
       >
       > > Justin Sykes
       >
-      > > Brant Ward ,
+      > > [[Brant Ward]] ,
       >
       > Past Members:
       >
@@ -117,8 +117,42 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919023343id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=64"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "You Am I"
+      - key: "Mention"
+        value: "Andrew Morris"
+      - key: "Mention"
+        value: "Brant Ward"
+  - name: "Acre"
+    properties:
+      - key: "Mention"
+        value: "Palladium"
+  - name: "Brant Ward"
+    properties:
+      - key: "Mention"
+        value: "Palladium"
+  - name: "Chris Brady"
+    properties:
+      - key: "Mention"
+        value: "Palladium"
+  - name: "Elroy"
+    properties:
+      - key: "Mention"
+        value: "Palladium"
+  - name: "Galleons Lap"
+    properties:
+      - key: "Mention"
+        value: "Palladium"
   - name: "Livid (2001)"
     properties:
       - key: "Band"
         value: "Palladium"
         extra: "Big Top · scheduled 11:30 am"
+  - name: "Love Lies Bleeding"
+    properties:
+      - key: "Mention"
+        value: "Palladium"
+  - name: "Mezzanine"
+    properties:
+      - key: "Mention"
+        value: "Palladium"

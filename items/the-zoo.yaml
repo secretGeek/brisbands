@@ -1,5 +1,16 @@
 items:
   - name: "The Zoo"
+    extra: |-
+      > A vast majority of Brisbane bars, pubs, and R.S.L.s are named in The Chat's song I've Been Drunk in Every Pub in Brisbane off of their 2022 album Get Fucked. In order the pubs listed are: The Zoo (Fortitude Valley), The Boundary Hotel (West End), Wynnum R.S.L. (Wynnum), The Breakfast Creek Hotel (Albion), The Grand Central Hotel (Central Station, Brisbane), The Caxton (Petrie Terrace) and The Stock Exchange (Brisbane)
+      >
+      > &mdash; [Wikipedia](https://en.wikipedia.org/wiki/Popular_entertainment_in_Brisbane)
+
+
+      - [The Zoo: A brief history of Gen X in Brisbane](https://www.slq.qld.gov.au/discover/stories/zoo-brief-history-gen-x-brisbane) At State Library Queensland
+
+      Photo: 
+
+      > Audience watching [[The Go-Betweens]] perform at the Zoo in Fortitude Valley Queensland 1995. Photographer: Peter Fischmann. 27510 Peter Fischmann Photographs. John Oxley Library, State Library of Queensland. Image number: 27510-0001-0005
     properties:
       - key: "Category"
         value: "Venue"
@@ -22,6 +33,15 @@ items:
       - key: "Source-url"
         value: "https://turnitupto10.blogspot.com/2008/08/stranded-cd-launch-at-zoo.html"
         extra: "a gig post naming this venue"
+      - key: "Opened"
+        value: "1992"
+      - key: "Attachment"
+        value: "Zoo_FL1228619.jpg"
+      - key: "Attachment-photo-credit"
+        value: "Peter Fischmann"
+        extra: "Zoo_FL1228619.jpg"
+      - key: "Mention"
+        value: "The Go-Betweens"
   - name: "2005-10-20 - King Mungi - The Zoo"
     properties:
       - key: "Venue"

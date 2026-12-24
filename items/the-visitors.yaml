@@ -21,6 +21,10 @@ items:
     properties:
       - key: "Band"
         value: "The Visitors"
+  - name: "AfroDizziAct"
+    properties:
+      - key: "Mention"
+        value: "The Visitors"
   - name: "Livid (2000)"
     properties:
       - key: "Band"

@@ -9,15 +9,15 @@ items:
       >
       > “Music has enormous healing powers”, says Danny, who took his guitar into the isolation room and sang mantras throughout his stay in hospital.
       >
-      > During his recovery, Danny has been playing lead guitar with local singer songwriter Andrew Morris and has just played two critically acclaimed shows as Bernard Fanning’s lead guitar player at the Tivoli in Brisbane. He also has a band called Dangerbird who recently rocked the house at the 14th annual Brisbane Blues Festival.
+      > During his recovery, Danny has been playing lead guitar with local singer songwriter [[Andrew Morris]] and has just played two critically acclaimed shows as [[Bernard Fanning]]’s lead guitar player at the Tivoli in Brisbane. He also has a band called [[Dangerbird]] who recently rocked the house at the 14th annual Brisbane Blues Festival.
       >
       > “I’ve just turned 30 and I’m playing music full time, I’ve beaten cancer and I’ve got a beautiful family - I’m a very lucky man” beams Danny.
       >
-      > Danny’s past includes playing at the Livid Festival, the Para Olympics in 2000, supporting the likes of Paul Kelly, Bernard Fanning, Kasey Chambers, Pete Murray, the Angels and winning the national JJJ remix competition (loves his protools). He’s also played on some mates’ albums like Karl Broadie, and Andrew Morris.
+      > Danny’s past includes playing at the Livid Festival, the Para Olympics in 2000, supporting the likes of Paul Kelly, [[Bernard Fanning]], Kasey Chambers, [[Pete Murray]], the Angels and winning the national JJJ remix competition (loves his protools). He’s also played on some mates’ albums like Karl Broadie, and [[Andrew Morris]].
       >
       > The Transplant Tapes will be released in September 2006.
       >
-      > Select Discography: Danny Widdicombe has also performed on the following recordings: Danny Widdicombe - “Futurotica” 2000 Karl Broadie - “Nowhere Now Here” 2001 George’s Bush - “Evil Little Man” 2004 Andrew Morris - “Little By Little” 2004 Chris Brady - “Mexican Eyes” 2005 Dangerbird - “Dangerbird” 2006 The Bowls Club - “”The Bowls Club” 2006
+      > Select Discography: Danny Widdicombe has also performed on the following recordings: Danny Widdicombe - “Futurotica” 2000 Karl Broadie - “Nowhere Now Here” 2001 George’s Bush - “Evil Little Man” 2004 [[Andrew Morris]] - “Little By Little” 2004 [[Chris Brady]] - “Mexican Eyes” 2005 [[Dangerbird]] - “Dangerbird” 2006 The Bowls Club - “”The Bowls Club” 2006
 
       [Biography from Brispop](https://web.archive.org/web/20080719182415id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=569)
     properties:
@@ -60,6 +60,20 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919082255id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=569"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Andrew Morris"
+      - key: "Mention"
+        value: "Bernard Fanning"
+      - key: "Mention"
+        value: "Dangerbird"
+      - key: "Mention"
+        value: "Pete Murray"
+      - key: "Mention"
+        value: "Chris Brady"
+  - name: "Andrew Morris"
+    properties:
+      - key: "Mention"
+        value: "Danny Widdicombe"
   - name: "Dangerbird"
     properties:
       - key: "Member"

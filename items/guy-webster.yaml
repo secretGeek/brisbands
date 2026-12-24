@@ -7,9 +7,9 @@ items:
       >
       > Brisbane has one such Phoenix, and he goes by the name of Guy Webster.
       >
-      > He has had many former incarnations including, The Fabulous Nobodies, the Guy Webster Quartet and of course Broken Head (with Ben Ely and Skritch) whose debut album Locarno was released in 2000.
+      > He has had many former incarnations including, [[The Fabulous Nobodies]], the Guy Webster Quartet and of course Broken Head (with Ben Ely and Skritch) whose debut album Locarno was released in 2000.
       >
-      > As one of Brisbane’s most accomplished and respected musicians Webster has recently supported george and Powderfinger. These shows debuted material from his newly released self-titled ep with fantastic responses from critics and audiences alike.
+      > As one of Brisbane’s most accomplished and respected musicians Webster has recently supported george and [[Powderfinger]]. These shows debuted material from his newly released self-titled ep with fantastic responses from critics and audiences alike.
       >
       > “While anyone who has seen Webster on stage knows he is a fine singer, this really captures it on record for the first time, a simple, slow-building groove that leaves plenty of room for that soulful voice to soar above.” Noel Mengel – Courier Mail
       >
@@ -51,6 +51,10 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090921064431id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=193"
         extra: "Archived 2009-09-21"
+      - key: "Mention"
+        value: "The Fabulous Nobodies"
+      - key: "Mention"
+        value: "Powderfinger"
   - name: "Brokenhead"
     properties:
       - key: "Member"
@@ -69,3 +73,11 @@ items:
       - key: "Member"
         value: "Guy Webster"
         extra: "Guitar, Vocals"
+  - name: "Tuffnel"
+    properties:
+      - key: "Mention"
+        value: "Guy Webster"
+  - name: "Tylea"
+    properties:
+      - key: "Mention"
+        value: "Guy Webster"

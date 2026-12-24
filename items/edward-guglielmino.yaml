@@ -13,7 +13,7 @@ items:
       >
       > Music aside, Guglielmino has a lot to say and writes a blog centred around philoposphy, music, art and culture. His readers include Anton Newcome (The Brian Jonestown Massacare), Angie Hart (Frente, Holidays On Ice, Splendid) as well as many other "in the know" music collectors and musicians.
       >
-      > Guglielmino is currently recording his third commercial release, a full length album produced and recorded by Matt Redlich at Massive Studios (Fi Claus, Bobby Flynn). With new material and talk of putting together a full band, 2008 will see Guglielmino taking to the stage throughout Australia and across the world, engaging audiences with his dynamic performance.
+      > Guglielmino is currently recording his third commercial release, a full length album produced and recorded by Matt Redlich at Massive Studios ([[Fi Claus]], Bobby Flynn). With new material and talk of putting together a full band, 2008 will see Guglielmino taking to the stage throughout Australia and across the world, engaging audiences with his dynamic performance.
 
       [Biography from Brispop](https://web.archive.org/web/20080107060349id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=474)
     properties:
@@ -73,6 +73,8 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080825141304id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=474"
         extra: "Archived 2008-08-25"
+      - key: "Mention"
+        value: "Fi Claus"
   - name: "Lost Of Love"
     properties:
       - key: "Member"

@@ -1,8 +1,10 @@
 items:
   - name: "Happy Little Criminal [Single]"
-    extra: "BMG catalogue credit: The Teapot Dome Scandal"
+    extra: "BMG catalogue credit: [[The Teapot Dome Scandal]]"
     properties:
       - key: "Category"
+        value: "Release"
+      - key: "Release-type"
         value: "Single"
       - key: "Source-site"
         value: "Brisbane Music Graveyard (Bandcamp)"

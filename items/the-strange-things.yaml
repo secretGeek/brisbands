@@ -15,7 +15,7 @@ items:
       >
       > Their second album, Follow the Sun (again entirely self-produced), was completed in March and is now available via the Strange Things’ website. For Follow the Sun, André knew that he wanted a more coherent album with a raw acoustic folk feel. Jodie’s contribution of violin, backing vocals, drums and mandolin helped to achieve this. André and Kyle divided the rest of the work between them, adding guitar and vocals, bass, drums, accordion, mandolin, and piano.
       >
-      > Greg McHugh joined the band just in time for the Strange Things’ first headline show (and Follow the Sun album launch) at Ric’s Bar on March 31st, 2003 (supported by the Vegas Kings). Rob Hawley was in the audience and subsequently became the fifth and final Strange Thing! Greg and Rob are both experienced musicians: Greg has a long history playing blues, and Rob is formerly of Gold Coast trio Toast. Together they have quickly formed an incredibly powerful and versatile rhythm section.
+      > Greg McHugh joined the band just in time for the Strange Things’ first headline show (and Follow the Sun album launch) at Ric’s Bar on March 31st, 2003 (supported by the [[Vegas Kings]]). Rob Hawley was in the audience and subsequently became the fifth and final Strange Thing! Greg and Rob are both experienced musicians: Greg has a long history playing blues, and Rob is formerly of Gold Coast trio [[Toast]]. Together they have quickly formed an incredibly powerful and versatile rhythm section.
       >
       > The five-piece line-up was debuted on April 6th, 2003, and has given the Strange Things a new confidence. They’re all very excited about the coming months, and have several projects on the boil, including a music video, a third album, a tour of Northern Queensland, and an accompanying documentary.
 
@@ -78,3 +78,11 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090921092739id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=290"
         extra: "Archived 2009-09-21"
+      - key: "Mention"
+        value: "Vegas Kings"
+      - key: "Mention"
+        value: "Toast"
+  - name: "The Fables"
+    properties:
+      - key: "Mention"
+        value: "The Strange Things"

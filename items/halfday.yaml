@@ -88,6 +88,18 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080824193040id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=86"
         extra: "Archived 2008-08-24"
+  - name: "Cameron Elliott"
+    properties:
+      - key: "Mention"
+        value: "Halfday"
+  - name: "Chris Brady"
+    properties:
+      - key: "Mention"
+        value: "Halfday"
+  - name: "Kate Bradley & The Last Desire"
+    properties:
+      - key: "Mention"
+        value: "Halfday"
   - name: "Livid (2002)"
     properties:
       - key: "Band"

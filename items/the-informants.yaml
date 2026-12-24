@@ -5,7 +5,7 @@ items:
 
       ## Biography
 
-      > With a classic blend of old school funk, soul, and roots reggae, The Informants take you on the lounge rollercoaster with style and grace. Not too surprising when you consider the the explosive family tree of the band...groups such as Drag, Broken Head, Resin Dogs, Hudson Lowboy, Fabulous Nobodies and Aquanaught to name but a few of the historical elements that make The Informants a #1 Top Class Act.
+      > With a classic blend of old school funk, soul, and roots reggae, The Informants take you on the lounge rollercoaster with style and grace. Not too surprising when you consider the the explosive family tree of the band...groups such as [[Drag]], Broken Head, [[Resin Dogs]], Hudson Lowboy, Fabulous Nobodies and Aquanaught to name but a few of the historical elements that make The Informants a #1 Top Class Act.
       >
       > Formed two years ago from a common love for old school sounds and attitude, the band were corralled into a six month residency at Brisbane clubs The Latin and Rics Bar allowing the open format jam sessions to culminate into The Informants sound of today. Able to shift from Lounge to Dance Floor The Informants cross musical boundaries with ease. With a wealth of ideas under their belt, and the experience of steady gigs since their inception, the recording of an all-original CD was inevitable.
       >
@@ -65,6 +65,10 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
+      - key: "Mention"
+        value: "Drag"
+      - key: "Mention"
+        value: "Resin Dogs"
   - name: "#1 [EP]"
     properties:
       - key: "Band"

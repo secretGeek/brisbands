@@ -13,7 +13,7 @@ items:
       >
       > Many years on, and after a productive 2008 - which saw the release of 21 songs in total - Son of Sea marches confidently into an already busy 2009, kicking off the year in style with a national Big Day Out tour (with none other than Mr Young headlining the festival) as guitarist for Kate Bradley & the Goodbye Horses.
       >
-      > Martin has also been found lending his guitar, bass and drum meanderings to a few other like-minded Brisbane acts; The Reversals, Mr Rascal, and Andrew Morris, with whom he has been lucky enough to open for the likes of The Panics, Angie Hart, Silverchair and Powderfinger.
+      > Martin has also been found lending his guitar, bass and drum meanderings to a few other like-minded Brisbane acts; The Reversals, Mr Rascal, and [[Andrew Morris]], with whom he has been lucky enough to open for the likes of The Panics, Angie Hart, Silverchair and [[Powderfinger]].
       >
       > Be sure to also check out The Westminsters music here -> http://www.myspace.com/westminsters
       >
@@ -23,7 +23,7 @@ items:
       >
       > "These tracks are indie pop at its bittersweet best." - download.com
       >
-      > "The warm, textured and sincerely heartfelt vocals of Martin Macdonald, singing poppy ballads over an arrangement of guitar, bass and drum, has a very Australian feel that follows traditions created by the likes of Powderfinger and You Am I." - Scene Magazine
+      > "The warm, textured and sincerely heartfelt vocals of Martin Macdonald, singing poppy ballads over an arrangement of guitar, bass and drum, has a very Australian feel that follows traditions created by the likes of [[Powderfinger]] and [[You Am I]]." - Scene Magazine
       >
       > "The output of The Westminsters is pretty darn enjoyable." - Rave Magazine
 
@@ -66,3 +66,9 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090225193916id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=904"
         extra: "Archived 2009-02-25"
+      - key: "Mention"
+        value: "Andrew Morris"
+      - key: "Mention"
+        value: "Powderfinger"
+      - key: "Mention"
+        value: "You Am I"

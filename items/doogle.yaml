@@ -9,7 +9,7 @@ items:
       >
       > A shitty demo lead to a phone call from a producer too early in the morning after a very big night. A better demo was then recorded and resulted in the Tuesday’s CD in December ‘99 launched to a group of cool elite people in the lounge room of a house with lots of partying and free CD’s to all.
       >
-      > The first “real” release came on May 17, 2001 with the Into Your Reflection / Happier Single AA side ep, recorded with Mushroom Records Producer Stuart2 and at Sunshine Studios with Mark McElligott. (Powderfinger, Rhubarb) The launch at The Zoo saw Matt perform with a broken foot, “I don’t know how it happened, but that’s what you get for trying to rescue cats”.
+      > The first “real” release came on May 17, 2001 with the Into Your Reflection / Happier Single AA side ep, recorded with Mushroom Records Producer Stuart2 and at Sunshine Studios with Mark McElligott. ([[Powderfinger]], [[Rhubarb]]) The launch at The Zoo saw Matt perform with a broken foot, “I don’t know how it happened, but that’s what you get for trying to rescue cats”.
       >
       > That recording resulted in the No1 downloadmusic.com.au position for 20 weeks with 4000 downloads for Into Your Reflection and the song Happier Single being featured on Channel [v]’s website for 3 months.
       >
@@ -91,3 +91,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919023052id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=59"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Powderfinger"
+      - key: "Mention"
+        value: "Rhubarb"

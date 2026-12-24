@@ -9,7 +9,7 @@ items:
       >
       > The band's self-titled first EP was released in December 201 to a sold-out Healer. This meant that the band had to find a bigger venue for its second release, The Highway Song single. On 25 January 2003, Waiting for Tom played to a crowd in excess of 400 at the Zoo, a sensational effort for a relatively new local band.
       >
-      > In recent times, Waiting for Tom has received radio airplay on TripleM, 4ZzZ and BayFM, and has supported bands including The Daisycutters, Jebediah and Skulker.
+      > In recent times, Waiting for Tom has received radio airplay on TripleM, 4ZzZ and BayFM, and has supported bands including [[The Daisycutters]], Jebediah and Skulker.
       >
       > The band is set to record its third EP in July with Mark McElligott, with a release later in the year. Waiting for Tom's rise may have been a fairly quiet one so far, but it seems the band is set to make its move in 2003.
 
@@ -61,3 +61,5 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923081524id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=264"
         extra: "Archived 2009-09-23"
+      - key: "Mention"
+        value: "The Daisycutters"

@@ -59,3 +59,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090921090455id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=91"
         extra: "Archived 2009-09-21"
+  - name: "Scott Spark"
+    properties:
+      - key: "Mention"
+        value: "Kelt"

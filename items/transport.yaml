@@ -9,7 +9,7 @@ items:
       >
       > Transport kicked off 2006 with a coveted spot at the Big Day Out festival and an interstate tour. They now hit the road to support their new high octane single Stone Hearted (at radio now) from the forthcoming album The Inner Chimp.
       >
-      > The band began their career in 2003 winning the National Campus Band Competition, joining the ranks of past winners Jebediah, Eskimo Joe and George.
+      > The band began their career in 2003 winning the National Campus Band Competition, joining the ranks of past winners Jebediah, Eskimo Joe and [[George]].
       >
       > Their last EP Sunday Driver was a woven tapestry of elements from all styles of poplar music after with the track Sunday Driver achieving: > high rotation on Triple J “Hit list”. > 7 weeks in Triple J’s net 50, peaking at number 5. > “Most Requested Song” on JJJ Super Request. > the record for the most downloaded track in the history of Triple J with 23, 556 downloads. > Release in September 2006 in the UK through MSR Music. > current playlisting on Kerrang Radio UK.
       >
@@ -106,6 +106,8 @@ items:
       - key: "Archive-url"
         value: "https://web.archive.org/web/20211206052602/https://www.yetanotherband.com/"
         extra: "Snapshot 2021-12-06 of http://www.yetanotherband.com (site now: no answer ([Errno 11001] getaddrinfo failed)); Source: Wayback Machine"
+      - key: "Mention"
+        value: "George"
   - name: "4ZZZ Market Day (21 October 2006)"
     properties:
       - key: "Band"
@@ -115,3 +117,7 @@ items:
       - key: "Band"
         value: "Transport"
         extra: "Local Stage, scheduled 3:00 pm"
+  - name: "The Full Colour"
+    properties:
+      - key: "Mention"
+        value: "Transport"

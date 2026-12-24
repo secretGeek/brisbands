@@ -15,17 +15,17 @@ items:
       >
       > Tylea co-produced Colour Your Insecurities with her producer husband Lachlan 'Magoo' Goold, except for the song Nervous which was co-written and produced by Iceland's Valgeir Sigurdsson (Mum, Bjork).
       >
-      > Before this, Tylea played in a band called Gota Cola, with Skritch and Lexie Gillespie. She's been performing as a soloist since 1994, and has released a the solo EPs Bellowing Flower (1994), Tylea... with a T (1997). Gota Cola released a self-titled EP in 1999 as well as 2001's Guaranteed Rustless album.
+      > Before this, Tylea played in a band called [[Gota Cola]], with Skritch and Lexie Gillespie. She's been performing as a soloist since 1994, and has released a the solo EPs Bellowing Flower (1994), Tylea... with a T (1997). [[Gota Cola]] released a self-titled EP in 1999 as well as 2001's Guaranteed Rustless album.
       >
       > Together with Magoo and percussionist Marcel Lip, Tylea also released an EP in 2002 called Tylea...and the Imaginary Music Score.
       >
       > Tylea's releases include: 1996: released cassette EP Bellowing Flower (Independent) 1997: released 7 track EP tylea..with a T (Independent) 1999: gota cola released self-titled EP (Valve/Shock) 2001: gota cola released Guaranteed Rustless (Valve/Warner) 2002: released 6 track EP tylea..and the imaginary music score (Reverie Records/MGM) 2005: released 19-song double album and book Colour Your Insecurities (Reverie Records)
       >
-      > Co-writes: 2001: You're Still Good with Juanita Stein/Waikiki (Liberation) 2002: Ether with Decoder Ring (EMI) 2005: Nervous with Valgeir Sigurdsson (Reverie Records)
+      > Co-writes: 2001: You're Still Good with Juanita Stein/Waikiki (Liberation) 2002: Ether with [[Decoder Ring]] (EMI) 2005: Nervous with Valgeir Sigurdsson (Reverie Records)
       >
-      > Vocals are featured on: 1996: Sweet Lip - Save Your Skin EP, Powderfinger (Polydor) 1997: Living Type/Vladimir - Double Allergic, Powderfinger (Universal) 1999: I Love Tommy Motolla, Feels Alright - ...art, Regurgitator (Warner) 2000: Lounge Anthem - Sand on Seven, Not From There 2000: Psychic Cats, Automatic (Sony) 2001: Country Holiday song, Jebediah (Sony) 2001: Guy Webster, self titled EP (independent)
+      > Vocals are featured on: 1996: Sweet Lip - Save Your Skin EP, [[Powderfinger]] (Polydor) 1997: Living Type/Vladimir - Double Allergic, [[Powderfinger]] (Universal) 1999: I Love Tommy Motolla, Feels Alright - ...art, [[Regurgitator]] (Warner) 2000: Lounge Anthem - Sand on Seven, [[Not From There]] 2000: Psychic Cats, Automatic (Sony) 2001: Country Holiday song, Jebediah (Sony) 2001: [[Guy Webster]], self titled EP (independent)
       >
-      > Performance History: As a soloist, Tylea has supported and played with: Andrew Morris, 9th Wave, Gentle Ben and His Sensitive Side, The Church, Guy Webster, Luka Bloom, Mark Eitzel, Paul Dempsey, Woodford Folk Festival, Winter Solstice Festival, Bernard Fanning, Livid Festival, Valley Fiesta, 4ZzZ Market Day, Tim Freedman, and Fluent JB. Previously, Tylea was best known for her work as singer/guitarist for Brisbane band Gota Cola, who played with: the Cruel Sea, Tex Perkins, Something For Kate, Crooked Fingers, Sea Life Park, Gerling, Not From There, Tortoise, Powderfinger, Custard, the Mad Professor, Billy Bragg, StereoLab, Ben Lee. Festivals include: Livid, Big Day Out, Woodford, Falls, Glenworth Valley.
+      > Performance History: As a soloist, Tylea has supported and played with: [[Andrew Morris]], 9th Wave, Gentle Ben and His Sensitive Side, The Church, [[Guy Webster]], Luka Bloom, Mark Eitzel, Paul Dempsey, Woodford Folk Festival, Winter Solstice Festival, [[Bernard Fanning]], Livid Festival, Valley Fiesta, 4ZzZ Market Day, Tim Freedman, and Fluent JB. Previously, Tylea was best known for her work as singer/guitarist for Brisbane band [[Gota Cola]], who played with: the Cruel Sea, Tex Perkins, Something For Kate, Crooked Fingers, Sea Life Park, Gerling, [[Not From There]], Tortoise, [[Powderfinger]], [[Custard]], the Mad Professor, Billy Bragg, StereoLab, Ben Lee. Festivals include: Livid, Big Day Out, Woodford, Falls, Glenworth Valley.
       >
       > Words to describe Tylea: melancholy, emotional, atmospheric, melodic, heartfelt, chatty (in that order). Lately, tylea has been heavily influenced by: Patsy Cline, Hope Sandoval, Julee Cruise, Evan Dando, Travelling Wilberries...hmm what a strange mix!
 
@@ -89,9 +89,35 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090917004831id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=196"
         extra: "Archived 2009-09-17"
+      - key: "Mention"
+        value: "Gota Cola"
+      - key: "Mention"
+        value: "Decoder Ring"
+      - key: "Mention"
+        value: "Powderfinger"
+      - key: "Mention"
+        value: "Regurgitator"
+      - key: "Mention"
+        value: "Not From There"
+      - key: "Mention"
+        value: "Guy Webster"
+      - key: "Mention"
+        value: "Andrew Morris"
+      - key: "Mention"
+        value: "Bernard Fanning"
+      - key: "Mention"
+        value: "Custard"
   - name: "4ZZZ Market Day (26 October 2002)"
     properties:
       - key: "Band"
+        value: "Tylea"
+  - name: "A Fleeting Glimpse"
+    properties:
+      - key: "Mention"
+        value: "Tylea"
+  - name: "Gota Cola"
+    properties:
+      - key: "Mention"
         value: "Tylea"
   - name: "Livid (1997)"
     properties:
@@ -102,3 +128,7 @@ items:
       - key: "Band"
         value: "Tylea"
         extra: "Zoo Stage · scheduled 3:50 pm"
+  - name: "The 9th Wave"
+    properties:
+      - key: "Mention"
+        value: "Tylea"

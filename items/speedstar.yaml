@@ -97,3 +97,15 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919044153id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=32"
         extra: "Archived 2009-09-19"
+  - name: "Charles Foster Kane"
+    properties:
+      - key: "Mention"
+        value: "Speedstar"
+  - name: "Drag"
+    properties:
+      - key: "Mention"
+        value: "Speedstar"
+  - name: "Mezzanine"
+    properties:
+      - key: "Mention"
+        value: "Speedstar"

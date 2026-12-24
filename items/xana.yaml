@@ -7,7 +7,7 @@ items:
 
       > Xana is a folksinger/songwriter based in Brisbane, Australia. An accomplished guitarist, poet , performer and producer, Xana weaves her way through a diverse range of musical genres (folk, funk, country and electronica), all the while engaging audiences with her percussive guitar playing style and rich vocals spinning melodic tales of love, relationships and politics.
       >
-      > Xana performs extensively up and down the east coast of Australia, with performance highlights including supporting Ember Swift on her Australian tour, and in 2005 collaborating with internationally acclaimed composer/arranger Robert Davidson (Topology).
+      > Xana performs extensively up and down the east coast of Australia, with performance highlights including supporting Ember Swift on her Australian tour, and in 2005 collaborating with internationally acclaimed composer/arranger Robert Davidson ([[Topology]]).
       >
       > As shown by the warm reception and immense support from Xana’s audiences over the years, the deeply affective nature of Xana’s songs, guitar skills and sincere performance energy are gifts that listeners carry with them long after the chords have faded.
 
@@ -45,3 +45,5 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919023927id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=644"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Topology"

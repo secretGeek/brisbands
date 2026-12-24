@@ -1,6 +1,5 @@
 items:
   - name: "Moonjuice at the Roxy (poster)"
-    extra: "![1996-10-25-moonjuice-roxy-poster.jpg](attachment:1996-10-25-moonjuice-roxy-poster.jpg)"
     properties:
       - key: "Category"
         value: "Poster"
@@ -20,9 +19,6 @@ items:
         value: "Australia"
       - key: "Collection"
         value: "Moonjuice band archive"
-      - key: "Rights"
-        value: "No reuse licence identified on the band archive item."
-        extra: "1996-10-25-moonjuice-roxy-poster.jpg"
       - key: "Attachment"
         value: "1996-10-25-moonjuice-roxy-poster.jpg"
         extra: "Hand-drawn poster billing the band as Münjuice."

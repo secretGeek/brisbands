@@ -5,7 +5,7 @@ items:
 
       ## Biography
 
-      > Forming in October 2000, telegram sam are yet another fine example of the talent emerging from the thriving Brisbane original band scene. Along with the likes of Rhubarb, Battered Fish and Dumpster, telegram sam bring a commitment to producing mature, inspiring and infectious rock/pop.
+      > Forming in October 2000, telegram sam are yet another fine example of the talent emerging from the thriving Brisbane original band scene. Along with the likes of [[Rhubarb]], Battered Fish and [[Dumpster]], telegram sam bring a commitment to producing mature, inspiring and infectious rock/pop.
       >
       > telegram sam are a band whose original material covers a wide spectrum of the sonic landscape. Whether it be emotive choruses or hooky guitar charged pop, telegram sam have a collection of original material that remains in the mind long after the drums are packed and the amps switched off.
       >
@@ -58,6 +58,10 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923103731id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=116"
         extra: "Archived 2009-09-23"
+      - key: "Mention"
+        value: "Rhubarb"
+      - key: "Mention"
+        value: "Dumpster"
   - name: "4ZZZ Hot 100 1983"
     properties:
       - key: "Chart-Song"

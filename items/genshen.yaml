@@ -135,3 +135,23 @@ items:
     properties:
       - key: "Band"
         value: "Genshen"
+  - name: "Brindle"
+    properties:
+      - key: "Mention"
+        value: "Genshen"
+  - name: "Loveless"
+    properties:
+      - key: "Mention"
+        value: "Genshen"
+  - name: "MoonJuice"
+    properties:
+      - key: "Mention"
+        value: "Genshen"
+  - name: "Scott Spark"
+    properties:
+      - key: "Mention"
+        value: "Genshen"
+  - name: "semicolon"
+    properties:
+      - key: "Mention"
+        value: "Genshen"

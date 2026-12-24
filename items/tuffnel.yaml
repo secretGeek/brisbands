@@ -11,11 +11,11 @@ items:
       >
       > Since then they have achieved a great deal. Tuffnel were invited to perform at the 2001 Woodford Folk Festival as part of the emerging artists program. In May 2001, Tuffnel were chosen out of 120 emerging Brisbane bands to be part of the incredibly successful Resonate project. A panel of judges selected Tuffnel to professionally record a track as part of a compilation CD along with eight other bands, to participate in industry workshops and ultimately join the host of brilliant and popular bands that have emerged out of Brisbane. Since this release, Tuffnel have played regularly at The Zoo and Ric's Bar, two of Brisbane's best venues.
       >
-      > In November 2001, Tuffnel performed at the Q Music "Rocket" festival held in the Brisbane Botanical Gardens, supporting bands such as Gota Cola and The Resin Dogs. Over 2000 people came to the one day event and Tuffnel's performance urged one reviewer to claim "one cute indie-chick on acoustic guitar, and one cute indie-chick singing, the result is a cut above the standard singer/songwriter fare".
+      > In November 2001, Tuffnel performed at the Q Music "Rocket" festival held in the Brisbane Botanical Gardens, supporting bands such as [[Gota Cola]] and The [[Resin Dogs]]. Over 2000 people came to the one day event and Tuffnel's performance urged one reviewer to claim "one cute indie-chick on acoustic guitar, and one cute indie-chick singing, the result is a cut above the standard singer/songwriter fare".
       >
-      > Tuffnel landed the much sought after Sarah Dougher support. Dougher is one of the most talented singer/songwriters to come out of America in recent years. Tuffnel are also favourites at the Cotton Bowls Club and Cheeseboard at Ric's and play regularly at both. Tuffnel have played with Brisbane artists Skippy, Tim and Kellie (Screamfeeder), Guy Webster, Gota Cola and Jason 'Cass' Cassidy (Cunningham, Standing 8 Counts) to name only a few.
+      > Tuffnel landed the much sought after Sarah Dougher support. Dougher is one of the most talented singer/songwriters to come out of America in recent years. Tuffnel are also favourites at the Cotton Bowls Club and Cheeseboard at Ric's and play regularly at both. Tuffnel have played with Brisbane artists [[Skippy]], Tim and Kellie ([[Screamfeeder]]), [[Guy Webster]], [[Gota Cola]] and Jason 'Cass' Cassidy ([[Cunningham]], [[Standing 8 Counts]]) to name only a few.
       >
-      > Tuffnel have recently launched their EP Airport Mornings. The EP is the duo's debut release, produced and mixed by Brisbane producer Jeff Lovejoy. The EP comes after several years of Tuffnel playing with local, interstate and overseas musicians such as Sarah Dougher, Origami, Screamfeeder, Gota Cola and Guy Webster.
+      > Tuffnel have recently launched their EP Airport Mornings. The EP is the duo's debut release, produced and mixed by Brisbane producer Jeff Lovejoy. The EP comes after several years of Tuffnel playing with local, interstate and overseas musicians such as Sarah Dougher, [[Origami]], [[Screamfeeder]], [[Gota Cola]] and [[Guy Webster]].
       >
       > The five track release sees Tuffnel expand their live acoustic sound to include a vast array of instrumentation including drums, cello and keys.
       >
@@ -76,3 +76,19 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
+      - key: "Mention"
+        value: "Gota Cola"
+      - key: "Mention"
+        value: "Resin Dogs"
+      - key: "Mention"
+        value: "Skippy"
+      - key: "Mention"
+        value: "Screamfeeder"
+      - key: "Mention"
+        value: "Guy Webster"
+      - key: "Mention"
+        value: "Cunningham"
+      - key: "Mention"
+        value: "Standing 8 Counts"
+      - key: "Mention"
+        value: "Origami"

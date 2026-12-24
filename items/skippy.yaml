@@ -7,7 +7,7 @@ items:
       >
       > Famous for its long-standing Saturday afternoon residency at Ric's Bar ("The Cheese Board"), Skippy features some of Brisbane's most seasoned performers.
       >
-      > At the Skippy core is singer/guitarist Dylan McCormack (of the Custard, COW and Titanics McCormacks) and ubiquitous drummer Nick "El Norto" Naughton, together with Trevor Ludlow (B-Sides) on bass and vocals. They are joined from time to time (usually when they least expect it) by Tam Patton on magical melodica and keys.
+      > At the Skippy core is singer/guitarist Dylan McCormack (of the [[Custard]], COW and Titanics McCormacks) and ubiquitous drummer Nick "El Norto" Naughton, together with Trevor Ludlow (B-Sides) on bass and vocals. They are joined from time to time (usually when they least expect it) by Tam Patton on magical melodica and keys.
       >
       > Occasionally, the Skippy crew hook up with Brisbane's most mild-mannered raucous rocker "Gentle" Ben Corbett (6ftHick) on vocals, to perform his more moody country and soul numbers. On such auspicious occasions, they use the moniker Gentle Ben Corbett and His Sensitive Side.
       >
@@ -61,3 +61,9 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919030816id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=128"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Custard"
+  - name: "Tuffnel"
+    properties:
+      - key: "Mention"
+        value: "Skippy"

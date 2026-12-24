@@ -5,7 +5,7 @@ items:
 
       > Parkertron's origins began with the advent of winter 2001, with a make shift group forming for a one off recording project. The results of the inital rehearsals of the lineup at the time were pleasing, so an eventual foray into the live arena was intended to supplement the intended recordings. Several additions and subtractions later, Parkertron's current configuration was finalised towards the end of 2001.
       >
-      > The beginning of 2002 brought about a hectic introduction to the Brisbane live scene for the band. This initiation has thus far included well received appearances at events such as Zednation II and Underneath The Clothesline at venues including The Healer, The Princess Theatre, The Alley, Club Splurt, and The Alliance. These shows have been played alongside bands including Sekiden, Abdoujaparov, Turnpike, Squipplepippy, Cherry Cherry and The Export Data, The Re-Runs and more. From these occasionally chaotic live appearances, comparisons have been made to artists including Pavement, Screamfeeder, Sekiden and The Velvet Underground.
+      > The beginning of 2002 brought about a hectic introduction to the Brisbane live scene for the band. This initiation has thus far included well received appearances at events such as Zednation II and Underneath The Clothesline at venues including The Healer, The Princess Theatre, The Alley, Club Splurt, and The Alliance. These shows have been played alongside bands including [[Sekiden]], Abdoujaparov, [[Turnpike]], [[Squipplepippy]], Cherry Cherry and The Export Data, [[The Re-Runs]] and more. From these occasionally chaotic live appearances, comparisons have been made to artists including Pavement, [[Screamfeeder]], [[Sekiden]] and The Velvet Underground.
       >
       > Parkertron have recently been featured on the Permanent Records Volume One Compilation released by Permanent Records, and in upcoming months will also be included on upcoming compilations on various record labels including those from Infomercial Recordings (Australia), Best Kept Secret Records (Italy), and Evelyn Records (UK). As a result of these compilation appearances, coupled with the completion of the band's limited edition demo CD-R Demotastic, Parkertron has recently been given airplay on several programs on Brisbane's 4ZzZ radio station, and the band's recorded and live output has also been reviewed positively by various media outlets including Scene and Brispop.com.
       >
@@ -61,6 +61,16 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
+      - key: "Mention"
+        value: "Sekiden"
+      - key: "Mention"
+        value: "Turnpike"
+      - key: "Mention"
+        value: "Squipplepippy"
+      - key: "Mention"
+        value: "The Re-Runs"
+      - key: "Mention"
+        value: "Screamfeeder"
   - name: "4ZZZ Hot 100 2002"
     properties:
       - key: "Chart-Band"
@@ -74,3 +84,7 @@ items:
       - key: "Chart-Band"
         value: "Parkertron"
         extra: "94"
+  - name: "Hyperstation"
+    properties:
+      - key: "Mention"
+        value: "Parkertron"

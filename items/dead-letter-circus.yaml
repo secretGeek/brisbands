@@ -102,3 +102,7 @@ items:
       - key: "Band"
         value: "Dead Letter Circus"
         extra: "27 January, Orange Stage, scheduled 1:00 pm"
+  - name: "Divisions"
+    properties:
+      - key: "Mention"
+        value: "Dead Letter Circus"

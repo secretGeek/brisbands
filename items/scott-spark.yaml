@@ -15,7 +15,7 @@ items:
       >
       > His songs are quirky and sensitive; spare but charismatic. Scenes from a Paul Thomas Anderson or Spike Jonze movie perhaps. With a natural intuition for melody and a dark, inventive sense of humour, Scott has no need for window-dressing. Think Randy Newman, for a new set of folk.
       >
-      > Recording for his debut EP Wet Behind the Ears began mid-2006 at the Queensland Orchestra Studios, in West End, Brisbane. Using an old Wurltizer keyboard and Steinway grand, Scott and sound engineer Emerson Bavinton (Chris Pickering, Dan Parsons, Kate Bradley, Gorgeous, Liam Griffin, Kelt, Butcher Birds, Gentle Ben and his Sensitive Side, Genshen, Brindle, etc.) captured live and intimate performances.
+      > Recording for his debut EP Wet Behind the Ears began mid-2006 at the Queensland Orchestra Studios, in West End, Brisbane. Using an old Wurltizer keyboard and Steinway grand, Scott and sound engineer Emerson Bavinton ([[Chris Pickering]], Dan Parsons, Kate Bradley, [[Gorgeous]], Liam Griffin, [[Kelt]], Butcher Birds, Gentle Ben and his Sensitive Side, [[Genshen]], [[Brindle]], etc.) captured live and intimate performances.
 
       [Biography from Brispop](https://web.archive.org/web/20090916235645id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=542)
     properties:
@@ -57,3 +57,13 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090916235645id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=542"
         extra: "Archived 2009-09-16"
+      - key: "Mention"
+        value: "Chris Pickering"
+      - key: "Mention"
+        value: "Gorgeous"
+      - key: "Mention"
+        value: "Kelt"
+      - key: "Mention"
+        value: "Genshen"
+      - key: "Mention"
+        value: "Brindle"

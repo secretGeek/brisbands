@@ -17,7 +17,7 @@ items:
       >
       > Well-known Brisbane producer Magoo, recognising good clean fun when he sees it, approached Sekiden and the pair hit it off straight away, forming the perfect pop partnership. The team went into hiding in Magoo’s secret studio to record eleven songs of pure pop that takes you everywhere from inside a Game Boy to a stadium Rock Show.
       >
-      > Sekiden's perfect pop formula caught the attention of industry renowned band and label manager Heath Bradby from Redline Records (the home of Adam Said Galore, Big Heavy Stuff, Blueline Medic, Front End Loader, Jimmy Eat World and others) which saw Sekiden sign their second record deal in as many years.
+      > Sekiden's perfect pop formula caught the attention of industry renowned band and label manager Heath Bradby from Redline Records (the home of Adam Said Galore, Big Heavy Stuff, Blueline Medic, [[Front End Loader]], Jimmy Eat World and others) which saw Sekiden sign their second record deal in as many years.
       >
       > With the completion of phase two, Sekiden will move to phase three and hit the stage once more on their long anticipated tour to Canada and the U.S.A, after which an Australian national tour will follow.
       >
@@ -169,6 +169,8 @@ items:
       - key: "Archive-url"
         value: "https://web.archive.org/web/20061029070108/http://www.sekiden.com/"
         extra: "Snapshot 2006-10-29 of http://www.sekiden.com/index.cfm (site now: looks parked); Source: Wayback Machine"
+      - key: "Mention"
+        value: "Front End Loader"
   - name: "4ZZZ Hot 100 1999"
     properties:
       - key: "Chart-Band"
@@ -228,6 +230,10 @@ items:
     properties:
       - key: "Band"
         value: "Sekiden"
+  - name: "Arbuckle"
+    properties:
+      - key: "Mention"
+        value: "Sekiden"
   - name: "Better Music Through Mathematics [EP]"
     properties:
       - key: "Band"
@@ -244,6 +250,10 @@ items:
   - name: "Love Songs For Robots [EP]"
     properties:
       - key: "Band"
+        value: "Sekiden"
+  - name: "Parkertron"
+    properties:
+      - key: "Mention"
         value: "Sekiden"
   - name: "Roshambo at The Rev on Easter Saturday (flyer)"
     properties:

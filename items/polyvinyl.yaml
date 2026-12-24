@@ -85,3 +85,19 @@ items:
     properties:
       - key: "Band"
         value: "Polyvinyl"
+  - name: "Chevron Blue"
+    properties:
+      - key: "Mention"
+        value: "Polyvinyl"
+  - name: "Kate Bradley & The Last Desire"
+    properties:
+      - key: "Mention"
+        value: "Polyvinyl"
+  - name: "MoonJuice"
+    properties:
+      - key: "Mention"
+        value: "Polyvinyl"
+  - name: "The Marlows"
+    properties:
+      - key: "Mention"
+        value: "Polyvinyl"

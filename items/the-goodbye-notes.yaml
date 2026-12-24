@@ -70,3 +70,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919070030id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=78"
         extra: "Archived 2009-09-19"
+  - name: "Silver Sircus"
+    properties:
+      - key: "Mention"
+        value: "The Goodbye Notes"

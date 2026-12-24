@@ -9,3 +9,7 @@ items:
         value: "Brisbane"
       - key: "Member"
         value: "Guy Webster"
+  - name: "Guy Webster"
+    properties:
+      - key: "Mention"
+        value: "The Fabulous Nobodies"

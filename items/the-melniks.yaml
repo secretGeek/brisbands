@@ -107,6 +107,10 @@ items:
     properties:
       - key: "Band"
         value: "The Melniks"
+  - name: "Cunningham"
+    properties:
+      - key: "Mention"
+        value: "The Melniks"
   - name: "Custard, The Melniks and Biro at Van Gogh’s Earlobe and Babble-On (flyer)"
     properties:
       - key: "Band"

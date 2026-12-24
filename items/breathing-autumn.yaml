@@ -5,7 +5,7 @@ items:
 
       > Breathing autumn was formed in late 1999 by four people who wanted to create beautiful, emotional and thoughtful music.
       >
-      > Toupee Records released the EP Without Latitude to rave reviews in Brisbane, Sydney and Melbourne. Breathing Autumn played many shows in Brisbane with bands such as Tonjip, Dumpster, Rival Flight, Trinkets and Leo Nine as well as supporting interstate artists such as Decoder Ring, Purplene and Tamas Wells.
+      > Toupee Records released the EP Without Latitude to rave reviews in Brisbane, Sydney and Melbourne. Breathing Autumn played many shows in Brisbane with bands such as Tonjip, [[Dumpster]], [[Rival Flight]], [[Trinkets]] and [[Leo Nine]] as well as supporting interstate artists such as [[Decoder Ring]], Purplene and Tamas Wells.
       >
       > After Jono (bass) and Andrew (guitar) left the band Tahlee and Justin took some time focusing their time on other projects. 2007 sees the return of Breathing Autumn, albeit in a different format, to the Brisbane scene.
 
@@ -57,3 +57,13 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080824033430id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=295"
         extra: "Archived 2008-08-24"
+      - key: "Mention"
+        value: "Dumpster"
+      - key: "Mention"
+        value: "Rival Flight"
+      - key: "Mention"
+        value: "Trinkets"
+      - key: "Mention"
+        value: "Leo Nine"
+      - key: "Mention"
+        value: "Decoder Ring"

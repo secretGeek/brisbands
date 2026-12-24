@@ -199,6 +199,18 @@ items:
     properties:
       - key: "Band"
         value: "Powderfinger"
+  - name: "AfroDizziAct"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "Bands and Brisbane Music Culture recollection 20"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "Bernard Fanning"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
   - name: "Big Day Out (Adelaide, 1997)"
     properties:
       - key: "Band"
@@ -372,6 +384,10 @@ items:
       - key: "Band"
         value: "Powderfinger"
         extra: "23 January, Orange Stage, scheduled 8:00 pm"
+  - name: "BlackMustang"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
   - name: "Burning the Story Bridge"
     properties:
       - key: "Band"
@@ -387,6 +403,14 @@ items:
       - key: "Band"
         value: "Powderfinger"
         extra: "Disc 2, track 1"
+  - name: "doogle"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "Drag"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
   - name: "Dream Days at the Hotel Existence (Powderfinger single)"
     properties:
       - key: "Band"
@@ -396,9 +420,29 @@ items:
       - key: "Played"
         value: "Powderfinger"
         extra: "Source: https://en.wikipedia.org/wiki/Falls_Festival"
+  - name: "Footprints"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "Gota Cola"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "Guy Webster"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
   - name: "Indie Brisbane"
     properties:
       - key: "Band"
+        value: "Powderfinger"
+  - name: "John Harley Weston"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "Little Hill"
+    properties:
+      - key: "Mention"
         value: "Powderfinger"
   - name: "Livid (1994)"
     properties:
@@ -439,11 +483,67 @@ items:
     properties:
       - key: "Band"
         value: "Powderfinger"
+  - name: "Love Lies Bleeding"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "Luminous Humbug"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "More Brisbane bands"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
   - name: "Pig City: From the Saints to Savage Garden"
     properties:
       - key: "Band"
         value: "Powderfinger"
+  - name: "Plastic Wooden Fruit"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "Purple Hearts recollection 22"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "Retrospect"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
   - name: "Six Ft Hick recollection 2406"
     properties:
       - key: "Band"
+        value: "Powderfinger"
+  - name: "Son of Sea"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "Starling"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "The 9th Wave"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "The Daisycutters"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "The Jake"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "The Predators"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "Tylea"
+    properties:
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "u-then 8"
+    properties:
+      - key: "Mention"
         value: "Powderfinger"

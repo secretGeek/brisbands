@@ -73,6 +73,14 @@ items:
     properties:
       - key: "Band"
         value: "Doch"
+  - name: "Delpino"
+    properties:
+      - key: "Mention"
+        value: "Doch"
+  - name: "Mardi Lumsden"
+    properties:
+      - key: "Mention"
+        value: "Doch"
   - name: "This Drink, This Moon [Live]"
     properties:
       - key: "Band"

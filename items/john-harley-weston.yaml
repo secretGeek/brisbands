@@ -5,7 +5,7 @@ items:
 
       > When you’ve won awards for your songs, releasing new material can be daunting. Not so for John Harley Weston. His new album 'Welcome Back To Reality’ (2008) is even more essential.
       >
-      > PAUL PITICCO (manager of one of Australia's biggest rock band's Powderfinger, Bernard Fanning and the Grates) says 'Congrats mate. DIY has worked great for you .....you should write a "how to" book. It has been great to watch it grow. Here's to your continued success'.
+      > PAUL PITICCO (manager of one of Australia's biggest rock band's [[Powderfinger]], [[Bernard Fanning]] and the Grates) says 'Congrats mate. DIY has worked great for you .....you should write a "how to" book. It has been great to watch it grow. Here's to your continued success'.
       >
       > MARK HOLDEN - (Australian Idol judge, music producer and songwriter) says 'Hi John.....really good site you have for listening - excellent material - good onya...'
       >
@@ -13,7 +13,7 @@ items:
       >
       > It’s easy to pump out new music for the sake of it but real artists need a reason. 'Welcome Back To Reality' is a welcome back to the essence of great songwriting; strong melodies, teasing hooks & coherent lyrics that inspire & uplift. It’s all wrapped in hook driven, acoustic guitar-based rock, seasoned with folk and alt country.
       >
-      > In a time when much of today’s music scratches the surface of ‘reality’ Weston’s writing is reminiscent of the message songs of Ben Harper and Bernard Fanning. From the cajun-flavoured ‘Whatever Makes You Happy’ to the Sheryl Crowesque ‘Believe In Yourself’ on to the epic self-discovery song ‘Welcome Back To Reality’. It continues with ‘Let Your Life Begin,’ revealing shades of Paul Rodgers, through the bluesy ‘Wouldn’t Miss A Day’ and on to the Johnny Cash styled ‘Righteous Son’ about Australian, Van Nguyen, hanged in Singapore for carrying drugs. There are also tones of vintage Neil Diamond (one of the most successful songwriters of all time). Comparisons aside Weston’s style is individual. The album includes an intimate cover version of the Australian classic, 'Waltzing Matilda,'.
+      > In a time when much of today’s music scratches the surface of ‘reality’ Weston’s writing is reminiscent of the message songs of Ben Harper and [[Bernard Fanning]]. From the cajun-flavoured ‘Whatever Makes You Happy’ to the Sheryl Crowesque ‘Believe In Yourself’ on to the epic self-discovery song ‘Welcome Back To Reality’. It continues with ‘Let Your Life Begin,’ revealing shades of Paul Rodgers, through the bluesy ‘Wouldn’t Miss A Day’ and on to the Johnny Cash styled ‘Righteous Son’ about Australian, Van Nguyen, hanged in Singapore for carrying drugs. There are also tones of vintage Neil Diamond (one of the most successful songwriters of all time). Comparisons aside Weston’s style is individual. The album includes an intimate cover version of the Australian classic, 'Waltzing Matilda,'.
       >
       > A multi-instrumentalist, Weston engineered, produced and performed 95% of the new album himself…….and funded 100% of it. Now that’s an independent artist! ‘Believe In Yourself’ & ‘Let Your Life Begin’ have already received highest level honourable mentions from Billboard World Songwriting Contest 2007 - both share the same lyrics but different arrangements showing Weston’s talent and diversity.
       >
@@ -59,3 +59,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919043127id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=946"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Powderfinger"
+      - key: "Mention"
+        value: "Bernard Fanning"

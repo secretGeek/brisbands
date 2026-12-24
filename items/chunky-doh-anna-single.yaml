@@ -1,8 +1,10 @@
 items:
   - name: "Chunky Doh / Anna [Single]"
-    extra: "BMG catalogue credit: The Melniks"
+    extra: "BMG catalogue credit: [[The Melniks]]"
     properties:
       - key: "Category"
+        value: "Release"
+      - key: "Release-type"
         value: "Single"
       - key: "Source-site"
         value: "Brisbane Music Graveyard (Bandcamp)"

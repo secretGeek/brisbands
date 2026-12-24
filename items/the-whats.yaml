@@ -5,11 +5,11 @@ items:
 
       > From Brixton to Brisbane...
       >
-      > THE WHATS are Tim Steward [guitar / vocals] and Dean Shwereb [the drums].
+      > THE WHATS are [[Tim Steward]] [guitar / vocals] and Dean Shwereb [the drums].
       >
-      > Their other band Screamfeeder were on tour in the UK in 2004 when their friend Jane Gazzo (ex recovery / JJJ) called up and said “do you want another gig?”. They agreed to the show [at Ladbroke Grove's The Neighbourhood ] without even thinking that the other half of Screamfeeder were flying home to Australia that very morning.
+      > Their other band [[Screamfeeder]] were on tour in the UK in 2004 when their friend Jane Gazzo (ex recovery / JJJ) called up and said “do you want another gig?”. They agreed to the show [at Ladbroke Grove's The Neighbourhood ] without even thinking that the other half of [[Screamfeeder]] were flying home to Australia that very morning.
       >
-      > However after you’ve been playing in foreign countries for a month anything goes, and it was agreed to do a Screamfeeder show as a 2 piece. Tim and Dean caught the tube from Brixton to Ladbroke Grove with all their gear and had the best gig of their whole tour.
+      > However after you’ve been playing in foreign countries for a month anything goes, and it was agreed to do a [[Screamfeeder]] show as a 2 piece. Tim and Dean caught the tube from Brixton to Ladbroke Grove with all their gear and had the best gig of their whole tour.
       >
       > When they got back to Brisbane they decided it had been too much fun not to do it again. The also realised they’d better write some new songs.
       >
@@ -97,3 +97,5 @@ items:
       - key: "Archive-url"
         value: "https://web.archive.org/web/20160109021745/http://www.thewhats.com/"
         extra: "Snapshot 2016-01-09 of http://www.thewhats.com/ (site now: answers 403); Source: Wayback Machine"
+      - key: "Mention"
+        value: "Screamfeeder"

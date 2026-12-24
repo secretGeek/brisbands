@@ -13,7 +13,7 @@ items:
       >
       > Unsurprisingly, it was in the making of a short film back in 1998 that this band was created. The then 3 piece (sans bass) intended to write both musical scores and songs to accompany the visual image. The project proved successful, the music proved to be unique and distinct, and the band was born, with the name Watership Down. Interest arose quickly, they developed a diehard audience base and some astonishing industry support, and somewhere along the way, I fell in love with them their music so much that I became their manager.
       >
-      > As Watership Down, the band were lucky enough to share the stage with the likes of Trans Am, June of 44, Smog, Sam Prekop (Sea and Cake) and Rebecca Gates (Spinanes), Something For Kate, Not From There, Gerling, Gota Cola, The Art of Fighting, Screamfeeder, Full Fathom Five, Pale, Arbuckle, and many more. When they fell into a show at the 2001 Gold Coast Big Day Out they realised that there might be something to all this making music business... especially the free beer and no toilet queue’s aspect.
+      > As Watership Down, the band were lucky enough to share the stage with the likes of Trans Am, June of 44, Smog, Sam Prekop (Sea and Cake) and Rebecca Gates (Spinanes), Something For Kate, [[Not From There]], Gerling, [[Gota Cola]], The Art of Fighting, [[Screamfeeder]], [[Full Fathom Five]], [[Pale]], [[Arbuckle]], and many more. When they fell into a show at the 2001 Gold Coast Big Day Out they realised that there might be something to all this making music business... especially the free beer and no toilet queue’s aspect.
       >
       > 2001 was a busy year for Rival Flight - most importantly was the mid-year name change from Watership Down to Rival Flight after discovering the former moniker was already in overuse by bands around the world. March saw the band make their first foray interstate, joining Glascow’s Arab Strap and Melbourne’s Soda Stream for a show at The Metro in Sydney. It was a hellish overnight drive – arriving in Sydney around midday, and leaving again around 2 am the next morning, but hell, it was an amazing gig.
       >
@@ -21,7 +21,7 @@ items:
       >
       > In August, they joined Big Heavy Stuff on their Qld/Nthn NSW Album launch tour, playing Brisbane, Toowoomba and Byron Bay. In September, a fundraiser gig was held in Brisbane to raise funds to master and press the CD. A week later, Saul and Shaun spent a day at Sydney’s 301 studios mastering with the very cool Oscar Gaona.
       >
-      > Nov 30, 2001 saw the independent release of the debut EP, Bewildered Beyond Hope of Remembrance. The launch was held at The Zoo, with special guests including Sydney’s The Rebel Astronauts and local instrumental act Trinkets. It was a steamy night, with 300 people in the room to cheer on the lineup.
+      > Nov 30, 2001 saw the independent release of the debut EP, Bewildered Beyond Hope of Remembrance. The launch was held at The Zoo, with special guests including Sydney’s The Rebel Astronauts and local instrumental act [[Trinkets]]. It was a steamy night, with 300 people in the room to cheer on the lineup.
       >
       > 2002 saw the band take a step back from the madness, to write new m
 
@@ -69,8 +69,26 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919033455id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=85"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Not From There"
+      - key: "Mention"
+        value: "Gota Cola"
+      - key: "Mention"
+        value: "Screamfeeder"
+      - key: "Mention"
+        value: "Full Fathom Five"
+      - key: "Mention"
+        value: "Pale"
+      - key: "Mention"
+        value: "Arbuckle"
+      - key: "Mention"
+        value: "Trinkets"
   - name: "4ZZZ Hot 100 2001"
     properties:
       - key: "Chart-Band"
         value: "Rival Flight"
         extra: "80"
+  - name: "Breathing Autumn"
+    properties:
+      - key: "Mention"
+        value: "Rival Flight"

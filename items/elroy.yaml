@@ -7,9 +7,9 @@ items:
 
       > Elroy are four Brisbane lads who got together in early 2000 to form a rock & roll band. Kelly (guit/voc), Luke (guit/voc). Dan (bass) and Andy (drums) each provide unique character to their brand of urban rock. All in their early twenties, they evoke a contagious blend of high energy rockin' rusticity.
       >
-      > Elroy's influences stretch from the Beatles to the Strokes, Radio Birdman to Neil Young or Twisted Sister to You Am I, and they deliver their songs with a rare sincerity.
+      > Elroy's influences stretch from the Beatles to the Strokes, Radio Birdman to Neil Young or Twisted Sister to [[You Am I]], and they deliver their songs with a rare sincerity.
       >
-      > Elroy's live show is often a special affair. The members each have a strong following from previous bands they've been in and Elroy has inherited a strong (mailing list of 300) following in the Brisbane scene. Currently recording their debut EP (due out April 2002) with talented producer Jeff Lovejoy (Lavish, Cruel Sea, Shutterspeed), the band will embark on a hectic schedule over the next few months to promote it. In January, February and March, Elroy will be doing a run of shows with Shutterspeed, By Divine Right (Canada), Palladium, Screamfeeder, Intercooler as well as some Melbourne shows.
+      > Elroy's live show is often a special affair. The members each have a strong following from previous bands they've been in and Elroy has inherited a strong (mailing list of 300) following in the Brisbane scene. Currently recording their debut EP (due out April 2002) with talented producer Jeff Lovejoy (Lavish, Cruel Sea, [[Shutterspeed]]), the band will embark on a hectic schedule over the next few months to promote it. In January, February and March, Elroy will be doing a run of shows with [[Shutterspeed]], By Divine Right (Canada), [[Palladium]], [[Screamfeeder]], [[Intercooler]] as well as some Melbourne shows.
       >
       > Further East-Coast dates are on the drawing board.
 
@@ -65,6 +65,16 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080823232237id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=156"
         extra: "Archived 2008-08-23"
+      - key: "Mention"
+        value: "You Am I"
+      - key: "Mention"
+        value: "Shutterspeed"
+      - key: "Mention"
+        value: "Palladium"
+      - key: "Mention"
+        value: "Screamfeeder"
+      - key: "Mention"
+        value: "Intercooler"
   - name: "Big Day Out (Sydney, 2003)"
     properties:
       - key: "Band"

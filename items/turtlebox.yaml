@@ -51,6 +51,10 @@ items:
       - key: "Band"
         value: "Turtlebox"
         extra: "Wikipedia line-up only. Performance unconfirmed."
+  - name: "Lovejoy"
+    properties:
+      - key: "Mention"
+        value: "Turtlebox"
   - name: "Shameless Pop Songs [EP]"
     properties:
       - key: "Band"

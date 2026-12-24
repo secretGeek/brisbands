@@ -11,7 +11,7 @@ items:
       >
       > After witnessing a few successful (but mostly crap) gigs Kyle (Guitar/Vocals) decided that he wanted to get back in on the action, thus bringing the head count up to 6. The Fables then began to gig fairly frequently and recorded a four-track EP at Fortune studios.
       >
-      > When Andre left to start the alternative country sensation, The Strange Things, a new singer was required to fill the gap. Paul (Vocals/Guitar), of Toast fame, stepped in and filled the gap perfectly. The band's second EP was quickly recorded in a burst of excitement. Now, with four songwriters, the band is beginning to write songs they can be proud to perform in front of strangers.
+      > When Andre left to start the alternative country sensation, [[The Strange Things]], a new singer was required to fill the gap. Paul (Vocals/Guitar), of [[Toast]] fame, stepped in and filled the gap perfectly. The band's second EP was quickly recorded in a burst of excitement. Now, with four songwriters, the band is beginning to write songs they can be proud to perform in front of strangers.
       >
       > Despite looming legal battles over 'The Fables' trademark, the band is looking confidently to the future with their ever expanding fan-base of extended family members. The Fables can be seen at various dodgy venues around Brisbane playing their derivative brand of indie pop, or in digital form at www.the-fables.com.
 
@@ -65,3 +65,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080823100141id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=252"
         extra: "Archived 2008-08-23"
+      - key: "Mention"
+        value: "The Strange Things"
+      - key: "Mention"
+        value: "Toast"

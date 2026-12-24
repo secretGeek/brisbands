@@ -1,9 +1,9 @@
 items:
   - name: "Emma Dean recollection 2407"
     extra: |-
-      One good thing about the Brisbane music scene that has happened over the past 10 years has been it's gradual cultural evolvement that's crossed over from the classical and jazz scene to the alternative pop and rock market.  It is not exactly a crowded field at the moment, but as it goes the changes are being rung by one of the fastest rising talents in this town in the shape of Emma Dean. 
+      One good thing about the Brisbane music scene that has happened over the past 10 years has been it's gradual cultural evolvement that's crossed over from the classical and jazz scene to the alternative pop and rock market.  It is not exactly a crowded field at the moment, but as it goes the changes are being rung by one of the fastest rising talents in this town in the shape of [[Emma Dean]]. 
 
-      Unfortunately, I did not get to see her support act who was none other than her producer Ben Stewart so I can't comment on his performance.   
+      Unfortunately, I did not get to see her support act who was none other than her producer [[Ben Stewart]] so I can't comment on his performance.   
 
       Launching her debut album "Real Life Computer Game" at the Judith Wright Centre shows the audience that she is no ordinary talent - she fused her love of nostalgia, fringe theatre together with her own inimitable piano based pop/rock sound. 
 
@@ -37,3 +37,5 @@ items:
         value: "http://web.revolutionrock.com.au"
       - key: "Source-url"
         value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=2407"
+      - key: "Mention"
+        value: "Ben Stewart"

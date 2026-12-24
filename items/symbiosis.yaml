@@ -1,6 +1,6 @@
 items:
   - name: "Symbiosis"
-    extra: "BMG catalogue credit: Promiscuous"
+    extra: "BMG catalogue credit: [[Promiscuous]]"
     properties:
       - key: "Category"
         value: "Release"

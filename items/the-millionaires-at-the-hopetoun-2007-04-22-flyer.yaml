@@ -1,6 +1,6 @@
 items:
   - name: "The Millionaires at the Hopetoun, 2007-04-22 (flyer)"
-    extra: "\"The Millionaires love country music.\" 6-10pm, free entry. Line-up on the flyer: Dave McCormack (Custard, The Polaroids), Jim Elliott (The Cruel Sea), Michael Galeazzi and Brendan Gallagher (Karma County). The flyer gives no year; it was worked out from the weekday and date."
+    extra: "\"The Millionaires love country music.\" 6-10pm, free entry. Line-up on the flyer: Dave McCormack ([[Custard]], The Polaroids), Jim Elliott (The Cruel Sea), Michael Galeazzi and Brendan Gallagher (Karma County). The flyer gives no year; it was worked out from the weekday and date."
     properties:
       - key: "Category"
         value: "Flyer"
@@ -23,3 +23,5 @@ items:
       - key: "Attachment-source-url"
         value: "https://www.musiciscrap.com/davemccormack/press.html"
         extra: "_millionairesweek2.jpg"
+      - key: "Mention"
+        value: "Custard"

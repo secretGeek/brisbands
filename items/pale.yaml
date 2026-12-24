@@ -105,6 +105,14 @@ items:
     properties:
       - key: "Band"
         value: "Pale"
+  - name: "Kieran Waters & The Young Casuals"
+    properties:
+      - key: "Mention"
+        value: "Pale"
+  - name: "Rival Flight"
+    properties:
+      - key: "Mention"
+        value: "Pale"
   - name: "Spark"
     properties:
       - key: "Band"

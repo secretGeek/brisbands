@@ -20,3 +20,7 @@ items:
         extra: "(Pete Boring)"
       - key: "Member"
         value: "Hell Cool Cooper"
+  - name: "Giants of Science"
+    properties:
+      - key: "Mention"
+        value: "Strutter"

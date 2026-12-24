@@ -3,7 +3,7 @@ items:
     extra: |-
       Harry and I (Richard) bought the Red Orb from Adrian (Red) Redmond when it was a fading blues venue, we renamed it Quentins in keeping with its new direction as a heavy pop club for young adults, as distinct from teeny boppers. Light! with Paul Murphy on vocals were the resident band, Fortunate Son by Creedence Clearwater Revival was typical of their playlist. Light! had a strong local following, nice tight band, I can recall telling the drummer to lay off bashing the cymbals all the time as their use, in my opinion, fragmented the band's sound. I still hate cymbals in a rock band :-\]
 
-      Our most popular gig was with Max Merrit and the Meteors, brilliant live band, they packed the place, it was small which helped the atmosphere but made it difficult to turn a profit. We gave lots of new bands a go and paid them too, something which did not always happen back then, Railroad Gin was one such band. Drugs were not a problem then although the Drug Squad boys used to regularly accuse us of selling them, even though we had an off duty cop there at all times to handle any problems.
+      Our most popular gig was with Max Merrit and the Meteors, brilliant live band, they packed the place, it was small which helped the atmosphere but made it difficult to turn a profit. We gave lots of new bands a go and paid them too, something which did not always happen back then, [[Railroad Gin]] was one such band. Drugs were not a problem then although the Drug Squad boys used to regularly accuse us of selling them, even though we had an off duty cop there at all times to handle any problems.
 
       Like most good things it came to an end, we did not have a liquor licence and the growing pub scene was putting us out of business. End of an era when it was just the music.
     properties:
@@ -25,3 +25,5 @@ items:
         value: "http://web.revolutionrock.com.au"
       - key: "Source-url"
         value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=2439"
+      - key: "Mention"
+        value: "Railroad Gin"

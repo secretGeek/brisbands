@@ -1,6 +1,6 @@
 items:
   - name: "Horizon [EP]"
-    extra: "BMG catalogue credit: Ochre"
+    extra: "BMG catalogue credit: [[Ochre]]"
     properties:
       - key: "Category"
         value: "Release"

@@ -7,13 +7,13 @@ items:
 
       > Stitch and fray... At once a complex woven texture, frayed through the rhythm of time. Gota Cola draw together a tapestry of mood, ambience, trip hop, dub, and pop groove... new convolutions emerging with every airing of this material splendid. Dress patterns, aged with use... fresh new material, pinned together with adept hands... one size fits all.
       >
-      > Made in Brisbane, 3 piece Gota Cola, Tylea on guitar/vocals, Lexie on bass/vocals & Skritch on drums/vocals deliver the finished article. Guaranteed Rustless... a rich album that parades the maturity worn, post their debut self titled EP released in 1998.
+      > Made in Brisbane, 3 piece Gota Cola, [[Tylea]] on guitar/vocals, Lexie on bass/vocals & Skritch on drums/vocals deliver the finished article. Guaranteed Rustless... a rich album that parades the maturity worn, post their debut self titled EP released in 1998.
       >
       > After some experiments with a 4 piece lineup, a variety of shows up and down the east coast of Australia... this new work was pieced together over 5 locations spread over early 2000 to mid 2001. With the fine assistance of master craftsmen Magoo working the needle and thread in production, utilising his mobile studio, Black Box. These different locations affording a more relaxed atmosphere...
       >
       > Magoo has enticed a recording of texture and structure that unravels with organic sound and vulnerability. Over the past 18 months they have been working on this debut album, they have managed to perform various shows with Tex Perkins in Qld, Gerling, Youth Group, Music vs Physics, Pollen & Underground Lovers... as well as recent east tour dates with friends Sea Life Park.
       >
-      > In the past they have performed with the likes of the Mad Professor, Resin Dogs, Endorphin, Not From There, Ben Lee, Powderfinger, Stereo Lab and Tortoise. The album features the single/video track Wavelength`s Phase along with the lead track Sighing from the previous EP. Look for the new album Guaranteed Rustless out on Valve/Warner 6 August 2001.
+      > In the past they have performed with the likes of the Mad Professor, [[Resin Dogs]], Endorphin, [[Not From There]], Ben Lee, [[Powderfinger]], Stereo Lab and Tortoise. The album features the single/video track Wavelength`s Phase along with the lead track Sighing from the previous EP. Look for the new album Guaranteed Rustless out on Valve/Warner 6 August 2001.
 
       [Biography from Brispop](https://web.archive.org/web/20090916213151id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=27)
     properties:
@@ -62,6 +62,14 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090921082725id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=27"
         extra: "Archived 2009-09-21"
+      - key: "Mention"
+        value: "Tylea"
+      - key: "Mention"
+        value: "Resin Dogs"
+      - key: "Mention"
+        value: "Not From There"
+      - key: "Mention"
+        value: "Powderfinger"
   - name: "4ZZZ Hot 100 1998"
     properties:
       - key: "Chart-Band"
@@ -123,3 +131,19 @@ items:
       - key: "Band"
         value: "Gota Cola"
         extra: "Zoo Stage · scheduled 6:30 pm"
+  - name: "Mary Trembles"
+    properties:
+      - key: "Mention"
+        value: "Gota Cola"
+  - name: "Rival Flight"
+    properties:
+      - key: "Mention"
+        value: "Gota Cola"
+  - name: "Tuffnel"
+    properties:
+      - key: "Mention"
+        value: "Gota Cola"
+  - name: "Tylea"
+    properties:
+      - key: "Mention"
+        value: "Gota Cola"

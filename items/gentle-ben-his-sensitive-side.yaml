@@ -21,6 +21,10 @@ items:
         value: "Dylan McCormack"
       - key: "Member"
         value: "Nick Naughton"
+  - name: "Chris Pickering"
+    properties:
+      - key: "Mention"
+        value: "Gentle Ben & His Sensitive Side"
   - name: "Gentle Ben & His Sensitive Side at The Hi-Fi (2009-10-10)"
     properties:
       - key: "Band"

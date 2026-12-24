@@ -17,7 +17,7 @@ items:
       >
       > Following her adventures in Asia, Ange enjoyed four years of chasing summer around the globe – spending time in the Middle East, Canada, Ireland, Spain and getting back to her Hungarian heritage in Eastern Europe.
       >
-      > After releasing her first EP in 2007, Ange has played support for Kristina Olsen, Bobby Flynn, Andrew Morris and Abby Dobson and performed at the Woodford Folk Festival, National Folk Festival, Peregian Originals, The Upfront Club and The Troubadour.
+      > After releasing her first EP in 2007, Ange has played support for Kristina Olsen, Bobby Flynn, [[Andrew Morris]] and Abby Dobson and performed at the Woodford Folk Festival, National Folk Festival, Peregian Originals, The Upfront Club and The Troubadour.
       >
       > “I see many world class performers and up there with the best is Ange Takats. She has played here several times as a support act and never fails to command the absolute attention of the crowd and touch them with that voice - a voice that can’t be ignored and refuses to be. Great songs, stage presence, humor and future. Her next gig is a headliner” - Dan Lyons, Venue Manager Live @ Joe’s Waterhole, Eumundi
       >
@@ -62,3 +62,5 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919033408id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=833"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Andrew Morris"

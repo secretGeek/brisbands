@@ -23,3 +23,7 @@ items:
       - key: "Chart-Band"
         value: "Solotaro"
         extra: "81"
+  - name: "Delpino"
+    properties:
+      - key: "Mention"
+        value: "Solotaro"

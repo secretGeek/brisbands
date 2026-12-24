@@ -9,7 +9,7 @@ items:
       >
       > Galleons Lap are: Luke Foran (vocals, bass), Adam Campbell (guitar, vocals), Andy White (keys, vocals) and Yann Godillon (drums).
       >
-      > Galleons Lap have played with many great artists such as Bertie Blackman, The Boat People, Gorgeous, Palladium, Loren, Paul Greene, Bittersweet, and Cameron Elliot. They have played at Brisbane venues such as the Troubadour, the Rev, the Zoo, Rics… basically anywhere that supports independent Brisbane music. They have trekked up the coast a little, but have spent most of their time supporting local and visiting artists. Galleons Lap are well known in Brisbane for their reliability in delivering a well crafted, soulful set of truly original music.
+      > Galleons Lap have played with many great artists such as Bertie Blackman, [[The Boat People]], [[Gorgeous]], [[Palladium]], Loren, Paul Greene, Bittersweet, and Cameron Elliot. They have played at Brisbane venues such as the Troubadour, the Rev, the Zoo, Rics… basically anywhere that supports independent Brisbane music. They have trekked up the coast a little, but have spent most of their time supporting local and visiting artists. Galleons Lap are well known in Brisbane for their reliability in delivering a well crafted, soulful set of truly original music.
       >
       > Now self managed and full of beans, Galleons Lap embrace 2006 with an ocean of song material and a band with a facelift.
 
@@ -52,3 +52,13 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080824164628id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=107"
         extra: "Archived 2008-08-24"
+      - key: "Mention"
+        value: "The Boat People"
+      - key: "Mention"
+        value: "Gorgeous"
+      - key: "Mention"
+        value: "Palladium"
+  - name: "Cameron Elliott"
+    properties:
+      - key: "Mention"
+        value: "Galleons Lap"

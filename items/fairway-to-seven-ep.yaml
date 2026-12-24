@@ -1,6 +1,6 @@
 items:
   - name: "Fairway To Seven [EP]"
-    extra: "BMG catalogue credit: The Melniks"
+    extra: "BMG catalogue credit: [[The Melniks]]"
     properties:
       - key: "Category"
         value: "Release"

@@ -35,6 +35,10 @@ items:
       - key: "Chart-Band"
         value: "The Titanics"
         extra: "45"
+  - name: "Last House On The Left"
+    properties:
+      - key: "Mention"
+        value: "The Titanics"
   - name: "The Titanics at Mojos Bar, 2000-11-09 (flyer)"
     properties:
       - key: "Band"

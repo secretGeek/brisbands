@@ -238,8 +238,16 @@ items:
       - key: "Band"
         value: "The Butterfly Effect"
         extra: "Green Stage, scheduled 9:10 pm"
+  - name: "Headkase recollection 87"
+    properties:
+      - key: "Mention"
+        value: "The Butterfly Effect"
   - name: "Livid (2002)"
     properties:
       - key: "Band"
         value: "The Butterfly Effect"
         extra: "Stage 2 · scheduled 12:00 pm"
+  - name: "Ochre"
+    properties:
+      - key: "Mention"
+        value: "The Butterfly Effect"

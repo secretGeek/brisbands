@@ -67,3 +67,7 @@ items:
       - key: "Contributor"
         value: "Elsewhere"
         extra: "bass (2006)"
+  - name: "The Horse You Rode In On"
+    properties:
+      - key: "Mention"
+        value: "Elsewhere"

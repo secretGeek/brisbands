@@ -3,7 +3,7 @@ items:
     extra: |-
       ## Biography
 
-      > Formed in mid-October 2002, Eleven Hour Limit consists of Dave V (ex Shin Ki Row), Peter Jones (ex General Produkts), Col McIntyre (session, Pete Murray Band) and DCE (Miss Brown / DCE & The Missus).
+      > Formed in mid-October 2002, Eleven Hour Limit consists of Dave V (ex Shin Ki Row), Peter Jones (ex General Produkts), Col McIntyre (session, [[Pete Murray]] Band) and DCE (Miss Brown / DCE & The Missus).
       >
       > Eleven Hour Limit is a blend of grooves from the organic to the mutated, smooth beats, layered basslines, a touch of flute and turntables all combined to convey their unique sound.
       >
@@ -49,3 +49,5 @@ items:
         extra: "Archived 2009-09-19"
       - key: "Attachment"
         value: "11hourlimit2004250.jpg"
+      - key: "Mention"
+        value: "Pete Murray"

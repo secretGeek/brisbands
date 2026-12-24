@@ -9,13 +9,13 @@ items:
       >
       > Formed in highschool, the Boat People have since developed a solid repertoire and strong live following releasing four CDs to date, The Boat People EP (2001), Squeaky Clean EP (2002), Three Pieces For Small Ensemble EP (2003) and Tell Someone Who Cares (2004), as well as touring the east coast 12 times in the last four years.
       >
-      > Appearances at the Big Day Out, Woodford Folk Festival, live to air on Triple J and supports with many of Australia’s most talented artists such as george, Pete Murray, Missy Higgins, Little Birdy, The Whitlams, David Bridie, Motorace and Dallas Crane, have galvanised the band’s full potential and has taken them to new levels.
+      > Appearances at the Big Day Out, Woodford Folk Festival, live to air on Triple J and supports with many of Australia’s most talented artists such as george, [[Pete Murray]], Missy Higgins, Little Birdy, The Whitlams, David Bridie, Motorace and Dallas Crane, have galvanised the band’s full potential and has taken them to new levels.
       >
       > But 2005 was the year that everyone (even the clean-eared) found out who The Boat People are. For the band, it could not have been bigger, including supports with The Shins, Dogs Die in Hot Cars, Idlewild and David Byrne and the recording and release of their debut album, yesyesyesyesyes.
       >
       > With yesyesyesyesyes, The Boat People delivered what has been hailed across the country as one of 2005's best Home-Grown releases, a loaf of A-grade indie-pop which illuminates a different Australian creative outlook, usuallyconcealed beneath the midden of dredged pub-rock nostalgia. So far it has provided three Triple J high-rotators with still more up its sleeve.
       >
-      > After spending the last two months on the road (including stints with Drag and Alex Lloyd) and with another tour coming up in December, things show no sign of slowing down.
+      > After spending the last two months on the road (including stints with [[Drag]] and Alex Lloyd) and with another tour coming up in December, things show no sign of slowing down.
       >
       > yesyesyesyesyes is now available at a special, reduced price at all good record stores
       >
@@ -168,12 +168,52 @@ items:
       - key: "Apple-Music-url"
         value: "https://music.apple.com/au/artist/83259032"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/5b8bf088-335e-4094-a4d4-b56a4e927657 (matched: Australian; shared member james o'brien)"
+      - key: "Mention"
+        value: "Pete Murray"
+      - key: "Mention"
+        value: "Drag"
   - name: "4ZZZ Hot 100 2009"
     properties:
       - key: "Chart-Band"
         value: "The Boat People"
         extra: "65"
+  - name: "Cameron Elliott"
+    properties:
+      - key: "Mention"
+        value: "The Boat People"
+  - name: "Chris Brady"
+    properties:
+      - key: "Mention"
+        value: "The Boat People"
+  - name: "Chris Pickering"
+    properties:
+      - key: "Mention"
+        value: "The Boat People"
+  - name: "Fi Claus"
+    properties:
+      - key: "Mention"
+        value: "The Boat People"
+  - name: "Galleons Lap"
+    properties:
+      - key: "Mention"
+        value: "The Boat People"
+  - name: "Gorgeous"
+    properties:
+      - key: "Mention"
+        value: "The Boat People"
+  - name: "Lost Of Love"
+    properties:
+      - key: "Mention"
+        value: "The Boat People"
+  - name: "Seeds of Doubt"
+    properties:
+      - key: "Mention"
+        value: "The Boat People"
   - name: "The Boat People at The Valley Fiesta (2008-09-13)"
     properties:
       - key: "Band"
+        value: "The Boat People"
+  - name: "The Rocketsmiths"
+    properties:
+      - key: "Mention"
         value: "The Boat People"

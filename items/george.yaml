@@ -9,11 +9,11 @@ items:
       >
       > Since signing to Festival Mushroom Records mid 2001, Katie, Tyrone, Paulie, Geoff, and Nick have toured constantly, playing to sell out crowds across the country. Prior to this they released three independent EP's - george (1998), You Can Take What's Mine (1999), and Bastard Son/Holiday (2000). Special Ones was the first single released on Festival (June 2001), followed by Run (October 2001), and Breathe In Now (Feb 2002) just weeks before the album hit the shelves.
       >
-      > Siblings Katie and Tyrone Noonan form the nucleus of george, sharing vocal and keyboard duties, as well as the principal song writing credits. Guitarist Nick Stewart also contributes to many of the band's tunes.
+      > Siblings Katie and [[Tyrone Noonan]] form the nucleus of george, sharing vocal and keyboard duties, as well as the principal song writing credits. Guitarist Nick Stewart also contributes to many of the band's tunes.
       >
       > To attempt to pigeon-hole george's music would be to insult them. They pride themselves on their ability to blend elements of classical, jazz, funk, rock, folk, and electronic music, and produce work that's both challenging and accessible to fans of contemporary music.
       >
-      > Katie and Tyrone both draw on their classical background (mother Maggie is a renowned soprano singer and Katie studied opera and jazz at the Queensland Conservatorium of Music), Stewart grew up listening to guitar-driven rock bands, Paulie cut his teeth playing in underground Brisbane outfit Pangaea alongside Regurgitator's Ben Ely, while drummer Geoff Green has been hitting all manner of objects for 17 years.
+      > Katie and Tyrone both draw on their classical background (mother Maggie is a renowned soprano singer and Katie studied opera and jazz at the Queensland Conservatorium of Music), Stewart grew up listening to guitar-driven rock bands, Paulie cut his teeth playing in underground Brisbane outfit [[Pangaea]] alongside [[Regurgitator]]'s Ben Ely, while drummer Geoff Green has been hitting all manner of objects for 17 years.
       >
       > Perhaps the best example of george's musicianship came in February 2002 when they teamed up for two nights with The Queensland Orchestra to perform Jon Lord's Concerto For Group. It was the first occasion in the piece's 33 year history that it had been performed by any band other than Deep Purple. To say george pulled it off is a gross understatement.
       >
@@ -116,6 +116,10 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
+      - key: "Mention"
+        value: "Pangaea"
+      - key: "Mention"
+        value: "Regurgitator"
   - name: "4ZZZ Hot 100 1996"
     properties:
       - key: "Chart-Song"
@@ -156,6 +160,26 @@ items:
     properties:
       - key: "Band"
         value: "george"
+  - name: "Acre"
+    properties:
+      - key: "Mention"
+        value: "George"
+  - name: "AfroDizziAct"
+    properties:
+      - key: "Mention"
+        value: "George"
+  - name: "Brianna Carpenter"
+    properties:
+      - key: "Mention"
+        value: "George"
+  - name: "Charles Foster Kane"
+    properties:
+      - key: "Mention"
+        value: "George"
+  - name: "Dreamkillers recollection 50"
+    properties:
+      - key: "Mention"
+        value: "George"
   - name: "Falls Festival 2000"
     properties:
       - key: "Played"
@@ -166,9 +190,21 @@ items:
       - key: "Played"
         value: "George"
         extra: "Source: https://en.wikipedia.org/wiki/Falls_Festival"
+  - name: "Function"
+    properties:
+      - key: "Mention"
+        value: "George"
   - name: "George recollection 82"
     properties:
       - key: "Band"
+        value: "George"
+  - name: "Hunnicut"
+    properties:
+      - key: "Mention"
+        value: "George"
+  - name: "Kristy London & The Other Halves"
+    properties:
+      - key: "Mention"
         value: "George"
   - name: "Livid (2000)"
     properties:
@@ -190,3 +226,23 @@ items:
       - key: "Band"
         value: "george"
         extra: "Big Top · scheduled 7:20 pm"
+  - name: "Mezzanine"
+    properties:
+      - key: "Mention"
+        value: "George"
+  - name: "Sean Sennett"
+    properties:
+      - key: "Mention"
+        value: "George"
+  - name: "The Full Colour"
+    properties:
+      - key: "Mention"
+        value: "George"
+  - name: "The Jake"
+    properties:
+      - key: "Mention"
+        value: "George"
+  - name: "Transport"
+    properties:
+      - key: "Mention"
+        value: "George"

@@ -5,9 +5,9 @@ items:
 
       > Formed March 1996.
       >
-      > Dumpster’s debut album See Through Me... was recorded in Sydney with Greg Wales (Snout/Even/Sandpit), and was released August 1998 in the USA/Canada (Bulletproof Music), and November 1998 in Australia/NZ (Toupee Records).
+      > Dumpster’s debut album See Through Me... was recorded in Sydney with Greg Wales (Snout/Even/[[Sandpit]]), and was released August 1998 in the USA/Canada (Bulletproof Music), and November 1998 in Australia/NZ (Toupee Records).
       >
-      > Dumpster have played with bands such as Superjesus, Pollyanna, Sidewinder, Even, Sandpit, Screamfeeder and more!
+      > Dumpster have played with bands such as Superjesus, Pollyanna, [[Sidewinder]], Even, [[Sandpit]], [[Screamfeeder]] and more!
 
       [Biography from Brispop](https://web.archive.org/web/20090917011918id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=28)
     properties:
@@ -60,7 +60,21 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090917011918id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=28"
         extra: "Archived 2009-09-17"
+      - key: "Mention"
+        value: "Sandpit"
+      - key: "Mention"
+        value: "Sidewinder"
+      - key: "Mention"
+        value: "Screamfeeder"
   - name: "4ZZZ Market Day (23 October 1999)"
     properties:
       - key: "Band"
+        value: "Dumpster"
+  - name: "Breathing Autumn"
+    properties:
+      - key: "Mention"
+        value: "Dumpster"
+  - name: "Telegram Sam"
+    properties:
+      - key: "Mention"
         value: "Dumpster"

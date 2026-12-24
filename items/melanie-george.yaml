@@ -13,7 +13,7 @@ items:
       >
       > Produced by both Melanie and Leon Prescott at Brisbane’s Sunshine Studios, the EP features the talents of local lads David Amphlett and Michel Sorbello (drums), Cameron Gray (bass), and Sam Walters and her brother Paul George on guitar. Launched at The Healer, in Brisbane, On My Way is proving to be a favourite with both fans and critics alike. Already the tracks Quickfix, Bitter Wine and Chinese Lanterns have received airplay on Triple J, Triple M’s Made In Vegas and ABC’s Coast FM.
       >
-      > Melanie continues to develop her fan base with energetic live shows, both solo and with her live band - featuring Sam Walters (guitar), Michael Sorbello (drums) and Cam Gray (bass). Sought after in both Brisbane and on the Gold Coast, Melanie and her band have supported Deborah Conway, Diana Ah Naid, Aneiki, The Sleepy Jackson and The Daisycutters. Appearing regularly at Brisbane and Gold Coast venues including Ric’s Bar, The Healer, The Paddo Tavern, The Hard Rock Café, the Rose and Crown, The Bank, Griffith Uni, The Gold Coast Arts Centre, The Arc and The Troccodero, Melanie and her band are now preparing to head down the east coast on tour early next year.
+      > Melanie continues to develop her fan base with energetic live shows, both solo and with her live band - featuring Sam Walters (guitar), Michael Sorbello (drums) and Cam Gray (bass). Sought after in both Brisbane and on the Gold Coast, Melanie and her band have supported Deborah Conway, Diana Ah Naid, [[Aneiki]], The Sleepy Jackson and [[The Daisycutters]]. Appearing regularly at Brisbane and Gold Coast venues including Ric’s Bar, The Healer, The Paddo Tavern, The Hard Rock Café, the Rose and Crown, The Bank, Griffith Uni, The Gold Coast Arts Centre, The Arc and The Troccodero, Melanie and her band are now preparing to head down the east coast on tour early next year.
 
       [Biography from Brispop](https://web.archive.org/web/20090916220848id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=221)
     properties:
@@ -51,3 +51,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923081010id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=221"
         extra: "Archived 2009-09-23"
+      - key: "Mention"
+        value: "Aneiki"
+      - key: "Mention"
+        value: "The Daisycutters"

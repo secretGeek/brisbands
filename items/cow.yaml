@@ -63,6 +63,10 @@ items:
     properties:
       - key: "Band"
         value: "COW"
+  - name: "The Carousel"
+    properties:
+      - key: "Mention"
+        value: "Cow"
   - name: "The Chicken Dance (Cow single)"
     properties:
       - key: "Band"

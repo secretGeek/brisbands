@@ -9,7 +9,7 @@ items:
       >
       > “Whether it’s dense pop, arresting atmospheres or slide guitar based melancholy, this album gets better with every listening. ***1/2” - David Olivetti (Rolling Stone Magazine).
       >
-      > On the heels of four tracks receiving lavish national airplay, the Brisbane four-piece took their brand of powerful, atmospheric, pop rock to audiences around the country. Standout, emotion driven performances at festival outings including Livid, and supporting the likes of You Am I and The Strokes, strengthened the view that Denvar were a rising talent to be watched.
+      > On the heels of four tracks receiving lavish national airplay, the Brisbane four-piece took their brand of powerful, atmospheric, pop rock to audiences around the country. Standout, emotion driven performances at festival outings including Livid, and supporting the likes of [[You Am I]] and The Strokes, strengthened the view that Denvar were a rising talent to be watched.
       >
       > “Denvar provided an excellent set of cool indie riffage. This band provide a more muscular take on the sort of atmospheric guitar pop mastered by the likes of Underground Lovers.” - Matt Thrower (Rave Magazine).
       >
@@ -113,6 +113,8 @@ items:
         value: "Paul Bennett"
       - key: "Member"
         value: "Dom"
+      - key: "Mention"
+        value: "You Am I"
   - name: "4ZZZ Hot 100 2000"
     properties:
       - key: "Chart-Band"

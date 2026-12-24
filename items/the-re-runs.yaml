@@ -11,7 +11,7 @@ items:
       >
       > They used to be a four piece called Nice Wig Ted. They played supports for Gerling, Smudge, The Fauves and heaps more.
       >
-      > Chris and Patrick from The Re-Runs also play in Dollar Bar.
+      > Chris and Patrick from The Re-Runs also play in [[Dollar Bar]].
 
       [Biography from Brispop](https://web.archive.org/web/20090919022640id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=14)
     properties:
@@ -79,3 +79,9 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919022640id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=14"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Dollar Bar"
+  - name: "Parkertron"
+    properties:
+      - key: "Mention"
+        value: "The Re-Runs"

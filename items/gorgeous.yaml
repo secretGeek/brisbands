@@ -5,15 +5,15 @@ items:
 
       > Gorgeous are making waves in air again March-To-May 2004 with the nationwide radio release and tour of Whenever It Rains (immediately added to rotation programming on Triple J) - cute second single from their shiny new 6-song EP Air Balloon, which is in stores through MGM Distribution from March 01 2004.
       >
-      > Pretty, mostly-acoustic pop at its best: Whenever It Rains follows Gorgeous tradition in combining great pop melodies and sunshiny instrumentation with cute but same-time deeper delving lyrics. The boys are back (Chris Pickering and James O’Brien from The Boat People play rhythm section for this and three other tracks on Air Balloon), but this single differs from the last two (Air Balloon & DoDoDo Song), as - for the first time - both Fi and Emma’s vocals feature equally on this very catchy track.
+      > Pretty, mostly-acoustic pop at its best: Whenever It Rains follows Gorgeous tradition in combining great pop melodies and sunshiny instrumentation with cute but same-time deeper delving lyrics. The boys are back ([[Chris Pickering]] and James O’Brien from [[The Boat People]] play rhythm section for this and three other tracks on Air Balloon), but this single differs from the last two (Air Balloon & DoDoDo Song), as - for the first time - both Fi and Emma’s vocals feature equally on this very catchy track.
       >
-      > When reviewing a Gorgeous show, Nick Coppack from Brisbane's Timeoff Magazine was moved to write: "There's nothing pretentious.…just honest lyrics, beautiful instrumentation, sweet harmonies, and commanding stage presence." He's right. What Gorgeous duo Emma Heeney and Fi Claus do (with vocals, guitars, violin, cello, mandolin, piano accordion and glockenspiel) commands attention through beauty and heart-hinged honesty instead of pretence - and their name couldn't be more fitting.
+      > When reviewing a Gorgeous show, Nick Coppack from Brisbane's Timeoff Magazine was moved to write: "There's nothing pretentious.…just honest lyrics, beautiful instrumentation, sweet harmonies, and commanding stage presence." He's right. What Gorgeous duo [[Emma Heeney]] and [[Fi Claus]] do (with vocals, guitars, violin, cello, mandolin, piano accordion and glockenspiel) commands attention through beauty and heart-hinged honesty instead of pretence - and their name couldn't be more fitting.
       >
-      > The beauty and accessibility of Gorgeous have led to a wide range of requested supports (from acts as diverse as The Whitlams, george, The Waifs, Pete Murray, iOTA, Waikiki, Mick Thomas and the Sure Thing, Sally Dastey, Richard Thompson, Things of Stone and Wood, Monique Brumby, Mick Hart, Jodi Phillis, The Guild League, Clare Bowditch, Ember Swift and The Bluehouse), and the gracing of Livid Festival, Woodford Folk Festival, Valley Fiesta, 4ZZZ Market Day, and Women in Voice Festival stages.
+      > The beauty and accessibility of Gorgeous have led to a wide range of requested supports (from acts as diverse as The Whitlams, george, The Waifs, [[Pete Murray]], iOTA, Waikiki, Mick Thomas and the Sure Thing, Sally Dastey, Richard Thompson, Things of Stone and Wood, Monique Brumby, Mick Hart, Jodi Phillis, The Guild League, Clare Bowditch, Ember Swift and The Bluehouse), and the gracing of Livid Festival, Woodford Folk Festival, Valley Fiesta, 4ZZZ Market Day, and Women in Voice Festival stages.
       >
       > It has also secured interviews, live-to-air recordings, rotation airplay and ‘Hottest 100’ short-listing of Gorgeous singles Air Balloon and DoDoDo Song on national radio network Triple J, as well as countless community radio stations around the country. Gorgeous have released four CDs since forming three and a half years ago (all thru MGM Distribution). Gorgeous Video clips have aired on Rage. Rolling Stone Magazine featured the single Evaporate on a compilation CD, and the list goes on….
       >
-      > Following packed shows at Woodford Folk Festival, a string of dates at The Corner Hotel VIC (four in two months with the likes of Pete Murray, Clare Bowditch & Ember Swift [Canada], as the girls are now Melbourne-based) sees Gorgeous through to their March-to-May Whenever It Rains Tour which is set to include at least four States and many more towns & cities- so keep eyes as well as ears out for Gorgeous near you very soon.
+      > Following packed shows at Woodford Folk Festival, a string of dates at The Corner Hotel VIC (four in two months with the likes of [[Pete Murray]], Clare Bowditch & Ember Swift [Canada], as the girls are now Melbourne-based) sees Gorgeous through to their March-to-May Whenever It Rains Tour which is set to include at least four States and many more towns & cities- so keep eyes as well as ears out for Gorgeous near you very soon.
       >
       > A few Gorgeous things critics have said:
       >
@@ -93,6 +93,14 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090925171436id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=150"
         extra: "Archived 2009-09-25"
+      - key: "Mention"
+        value: "Chris Pickering"
+      - key: "Mention"
+        value: "The Boat People"
+      - key: "Mention"
+        value: "Fi Claus"
+      - key: "Mention"
+        value: "Pete Murray"
   - name: "4ZZZ Market Day (26 October 2002)"
     properties:
       - key: "Band"
@@ -101,8 +109,40 @@ items:
     properties:
       - key: "Band"
         value: "Gorgeous"
+  - name: "Brindle"
+    properties:
+      - key: "Mention"
+        value: "Gorgeous"
+  - name: "Chris Pickering"
+    properties:
+      - key: "Mention"
+        value: "Gorgeous"
+  - name: "Emma Heeney"
+    properties:
+      - key: "Mention"
+        value: "Gorgeous"
+  - name: "Fi Claus"
+    properties:
+      - key: "Mention"
+        value: "Gorgeous"
+  - name: "Galleons Lap"
+    properties:
+      - key: "Mention"
+        value: "Gorgeous"
   - name: "Livid (2001)"
     properties:
       - key: "Band"
         value: "Gorgeous"
         extra: "Zoo Stage · scheduled 11:50 am"
+  - name: "Scott Spark"
+    properties:
+      - key: "Mention"
+        value: "Gorgeous"
+  - name: "The 9th Wave"
+    properties:
+      - key: "Mention"
+        value: "Gorgeous"
+  - name: "Wesley Davidson"
+    properties:
+      - key: "Mention"
+        value: "Gorgeous"

@@ -180,6 +180,14 @@ items:
     properties:
       - key: "Band"
         value: "Custard"
+  - name: "Arbuckle"
+    properties:
+      - key: "Mention"
+        value: "Custard"
+  - name: "Asteroids"
+    properties:
+      - key: "Mention"
+        value: "Custard"
   - name: "Big Day Out (Gold Coast, 1994)"
     properties:
       - key: "Band"
@@ -302,9 +310,17 @@ items:
     properties:
       - key: "Band"
         value: "Custard"
+  - name: "Skippy"
+    properties:
+      - key: "Mention"
+        value: "Custard"
   - name: "Someday (featuring Serena Ryder) (Custard single)"
     properties:
       - key: "Band"
+        value: "Custard"
+  - name: "Special Branch"
+    properties:
+      - key: "Mention"
         value: "Custard"
   - name: "Suburban Curtains (Custard album)"
     properties:
@@ -315,3 +331,31 @@ items:
       - key: "Band"
         value: "Custard"
         extra: "1998 festival lineup, mentioned in caption; not pictured"
+  - name: "The Genes"
+    properties:
+      - key: "Mention"
+        value: "Custard"
+  - name: "The Millionaires at the Hopetoun, 2007-04-22 (flyer)"
+    properties:
+      - key: "Mention"
+        value: "Custard"
+  - name: "The Millionaires at the Hopetoun, 2007-08-26 (flyer)"
+    properties:
+      - key: "Mention"
+        value: "Custard"
+  - name: "The Millionaires at the Hopetoun, April 2007 (flyer)"
+    properties:
+      - key: "Mention"
+        value: "Custard"
+  - name: "The Millionaires at the Hopetoun, Sundays in August 2007 (flyer)"
+    properties:
+      - key: "Mention"
+        value: "Custard"
+  - name: "Toast"
+    properties:
+      - key: "Mention"
+        value: "Custard"
+  - name: "Tylea"
+    properties:
+      - key: "Mention"
+        value: "Custard"

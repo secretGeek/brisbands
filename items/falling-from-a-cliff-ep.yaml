@@ -1,6 +1,6 @@
 items:
   - name: "Falling From A Cliff [EP]"
-    extra: "BMG catalogue credit: The 9th Wave"
+    extra: "BMG catalogue credit: [[The 9th Wave]]"
     properties:
       - key: "Category"
         value: "Release"

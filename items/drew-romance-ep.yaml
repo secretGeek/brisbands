@@ -1,6 +1,6 @@
 items:
   - name: "Drew Romance [EP]"
-    extra: "BMG catalogue credit: The Melniks"
+    extra: "BMG catalogue credit: [[The Melniks]]"
     properties:
       - key: "Category"
         value: "Release"

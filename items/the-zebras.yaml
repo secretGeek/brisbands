@@ -54,3 +54,11 @@ items:
     properties:
       - key: "Band"
         value: "The Zebras"
+  - name: "Capital"
+    properties:
+      - key: "Mention"
+        value: "The Zebras"
+  - name: "Delpino"
+    properties:
+      - key: "Mention"
+        value: "The Zebras"

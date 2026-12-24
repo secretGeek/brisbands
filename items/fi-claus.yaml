@@ -7,13 +7,13 @@ items:
 
       > Fi Claus reveals the pop rock at the heart of her new self-titled outfit with iTunes release of her second single I’ll Be Spending December 2007. Not only a coincidentally perfect title for the season, I’ll Be Spending also has the brightness and rock intensity ideal for Australian summer – the time of year relationships often begin…which is what the song is about.
       >
-      > Fi’s debut single Come Home (which saw her film clip on RAGE and rave reviews around Australia August 2007, including SINGLE OF THE WEEK in BEAT (Melb) and RAVE (Briz) magazines, top spot in INPRESS’s (Melb) HOWZAT! playlist, and Mx magazine calling Fi “a phenomenal Brisbane talent”) was essentially a crossover between her former acoustic duo Gorgeous (featuring national and community radio favourites like Whenever It Rains) and her new electric outfit: Fi Claus.
+      > Fi’s debut single Come Home (which saw her film clip on RAGE and rave reviews around Australia August 2007, including SINGLE OF THE WEEK in BEAT (Melb) and RAVE (Briz) magazines, top spot in INPRESS’s (Melb) HOWZAT! playlist, and Mx magazine calling Fi “a phenomenal Brisbane talent”) was essentially a crossover between her former acoustic duo [[Gorgeous]] (featuring national and community radio favourites like Whenever It Rains) and her new electric outfit: Fi Claus.
       >
-      > I’ll Be Spending, however, is unashamedly representative of where Fi has taken her writing in the past two years: firmly into the realm of bouncy Australian rock… or as Adelaide’s dB Magazine put it, “alt pop-rock treasure”. Fi’s “sweet sounding and quirky vocals” (Tessie Virgiotis, THE AGE) are instantly recognizable on I’ll Be Spending, dancing through outstandingly catchy verses and choruses that flash by over virtuoso rock mayhem of Andy Sylvio’s (Pete Murray) drums, James O’Brien’s (The Boat People) solid bass and Fi’s brightly jangly electric guitars.
+      > I’ll Be Spending, however, is unashamedly representative of where Fi has taken her writing in the past two years: firmly into the realm of bouncy Australian rock… or as Adelaide’s dB Magazine put it, “alt pop-rock treasure”. Fi’s “sweet sounding and quirky vocals” (Tessie Virgiotis, THE AGE) are instantly recognizable on I’ll Be Spending, dancing through outstandingly catchy verses and choruses that flash by over virtuoso rock mayhem of Andy Sylvio’s ([[Pete Murray]]) drums, James O’Brien’s ([[The Boat People]]) solid bass and Fi’s brightly jangly electric guitars.
       >
-      > While I’ll Be Spending is the kind of song to lead established music writers like Jeff Jenkins (INPRESS) to call Claus’s work “instant and infectious”, this tag also applies to the upcoming album from which it is drawn: Bijoux (French for gems or cute things; for 2008 release). Melodically fulfilling and ever intriguing, this disc clocks in just over the 25 minute minimum for title ‘longplayer’ – but the 11 songs featured pack a huge concentration of captivating energy and ideas into their interlocking vocal and instrument production. It doesn’t hurt that Fi Claus not only has “a sugar-spun voice” (Simone Ubaldi, BEAT), but she also wrote and produced all tracks (except Please Please, produced by Pete Murray), playing telecaster electric and nylon acoustic guitars, glockenspiel, cellos, violins, harmonium organ and train whistle, as well as writing parts for trumpet and xylophone. Then there are her intelligently simple lyrics, distinctively melody driven guitar, and that combination of no song sounding alike, but all clearly redolent of the album… oh and thanks to Andy and James- one of the best rhythm sections in Australian history.
+      > While I’ll Be Spending is the kind of song to lead established music writers like Jeff Jenkins (INPRESS) to call Claus’s work “instant and infectious”, this tag also applies to the upcoming album from which it is drawn: Bijoux (French for gems or cute things; for 2008 release). Melodically fulfilling and ever intriguing, this disc clocks in just over the 25 minute minimum for title ‘longplayer’ – but the 11 songs featured pack a huge concentration of captivating energy and ideas into their interlocking vocal and instrument production. It doesn’t hurt that Fi Claus not only has “a sugar-spun voice” (Simone Ubaldi, BEAT), but she also wrote and produced all tracks (except Please Please, produced by [[Pete Murray]]), playing telecaster electric and nylon acoustic guitars, glockenspiel, cellos, violins, harmonium organ and train whistle, as well as writing parts for trumpet and xylophone. Then there are her intelligently simple lyrics, distinctively melody driven guitar, and that combination of no song sounding alike, but all clearly redolent of the album… oh and thanks to Andy and James- one of the best rhythm sections in Australian history.
       >
-      > I’ll Be Spending was recorded and engineered by hot young thing Matt Redlich (Massive Studios, Brisbane), who learnt his beautifully edgy know-how from Brisbane’s sonic guru Joe Malone (JLM Audio; makes specialized sound equipment for major rock acts in Australia like John Butler, Wolfmother, Regurgitator etc, as well as consoles, compressors and speakers for studios and galleries around the world). Matt’s Briz location was the reason for Fi’s return to Brisbane after 3 years in her birth-place, Melbourne (she actually wrote I’ll Be Spending in a terrace house in Carlton VIC, the song being set around some
+      > I’ll Be Spending was recorded and engineered by hot young thing Matt Redlich (Massive Studios, Brisbane), who learnt his beautifully edgy know-how from Brisbane’s sonic guru Joe Malone (JLM Audio; makes specialized sound equipment for major rock acts in Australia like John Butler, Wolfmother, [[Regurgitator]] etc, as well as consoles, compressors and speakers for studios and galleries around the world). Matt’s Briz location was the reason for Fi’s return to Brisbane after 3 years in her birth-place, Melbourne (she actually wrote I’ll Be Spending in a terrace house in Carlton VIC, the song being set around some
       >
       > Influences:
       >
@@ -71,3 +71,19 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919034041id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=693"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Gorgeous"
+      - key: "Mention"
+        value: "Pete Murray"
+      - key: "Mention"
+        value: "The Boat People"
+      - key: "Mention"
+        value: "Regurgitator"
+  - name: "Edward Guglielmino"
+    properties:
+      - key: "Mention"
+        value: "Fi Claus"
+  - name: "Gorgeous"
+    properties:
+      - key: "Mention"
+        value: "Fi Claus"

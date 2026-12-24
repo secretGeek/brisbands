@@ -3,7 +3,7 @@ items:
     extra: |-
       ## Biography
 
-      > Named after their favourite My Bloody Valentine record, Loveless started out as a side project for Quentin & Gillian of popular Australian synth-pop-rock band Genshen (www.genshen.net).
+      > Named after their favourite My Bloody Valentine record, Loveless started out as a side project for Quentin & Gillian of popular Australian synth-pop-rock band [[Genshen]] (www.genshen.net).
       >
       > Loveless was formed from a need for Quentin and Gillian to explore their shoegazey roots more thoroughly, but with a catch... using their current instrument of choice, vintage keyboards!
       >
@@ -70,6 +70,8 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
+      - key: "Mention"
+        value: "Genshen"
   - name: "BNE - The Definitive Archive (Compilation)"
     properties:
       - key: "Track-band"
@@ -81,4 +83,8 @@ items:
   - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
     properties:
       - key: "Band"
+        value: "Loveless"
+  - name: "Kate Bradley & The Last Desire"
+    properties:
+      - key: "Mention"
         value: "Loveless"

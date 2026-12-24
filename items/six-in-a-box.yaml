@@ -72,3 +72,7 @@ items:
       - key: "Track-band"
         value: "Six in a Box"
         extra: "5"
+  - name: "Wesley Davidson"
+    properties:
+      - key: "Mention"
+        value: "Six in a Box"

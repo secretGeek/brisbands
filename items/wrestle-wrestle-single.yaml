@@ -1,8 +1,10 @@
 items:
   - name: "Wrestle, Wrestle [Single]"
-    extra: "BMG catalogue credit: Who's Gerald?"
+    extra: "BMG catalogue credit: [[Who's Gerald?]]"
     properties:
       - key: "Category"
+        value: "Release"
+      - key: "Release-type"
         value: "Single"
       - key: "Source-site"
         value: "Brisbane Music Graveyard (Bandcamp)"

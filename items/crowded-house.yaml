@@ -34,3 +34,19 @@ items:
       - key: "SoundCloud-url"
         value: "https://soundcloud.com/crowded-house"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/9854d99f-d954-4c0f-9ae5-58a0cdd885f5 (matched: Australian; shared member neil finn)"
+  - name: "Andrew Kennedy"
+    properties:
+      - key: "Mention"
+        value: "Crowded House"
+  - name: "Matthew Hoffman"
+    properties:
+      - key: "Mention"
+        value: "Crowded House"
+  - name: "The Genes"
+    properties:
+      - key: "Mention"
+        value: "Crowded House"
+  - name: "The Gin Club"
+    properties:
+      - key: "Mention"
+        value: "Crowded House"

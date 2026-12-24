@@ -1,6 +1,6 @@
 items:
   - name: "H*A*M*S [EP]"
-    extra: "BMG catalogue credit: Cunningham"
+    extra: "BMG catalogue credit: [[Cunningham]]"
     properties:
       - key: "Category"
         value: "Release"

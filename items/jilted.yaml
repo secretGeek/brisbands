@@ -66,3 +66,11 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919024914id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=92"
         extra: "Archived 2009-09-19"
+  - name: "Chris Brady"
+    properties:
+      - key: "Mention"
+        value: "Jilted"
+  - name: "Seeds of Doubt"
+    properties:
+      - key: "Mention"
+        value: "Jilted"

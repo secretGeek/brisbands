@@ -21,3 +21,7 @@ items:
       - key: "Band"
         value: "The Clouds"
         extra: "Disc 2, track 12"
+  - name: "The Genes"
+    properties:
+      - key: "Mention"
+        value: "The Clouds"

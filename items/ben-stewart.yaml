@@ -48,3 +48,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080823112148id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=395"
         extra: "Archived 2008-08-23"
+  - name: "Emma Dean recollection 2407"
+    properties:
+      - key: "Mention"
+        value: "Ben Stewart"

@@ -15,7 +15,7 @@ items:
       >
       > Now that 2009 has rolled around, Brianna is already being recognized for her songwriter potential being shortlisted to receive an Apra Professional Development Award with the announcement made in March. This year promises to be an exciting one as Brianna prepares for a busy year of performance opportunities, film clips and the launch of her first official single “Jacqueline”.
       >
-      > Brianna also just completed her Bachelor of Popular Music degree at the Griffith Conservatorium of Music. To add to the demanding workload Brianna independently funded her debut album “Harlequin”. Her producer, Brendan Anthony has recorded a range of artists throughout his career including INXS, Midnight Oil, Wendy Matthews, Jimmy Barnes and more recently George, Wheatus and The Ten Tenors. The album is the result of almost 10 years of Brianna’s songwriting and she is definitely an artist to keep an ear out for.
+      > Brianna also just completed her Bachelor of Popular Music degree at the Griffith Conservatorium of Music. To add to the demanding workload Brianna independently funded her debut album “Harlequin”. Her producer, Brendan Anthony has recorded a range of artists throughout his career including INXS, Midnight Oil, Wendy Matthews, Jimmy Barnes and more recently [[George]], Wheatus and The Ten Tenors. The album is the result of almost 10 years of Brianna’s songwriting and she is definitely an artist to keep an ear out for.
 
       [Biography from Brispop](https://web.archive.org/web/20090917002631id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=658)
     properties:
@@ -65,3 +65,9 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090917002631id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=658"
         extra: "Archived 2009-09-17"
+      - key: "Mention"
+        value: "George"
+  - name: "Kristy London & The Other Halves"
+    properties:
+      - key: "Mention"
+        value: "Brianna Carpenter"

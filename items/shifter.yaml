@@ -107,3 +107,27 @@ items:
       - key: "Band"
         value: "Shifter"
         extra: "Local Stage, scheduled 2:00 pm"
+  - name: "Chris Brady"
+    properties:
+      - key: "Mention"
+        value: "Shifter"
+  - name: "Hunnicut"
+    properties:
+      - key: "Mention"
+        value: "Shifter"
+  - name: "Kate Bradley & The Last Desire"
+    properties:
+      - key: "Mention"
+        value: "Shifter"
+  - name: "semicolon"
+    properties:
+      - key: "Mention"
+        value: "Shifter"
+  - name: "Spintop Ashtray"
+    properties:
+      - key: "Mention"
+        value: "Shifter"
+  - name: "The Slides"
+    properties:
+      - key: "Mention"
+        value: "Shifter"

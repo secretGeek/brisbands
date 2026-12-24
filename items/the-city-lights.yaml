@@ -27,3 +27,7 @@ items:
       - key: "Band"
         value: "The City Lights"
         extra: "24 January, Essential Stage, scheduled 11:00 am"
+  - name: "Mexico City"
+    properties:
+      - key: "Mention"
+        value: "The City Lights"

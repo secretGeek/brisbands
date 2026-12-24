@@ -5,8 +5,10 @@ items:
         value: "the-mess-hall-photo.webp"
       - key: "Attachment-source-url"
         value: "https://themusic.com.au/artist/nsa4s7Cxtrc/the-mess-hall"
+        extra: "the-mess-hall-photo.webp"
       - key: "Attachment-source-site"
         value: "https://themusic.com.au"
+        extra: "the-mess-hall-photo.webp"
       - key: "Category"
         value: "Band"
       - key: "Source"
@@ -58,6 +60,10 @@ items:
   - name: "4ZZZ Market Day (26 October 2002)"
     properties:
       - key: "Band"
+        value: "The Mess Hall"
+  - name: "Andrew Morris"
+    properties:
+      - key: "Mention"
         value: "The Mess Hall"
   - name: "Big Day Out (Adelaide, 2005)"
     properties:
@@ -123,7 +129,19 @@ items:
       - key: "Played"
         value: "The Mess Hall"
         extra: "Source: https://en.wikipedia.org/wiki/Falls_Festival"
+  - name: "Mary Trembles"
+    properties:
+      - key: "Mention"
+        value: "The Mess Hall"
+  - name: "Mexico City"
+    properties:
+      - key: "Mention"
+        value: "The Mess Hall"
   - name: "The Mess Hall at Splendour In The Grass (2010-08-01)"
     properties:
       - key: "Band"
+        value: "The Mess Hall"
+  - name: "Vegas Kings"
+    properties:
+      - key: "Mention"
         value: "The Mess Hall"

@@ -111,3 +111,11 @@ items:
       - key: "Band"
         value: "Decoder Ring"
         extra: "23 January, Boiler Room, scheduled 1:45 pm"
+  - name: "Breathing Autumn"
+    properties:
+      - key: "Mention"
+        value: "Decoder Ring"
+  - name: "Tylea"
+    properties:
+      - key: "Mention"
+        value: "Decoder Ring"

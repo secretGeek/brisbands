@@ -19,7 +19,7 @@ items:
       >
       > Each release has earned Brindle national airplay on the Triple J Network, ongoing support from community radio, and rave reviews from music press around the country. What’s more, the band has built a strong following up and down the east coast thanks to regular tours, consistent airplay and slots at major festivals including The Big Day Out and Brisbane’s Valley Fiesta.
       >
-      > Now, after an extended break to write and record their debut album It Takes an Army, Brindle have emerged full of energy, and armed with their best material to date. It Takes an Army was produced at various studios (BlackBox, Airlock, Wavelength) by engineer on the rise, Emerson Bavinton, (Gorgeous, Fagan, Gentle Ben and his Sensitive Side, Genshen).
+      > Now, after an extended break to write and record their debut album It Takes an Army, Brindle have emerged full of energy, and armed with their best material to date. It Takes an Army was produced at various studios (BlackBox, Airlock, Wavelength) by engineer on the rise, Emerson Bavinton, ([[Gorgeous]], Fagan, Gentle Ben and his Sensitive Side, [[Genshen]]).
       >
       > Covering some serious sonic ground, the album showcases the bands’ ability to pen pop gems alongside the darker noise rock territory that has fueled their powerful live performances.
       >
@@ -144,6 +144,10 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
+      - key: "Mention"
+        value: "Gorgeous"
+      - key: "Mention"
+        value: "Genshen"
   - name: "2003-06-28 - Rapid Festival"
     properties:
       - key: "Band"
@@ -165,4 +169,24 @@ items:
   - name: "4ZZZ Market Day (26 October 2002)"
     properties:
       - key: "Band"
+        value: "Brindle"
+  - name: "Chevron Blue"
+    properties:
+      - key: "Mention"
+        value: "Brindle"
+  - name: "Kate Bradley & The Last Desire"
+    properties:
+      - key: "Mention"
+        value: "Brindle"
+  - name: "Scott Spark"
+    properties:
+      - key: "Mention"
+        value: "Brindle"
+  - name: "The PeachFish"
+    properties:
+      - key: "Mention"
+        value: "Brindle"
+  - name: "Tyrone Wright"
+    properties:
+      - key: "Mention"
         value: "Brindle"

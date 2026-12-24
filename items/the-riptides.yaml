@@ -148,6 +148,10 @@ items:
     properties:
       - key: "Band"
         value: "The Riptides"
+  - name: "Riptides recollection 31"
+    properties:
+      - key: "Mention"
+        value: "The Riptides"
   - name: "The Riptides at the Griffith University Refectory (gig photo)"
     properties:
       - key: "Band"

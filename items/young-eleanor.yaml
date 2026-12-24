@@ -56,3 +56,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919065001id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=449"
         extra: "Archived 2009-09-19"
+  - name: "Kate Bradley & The Last Desire"
+    properties:
+      - key: "Mention"
+        value: "Young Eleanor"

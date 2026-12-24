@@ -85,3 +85,19 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923071401id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=41"
         extra: "Archived 2009-09-23"
+  - name: "Antibody"
+    properties:
+      - key: "Mention"
+        value: "Leo Nine"
+  - name: "Breathing Autumn"
+    properties:
+      - key: "Mention"
+        value: "Leo Nine"
+  - name: "MoonJuice"
+    properties:
+      - key: "Mention"
+        value: "Leo Nine"
+  - name: "u-then 8"
+    properties:
+      - key: "Mention"
+        value: "Leo Nine"

@@ -1,6 +1,6 @@
 items:
   - name: "I Know You Are But What Am I?"
-    extra: "BMG catalogue credit: The Melniks"
+    extra: "BMG catalogue credit: [[The Melniks]]"
     properties:
       - key: "Category"
         value: "Release"

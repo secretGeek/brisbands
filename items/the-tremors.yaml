@@ -37,3 +37,11 @@ items:
       - key: "Chart-Band"
         value: "The Tremors"
         extra: "23"
+  - name: "semicolon"
+    properties:
+      - key: "Mention"
+        value: "The Tremors"
+  - name: "Vegas Kings"
+    properties:
+      - key: "Mention"
+        value: "The Tremors"

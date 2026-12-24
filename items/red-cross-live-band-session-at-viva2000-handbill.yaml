@@ -1,9 +1,8 @@
 items:
   - name: "Red Cross Live Band Session at Viva2000 (handbill)"
-    extra: "![2000-02-27-red-cross-live-band-session-handbill.jpg](attachment:2000-02-27-red-cross-live-band-session-handbill.jpg)"
     properties:
       - key: "Category"
-        value: "handbill"
+        value: "Flyer"
       - key: "Date"
         value: "2000-02-27"
       - key: "Band"
@@ -26,9 +25,6 @@ items:
         value: "Australia"
       - key: "Collection"
         value: "Moonjuice band archive"
-      - key: "Rights"
-        value: "No reuse licence identified on the band archive item."
-        extra: "2000-02-27-red-cross-live-band-session-handbill.jpg"
       - key: "Attachment"
         value: "2000-02-27-red-cross-live-band-session-handbill.jpg"
         extra: "Small promotional card advertising $2 entry and all door proceeds going to the Red Cross. Pete Murray is billed as Peter Murray."

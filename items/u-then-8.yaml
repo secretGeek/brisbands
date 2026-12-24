@@ -3,7 +3,7 @@ items:
     extra: |-
       ## Biography
 
-      > Having supported the likes of Skunk Anansie and K’s Choice and local heroes like Powderfinger and Frenzal Rhomb with his previous band ‘Animal Boy’, Lead Vocalist Ian Pool was gaining a solid reputation with airplay on both JJJ and Rage for the song Nicotine. With the demise of that band Ian has now brought to life a new project - U-THEN8.
+      > Having supported the likes of Skunk Anansie and K’s Choice and local heroes like [[Powderfinger]] and Frenzal Rhomb with his previous band ‘Animal Boy’, Lead Vocalist Ian Pool was gaining a solid reputation with airplay on both JJJ and Rage for the song Nicotine. With the demise of that band Ian has now brought to life a new project - U-THEN8.
       >
       > The band now comprises of Ian on vocals, Ollie J on guitars and jumping into the U-then8 world are newcomers Jared, Luke and Dave. The new guys hail from the ashes of former Queensland High School Rock Awards Winners ‘Concubine’ who won the award in 1988, the year after Sunk Loto.
       >
@@ -11,7 +11,7 @@ items:
       >
       > "It’s awesome for me personally that something so good could come from something so horrible," says Ian.
       >
-      > The single was produced and recorded by Caleb James (Rhubarb, Leo Nine etc.) One of Brisbane’s most successful producers, who heard the song and just had to record it.
+      > The single was produced and recorded by Caleb James ([[Rhubarb]], [[Leo Nine]] etc.) One of Brisbane’s most successful producers, who heard the song and just had to record it.
       >
       > A dark blend of subtlety and angst, the music is highlighted by the unique and haunting vocals and hypnotic rhythms that make up their sound.
       >
@@ -64,3 +64,9 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919034921id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=165"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Powderfinger"
+      - key: "Mention"
+        value: "Rhubarb"
+      - key: "Mention"
+        value: "Leo Nine"

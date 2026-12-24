@@ -1,6 +1,6 @@
 items:
   - name: "Art Of Mind Control [EP]"
-    extra: "BMG catalogue credit: Pale"
+    extra: "BMG catalogue credit: [[Pale]]"
     properties:
       - key: "Category"
         value: "Release"

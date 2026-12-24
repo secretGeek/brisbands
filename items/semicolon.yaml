@@ -9,7 +9,7 @@ items:
       >
       > The History: semicolon was formed in 2000 out of three friends appreciation of Australian music and aren't anything like their "half-arsed" namesake. Since their inception, semicolon consistently performed in and around Brisbane, receiving solid support from local press. The line-up shuffled around, leaving Nathan and Nick as the only original members with Jodie as the new addition. They have created a refreshing sound and attitude towards their music, not only for themselves, but for the strong fan base they have formed around the country in the last 3 years.
       >
-      > It's the members diverse range of influences that contribute to semicolon's unique sound, and has allowed semicolon to play alongside bands of different genres including Even, The Tremors, Genshen, Genevieve Maynard (Stella One Eleven), The Spazzys, The Daybridges, Intercooler, The Daisycutters, Shifter, Turnpike, Dollarbar, Japan's Baraka and New Zealand's MightyScoop.
+      > It's the members diverse range of influences that contribute to semicolon's unique sound, and has allowed semicolon to play alongside bands of different genres including Even, [[The Tremors]], [[Genshen]], Genevieve Maynard (Stella One Eleven), The Spazzys, [[The Daybridges]], [[Intercooler]], [[The Daisycutters]], [[Shifter]], [[Turnpike]], Dollarbar, Japan's Baraka and New Zealand's MightyScoop.
       >
       > In May 2003, semicolon released their debut EP 'teach yourself to think', which received solid airplay across the nation on various radio stations including Nova, Triple M, 4ZZZ, RRR and even found a place on Mojo in America. The video film clip of the single from the EP received rotation on Rage, MTV and Channel [V]. The success of the EP saw semicolon hit the road on their first tour through QLD and Northern NSW. Later in the year, their Brisbane and Melbourne tour proved that semicolon are one of the most highly regarded independent rock bands around.
       >
@@ -78,6 +78,20 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080824143221id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=50"
         extra: "Archived 2008-08-24"
+      - key: "Mention"
+        value: "The Tremors"
+      - key: "Mention"
+        value: "Genshen"
+      - key: "Mention"
+        value: "The Daybridges"
+      - key: "Mention"
+        value: "Intercooler"
+      - key: "Mention"
+        value: "The Daisycutters"
+      - key: "Mention"
+        value: "Shifter"
+      - key: "Mention"
+        value: "Turnpike"
   - name: "Heartsucker [EP]"
     properties:
       - key: "Band"

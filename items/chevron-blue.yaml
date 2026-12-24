@@ -5,7 +5,7 @@ items:
 
       > Somewhere between Thomas Newman and Ben Fold’s Five lies ChevronBlue, a band consistent in creating magical musical moments with melodic intensity and passionate performances.
       >
-      > Having played with such acts as The Resin Dogs, Girls Germs, Brindle and Polyvinyl (to name but a few) ChevronBlue seldom fail to reach the virgin punter, constantly building on the already firm foundations of a sizeable fan base, lured by their timeless tunes of instant punch and lasting appeal.
+      > Having played with such acts as The [[Resin Dogs]], Girls Germs, [[Brindle]] and [[Polyvinyl]] (to name but a few) ChevronBlue seldom fail to reach the virgin punter, constantly building on the already firm foundations of a sizeable fan base, lured by their timeless tunes of instant punch and lasting appeal.
       >
       > After much buzz and anticipation, ChevronBlue are set to release their long overdue debut double A-side Fall / Mr Genius. With several unofficial demo’s already completed, ChevronBlue has opted not to rush its beloved music, patiently crafting an impressive catalogue of tunes, each existing within its own unique space. Their debut release includes four songs from the repertoire, ranging from the aching ballad beauty of Fall to the cheeky poignant pop-smarts of Mr Genius.
       >
@@ -56,3 +56,13 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923070448id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=70"
         extra: "Archived 2009-09-23"
+      - key: "Mention"
+        value: "Resin Dogs"
+      - key: "Mention"
+        value: "Brindle"
+      - key: "Mention"
+        value: "Polyvinyl"
+  - name: "The Marlows"
+    properties:
+      - key: "Mention"
+        value: "Chevron Blue"

@@ -9,7 +9,7 @@ items:
       >
       > The band’s debut album, a full length project entitled The View from Here, was released throught Reverberation in 2006 and sees the culmination of a long period of work from the East Coast trio in an unusual (and VISA chewing) departure from the standard EP for a first independent release.
       >
-      > The band, consisting of Damon Fealy (guitars/vocals), Lincoln Retallack (bass/vocals) and Michael Grabbe (drums/vocals) are sometimes joined by long time friend and Shifter keyboard player Ned Walker (keys/vocals) for a dose of happy Wurlitzer and soothing hobbit humour.
+      > The band, consisting of Damon Fealy (guitars/vocals), Lincoln Retallack (bass/vocals) and Michael Grabbe (drums/vocals) are sometimes joined by long time friend and [[Shifter]] keyboard player Ned Walker (keys/vocals) for a dose of happy Wurlitzer and soothing hobbit humour.
       >
       > The Music
       >
@@ -77,3 +77,5 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919080235id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=414"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Shifter"

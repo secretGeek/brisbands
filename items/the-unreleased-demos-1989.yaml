@@ -1,6 +1,6 @@
 items:
   - name: "The Unreleased Demos: 1989"
-    extra: "BMG catalogue credit: Purple Avengers"
+    extra: "BMG catalogue credit: [[Purple Avengers]]"
     properties:
       - key: "Category"
         value: "Release"

@@ -11,7 +11,7 @@ items:
       >
       > During 1998, Shugafix produced two theatrical performances - ‘Fingerpainting’ and ‘Blender’ (both staged at La Boite Theatre) as well as performing in a more conventional band format with The Necks, Cat Power, Fourplay, Iota and Tulipan.
       >
-      > 1999 saw the band continue performing and a line-up expansion, now including guitarist David Megarrity (Friends Of The Iguana, The Goodbye Notes, The Daveylamps) and another ex-ISIS face, drummer James Lees.
+      > 1999 saw the band continue performing and a line-up expansion, now including guitarist David Megarrity (Friends Of The Iguana, [[The Goodbye Notes]], The Daveylamps) and another ex-ISIS face, drummer James Lees.
       >
       > For much of 2000, the project was on hiatus so Brett, Lucinda and James could focus on the ISIS shows for 4ZZZ’s 25th Birthday, however Brett & Lucinda did find time to produce ‘Windows’, a multi-media installation in the Brisbane Powerhouse for the 2000 Gay & Lesbian Pride Festival.
       >
@@ -97,6 +97,8 @@ items:
       - key: "Attachment-photo-credit"
         value: "Sean Young"
         extra: "silversircus2008_01_small.jpg"
+      - key: "Mention"
+        value: "The Goodbye Notes"
   - name: "4ZZZ Hot 100 2012"
     properties:
       - key: "Chart-Band"

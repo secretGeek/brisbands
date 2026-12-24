@@ -13,7 +13,7 @@ items:
       >
       > Hunnicut are a band that “tell it how it is”, both in life, as well as in their music. Songs like Women in the City and RTA speak of experiences the band has had and that most punters will relate to. None of this ‘where has all the love gone’ here. Each song was once an experience be it positive or negative but now it has been now turned into an in your face “sex rock” tune for others to enjoy, cringe and laugh about. Essentially Hunnicut look at the self-effacing irony of their lives and then proceed to tell the punters all about it. This is why the Hunnicut sound makes you feel alive.
       >
-      > On the circuit Hunnicut has shared the stage along side bands like The Waifs, Alex Lloyd, George and The John Butler Trio as well as many other International Brisvegas stars like Shifter, Hudson Lowboy and The Daybridges. Hunnicut are proud of their Australian and Brisbane heritage and will continue to support and promote local talent until they are too famous to care!!!
+      > On the circuit Hunnicut has shared the stage along side bands like The Waifs, Alex Lloyd, [[George]] and The John Butler Trio as well as many other International Brisvegas stars like [[Shifter]], Hudson Lowboy and [[The Daybridges]]. Hunnicut are proud of their Australian and Brisbane heritage and will continue to support and promote local talent until they are too famous to care!!!
 
       [Biography from Brispop](https://web.archive.org/web/20090919033039id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=134)
     properties:
@@ -61,3 +61,9 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919033039id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=134"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "George"
+      - key: "Mention"
+        value: "Shifter"
+      - key: "Mention"
+        value: "The Daybridges"

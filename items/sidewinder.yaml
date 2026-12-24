@@ -64,6 +64,10 @@ items:
       - key: "Band"
         value: "Sidewinder"
         extra: "Stage 1, scheduled 12:05 pm"
+  - name: "Dumpster"
+    properties:
+      - key: "Mention"
+        value: "Sidewinder"
   - name: "Falls Festival 1996"
     properties:
       - key: "Played"

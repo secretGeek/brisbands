@@ -5,7 +5,7 @@ items:
 
       > Ecliptic are a Brissie band who have just finished their debut, self-titled album. To listen to mp3 snippets, go to http://www.ecliptic.com.au or http://www.myspace.com/ecliptictunes
       >
-      > Most of the drums, bass, acoustic guitar and piano was recorded at Daniel Jones’ (Savage Garden) Raby Bay studio. Everything else was recorded locally. In fact, just about everything to do with the album was done locally - the painting is by Nick Johnson, a local artist, the album was mixed by local engineer Geoff McGahan, and mastered by local mastering engineer Dave Neil. The choir on Gospel Song is made up of Brisbane’s finest singers.
+      > Most of the drums, bass, acoustic guitar and piano was recorded at Daniel Jones’ ([[Savage Garden]]) Raby Bay studio. Everything else was recorded locally. In fact, just about everything to do with the album was done locally - the painting is by Nick Johnson, a local artist, the album was mixed by local engineer Geoff McGahan, and mastered by local mastering engineer Dave Neil. The choir on Gospel Song is made up of Brisbane’s finest singers.
 
       [Biography from Brispop](https://web.archive.org/web/20080810055002id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=713)
     properties:
@@ -52,3 +52,5 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080824123855id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=713"
         extra: "Archived 2008-08-24"
+      - key: "Mention"
+        value: "Savage Garden"

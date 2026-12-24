@@ -13,9 +13,9 @@ items:
       >
       > Retrospect have been busy this year putting the final touches to their latest release Sent/Hayley which is available through MGM. Recorded with Caleb James (rhubarb, leo-nine) this EP shows the potential of this band and has already gained them considerable media attention. Retrospect’s media highlights include Channel V interview and live performance, MMM interviews as well as articles in Blunt Magazine and Street Press.
       >
-      > Retrospect have proved themselves by being selected as the major support for Top Australian acts, including, Killing Heidi, Taxiride, Rhubarb, Invertigo, Sunk LOTO, Pollyanna and Jebediah. The diversity of has allowed them to comfortably suit many different acts and perform in some of Brisbane and Gold Coast’s best venues.
+      > Retrospect have proved themselves by being selected as the major support for Top Australian acts, including, Killing Heidi, Taxiride, [[Rhubarb]], Invertigo, Sunk LOTO, Pollyanna and Jebediah. The diversity of has allowed them to comfortably suit many different acts and perform in some of Brisbane and Gold Coast’s best venues.
       >
-      > August 2001 saw Retrospect compete against over 190 bands to emerge as winners of the QLD Rock Awards, a prestigious rock band competition now running for over thirty years. Bands such as Powderfinger, Regurgitator, Resin Dogs and Rhubarb have all been a part of this huge event.
+      > August 2001 saw Retrospect compete against over 190 bands to emerge as winners of the QLD Rock Awards, a prestigious rock band competition now running for over thirty years. Bands such as [[Powderfinger]], [[Regurgitator]], [[Resin Dogs]] and [[Rhubarb]] have all been a part of this huge event.
       >
       > Retrospect have come a long way for a band of their age. Expect them to be around for a long time to come.
 
@@ -61,3 +61,19 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090916222616id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=69"
         extra: "Archived 2009-09-16"
+      - key: "Mention"
+        value: "Rhubarb"
+      - key: "Mention"
+        value: "Powderfinger"
+      - key: "Mention"
+        value: "Regurgitator"
+      - key: "Mention"
+        value: "Resin Dogs"
+  - name: "Reveler"
+    properties:
+      - key: "Mention"
+        value: "Retrospect"
+  - name: "Seeds of Doubt"
+    properties:
+      - key: "Mention"
+        value: "Retrospect"

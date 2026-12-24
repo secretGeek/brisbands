@@ -11,3 +11,7 @@ items:
         value: "Ant Aggs"
       - key: "Member"
         value: "Jackie Marshal"
+  - name: "Maiden Speech"
+    properties:
+      - key: "Mention"
+        value: "The Tapes"

@@ -1,6 +1,6 @@
 items:
   - name: "Triple Forte"
-    extra: "BMG catalogue credit: Hateman"
+    extra: "BMG catalogue credit: [[Hateman]]"
     properties:
       - key: "Category"
         value: "Release"

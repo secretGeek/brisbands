@@ -17,11 +17,11 @@ items:
       >
       > Currently Kate is performing locally on a regular basis solo and accompanied by her band, the Last Desire.
       >
-      > Kate’s has performed with artists including, Shifter, Young Eleanor, Halfday, Fourth Floor Collapse, Tim Steward, Brindle, Women In Docs, Loveless, Chris Pickering, Polyvinyl, Love Lies Bleeding, Charles Foster Kane.
+      > Kate’s has performed with artists including, [[Shifter]], [[Young Eleanor]], [[Halfday]], Fourth Floor Collapse, [[Tim Steward]], [[Brindle]], [[Women In Docs]], [[Loveless]], [[Chris Pickering]], [[Polyvinyl]], [[Love Lies Bleeding]], [[Charles Foster Kane]].
       >
       > Kate celebrated a sold out EP launch for Don't You Choose Me and has recently been featured on Triple J, 4 ZZZ, and ABC radio.
       >
-      > Her EP, Don't You Choose Me was produced by Nathan Lockwood from Halfday and mastered at 301 Studios in Sydney by Steve Smart. Distributed through MGM, Don't You Choose Me is available in all good record stores.
+      > Her EP, Don't You Choose Me was produced by Nathan Lockwood from [[Halfday]] and mastered at 301 Studios in Sydney by Steve Smart. Distributed through MGM, Don't You Choose Me is available in all good record stores.
 
       [Biography from Brispop](https://web.archive.org/web/20090919032634id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=419)
     properties:
@@ -75,3 +75,25 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919032634id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=419"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Shifter"
+      - key: "Mention"
+        value: "Young Eleanor"
+      - key: "Mention"
+        value: "Halfday"
+      - key: "Mention"
+        value: "Tim Steward"
+      - key: "Mention"
+        value: "Brindle"
+      - key: "Mention"
+        value: "Women In Docs"
+      - key: "Mention"
+        value: "Loveless"
+      - key: "Mention"
+        value: "Chris Pickering"
+      - key: "Mention"
+        value: "Polyvinyl"
+      - key: "Mention"
+        value: "Love Lies Bleeding"
+      - key: "Mention"
+        value: "Charles Foster Kane"

@@ -5,7 +5,7 @@ items:
 
       > "…Then the pure comes into view, the priceless arrives right on cue."
       >
-      > A voice of delicacy and power drives this new Brisbane collaboration. Singer-songwriter Liz Buchanan and producer Phil Slade (Propane) met in the land of theatrical music scores while wearing their other hats (she as actor, he as composer). They joined forces with the very smooth Brian L'Huillier (The Daybridges) and bassman Malcolm Brown (Swing'n Lounge) to delve into some rich, jazz-infused, atmospheric pop soul-searching.
+      > A voice of delicacy and power drives this new Brisbane collaboration. Singer-songwriter Liz Buchanan and producer Phil Slade ([[Propane]]) met in the land of theatrical music scores while wearing their other hats (she as actor, he as composer). They joined forces with the very smooth Brian L'Huillier ([[The Daybridges]]) and bassman Malcolm Brown (Swing'n Lounge) to delve into some rich, jazz-infused, atmospheric pop soul-searching.
       >
       > GLiStENtWiNE blur the boundaries of creative expression. It's not just about being hip and making new friends; it's about the relationship between laptops and vintage keyboards, samples and tube amplifiers, poetry and fashion…and above all, a good song.
       >
@@ -59,3 +59,7 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
+      - key: "Mention"
+        value: "Propane"
+      - key: "Mention"
+        value: "The Daybridges"

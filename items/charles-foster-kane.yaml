@@ -9,7 +9,7 @@ items:
       >
       > Talk to anyone who has seen the band and they’ll draw comparisons to everyone from The Triffids to The Bad Seeds and Bowie. But comparisons aren’t easy when it comes to describing the chemistry between these five players who have no desire to sound like anyone else but Charles Foster Kane.
       >
-      > Over the past few years Charles Foster Kane have graced the stage at the Big Day Out (1999), The Livid Festival (2002) and have performed alongside the likes of The Cruel Sea, George, The Whitlams, The Go Betweens, Speedstar, the Sleepy Jackson, Died Pretty, The Black Eyed Susans and Steve Kilby.
+      > Over the past few years Charles Foster Kane have graced the stage at the Big Day Out (1999), The Livid Festival (2002) and have performed alongside the likes of The Cruel Sea, [[George]], The Whitlams, The Go Betweens, [[Speedstar]], the Sleepy Jackson, Died Pretty, The Black Eyed Susans and Steve Kilby.
       >
       > The result has been a seemingly endless run of packed-out shows in all of Brisbane’s key venues including The Zoo and The Healer, which the band regularly sells out. Charles Foster Kane are also one of the few outfits in the city to be invited to perform regular Friday night residencies at the legendary Ric’s Café. And it’s not just Brisbane that has been drawn into the net. The last 12 months has seen the band launch a string of successful tours taking in everywhere from Byron Bay and Newcastle to Sydney and Melbourne with more touring already on the cards throughout 2003.
       >
@@ -108,15 +108,27 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090925132632id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=19"
         extra: "Archived 2009-09-25"
+      - key: "Mention"
+        value: "George"
+      - key: "Mention"
+        value: "Speedstar"
   - name: "Better Believe [EP]"
     properties:
       - key: "Band"
+        value: "Charles Foster Kane"
+  - name: "Kate Bradley & The Last Desire"
+    properties:
+      - key: "Mention"
         value: "Charles Foster Kane"
   - name: "Livid (2002)"
     properties:
       - key: "Band"
         value: "Charles Foster Kane"
         extra: "Zoo Stage · scheduled 11:50 am"
+  - name: "Love Lies Bleeding"
+    properties:
+      - key: "Mention"
+        value: "Charles Foster Kane"
   - name: "Men and Women [EP]"
     properties:
       - key: "Band"
@@ -128,4 +140,12 @@ items:
   - name: "Northern [EP]"
     properties:
       - key: "Band"
+        value: "Charles Foster Kane"
+  - name: "The 9th Wave"
+    properties:
+      - key: "Mention"
+        value: "Charles Foster Kane"
+  - name: "Tyrone Wright"
+    properties:
+      - key: "Mention"
         value: "Charles Foster Kane"

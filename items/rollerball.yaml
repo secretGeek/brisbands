@@ -110,6 +110,14 @@ items:
       - key: "Band"
         value: "Rollerball"
         extra: "Java Java Stage"
+  - name: "Dangerbird"
+    properties:
+      - key: "Mention"
+        value: "Rollerball"
+  - name: "Giants of Science"
+    properties:
+      - key: "Mention"
+        value: "Rollerball"
   - name: "King Mungi"
     properties:
       - key: "Supported-band"
@@ -122,4 +130,8 @@ items:
   - name: "Livid (2003)"
     properties:
       - key: "Band"
+        value: "Rollerball"
+  - name: "The Jake"
+    properties:
+      - key: "Mention"
         value: "Rollerball"

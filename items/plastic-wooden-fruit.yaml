@@ -7,7 +7,7 @@ items:
       >
       > Currently PWF is giging around Brisbane. Their debut album FULL is being distributed to stores by MGM Distribution (+61 2 9283 8250) and is available at HMV, Butter Beats, Rocking Horse, and Skinny's. It's also available for online purchase through ChaosMusic at www.chaosmusic.com.
       >
-      > Brett Evans (sax) aurally absorbed an eclectic variety of music while hanging out at his uncle's hi-fi shop. Although classically trained he has always strived for innovation, and enjoys experimenting with a unique style of unconventional techniques and sax sounds. Brett has played with the the Andy McDonnel Contraption, Sean Kelly, Weddy Mathews, Queensland Symphony Orchestra and The Terra Australis Saxophone Quartet. Brett has also recorded with Powderfinger, Dana Lines, and Martin Lee.
+      > Brett Evans (sax) aurally absorbed an eclectic variety of music while hanging out at his uncle's hi-fi shop. Although classically trained he has always strived for innovation, and enjoys experimenting with a unique style of unconventional techniques and sax sounds. Brett has played with the the Andy McDonnel Contraption, Sean Kelly, Weddy Mathews, Queensland Symphony Orchestra and The Terra Australis Saxophone Quartet. Brett has also recorded with [[Powderfinger]], Dana Lines, and Martin Lee.
       >
       > James Vincent (aka DJ Returnagain) has been using the turntable as a musical instrument for over 13 years. He offers an original blend of rhythm, melodies, lyrics, dynamic soundscapes, all in combination with effect units. James's other projects include "Operation Googleplex", "7 Step Fetish" and "P.O.S." James's influences include Thelonious Monk, Igor Stravinsky and Hank Williams.
       >
@@ -62,6 +62,8 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923073438id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=148"
         extra: "Archived 2009-09-23"
+      - key: "Mention"
+        value: "Powderfinger"
   - name: "¿Cuánto Vale?"
     properties:
       - key: "Band"

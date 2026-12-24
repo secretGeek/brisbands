@@ -7,7 +7,7 @@ items:
       >
       > In 2004, Andrew Morris let fly his first solo project … an album called Little By Little. It was brimming with songs from all fields of country and rock. Barroom blues mixed with smouldering ballads sitting alongside boot stomping bluegrass.
       >
-      > Determined to make a living out of writing and playing music, but constrained by a very small budget, Morris recorded most of Little By Little using his wits and accepting a little help from friends. By his own admission it was hard work, but it paid off. He sold some records, played some great shows [The Great Escape; Splendour in the Grass] and toured in good company [Tim Rogers, The Mess Hall, Clare Bowditch, Jen Cloher].
+      > Determined to make a living out of writing and playing music, but constrained by a very small budget, Morris recorded most of Little By Little using his wits and accepting a little help from friends. By his own admission it was hard work, but it paid off. He sold some records, played some great shows [The Great Escape; Splendour in the Grass] and toured in good company [Tim Rogers, [[The Mess Hall]], Clare Bowditch, Jen Cloher].
       >
       > It’s now 2006 and Andrew Morris is at it again. He’s about to launch album number two, Valleys, but this time things are a little different. This time, Morris is building on something that he’s already started.
       >
@@ -27,7 +27,7 @@ items:
       >
       > As artist and producer, Morris definitely had a clear vision for his second album, but none of it would have been possible without the engineering help of long-time friend Mark McElligott and the mixing expertise of Magoo.
       >
-      > And if you didn’t know it, you’d swear Morris had hired the best session players this side of Nashville. In actual fact, it’s his loyal band of Brisbane buddies, [guitarist Danny Widdicombe, bassist Chris Brady, keyboardist Scotty Regan and drummer “Father” Dave Gilbert] who are The Dry Bones. Collectively, they got this record cookin’ with a live studio feel.
+      > And if you didn’t know it, you’d swear Morris had hired the best session players this side of Nashville. In actual fact, it’s his loyal band of Brisbane buddies, [guitarist [[Danny Widdicombe]], bassist [[Chris Brady]], keyboardist Scotty Regan and drummer “Father” Dave Gilbert] who are The Dry Bones. Collectively, they got this record cookin’ with a live studio feel.
       >
       > “We did a few days pre-production, just to get that live feel happening and a feel for the arrangements and then just went in and tracked it all in 10 days,” says Morris. “With this record we wanted to keep the songs sounding as raw and live as possible.”
       >
@@ -74,3 +74,45 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923080825id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=400"
         extra: "Archived 2009-09-23"
+      - key: "Mention"
+        value: "The Mess Hall"
+      - key: "Mention"
+        value: "Danny Widdicombe"
+      - key: "Mention"
+        value: "Chris Brady"
+  - name: "Ange Takats"
+    properties:
+      - key: "Mention"
+        value: "Andrew Morris"
+  - name: "Chris Brady"
+    properties:
+      - key: "Mention"
+        value: "Andrew Morris"
+  - name: "Chris Pickering"
+    properties:
+      - key: "Mention"
+        value: "Andrew Morris"
+  - name: "Dangerbird"
+    properties:
+      - key: "Mention"
+        value: "Andrew Morris"
+  - name: "Danny Widdicombe"
+    properties:
+      - key: "Mention"
+        value: "Andrew Morris"
+  - name: "Palladium"
+    properties:
+      - key: "Mention"
+        value: "Andrew Morris"
+  - name: "Son of Sea"
+    properties:
+      - key: "Mention"
+        value: "Andrew Morris"
+  - name: "The Gin Club"
+    properties:
+      - key: "Mention"
+        value: "Andrew Morris"
+  - name: "Tylea"
+    properties:
+      - key: "Mention"
+        value: "Andrew Morris"

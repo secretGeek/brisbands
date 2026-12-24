@@ -9,7 +9,7 @@ items:
       >
       > His songs are a simple blend of Pop, Rock & Jazz and he performs them around Brisbane with or without his Backing Band ‘Friends of His.’
       >
-      > Although only having played sporadically over the last two years, he has already performed alongside such artists as Pete Murray and Candice Alley.
+      > Although only having played sporadically over the last two years, he has already performed alongside such artists as [[Pete Murray]] and Candice Alley.
       >
       > Brad is also as versatile as he is passionate. Being very committed to performing Theatre, Jazz and Classic works he has had International success as a member of the classical singing group “The Ten Tenors,” and on stage he was a “true stand out” (ABC RADIO) as ‘Roger’ in the Brisbane Premiere Production of RENT the musical.
       >
@@ -62,3 +62,5 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080824143846id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=840"
         extra: "Archived 2008-08-24"
+      - key: "Mention"
+        value: "Pete Murray"

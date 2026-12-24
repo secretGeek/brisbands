@@ -7,7 +7,7 @@ items:
       >
       > Aged 26, Brisbane-based singer/songwriter Matthew Hoffman finds himself at the crossroads of a musical journey that has built him up a solid resume over the last five years. Matthew has forged himself into a seasoned performer, proficient with the guitar, comfortable on stage and equally capable of rocking the room with electric power chords or engaging audiences with sincerely emoted vocals and soft acoustic sounds.
       >
-      > Currently performing solo, Matthew is equipped with a vast repertoire of material that includes a wealth of originals and a long list of cover songs that reads like every jukebox you've ever fed a coin into. He flows between genres and styles with ease, belting out Buddy Holly tunes, Beatles numbers or tracks by Crowded House and The Smashing Pumpkins all in the same set without missing a single beat.
+      > Currently performing solo, Matthew is equipped with a vast repertoire of material that includes a wealth of originals and a long list of cover songs that reads like every jukebox you've ever fed a coin into. He flows between genres and styles with ease, belting out Buddy Holly tunes, Beatles numbers or tracks by [[Crowded House]] and The Smashing Pumpkins all in the same set without missing a single beat.
       >
       > News:
       >
@@ -64,3 +64,5 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090925155805id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=699"
         extra: "Archived 2009-09-25"
+      - key: "Mention"
+        value: "Crowded House"

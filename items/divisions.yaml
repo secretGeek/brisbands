@@ -3,7 +3,7 @@ items:
     extra: |-
       ## Biography
 
-      > “The best new band I've seen in ages” -- Kim Benzie, Dead Letter Circus
+      > “The best new band I've seen in ages” -- Kim Benzie, [[Dead Letter Circus]]
       >
       > A trio originating from Brisbane’s northern suburbs, Divisions are embracing of each other's largely diverse musical and cultural influences.
       >
@@ -51,3 +51,5 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923110658id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=710"
         extra: "Archived 2009-09-23"
+      - key: "Mention"
+        value: "Dead Letter Circus"

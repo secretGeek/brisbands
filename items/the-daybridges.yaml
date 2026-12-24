@@ -9,7 +9,7 @@ items:
       >
       > The db's love the blues and they sure as hell love Rock n Roll. The sonic fury of their pscedellic blues-rock infects the very soul of the listner...and converts them.
       >
-      > In the past 6 months The dbs have played with some pretty impressive acts. The Hoodoo Gurus, Spiderbait, The Datsuns, You Am I, The Spazzys, The Cops, just to name a few.
+      > In the past 6 months The dbs have played with some pretty impressive acts. The Hoodoo Gurus, Spiderbait, The Datsuns, [[You Am I]], The Spazzys, The Cops, just to name a few.
       >
       > They have just released one of the hippest rock and roll EPs of the year through Russell Hopkinson's boutique distro label Reverberation. Here's what the industry is saying:
       >
@@ -90,3 +90,21 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090917004727id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=89"
         extra: "Archived 2009-09-17"
+      - key: "Mention"
+        value: "You Am I"
+  - name: "Christy Kilpatrick"
+    properties:
+      - key: "Mention"
+        value: "The Daybridges"
+  - name: "Glistentwine"
+    properties:
+      - key: "Mention"
+        value: "The Daybridges"
+  - name: "Hunnicut"
+    properties:
+      - key: "Mention"
+        value: "The Daybridges"
+  - name: "semicolon"
+    properties:
+      - key: "Mention"
+        value: "The Daybridges"

@@ -3,6 +3,8 @@ items:
     extra: "BMG catalogue credit: The Girlies"
     properties:
       - key: "Category"
+        value: "Release"
+      - key: "Release-type"
         value: "Single"
       - key: "Source-site"
         value: "Brisbane Music Graveyard (Bandcamp)"

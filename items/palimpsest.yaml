@@ -13,3 +13,7 @@ items:
         value: "Matthew Coleman"
       - key: "Member"
         value: "Eugene"
+  - name: "Tyrone Noonan"
+    properties:
+      - key: "Mention"
+        value: "Palimpsest"

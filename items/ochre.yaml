@@ -5,9 +5,9 @@ items:
 
       > Ochre are leading the charge of quality bands emerging from Brisbane and are ready to make an impact with their refreshingly original sound that combines huge slabs of massive riffage, a rhythm section laden with groove and unpredictable momentum, atmospheric keys, samples, thoughtful lyrics and emotive vocals.
       >
-      > This 4 piece band is set to bring a new sound to the international music scene and with a growing reputation Ochre, has established a loyal and continuously growing fan base throughout Australia. Recent headline performances have proved Ochreas one of Brisbane’s favourite live bands and supports with bands such as Sunk Loto, Superheist, Testeagles, You Am I and The Butterfly Effect have opened them up to new horizons and a whole new legion of supporters.
+      > This 4 piece band is set to bring a new sound to the international music scene and with a growing reputation Ochre, has established a loyal and continuously growing fan base throughout Australia. Recent headline performances have proved Ochreas one of Brisbane’s favourite live bands and supports with bands such as Sunk Loto, Superheist, Testeagles, [[You Am I]] and [[The Butterfly Effect]] have opened them up to new horizons and a whole new legion of supporters.
       >
-      > The first EP Awakenings was released in 2001 with great from JJJ, particularly on the single Witness. Their new EP Horizon, recorded with David Leonard (The Butterfly Effect, Devolved) is set for release in September with a national launch tour to follow with Sydney favourites COG. The radio focus track RSI has already started turning heads with its crunching guitars and killer hook.
+      > The first EP Awakenings was released in 2001 with great from JJJ, particularly on the single Witness. Their new EP Horizon, recorded with David Leonard ([[The Butterfly Effect]], Devolved) is set for release in September with a national launch tour to follow with Sydney favourites COG. The radio focus track RSI has already started turning heads with its crunching guitars and killer hook.
       >
       > Ochre has a unique style within their genre. Rather than a new 'take' on what's popular, Ochre have created a new sound through their dedication to original music and to each other. I think that you will agree upon listening, that the chemistry within this band is something to be very excited about.
       >
@@ -62,6 +62,10 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919072002id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=310"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "You Am I"
+      - key: "Mention"
+        value: "The Butterfly Effect"
   - name: "2003-07-05 - Overcranked 3"
     properties:
       - key: "Band"

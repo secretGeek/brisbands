@@ -19,7 +19,7 @@ items:
       >
       > Just ask venues like the The Zoo, The Troubadour, Rics, The Living Room, The Globe, QPAC Theatre, Darling Harbour Stage or The Alley…..they have all experienced the love.
       >
-      > Or you could ask Old Man River, Kate Miller Heidke, Paul Mac, Tyrone Noonan (George), Hot Liquid Sex, Brianna Carpenter, Monique Brumby, Glasshouse, The Gin Club, Grand Atlantic or Tim Steward… they have all shared the stage with these rising stars. Or you could just see and hear for yourself. Go on support emerging Australian music! LOVE WILL REMAIN EP out now through Myspace and live shows
+      > Or you could ask Old Man River, Kate Miller Heidke, Paul Mac, [[Tyrone Noonan]] ([[George]]), [[Hot Liquid Sex]], [[Brianna Carpenter]], Monique Brumby, [[Glasshouse]], [[The Gin Club]], [[Grand Atlantic]] or [[Tim Steward]]… they have all shared the stage with these rising stars. Or you could just see and hear for yourself. Go on support emerging Australian music! LOVE WILL REMAIN EP out now through Myspace and live shows
 
       [Biography from Brispop](https://web.archive.org/web/20080820032817id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=743)
     properties:
@@ -68,3 +68,19 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090921060041id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=743"
         extra: "Archived 2009-09-21"
+      - key: "Mention"
+        value: "Tyrone Noonan"
+      - key: "Mention"
+        value: "George"
+      - key: "Mention"
+        value: "Hot Liquid Sex"
+      - key: "Mention"
+        value: "Brianna Carpenter"
+      - key: "Mention"
+        value: "Glasshouse"
+      - key: "Mention"
+        value: "The Gin Club"
+      - key: "Mention"
+        value: "Grand Atlantic"
+      - key: "Mention"
+        value: "Tim Steward"

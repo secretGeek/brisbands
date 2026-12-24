@@ -5,7 +5,7 @@ items:
 
       > Formed late 1999.
       >
-      > Antibody recorded their first ever five songs with Matt Grey of Leo Nine/Battered Fish fame and named their little project "Dim Reflections". From here, the three piece played many gigs out and around Brisbane venues, such as- The Alley, The Normanby, The Paddo, and several other private venues. Following some very positive feedback, especially in regard to their more latter gigs, Antibody went into hibernation, added a fourth member, and produced a whole new, more "mature" sound. They recorded a very good "cheap and nasty" demo at Headspace, and are now up and gigging once more.
+      > Antibody recorded their first ever five songs with Matt Grey of [[Leo Nine]]/Battered Fish fame and named their little project "Dim Reflections". From here, the three piece played many gigs out and around Brisbane venues, such as- The Alley, The Normanby, The Paddo, and several other private venues. Following some very positive feedback, especially in regard to their more latter gigs, Antibody went into hibernation, added a fourth member, and produced a whole new, more "mature" sound. They recorded a very good "cheap and nasty" demo at Headspace, and are now up and gigging once more.
       >
       > Describing their sound as "power ballads", Antibody opt for a "less means more" motto when putting together their tunes, and enjoy carefully crafting each song.
 
@@ -55,3 +55,5 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090925185155id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=157"
         extra: "Archived 2009-09-25"
+      - key: "Mention"
+        value: "Leo Nine"

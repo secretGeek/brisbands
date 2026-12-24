@@ -11,7 +11,7 @@ items:
       >
       > Only two Brothers ruled over the land at this stage, Brother Lee and Brother Ian. There is little recorded history of this time. The brothers worshipped primitive, yet important gods like Aerosmith & Diesel. Then, as written in ancient lore, a new member wandered into the Holster realm, with the promise of a new sound and direction for the land. It was Brother Conan, a master with the bass. The three brothers combined their strength and it sounded good, until Sister Kerrilee arrived off the high seas.
       >
-      > Travelling a vast distance from a far away land, she brought the exotic styles of the drum. Previously unheard of in Holster, this new sound completed the old Holster, one that was a powerful force of the old era. The land continued to grow, conquering neighbors and expanding rapidly. Time passed as did the gods the land worshipped, from You Am I, Radiohead and Doves, many influences shaped Holster.
+      > Travelling a vast distance from a far away land, she brought the exotic styles of the drum. Previously unheard of in Holster, this new sound completed the old Holster, one that was a powerful force of the old era. The land continued to grow, conquering neighbors and expanding rapidly. Time passed as did the gods the land worshipped, from [[You Am I]], Radiohead and Doves, many influences shaped Holster.
       >
       > Then came a dark time for the realm, the Drumless Age. Sister Kerrilee grew tired of this land and decided to return to her homeland. Holster was left drumless and its neighbors grew stronger, while the land was brought closer and closer to extinction. However there was one last chance to save the once proud Kingdom of Holster, thus the New Testament begins.
       >
@@ -21,7 +21,7 @@ items:
       >
       > He hid away in his castle, mastering the art of drumming, while the outside world passed. In his castle he forged a new drumming style for the Kingdom and returned to his brothers with the art. Holster, with a new sound, return to order and fought off neighbors.
       >
-      > New gods appeared in popular religions. Black Rebel Motorcycle Club, Giants of Science, The Rolling Stones, The Kinks and The Sonics were among the more heavily worshipped. It's popular theory that the Brothers were quite smitten with the Queens of the neighboring land of Stoneage also. Time passed, as did sounds, yet the three rulers weren't satisfied with the direction of the land.
+      > New gods appeared in popular religions. Black Rebel Motorcycle Club, [[Giants of Science]], The Rolling Stones, The Kinks and The Sonics were among the more heavily worshipped. It's popular theory that the Brothers were quite smitten with the Queens of the neighboring land of Stoneage also. Time passed, as did sounds, yet the three rulers weren't satisfied with the direction of the land.
       >
       > It was decided that one of the apprentices should be promoted to Brother status to bring Holster back to the power it once was. Brother Pat was chosen. Apprenticing under many masters, including Brother Lee, Brother Pat moved into the role of second guitarist, the position once held by Brother Ian.
       >
@@ -90,3 +90,7 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
+      - key: "Mention"
+        value: "You Am I"
+      - key: "Mention"
+        value: "Giants of Science"

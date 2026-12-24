@@ -15,7 +15,7 @@ items:
       >
       > In July of 2006, The Kindness launched their debut mini-album Ampersand & Ampersand at The Troubadour. The night was a sold out, french-fueled success and the cd has gone on to make the 4ZZZ top ten.
       >
-      > 2006 until now have seen them support great international and national acts such as Jose Gonzalez, Vashti Bunyan, Something for Kate and Kathleen Edwards, just to name a few. They've also been invited several times to play in Melbourne alongside acts such as Emma Heeney, Man Bites God and Sophie Koh.
+      > 2006 until now have seen them support great international and national acts such as Jose Gonzalez, Vashti Bunyan, [[Something for Kate]] and Kathleen Edwards, just to name a few. They've also been invited several times to play in Melbourne alongside acts such as [[Emma Heeney]], Man Bites God and Sophie Koh.
       >
       > They also impressed many when late last year the band teamed up with 20-piece orchestra/band 'Noosphere' to perform renditions of TKOS songs at the Zoo.
       >
@@ -65,3 +65,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923100609id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=673"
         extra: "Archived 2009-09-23"
+      - key: "Mention"
+        value: "Something for Kate"
+      - key: "Mention"
+        value: "Emma Heeney"

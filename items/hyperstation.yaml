@@ -9,7 +9,7 @@ items:
       >
       > In September 2000, the band changed it's name to Hyperstation, and recorded a demo at Synaptic Studios. This demo, titled "Does It Really Matter?" is available as a cassette.
       >
-      > Hyperstation disbanded in July 2001. Andrew's new project is Parkertron, and Mark & Steven are now in a band called Broken Design.
+      > Hyperstation disbanded in July 2001. Andrew's new project is [[Parkertron]], and Mark & Steven are now in a band called Broken Design.
 
       [Biography from Brispop](https://web.archive.org/web/20090916212015id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=61)
     properties:
@@ -63,3 +63,5 @@ items:
         value: "Brisbane"
       - key: "Member"
         value: "Steve Jarman"
+      - key: "Mention"
+        value: "Parkertron"

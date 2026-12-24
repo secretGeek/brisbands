@@ -7,7 +7,7 @@ items:
       >
       > With his extensive vocal range and percussive guitar playing style, Tyrone has wooed audiences and critics alike in numerous venues in both Brisbane and Melbourne.
       >
-      > Along the way, Tyrone has supported the likes of Grant MacLennan (Go Betweens), Charles Foster Kane, Brindle and Marcello (Toothfaeries).
+      > Along the way, Tyrone has supported the likes of Grant MacLennan (Go Betweens), [[Charles Foster Kane]], [[Brindle]] and Marcello ([[Toothfaeries]]).
       >
       > With his debut E.P almost completed, Tyrone is looking forward to the prospect of returning to the stage with a new understanding of his own music, through working with other musicians in a studio environment.
       >
@@ -46,3 +46,13 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080829121229id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=278"
         extra: "Archived 2008-08-29"
+      - key: "Mention"
+        value: "Charles Foster Kane"
+      - key: "Mention"
+        value: "Brindle"
+      - key: "Mention"
+        value: "Toothfaeries"
+  - name: "The 9th Wave"
+    properties:
+      - key: "Mention"
+        value: "Tyrone Wright"

@@ -26,6 +26,8 @@ items:
       - key: "Attachment"
         value: "fortitude-valley-1.jpg"
         extra: "download failed"
+      - key: "Location-type"
+        value: "Suburb"
   - name: "Adults Today at Ric’s Bar (flyer)"
     properties:
       - key: "Suburb"
@@ -97,6 +99,10 @@ items:
   - name: "Not Telling in the 4ZZZ car park (gig photo)"
     properties:
       - key: "Suburb"
+        value: "Fortitude Valley"
+  - name: "Original live music venues in hyper-commercialised nightlife precincts: exploring how venue owners and managers navigate cultural, commercial and regulatory forces"
+    properties:
+      - key: "Topic"
         value: "Fortitude Valley"
   - name: "People playing pool inside the Empire Hotel (nightlife photo)"
     properties:

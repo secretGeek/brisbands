@@ -27,7 +27,7 @@ items:
       >
       > Meanwhile, Sean's imagination was reeling. A trip to New York in early 2002 reignited his passion for recording and he began writing lists of titles for three distinct albums gestating in his head. The success of Lost and Found hastened their evolution into one, multi-textured reality.
       >
-      > "When I got back, I made an effort to get out there and work with people, to make a record I felt fit together really well, just as an exercise," he says. "I made a point of stepping out of my comfort zone, getting on a bus to Ballarat, calling up people like Katie Noonan (from chart-topping Brisbane band, George), working on interesting possibilities.”
+      > "When I got back, I made an effort to get out there and work with people, to make a record I felt fit together really well, just as an exercise," he says. "I made a point of stepping out of my comfort zone, getting on a bus to Ballarat, calling up people like Katie Noonan (from chart-topping Brisbane band, [[George]]), working on interesting possibilities.”
       >
       > The Ballarat connection, writer/ pianist Robert Parde, had already borne fruit with Lost and Found. He ended up co-writing four more songs, from the fast-lane screamer Bicycle to the wistful On Christmas Day, selected by Rolling Stone for their annual New Sounds CD in January.
       >
@@ -81,6 +81,12 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090916234503id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=214"
         extra: "Archived 2009-09-16"
+      - key: "Mention"
+        value: "George"
+  - name: "Bands and Brisbane Music Culture recollection 20"
+    properties:
+      - key: "Mention"
+        value: "Sean Sennett"
   - name: "The Incredible Strand"
     properties:
       - key: "Member"

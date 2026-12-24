@@ -5,13 +5,13 @@ items:
 
       > Quietly Building an Empire is the second EP from Brisbane four piece The Carousel. The follow up comes just 18 months after their debut but makes the kind of artistic leap that some groups wait ten years for.
       >
-      > The Carousel’s growing love of the recording studio and depth of songwriting is immediately evident. These factors and the band’s rapidly expanding sonic palette are captured perfectly by producer Caleb James (Leo 9, Rhubarb).
+      > The Carousel’s growing love of the recording studio and depth of songwriting is immediately evident. These factors and the band’s rapidly expanding sonic palette are captured perfectly by producer Caleb James (Leo 9, [[Rhubarb]]).
       >
       > Forming late in 1997 they released their debut EP If You’ve Been Waiting… in October 1999 causing a very minor fuss in the local Brisbane music press.
       >
       > One writer enthused, ‘I could imagine [The Carousel’s ‘Driving Song’] playing on a car stereo compilation tape sandwiched between Go-Betweens’ Streets of Your Town and Triffids’ Wide Open Road’. (Rave Magazine, #401 October 20 1999)
       >
-      > The Carousel have continued to generate positive reviews, with Half a Cow naming Quiety Building an Empire as demo of the week, saying that "The Umbra and the Penumbra is the best song we've heard in ages".
+      > The Carousel have continued to generate positive reviews, with Half a [[Cow]] naming Quiety Building an Empire as demo of the week, saying that "The Umbra and the Penumbra is the best song we've heard in ages".
       >
       > The Carousel officially released Quietly Building an Empire with a sold out launch gig at The Healer on Sat 5th May, 2001. The E.P. is distributed in Australia by Pure Pop and in America through Not Lame.
       >
@@ -74,3 +74,11 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080829090924id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=8"
         extra: "Archived 2008-08-29"
+      - key: "Mention"
+        value: "Rhubarb"
+      - key: "Mention"
+        value: "Cow"
+  - name: "Spintop Ashtray"
+    properties:
+      - key: "Mention"
+        value: "The Carousel"

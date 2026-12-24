@@ -65,3 +65,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20071029202852id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=430"
         extra: "Archived 2007-10-29"
+  - name: "The Internalists"
+    properties:
+      - key: "Mention"
+        value: "Charley Horse"

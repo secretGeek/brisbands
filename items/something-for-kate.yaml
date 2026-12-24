@@ -221,3 +221,11 @@ items:
       - key: "Band"
         value: "Something for Kate"
         extra: "Stage 1 · scheduled 4:05 pm"
+  - name: "The Internalists"
+    properties:
+      - key: "Mention"
+        value: "Something for Kate"
+  - name: "The Kindness of Strangers"
+    properties:
+      - key: "Mention"
+        value: "Something for Kate"

@@ -5,7 +5,7 @@ items:
 
       ## Biography
 
-      > With a classic mixture of folk, pop, rock and alt country, Brant Ward, former fronting member of Brisbane melodic rock band Palladium, has for some time been crafting his songs since the split in 2003. Having released his debut solo EP "Sunday Morning Papers"www.myspace.com/branteward in July this year he has now embarked on an exciting new creative journey with the inception of a full length record in the pipeline for release in late 2008. The record is going to be produced by friend Pete Murray who will lend his melodic ear and song craftsmanship and will be recorded somewhere in depths of Byron Bay with his new band.
+      > With a classic mixture of folk, pop, rock and alt country, Brant Ward, former fronting member of Brisbane melodic rock band [[Palladium]], has for some time been crafting his songs since the split in 2003. Having released his debut solo EP "Sunday Morning Papers"www.myspace.com/branteward in July this year he has now embarked on an exciting new creative journey with the inception of a full length record in the pipeline for release in late 2008. The record is going to be produced by friend [[Pete Murray]] who will lend his melodic ear and song craftsmanship and will be recorded somewhere in depths of Byron Bay with his new band.
       >
       > Blending his infectious melodies and rich harmonies with minimal accompaniment, Brant rekindles his passion for writing and recording once again and the result is a heady mix of new songs that draw heavily on new found groove, his disappointments in people, the environment, relationships with friends and becoming a father. "I’ve always felt that my grass roots belonged to the acoustic guitar and now I’m just loving the creative freedom and enjoying writing songs for myself. I’m having fun with my music and I just want to play as many shows as I can and write better and better songs"
 
@@ -41,3 +41,11 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090925164254id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=916"
         extra: "Archived 2009-09-25"
+      - key: "Mention"
+        value: "Palladium"
+      - key: "Mention"
+        value: "Pete Murray"
+  - name: "Palladium"
+    properties:
+      - key: "Mention"
+        value: "Brant Ward"

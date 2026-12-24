@@ -9,7 +9,7 @@ items:
       >
       > Screamfeeder are a 3 piece noisy pop / indie rock band from Brisbane Australia. Lovers of loud and beautiful music since the day they were each conceived, they have been compared to all the greats; Husker Du, The Jam, GBV and The Who. Comparisons aside they rock in their own unique / sublime / chaotic way. Contradictions and dualities abound within Screamfeeder, and therein lies their beauty.
       >
-      > Screamfeeder have been around since 1991. We formed out of the remain's of Tim's old band The Madmen when he moved them to Brisbane in 1990 and met Kellie. Soon enough she was in the band. We remained the same until 1995 when drummer Dean Shwereb replaced Tony Blades. In 2000 we have began playing with an extra live guitarist, first up was Mike Squire, then Darek Mudge. As of late 2004 we are back to our "classic" 3 piece line up.
+      > Screamfeeder have been around since 1991. We formed out of the remain's of Tim's old band [[The Madmen]] when he moved them to Brisbane in 1990 and met Kellie. Soon enough she was in the band. We remained the same until 1995 when drummer Dean Shwereb replaced Tony Blades. In 2000 we have began playing with an extra live guitarist, first up was Mike Squire, then Darek Mudge. As of late 2004 we are back to our "classic" 3 piece line up.
       >
       > We live in Brisbane, Australia and have released 8 albums. Here's the official guff on our latest album:
       >
@@ -196,6 +196,8 @@ items:
       - key: "SoundCloud-url"
         value: "https://soundcloud.com/screamfeeder"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/642a8b62-0290-46d5-ba20-db62cdcedf33 (matched: Brisbane/Queensland area; shared member darek mudge, kellie lloyd, tim steward)"
+      - key: "Mention"
+        value: "The Madmen"
   - name: "4ZZZ Hot 100 1992"
     properties:
       - key: "Chart-Band"
@@ -369,6 +371,14 @@ items:
     properties:
       - key: "Band"
         value: "Screamfeeder"
+  - name: "Dumpster"
+    properties:
+      - key: "Mention"
+        value: "Screamfeeder"
+  - name: "Elroy"
+    properties:
+      - key: "Mention"
+        value: "Screamfeeder"
   - name: "Falls Festival 1998"
     properties:
       - key: "Played"
@@ -412,6 +422,14 @@ items:
       - key: "Band"
         value: "Screamfeeder"
         extra: "Zoo Stage · scheduled 6:40 pm"
+  - name: "Love Lies Bleeding"
+    properties:
+      - key: "Mention"
+        value: "Screamfeeder"
+  - name: "Parkertron"
+    properties:
+      - key: "Mention"
+        value: "Screamfeeder"
   - name: "Patterns Form (Screamfeeder album)"
     properties:
       - key: "Band"
@@ -424,6 +442,10 @@ items:
     properties:
       - key: "Band"
         value: "Screamfeeder"
+  - name: "Rival Flight"
+    properties:
+      - key: "Mention"
+        value: "Screamfeeder"
   - name: "Roshambo at The Rev on Easter Saturday (flyer)"
     properties:
       - key: "Band"
@@ -431,6 +453,10 @@ items:
   - name: "Screamfeeder at The Hi-Fi (2011-02-06)"
     properties:
       - key: "Band"
+        value: "Screamfeeder"
+  - name: "Special Branch"
+    properties:
+      - key: "Mention"
         value: "Screamfeeder"
   - name: "Swots (Screamfeeder album)"
     properties:
@@ -444,6 +470,14 @@ items:
     properties:
       - key: "Band"
         value: "Screamfeeder"
+  - name: "The Jake"
+    properties:
+      - key: "Mention"
+        value: "Screamfeeder"
+  - name: "The Whats"
+    properties:
+      - key: "Mention"
+        value: "Screamfeeder"
   - name: "Tim & Kellie at Sunlit Sounds 2021 (Screamfeeder album)"
     properties:
       - key: "Band"
@@ -451,6 +485,22 @@ items:
   - name: "Tim at Tym's (Screamfeeder album)"
     properties:
       - key: "Band"
+        value: "Screamfeeder"
+  - name: "Tim Steward"
+    properties:
+      - key: "Mention"
+        value: "Screamfeeder"
+  - name: "Tuffnel"
+    properties:
+      - key: "Mention"
+        value: "Screamfeeder"
+  - name: "Vegas Kings"
+    properties:
+      - key: "Mention"
+        value: "Screamfeeder"
+  - name: "Weezal"
+    properties:
+      - key: "Mention"
         value: "Screamfeeder"
   - name: "Wrote You Off / Stopless (Screamfeeder single)"
     properties:

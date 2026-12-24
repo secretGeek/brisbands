@@ -9,11 +9,11 @@ items:
       >
       > Introduced through mutual friends, Love Lies Bleeding came together around the song writing talent of Simon Mogridge, who brings to the music enigmatic and emotionally charged lyrics.
       >
-      > Love Lies Bleeding have made their mark in Brisbane’s foremost original venues and have supported the likes of The Sleepy Jackson, Noogie, Charles Foster Kane, Shutterspeed, Dave Graney, and many other quality local acts.
+      > Love Lies Bleeding have made their mark in Brisbane’s foremost original venues and have supported the likes of The Sleepy Jackson, Noogie, [[Charles Foster Kane]], [[Shutterspeed]], Dave Graney, and many other quality local acts.
       >
       > Last year LLB signed a partnership deal with the Psi-fi Label, and have just completed their debut EP Holding Air.
       >
-      > "The Psi-fi Label has worked with the likes of Palladium, Screamfeeder, The Go-Betweens and Powderfinger and everyone at Psi-fi Studios and Psi-fi Records feels privileged to be helping bring LLB’s music to the people," said Chris Neehause of the Psi-fi Label.
+      > "The Psi-fi Label has worked with the likes of [[Palladium]], [[Screamfeeder]], [[The Go-Betweens]] and [[Powderfinger]] and everyone at Psi-fi Studios and Psi-fi Records feels privileged to be helping bring LLB’s music to the people," said Chris Neehause of the Psi-fi Label.
       >
       > "Rarely have I seen such a warm response for a lesser-known act. They appeal to such a wide cross-section of people…they really move people," says Neehause. "I figure if LLB can't make you feel good then you probably don't want to."
       >
@@ -77,3 +77,23 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090917003952id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=72"
         extra: "Archived 2009-09-17"
+      - key: "Mention"
+        value: "Charles Foster Kane"
+      - key: "Mention"
+        value: "Shutterspeed"
+      - key: "Mention"
+        value: "Palladium"
+      - key: "Mention"
+        value: "Screamfeeder"
+      - key: "Mention"
+        value: "The Go-Betweens"
+      - key: "Mention"
+        value: "Powderfinger"
+  - name: "Kate Bradley & The Last Desire"
+    properties:
+      - key: "Mention"
+        value: "Love Lies Bleeding"
+  - name: "MoonJuice"
+    properties:
+      - key: "Mention"
+        value: "Love Lies Bleeding"

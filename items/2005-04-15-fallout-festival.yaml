@@ -1,6 +1,6 @@
 items:
   - name: "2005-04-15 - Fallout Festival"
-    extra: "The Fallout Festival @ Logan Entertainment Centre - featuring: Butterfingers, King Mungi, Daniel Miller, Broken Shanty, Apathy, Lynchmada, Violent Soho, Irix, The 8th Colour, Clinic, Robby Balboa, Reveler, Pacesetter + more. Free and all sges.  2pm-9pm."
+    extra: "The Fallout Festival @ Logan Entertainment Centre - featuring: [[Butterfingers]], [[King Mungi]], Daniel Miller, Broken Shanty, Apathy, Lynchmada, [[Violent Soho]], Irix, The 8th Colour, Clinic, Robby Balboa, [[Reveler]], Pacesetter + more. Free and all sges.  2pm-9pm."
     properties:
       - key: "Category"
         value: "Festival"

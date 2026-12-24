@@ -134,6 +134,10 @@ items:
     properties:
       - key: "Band"
         value: "Butterfingers"
+  - name: "Intercooler"
+    properties:
+      - key: "Mention"
+        value: "Butterfingers"
   - name: "Livid (2002)"
     properties:
       - key: "Band"

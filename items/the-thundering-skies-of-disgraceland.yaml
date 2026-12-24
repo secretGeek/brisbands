@@ -1,6 +1,6 @@
 items:
   - name: "The Thundering Skies Of Disgraceland"
-    extra: "BMG catalogue credit: Disgraceland"
+    extra: "BMG catalogue credit: [[Disgraceland]]"
     properties:
       - key: "Category"
         value: "Release"

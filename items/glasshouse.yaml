@@ -71,3 +71,7 @@ items:
     properties:
       - key: "Band"
         value: "Glasshouse"
+  - name: "Kristy London & The Other Halves"
+    properties:
+      - key: "Mention"
+        value: "Glasshouse"

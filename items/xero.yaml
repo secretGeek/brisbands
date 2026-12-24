@@ -106,3 +106,7 @@ items:
     properties:
       - key: "Band"
         value: "Xero"
+  - name: "The Pits recollection 62"
+    properties:
+      - key: "Mention"
+        value: "Xero"

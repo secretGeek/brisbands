@@ -291,6 +291,10 @@ items:
       - key: "Played"
         value: "The Grates"
         extra: "Source: https://en.wikipedia.org/wiki/Falls_Festival"
+  - name: "Special Branch"
+    properties:
+      - key: "Mention"
+        value: "The Grates"
   - name: "The Grates at The Arena (2008-10-03)"
     properties:
       - key: "Band"

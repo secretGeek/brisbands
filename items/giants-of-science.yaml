@@ -33,7 +33,7 @@ items:
       >
       > Bullshit, Drinking
       >
-      > The Cliants regime of death threats and intimidation tactics has found their live following growing steadily, and shows with Rollerball, Thumlock, Musclecar, Mustang, Strutter, The Boat Show and The Onyas (nearly). They also have support spots coming up with Supersheist and the legendary Hard-Ons.
+      > The Cliants regime of death threats and intimidation tactics has found their live following growing steadily, and shows with [[Rollerball]], Thumlock, Musclecar, Mustang, [[Strutter]], The Boat Show and [[The Onyas]] (nearly). They also have support spots coming up with Supersheist and the legendary Hard-Ons.
       >
       > As
 
@@ -147,6 +147,12 @@ items:
       - key: "Website"
         value: "http://www.myspace.com/giantsofscienceaustralia"
         extra: "Source: Wikidata https://www.wikidata.org/wiki/Q5558539"
+      - key: "Mention"
+        value: "Rollerball"
+      - key: "Mention"
+        value: "Strutter"
+      - key: "Mention"
+        value: "The Onyas"
   - name: "2003-07-05 - Overcranked 3"
     properties:
       - key: "Band"
@@ -230,6 +236,14 @@ items:
   - name: "Giants of Science at The Troubadour (2009-04-17)"
     properties:
       - key: "Band"
+        value: "Giants of Science"
+  - name: "Holster"
+    properties:
+      - key: "Mention"
+        value: "Giants of Science"
+  - name: "Kristy Apps"
+    properties:
+      - key: "Mention"
         value: "Giants of Science"
   - name: "Livid (2001)"
     properties:

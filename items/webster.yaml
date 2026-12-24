@@ -90,3 +90,7 @@ items:
     properties:
       - key: "Band"
         value: "Webster"
+  - name: "Toast"
+    properties:
+      - key: "Mention"
+        value: "Webster"

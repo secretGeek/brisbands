@@ -11,7 +11,7 @@ items:
       >
       > The flair, the charm and the magnificent music that have characterised these performances have left ever-growing audiences dazzled.
       >
-      > Capital have shared stages with The Zebras, The Bell-Divers, Trust Past Lovers, Ambitious Lovers, Shakes, The Rocketsmiths, Wind & Brackets, Bright Yellow, The MadHappies, The Whistlestops and Rialto Decibel Choir, among others.
+      > Capital have shared stages with [[The Zebras]], The Bell-Divers, Trust Past Lovers, Ambitious Lovers, Shakes, [[The Rocketsmiths]], Wind & Brackets, Bright Yellow, The MadHappies, The Whistlestops and Rialto Decibel Choir, among others.
       >
       > “…the type of gentlemanly refinement that would make Alex Kapranos and Lloyd Cole blush. They make music that perfectly reflects Brisbane’s playful pop-soul. The band name evokes the mercurial, level-headed sensibility of their music - a fusion of both pop’s commercial awareness and its tender-hearted poetics. Capital make music that is camp, but never kitsch, accessible, but not unchallenging, delightful, but never indulgent.”
       >
@@ -72,8 +72,16 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919035401id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=805"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "The Zebras"
+      - key: "Mention"
+        value: "The Rocketsmiths"
   - name: "4ZZZ Hot 100 2007"
     properties:
       - key: "Chart-Band"
         value: "Capital"
         extra: "77"
+  - name: "The 9th Wave"
+    properties:
+      - key: "Mention"
+        value: "Capital"

@@ -43,3 +43,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919023246id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=647"
         extra: "Archived 2009-09-19"
+  - name: "Chris Brady"
+    properties:
+      - key: "Mention"
+        value: "James Grehan"

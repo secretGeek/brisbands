@@ -1,6 +1,6 @@
 items:
   - name: "Chasing Grasshoppers"
-    extra: "BMG catalogue credit: Doch"
+    extra: "BMG catalogue credit: [[Doch]]"
     properties:
       - key: "Category"
         value: "Release"

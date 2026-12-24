@@ -1,6 +1,6 @@
 items:
   - name: "Monuments"
-    extra: "BMG catalogue credit: Charles Foster Kane"
+    extra: "BMG catalogue credit: [[Charles Foster Kane]]"
     properties:
       - key: "Category"
         value: "Release"

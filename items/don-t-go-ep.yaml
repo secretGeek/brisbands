@@ -1,6 +1,6 @@
 items:
   - name: "Don't Go [EP]"
-    extra: "BMG catalogue credit: Dream Poppies"
+    extra: "BMG catalogue credit: [[Dream Poppies]]"
     properties:
       - key: "Category"
         value: "Release"

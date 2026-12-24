@@ -3,7 +3,7 @@ items:
     extra: "Inner-south suburb associated with alternative culture and live music."
     properties:
       - key: "Category"
-        value: "Suburb"
+        value: "Location"
       - key: "City"
         value: "Brisbane"
       - key: "State"
@@ -21,6 +21,8 @@ items:
       - key: "Attachment"
         value: "west-end-1.jpg"
         extra: "download failed"
+      - key: "Location-type"
+        value: "Suburb"
   - name: "2003-07-05 - Overcranked 3"
     properties:
       - key: "Location"

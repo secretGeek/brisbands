@@ -27,6 +27,10 @@ items:
       - key: "Chart-Band"
         value: "The Rational Academy"
         extra: "80"
+  - name: "Dizzygotheca"
+    properties:
+      - key: "Mention"
+        value: "The Rational Academy"
   - name: "The Rational Academy at Island Ct Lane (2010-06-18)"
     properties:
       - key: "Band"

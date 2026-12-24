@@ -7,9 +7,9 @@ items:
 
       > If the Peachfish had any philosophy, it’s that music can be most powerful when armed with just an acoustic guitar and a voice.
       >
-      > The duo formed some 6 years ago, when vocalist Deb Suckling and guitarist Craig Spann decided they needed an outlet for their songwriting apart from rocking out with their main band, Brindle. Thus The Peachfish was born.
+      > The duo formed some 6 years ago, when vocalist Deb Suckling and guitarist Craig Spann decided they needed an outlet for their songwriting apart from rocking out with their main band, [[Brindle]]. Thus The Peachfish was born.
       >
-      > A little bit country, a little bit folk and a little bit rock/n/roll, the past few years has seen The Peachfish tour across the country and overseas and perform alongside the likes of Pete Murray, Deborah Conway, Bill Chambers, The Bluehouse, Diana Ah Naid, Claire Bowditch and many more.
+      > A little bit country, a little bit folk and a little bit rock/n/roll, the past few years has seen The Peachfish tour across the country and overseas and perform alongside the likes of [[Pete Murray]], Deborah Conway, Bill Chambers, The Bluehouse, Diana Ah Naid, Claire Bowditch and many more.
       >
       > The pair have also perfomed at The Speigeltent ( 2003, 2005), Valley Fiesta (2003, 2004, 2005) and Woodford Folk Festival (2004/2005).
       >
@@ -62,3 +62,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919075515id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=276"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Brindle"
+      - key: "Mention"
+        value: "Pete Murray"

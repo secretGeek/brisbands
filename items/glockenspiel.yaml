@@ -5,7 +5,7 @@ items:
 
       > Described as Beastie Boys crossed with Primus, Glockenspiel feel that the phrase "Oh Yeah Oh Yeah" from their memorable song 'Buttcrack' sums up their vibe. When they perform, they get everyone involved and have a good time.
       >
-      > The Glock is made up of four of Brisbane's best young musicians, and is already receiving attention from Rave, Time Off, Nuwave and Drum Scene magazines. They've done support slots for Steve Vai, Nancy Vandal, Resin Dogs, Frenzal Rhomb and The Screaming Jets.
+      > The Glock is made up of four of Brisbane's best young musicians, and is already receiving attention from Rave, Time Off, Nuwave and Drum Scene magazines. They've done support slots for Steve Vai, Nancy Vandal, [[Resin Dogs]], Frenzal Rhomb and The Screaming Jets.
       >
       > The boys have played just about every original venue in Brisbane, including The Arena, The Zoo, Ric's Bar, The Moon Bar, The Waterloo, Her Majesty's, QUT, Griffith University - plus the Amity Stock festival.
       >
@@ -78,6 +78,8 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090925151341id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=106"
         extra: "Archived 2009-09-25"
+      - key: "Mention"
+        value: "Resin Dogs"
   - name: "Red Cross Live Band Session at Viva2000 (handbill)"
     properties:
       - key: "Band"

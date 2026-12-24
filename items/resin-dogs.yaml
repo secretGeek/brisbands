@@ -83,6 +83,10 @@ items:
     properties:
       - key: "Band"
         value: "Resin Dogs"
+  - name: "AfroDizziAct"
+    properties:
+      - key: "Mention"
+        value: "Resin Dogs"
   - name: "Big Day Out (Adelaide, 2000)"
     properties:
       - key: "Band"
@@ -177,6 +181,10 @@ items:
       - key: "Band"
         value: "Resin Dogs"
         extra: "Boiler Room, scheduled 5:30 pm"
+  - name: "Chevron Blue"
+    properties:
+      - key: "Mention"
+        value: "Resin Dogs"
   - name: "Falls Festival 2000"
     properties:
       - key: "Played"
@@ -187,6 +195,14 @@ items:
       - key: "Played"
         value: "Resin Dogs"
         extra: "Source: https://en.wikipedia.org/wiki/Falls_Festival"
+  - name: "Glockenspiel"
+    properties:
+      - key: "Mention"
+        value: "Resin Dogs"
+  - name: "Gota Cola"
+    properties:
+      - key: "Mention"
+        value: "Resin Dogs"
   - name: "Livid (1997)"
     properties:
       - key: "Band"
@@ -218,8 +234,32 @@ items:
     properties:
       - key: "Band"
         value: "Resin Dogs"
+  - name: "Maiden Speech"
+    properties:
+      - key: "Mention"
+        value: "Resin Dogs"
+  - name: "Pty Ltd"
+    properties:
+      - key: "Mention"
+        value: "Resin Dogs"
+  - name: "Retrospect"
+    properties:
+      - key: "Mention"
+        value: "Resin Dogs"
   - name: "Sunday Stories: Livid Festival (Museum of Brisbane)"
     properties:
       - key: "Band"
         value: "Resin Dogs"
         extra: "1998 festival lineup, mentioned in caption; not pictured"
+  - name: "The Informants"
+    properties:
+      - key: "Mention"
+        value: "Resin Dogs"
+  - name: "The Jake"
+    properties:
+      - key: "Mention"
+        value: "Resin Dogs"
+  - name: "Tuffnel"
+    properties:
+      - key: "Mention"
+        value: "Resin Dogs"

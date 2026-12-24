@@ -5,7 +5,7 @@ items:
 
       > Snatched from the gaping Jaws of a sleeping beast known as Obscurity and ready to ride the airwaves, come the spanking sounds of Luminous Humbug. Previously perched in the picturesque palace of the local Brisbane scene, these boys are ready to hijack the first shuttle and take on the universe, as we know it.
       >
-      > The Nucleus of Luminous Humbug is based around the song writing partnership of bass/vocals Anthony Lay (ex Puzzlehouse) and Guitar/vocals Tim Pearce (ex Batfinks). Steven Bishop is the final member of the trio on drums (ex Powderfinger).
+      > The Nucleus of Luminous Humbug is based around the song writing partnership of bass/vocals Anthony Lay (ex Puzzlehouse) and Guitar/vocals Tim Pearce (ex Batfinks). Steven Bishop is the final member of the trio on drums (ex [[Powderfinger]]).
       >
       > Their mastery of chord structure and Rhythm, coupled together with seamless harmonies ensure that Luminous Humbug are heading down the most righteous sonic path.
       >
@@ -59,3 +59,5 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080824141731id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=118"
         extra: "Archived 2008-08-24"
+      - key: "Mention"
+        value: "Powderfinger"

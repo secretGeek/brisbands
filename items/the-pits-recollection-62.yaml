@@ -9,7 +9,7 @@ items:
 
       I don't know exactly what the point of the sundays was, a chance for a bit of a sly grog at the uni? Can't remember if the club was operating then. I certainly wasn't over 18!
 
-      Since the cement box was right next door to 4ZZZ, a lot of live to airs were also done there. One I remember and taped was Xero's live to air in 1982...but that's another story...
+      Since the cement box was right next door to 4ZZZ, a lot of live to airs were also done there. One I remember and taped was [[Xero]]'s live to air in 1982...but that's another story...
       peterpit
     properties:
       - key: "Category"
@@ -34,3 +34,5 @@ items:
         value: "http://web.revolutionrock.com.au"
       - key: "Source-url"
         value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=62"
+      - key: "Mention"
+        value: "Xero"

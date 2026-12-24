@@ -19,7 +19,7 @@ items:
       >
       > Somewhere amongst all this activity, the boys managed to release their EP Dance Of A Thousand Promises - also a hit, spending 41 weeks in the top 20 of the Australian Independent Charts. And Intercooler doesn't appear to be slowing down anytime soon.
       >
-      > 2006 saw the boys play the Big Day Out again, and lock themselves away in the studio to record their second album. Produced with Magoo (Midnight Oil, Regurgitator, Butterfingers), the album flaunts the evolution of Intercooler over the past five years. The band's signature pop/rock sound is still there, but teamed now with elements of electronica, beats, mature harmonies and melody - it's an album that proudly crosses boundaries, a courageous body of work that's both daring and sincere.
+      > 2006 saw the boys play the Big Day Out again, and lock themselves away in the studio to record their second album. Produced with Magoo (Midnight Oil, [[Regurgitator]], [[Butterfingers]]), the album flaunts the evolution of Intercooler over the past five years. The band's signature pop/rock sound is still there, but teamed now with elements of electronica, beats, mature harmonies and melody - it's an album that proudly crosses boundaries, a courageous body of work that's both daring and sincere.
       >
       > Intercooler's sophomore album entitled Forever Or Whatever will be released in Australia on Plus One Records/Shock in February 2007.
 
@@ -163,6 +163,10 @@ items:
       - key: "Archive-url"
         value: "https://web.archive.org/web/20230607025837/http://www.intercoolermusic.com/"
         extra: "Snapshot 2023-06-07 of http://www.intercoolermusic.com/ (site now: moved to autark-net.org); Source: Wayback Machine"
+      - key: "Mention"
+        value: "Regurgitator"
+      - key: "Mention"
+        value: "Butterfingers"
   - name: "2003-03-29 - King Mungi - The Edinburgh Castle Hotel"
     properties:
       - key: "Band"
@@ -195,7 +199,23 @@ items:
       - key: "Band"
         value: "Intercooler"
         extra: "Local Stage, scheduled 6:00 pm"
+  - name: "BlackMustang"
+    properties:
+      - key: "Mention"
+        value: "Intercooler"
+  - name: "Elroy"
+    properties:
+      - key: "Mention"
+        value: "Intercooler"
   - name: "Livid (2003)"
     properties:
       - key: "Band"
+        value: "Intercooler"
+  - name: "Mary Trembles"
+    properties:
+      - key: "Mention"
+        value: "Intercooler"
+  - name: "semicolon"
+    properties:
+      - key: "Mention"
         value: "Intercooler"

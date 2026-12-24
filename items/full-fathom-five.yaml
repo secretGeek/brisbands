@@ -173,3 +173,7 @@ items:
     properties:
       - key: "Band"
         value: "Full Fathom Five"
+  - name: "Rival Flight"
+    properties:
+      - key: "Mention"
+        value: "Full Fathom Five"

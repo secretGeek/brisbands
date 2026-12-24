@@ -15,7 +15,7 @@ items:
       >
       > The singles, Goddamn and It’s Alright, both gained rotation on national radio through JJJ and played regularly on stations such as 4ZZZ in Brisbane, 3PBS and RRR in Melbourne and Sydney’s Fbi Radio. Vegas Kings inclusion in the Black Market Music’ Young Riders Compilation has seen the song Ain’t Got No Soul played on radio around Australia and overseas.
       >
-      > The band has completed numerous tours from Brisbane through to Melbourne with a relentless gigging and festival schedule helping to spread the Vegas Kings sound to audiences throughout Australia. Vegas Kings’ appearance at the 2003 East Coast Blues & Roots Festival in Byron Bay and supporting bands such as Bob Log III (USA), G Love & Special Sauce (USA), Slick 57 (USA), The Mess Hall, Screamfeeder, The Tremors and Sixfthick have helped cement the band a growing interest from punters and industry alike.
+      > The band has completed numerous tours from Brisbane through to Melbourne with a relentless gigging and festival schedule helping to spread the Vegas Kings sound to audiences throughout Australia. Vegas Kings’ appearance at the 2003 East Coast Blues & Roots Festival in Byron Bay and supporting bands such as Bob Log III (USA), G Love & Special Sauce (USA), Slick 57 (USA), [[The Mess Hall]], [[Screamfeeder]], [[The Tremors]] and Sixfthick have helped cement the band a growing interest from punters and industry alike.
 
       [Biography from Brispop](https://web.archive.org/web/20080724034501id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=240)
     properties:
@@ -85,6 +85,12 @@ items:
         value: "Angus Chapman"
       - key: "Member"
         value: "Michelle Wilson"
+      - key: "Mention"
+        value: "The Mess Hall"
+      - key: "Mention"
+        value: "Screamfeeder"
+      - key: "Mention"
+        value: "The Tremors"
   - name: "4ZZZ Hot 100 2004"
     properties:
       - key: "Chart-Band"
@@ -123,6 +129,10 @@ items:
       - key: "Band"
         value: "Vegas Kings"
         extra: "Green Stage, scheduled 12:00 pm"
+  - name: "The Strange Things"
+    properties:
+      - key: "Mention"
+        value: "Vegas Kings"
   - name: "Vegas Kings at The Hi-Fi (2009-10-10)"
     properties:
       - key: "Band"

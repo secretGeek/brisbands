@@ -1,6 +1,6 @@
 items:
   - name: "Spirit Level [EP]"
-    extra: "BMG catalogue credit: Zephyr Timbre"
+    extra: "BMG catalogue credit: [[Zephyr Timbre]]"
     properties:
       - key: "Category"
         value: "Release"

@@ -15,9 +15,9 @@ items:
       >
       > Spearheaded by the tracks Sayonara and Just Like Eve and Adam, the EP quickly received airplay on community and commercial radio throughout Australia, Britain and the United States as well as the Australian Triple J network.
       >
-      > Additional highlights from The Jake’s career to date include: - Festivals including Woodford Folk Festival (with George, John Butler Trio, Alex Lloyd) and Hoogie Fest (with Motor Ace, David McCormack and The Polaroids, Tripod and The Porkers) - Supporting acts such as Screamfeeder, Rhubarb, Rollerball, The Bedroom Philosopher and You Am I. - Contributions to several short films and the "Moneyshot" feature film soundtrack - Performances at venues throughout Australia, Britain and the Netherlands including The Basement (Sydney), The Esplanade Hotel (Melbourne), The Arena (Brisbane), The Great Northern Hotel (Byron Bay), The Star and Garter (Manchester), Night and Day (Manchester) and De Rokerij (Amsterdam)
+      > Additional highlights from The Jake’s career to date include: - Festivals including Woodford Folk Festival (with [[George]], John Butler Trio, Alex Lloyd) and Hoogie Fest (with Motor Ace, David McCormack and The Polaroids, Tripod and The Porkers) - Supporting acts such as [[Screamfeeder]], [[Rhubarb]], [[Rollerball]], The Bedroom Philosopher and [[You Am I]]. - Contributions to several short films and the "Moneyshot" feature film soundtrack - Performances at venues throughout Australia, Britain and the Netherlands including The Basement (Sydney), The Esplanade Hotel (Melbourne), The Arena (Brisbane), The Great Northern Hotel (Byron Bay), The Star and Garter (Manchester), Night and Day (Manchester) and De Rokerij (Amsterdam)
       >
-      > Following four years of relentless gigging, the band settled back into the studio to work on their third release. Collaborating with acclaimed producer, Jeff Lovejoy (Regurgitator, Powderfinger, The Cruel Sea, Resin Dogs), the EP entitled More to Life, sees The Jake branching off in even more novel directions, while still maintaining their distinctive sound.
+      > Following four years of relentless gigging, the band settled back into the studio to work on their third release. Collaborating with acclaimed producer, Jeff Lovejoy ([[Regurgitator]], [[Powderfinger]], The Cruel Sea, [[Resin Dogs]]), the EP entitled More to Life, sees The Jake branching off in even more novel directions, while still maintaining their distinctive sound.
       >
       > In the few weeks since it’s release, tracks from More to Life have been aired on Triple J, Rage and community radio stations throughout Australia. More to Life is available nationally through Creative Vibes.
 
@@ -69,3 +69,19 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919053401id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=706"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "George"
+      - key: "Mention"
+        value: "Screamfeeder"
+      - key: "Mention"
+        value: "Rhubarb"
+      - key: "Mention"
+        value: "Rollerball"
+      - key: "Mention"
+        value: "You Am I"
+      - key: "Mention"
+        value: "Regurgitator"
+      - key: "Mention"
+        value: "Powderfinger"
+      - key: "Mention"
+        value: "Resin Dogs"

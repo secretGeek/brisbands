@@ -1,6 +1,6 @@
 items:
   - name: "2003-04-05 - King Mungi - Shark Bar"
-    extra: "King Mungi @ The Shark Bar, Miami"
+    extra: "[[King Mungi]] @ The Shark Bar, [[Miami]]"
     properties:
       - key: "Category"
         value: "Gig"

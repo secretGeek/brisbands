@@ -40,3 +40,7 @@ items:
     properties:
       - key: "Band"
         value: "Standing 8 Counts"
+  - name: "Tuffnel"
+    properties:
+      - key: "Mention"
+        value: "Standing 8 Counts"

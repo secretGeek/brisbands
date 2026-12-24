@@ -1,6 +1,6 @@
 items:
   - name: "The Beginning: The Demo Collection"
-    extra: "BMG catalogue credit: Headkase"
+    extra: "BMG catalogue credit: [[Headkase]]"
     properties:
       - key: "Category"
         value: "Release"

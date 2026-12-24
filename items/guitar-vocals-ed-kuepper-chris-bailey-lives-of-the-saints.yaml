@@ -1,6 +1,6 @@
 items:
   - name: "Guitar & Vocals. Ed Kuepper & Chris Bailey: Lives of the Saints"
-    extra: "Forthcoming collection of journalism on The Saints and their principal songwriters."
+    extra: "Forthcoming collection of journalism on [[The Saints]] and their principal songwriters."
     properties:
       - key: "Category"
         value: "Book"

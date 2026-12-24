@@ -5,7 +5,7 @@ items:
 
       > Here’s a quick rundown on how the album came about.
       >
-      > When Powderfinger took a sabbatical in February this year I continued writing and adding to songs that I was putting together from the few months prior.
+      > When [[Powderfinger]] took a sabbatical in February this year I continued writing and adding to songs that I was putting together from the few months prior.
       >
       > There was a bit of a creative burst from March through May, before setting off to record with Tchad Blake, at Real World Studios in the UK. Charming English countryside and a batch of mostly acoustic songs made for great bedfellows during a summery June in Wiltshire. Jerry Marotta (drums), Keith Duffy (bass) and John Bedggood (heaps) all came along for the ride and we had a ball putting the songs together in a very casual way.
       >
@@ -63,12 +63,30 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080823224755id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=587"
         extra: "Archived 2008-08-23"
+      - key: "Mention"
+        value: "Powderfinger"
   - name: "4ZZZ Hot 100 2016"
     properties:
       - key: "Chart-Band"
         value: "Bernard Fanning"
         extra: "86"
+  - name: "Chris Brady"
+    properties:
+      - key: "Mention"
+        value: "Bernard Fanning"
+  - name: "Danny Widdicombe"
+    properties:
+      - key: "Mention"
+        value: "Bernard Fanning"
+  - name: "John Harley Weston"
+    properties:
+      - key: "Mention"
+        value: "Bernard Fanning"
   - name: "Powderfinger"
     properties:
       - key: "Member"
+        value: "Bernard Fanning"
+  - name: "Tylea"
+    properties:
+      - key: "Mention"
         value: "Bernard Fanning"

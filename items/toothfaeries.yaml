@@ -40,6 +40,10 @@ items:
     properties:
       - key: "Band"
         value: "Toothfaeries"
+  - name: "AfroDizziAct"
+    properties:
+      - key: "Mention"
+        value: "Toothfaeries"
   - name: "Livid (1995)"
     properties:
       - key: "Band"
@@ -58,3 +62,11 @@ items:
       - key: "Band"
         value: "Toothfaeries"
         extra: "Stage 2 · scheduled 11:30 am"
+  - name: "The Houseprouds"
+    properties:
+      - key: "Mention"
+        value: "Toothfaeries"
+  - name: "Tyrone Wright"
+    properties:
+      - key: "Mention"
+        value: "Toothfaeries"

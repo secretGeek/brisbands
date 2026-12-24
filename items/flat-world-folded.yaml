@@ -3,9 +3,9 @@ items:
     extra: |-
       ## Biography
 
-      > With Squipplepippy disbanding in early 2003, the itchy feet of some members soon began to kick the tyres on a new project. Flat World Folded takes the best parts of the 'pippy sound but now, thankfully, incorporates a 'voice of restraint' in Ex-Adlerseri guitarist Dave Moorhead.
+      > With [[Squipplepippy]] disbanding in early 2003, the itchy feet of some members soon began to kick the tyres on a new project. Flat World Folded takes the best parts of the 'pippy sound but now, thankfully, incorporates a 'voice of restraint' in Ex-Adlerseri guitarist Dave Moorhead.
       >
-      > Moorhead says its been a tough job but is confident he's got control of Squipplepippy's tendency to bust out shlocky 80s cheese-metal. "Yeah, Dan (Timmermans - lead guitar) is a fool, man. I just bring a Tazer to practice and zap him whenever he gets that 'guitar solo time' glint in his eyes! Its great dude, he just cowers in the corner wetting himself!", he says.
+      > Moorhead says its been a tough job but is confident he's got control of [[Squipplepippy]]'s tendency to bust out shlocky 80s cheese-metal. "Yeah, Dan (Timmermans - lead guitar) is a fool, man. I just bring a Tazer to practice and zap him whenever he gets that 'guitar solo time' glint in his eyes! Its great dude, he just cowers in the corner wetting himself!", he says.
       >
       > Timmermans certainly seems a broken man. "Dave's been good to me - he's shown me my errors and faults and everything's so clear now. I've cut the tendons in my pinky and ring fingers so even if I get the urge I won't be able to solo very well. It'll just be messy noise, which I understand is what a modern guitar solo should sound like", says Timmermans.
       >
@@ -68,3 +68,5 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080824115841id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=370"
         extra: "Archived 2008-08-24"
+      - key: "Mention"
+        value: "Squipplepippy"

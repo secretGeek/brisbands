@@ -84,3 +84,7 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
+  - name: "Megan Washington"
+    properties:
+      - key: "Mention"
+        value: "Misinterprotato"

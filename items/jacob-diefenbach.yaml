@@ -13,7 +13,7 @@ items:
       >
       > Jacob has created a stir with his electric live performances. In just a few short years on the music scene, he’s picked up Best Cabaret at the 2008 Melbourne Fringe Festival, a Matilda nomination for “Best Musical” (having penned the original score to Lady of the House of Love, starring Sandro Colarelli), performed as the featured emerging artist for the Brisbane Cabaret Festival, along with supports for The Dresden Dolls locally and abroad, Kate Miller-Heidke and Paul Capsis.
       >
-      > Downside Up, which he co-wrote and starred in with local singer-songwriter Emma Dean, performed to a full house earlier this year. Most recently, and most significantly, Diefenbach has been awarded Victoria’s coveted Green Room Award for “Best Original Songs” in cabaret.
+      > Downside Up, which he co-wrote and starred in with local singer-songwriter [[Emma Dean]], performed to a full house earlier this year. Most recently, and most significantly, Diefenbach has been awarded Victoria’s coveted Green Room Award for “Best Original Songs” in cabaret.
       >
       > Diefenbach is moving from strength to strength, and doing it fast.
       >
@@ -84,3 +84,9 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923073542id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=439"
         extra: "Archived 2009-09-23"
+      - key: "Mention"
+        value: "Emma Dean"
+  - name: "Maiden Speech"
+    properties:
+      - key: "Mention"
+        value: "Jacob Diefenbach"

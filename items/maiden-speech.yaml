@@ -7,13 +7,13 @@ items:
 
       > Maiden Speech, sisters Almaryse Murphy and Pascalle Burton, is an avant-garde Poetry-Pop act from Brisbane, busting open genres by incorporating spoken word poetry and 80's inspired songs with a sophisticated funk twist. Think of groundbreakers like Cyndi Lauper, Nina Hagen and a dash of Laurie Anderson for good measure. Their performances are highly theatrical and visually delicious.
       >
-      > The Maidens Debut with their self-titled album, produced by Ant Aggs (Afro Dizzi Act, The Resin Dogs, PTY LTD and The Tapes) and mixed by ARIA Award winner Magoo. The album was first released on Limited Edition Dolby Cassette, and on CD it comes with a free Shrinky and Pocket Poster ala SMASH HITS.
+      > The Maidens Debut with their self-titled album, produced by Ant Aggs (Afro Dizzi Act, The [[Resin Dogs]], PTY LTD and [[The Tapes]]) and mixed by ARIA Award winner Magoo. The album was first released on Limited Edition Dolby Cassette, and on CD it comes with a free Shrinky and Pocket Poster ala SMASH HITS.
       >
       > 2007 was busy for the Maidens - gigging regularly and playing festivals like Woodford, Brisbane Cabaret Festival and Ladyfest, they also played overseas on a two-month UK and Cyprus tour, featuring at Latitude Festival, Summer Arts Festival and London venues Madame Jo Jo's, The Vibe Bar, The Fly (as headline act) and Club 333.
       >
       > Leonard Cohen recently contacted Maiden Speech after seeing their cover of 'Gypsy's Wife' on youtube - he said it was 'terrific' and gave them a quote to use: 'I am still recovering from their stab of beauty'. The Maidens are suitably pleased.
       >
-      > Next up is the CD Coming Out Party at The Zoo with Yeo, Hunz, Jacob Diefenbach and MC Ghostboy.
+      > Next up is the CD Coming Out Party at The Zoo with Yeo, [[Hunz]], [[Jacob Diefenbach]] and MC Ghostboy.
       >
       > Dave Graney says:
       >
@@ -65,6 +65,14 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919082123id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=740"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "Resin Dogs"
+      - key: "Mention"
+        value: "The Tapes"
+      - key: "Mention"
+        value: "Hunz"
+      - key: "Mention"
+        value: "Jacob Diefenbach"
   - name: "4ZZZ Hot 100 2008"
     properties:
       - key: "Chart-Band"

@@ -5,9 +5,9 @@ items:
 
       ## Biography
 
-      > The Internalists skirt the fringes of pop, landing somewhere on the eloquent side of rock. Since forming in 2007 out of the remnants of Charley Horse, they've quickly built a solid fan base, playing regularly at Brisbane's favourite venues, including Rics, the Troubadour and the Zoo.
+      > The Internalists skirt the fringes of pop, landing somewhere on the eloquent side of rock. Since forming in 2007 out of the remnants of [[Charley Horse]], they've quickly built a solid fan base, playing regularly at Brisbane's favourite venues, including Rics, the Troubadour and the Zoo.
       >
-      > Songwriter John Meyer's influences range from Neil Finn to Axl Rose and everything in between, but the Internalists sound has recently evolved to sit somewhere in the alternative rock milieu, with echoes of Split Enz, Silverchair, Something for Kate, Muse and the Killers.
+      > Songwriter John Meyer's influences range from Neil Finn to Axl Rose and everything in between, but the Internalists sound has recently evolved to sit somewhere in the alternative rock milieu, with echoes of Split Enz, Silverchair, [[Something for Kate]], Muse and the Killers.
       >
       > The band will be recording their debut EP in 2008.
       >
@@ -60,3 +60,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080822174747id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=850"
         extra: "Archived 2008-08-22"
+      - key: "Mention"
+        value: "Charley Horse"
+      - key: "Mention"
+        value: "Something for Kate"

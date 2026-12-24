@@ -11,7 +11,7 @@ items:
       >
       > The band’s dusky sound and moody instrumentation has led to comparison with the likes of hem, Neko Case, Paradise Motel, Dead Can Dance, Low and the darker side of Smog. But their ethereal drama and earthiness make A Fleeting Glimpse feel more like a living movie soundtrack - in places structured and intricate, elsewhere improvised and experimental, but always hypnotic and engaging.
       >
-      > In the past, A Fleeting Glimpse has shared the stage with acts like Ollie Browne (Art of Fighting), Francois Breut (France),schvendes, cam buttler(silver ray), iota, The Spoils, The Gin Club, Season, Tylea, Jacob S Harris and Tom Cooney.
+      > In the past, A Fleeting Glimpse has shared the stage with acts like Ollie Browne (Art of Fighting), Francois Breut (France),schvendes, cam buttler(silver ray), iota, The Spoils, [[The Gin Club]], Season, [[Tylea]], [[Jacob S Harris]] and Tom Cooney.
 
       [Biography from Brispop](https://web.archive.org/web/20090916235331id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=369)
     properties:
@@ -68,3 +68,13 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090916235331id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=369"
         extra: "Archived 2009-09-16"
+      - key: "Mention"
+        value: "The Gin Club"
+      - key: "Mention"
+        value: "Tylea"
+      - key: "Mention"
+        value: "Jacob S Harris"
+  - name: "Jacob S Harris"
+    properties:
+      - key: "Mention"
+        value: "A Fleeting Glimpse"

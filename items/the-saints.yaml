@@ -221,6 +221,10 @@ items:
       - key: "Chart-Band"
         value: "The Saints"
         extra: "80"
+  - name: "Bands and Brisbane Music Culture recollection 20"
+    properties:
+      - key: "Mention"
+        value: "The Saints"
   - name: "Guitar & Vocals. Ed Kuepper & Chris Bailey: Lives of the Saints"
     properties:
       - key: "Band"
@@ -233,6 +237,10 @@ items:
     properties:
       - key: "Band"
         value: "The Saints"
+  - name: "More Brisbane bands"
+    properties:
+      - key: "Mention"
+        value: "The Saints"
   - name: "Pig City at the University of Queensland (ticket)"
     properties:
       - key: "Band"
@@ -241,11 +249,27 @@ items:
     properties:
       - key: "Band"
         value: "The Saints"
+  - name: "Railroad Gin recollection 19"
+    properties:
+      - key: "Mention"
+        value: "The Saints"
+  - name: "Riptides recollection 31"
+    properties:
+      - key: "Mention"
+        value: "The Saints"
   - name: "Stranded: The Secret History of Australian Independent Music, 1977–1991"
     properties:
       - key: "Band"
         value: "The Saints"
+  - name: "The Incredible Strand"
+    properties:
+      - key: "Mention"
+        value: "The Saints"
   - name: "The Saints recollection 57"
     properties:
       - key: "Band"
+        value: "The Saints"
+  - name: "The Tourists"
+    properties:
+      - key: "Mention"
         value: "The Saints"

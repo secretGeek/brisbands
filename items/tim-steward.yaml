@@ -3,7 +3,7 @@ items:
     extra: |-
       ## Biography
 
-      > You've been hearing Tim's songs for over a decade. As the voice of Screamfeeder (and more recently THE WHATS) he has been embedded in your consciousness from when you were young; driving with the windows down, hearing a song on the radio and turning it up, seeing the band play by accident at a festival, you were drunk and you shouted out "I love that song!". Then you found a CD at a party and had to steal it, knowing it would be worth it when you got it home, only to open the case and find a Superjesus CD in there.
+      > You've been hearing Tim's songs for over a decade. As the voice of [[Screamfeeder]] (and more recently THE WHATS) he has been embedded in your consciousness from when you were young; driving with the windows down, hearing a song on the radio and turning it up, seeing the band play by accident at a festival, you were drunk and you shouted out "I love that song!". Then you found a CD at a party and had to steal it, knowing it would be worth it when you got it home, only to open the case and find a Superjesus CD in there.
       >
       > The band came and went, one minute touring the country time and time again all summerlong, the next minute gone, holed up in Brisbane writing the next one, or off overseas somewhere. Then they'd be back, with another killer single to sing along to for months on end.
       >
@@ -63,9 +63,19 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090916214440id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=280"
         extra: "Archived 2009-09-16"
+      - key: "Mention"
+        value: "Screamfeeder"
   - name: "Beatend Profilers"
     properties:
       - key: "Member"
+        value: "Tim Steward"
+  - name: "Kate Bradley & The Last Desire"
+    properties:
+      - key: "Mention"
+        value: "Tim Steward"
+  - name: "Kristy London & The Other Halves"
+    properties:
+      - key: "Mention"
         value: "Tim Steward"
   - name: "Livid (1996)"
     properties:

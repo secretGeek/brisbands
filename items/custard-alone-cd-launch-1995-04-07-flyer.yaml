@@ -1,6 +1,6 @@
 items:
   - name: "Custard, Alone CD launch, 1995-04-07 (flyer)"
-    extra: "Custard's *Alone* CD launch, with special guests Biro. The flyer says only April 7th; 1995 is the year Alone was released."
+    extra: "[[Custard]]'s *Alone* CD launch, with special guests Biro. The flyer says only April 7th; 1995 is the year Alone was released."
     properties:
       - key: "Category"
         value: "Flyer"

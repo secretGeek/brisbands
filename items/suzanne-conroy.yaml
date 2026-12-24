@@ -29,7 +29,7 @@ items:
       >
       > 2004 > Residency at Tongue and Groove café, West End, Brisbane collaborating and performing with another Brisbane singer songwriter Naomi Erickson > Performed at West End Festival and Griffith Uni “Forkless Feast” > Organised a fundraiser concert for refugee support website BARC ( Brisbane Actionweb for refugee collaboration) at The Zoo nightclub, Fortitude Valley. Raised over $2,000 for B.A.R.C.
       >
-      > Some of the Brisbane Artists Suzanne has shared the stage with: Jackie Marshall Kate Bradley Doch Yemanja Naomie Erickson Cameron Elliott
+      > Some of the Brisbane Artists Suzanne has shared the stage with: Jackie Marshall Kate Bradley Doch Yemanja Naomie Erickson [[Cameron Elliott]]
 
       [Biography from Brispop](https://web.archive.org/web/20080724031939id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=409)
     properties:
@@ -69,3 +69,5 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090925142221id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=409"
         extra: "Archived 2009-09-25"
+      - key: "Mention"
+        value: "Cameron Elliott"

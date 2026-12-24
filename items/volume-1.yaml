@@ -1,6 +1,6 @@
 items:
   - name: "Volume 1"
-    extra: "BMG catalogue credit: Neighbourhood Groove Collective"
+    extra: "BMG catalogue credit: [[Neighbourhood Groove Collective]]"
     properties:
       - key: "Category"
         value: "Release"

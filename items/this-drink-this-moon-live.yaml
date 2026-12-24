@@ -1,6 +1,6 @@
 items:
   - name: "This Drink, This Moon [Live]"
-    extra: "BMG catalogue credit: Doch"
+    extra: "BMG catalogue credit: [[Doch]]"
     properties:
       - key: "Category"
         value: "Release"

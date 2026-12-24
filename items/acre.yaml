@@ -7,7 +7,7 @@ items:
 
       > Acre, based in Byron Bay, is a band that writes and performs music with an emphasis on melody, dynamics and above all else, integrity. Their style is a diverse mix of rock, folk, country and blues – one minute there’s guitar feedback, the next it’s soft glockenspiel! Their music has references to Wilco, Tom Waits, The Church and Neil Young.
       >
-      > Acre formed in 1998 and released their debut album, The Vision Splendid in 2000. The album featured the track Fourteen Fifty which received high rotation on TripleJ and community radio across the summer of 2000/01. This track afforded them the opportunity to tour with George, Palladium and Alex Lloyd, and to play festivals such as the East Coast Blues and Roots Festival.
+      > Acre formed in 1998 and released their debut album, The Vision Splendid in 2000. The album featured the track Fourteen Fifty which received high rotation on TripleJ and community radio across the summer of 2000/01. This track afforded them the opportunity to tour with [[George]], [[Palladium]] and Alex Lloyd, and to play festivals such as the East Coast Blues and Roots Festival.
       >
       > Acre have just signed an exclusive distribution deal with Shock Records and will be releasing their second album, In God's Car There's No Spare Seats on Monday 17th May. Acre are planning an East Coast tour in June to launch the album. The first media only single Fading Light has been getting across-the-board airplay on TripleJ and is also getting airtime on 3RRR and 4ZZZ, with more to come.
       >
@@ -101,3 +101,19 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919032015id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=18"
         extra: "Archived 2009-09-19"
+      - key: "Mention"
+        value: "George"
+      - key: "Mention"
+        value: "Palladium"
+  - name: "Chris Brady"
+    properties:
+      - key: "Mention"
+        value: "Acre"
+  - name: "Christy Kilpatrick"
+    properties:
+      - key: "Mention"
+        value: "Acre"
+  - name: "The Full Colour"
+    properties:
+      - key: "Mention"
+        value: "Acre"

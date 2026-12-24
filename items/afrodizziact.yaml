@@ -3,7 +3,7 @@ items:
     extra: |-
       ## Biography
 
-      > “These Afro boys you know they’re such a dizzy act. Get me movin’ and a groovin’ sendin’ shivers up my back. Can you feel it, Do you understand? Do you feel the vibe that’s alive in the band? Come from down below. Come from up above. Just like the candy man they mix it up with love. They make the world taste good…. They make the word taste good.” - Marcello Milani (Toothfaeries) Lyrics from One Question 4 U Live at Woodford.
+      > “These Afro boys you know they’re such a dizzy act. Get me movin’ and a groovin’ sendin’ shivers up my back. Can you feel it, Do you understand? Do you feel the vibe that’s alive in the band? Come from down below. Come from up above. Just like the candy man they mix it up with love. They make the world taste good…. They make the word taste good.” - Marcello Milani ([[Toothfaeries]]) Lyrics from One Question 4 U Live at Woodford.
       >
       > Welcome to the biography defining “The extraordinary fusion of jazz, funk, rock, hip hop and electronic sounds of Brisbane’s super group Afro Dizzi Act”. (Nepali Times)
       >
@@ -11,9 +11,9 @@ items:
       >
       > Afro Dizzi Act were established in 1997 to provide an opportunity for some enthused musicians to experiment with some original ideas. The sound was positively influenced by electric Miles Davis, 70’s fusion, Funk, Hiphop, Jazz and all types of world music. Five years on and many gigs later, Afro Dizzi Act has refined its sound playing original music that we feel is distinctively Australian, and world class.
       >
-      > History > Sold out The Zoo (Brisbane) for the launching of there debut album “Audio Cookie”; > Played to capacity crowds for the 2002 Valley Fiesta & Qld Beer Festival (RNA show grounds); > In March/April 2002 Afro toured Nepal performing to sellout audiences at the Kathmandu Jazz Festival (Jazzmandu) leading to invitations to perform in Delhi, Dubai and Kathmandu 2003; > Will be performing @ the Dubai Jazz Festival with musicians such as Trilok Gurtu; > Performed to capacity crowds in Brisbane venues such as The Zoo, Troccadero, The Arena, The Monastery, The Family & Great Northern ( Byron Bay ) with band such as the Resin Dogs, Good Buddha, Rhibosome, George, 2 Dogs, Soma Rasa, The Visitors & Toothfairies; > Headlined “Get the Funk” in King George Square for Brisbane City Council; > Were offered to support Michael Franti & Spearhead @ the Arena in March 2002 but declined due to over seas commitments; > Received rave reviews from their Amphitheater, Big Top, Carnival and Concert Stage performances at the Woodford Folk Festival 99’- 00’, 00’- 01’ & 01’- 02’; > Pinnacles Festival of improvised music, 1998 &1999; > Supported Australian Jazz Legends such as Bernie McGann & Don Burrows; > Townsville Jazz Festival 2000.
+      > History > Sold out The Zoo (Brisbane) for the launching of there debut album “Audio Cookie”; > Played to capacity crowds for the 2002 Valley Fiesta & Qld Beer Festival (RNA show grounds); > In March/April 2002 Afro toured Nepal performing to sellout audiences at the Kathmandu Jazz Festival (Jazzmandu) leading to invitations to perform in Delhi, Dubai and Kathmandu 2003; > Will be performing @ the Dubai Jazz Festival with musicians such as Trilok Gurtu; > Performed to capacity crowds in Brisbane venues such as The Zoo, Troccadero, The Arena, The Monastery, The Family & Great Northern ( Byron Bay ) with band such as the [[Resin Dogs]], Good Buddha, Rhibosome, [[George]], 2 Dogs, Soma Rasa, [[The Visitors]] & Toothfairies; > Headlined “Get the Funk” in King George Square for Brisbane City Council; > Were offered to support Michael Franti & Spearhead @ the Arena in March 2002 but declined due to over seas commitments; > Received rave reviews from their Amphitheater, Big Top, Carnival and Concert Stage performances at the Woodford Folk Festival 99’- 00’, 00’- 01’ & 01’- 02’; > Pinnacles Festival of improvised music, 1998 &1999; > Supported Australian Jazz Legends such as Bernie McGann & Don Burrows; > Townsville Jazz Festival 2000.
       >
-      > Afro Dizzi Act have recently completed their debut studio album, Audio Cookie, collaborating with some of Australia’s most innovative producers and sound engineers: Jeff Lovejoy (Cruel Sea, Resin Dogs / 2 Dogs), & Justin Tresidder (george, Amiel, Josh Abrahams) and Mastered @ 301 studios with Don Bartley . Out soon on Hydrofunk.
+      > Afro Dizzi Act have recently completed their debut studio album, Audio Cookie, collaborating with some of Australia’s most innovative producers and sound engineers: Jeff Lovejoy (Cruel Sea, [[Resin Dogs]] / 2 Dogs), & Justin Tresidder (george, Amiel, Josh Abrahams) and Mastered @ 301 studios with Don Bartley . Out soon on Hydrofunk.
       >
       > Nice Things Said About... “Afro’s rhythmic jams have become the stuff of inner city legend. They manage to combine a natural approach to their music with a deadly precision when it comes to both arrangement and instrumentation.” - Gavin Sawford (Editor, Rave & Street Press).
       >
@@ -23,9 +23,9 @@ items:
       >
       > “That was a smoking set. Great wah guitar, and that drummer is a monster. Send me some material.” - Will White (Propellerheads) Ric's Café, November 2000.
       >
-      > “Definitely one of the best live bands around.” - Dave & Katch (Resin Dogs, 2 Dogs).
+      > “Definitely one of the best live bands around.” - Dave & Katch ([[Resin Dogs]], 2 Dogs).
       >
-      > “Afro are hot!” - Ian Haug (Powderfinger).
+      > “Afro are hot!” - Ian Haug ([[Powderfinger]]).
 
       [Biography from Brispop](https://web.archive.org/web/20090916220116id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=332)
     properties:
@@ -82,3 +82,13 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
+      - key: "Mention"
+        value: "Toothfaeries"
+      - key: "Mention"
+        value: "Resin Dogs"
+      - key: "Mention"
+        value: "George"
+      - key: "Mention"
+        value: "The Visitors"
+      - key: "Mention"
+        value: "Powderfinger"

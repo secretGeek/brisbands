@@ -43,3 +43,7 @@ items:
     properties:
       - key: "Band"
         value: "Hunz"
+  - name: "Maiden Speech"
+    properties:
+      - key: "Mention"
+        value: "Hunz"

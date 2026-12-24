@@ -1,6 +1,6 @@
 items:
   - name: "Bad Ronald recollection 40"
-    extra: "Imagine that quaint Brisbane Christmas tradition - the Night the River Sings - being infiltrated by one boat blasting hardcore and detroit-influenced power pop. It happened in 1988 (I think) when Rollo (now of Triple Z and Blowhard) and his then punk group Bad Ronald (aka The Ronnies) organised one of their infamous boat cruises featuring power-poppers Dinky Flyers (who did a memorable rendition of the Godfathers' cynical yuletide song Merry Christmas).  Harbour masters...or water police...or someone with authority...banished the boat down to the Gateway reaches of the river, so as not to disturb the Christmas cheer going on up stream. The night was a blast....but the Ronnies-supplied sandwiches - a lovely mixture of white bread with a shredded computer paper filling -- may have fooled some of the more inebriated party goers, but generally wound up a sodden mess on the floor.  Those were the days eh?"
+    extra: "Imagine that quaint Brisbane Christmas tradition - the Night the River Sings - being infiltrated by one boat blasting hardcore and detroit-influenced power pop. It happened in 1988 (I think) when Rollo (now of Triple Z and [[Blowhard]]) and his then punk group [[Bad Ronald]] (aka The Ronnies) organised one of their infamous boat cruises featuring power-poppers Dinky Flyers (who did a memorable rendition of the Godfathers' cynical yuletide song Merry Christmas).  Harbour masters...or water police...or someone with authority...banished the boat down to the Gateway reaches of the river, so as not to disturb the Christmas cheer going on up stream. The night was a blast....but the Ronnies-supplied sandwiches - a lovely mixture of white bread with a shredded computer paper filling -- may have fooled some of the more inebriated party goers, but generally wound up a sodden mess on the floor.  Those were the days eh?"
     properties:
       - key: "Category"
         value: "Recollection"
@@ -24,3 +24,5 @@ items:
         value: "http://web.revolutionrock.com.au"
       - key: "Source-url"
         value: "https://web.archive.org/web/20130421183857/http://web.revolutionrock.com.au/oral-hist/index.php?id=40"
+      - key: "Mention"
+        value: "Blowhard"

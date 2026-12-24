@@ -7,7 +7,7 @@ items:
       >
       > In a world full of people, it’s funny how many of us are trying to deny how human we are. Bittersuite embraces the thoughts and feelings within us.
       >
-      > Emma Dean (lead vocals, piano, violin) and Georgia Weber (double bass, vocals, piano) have not looked back since early 2002. Classically trained musicians, their professional association started at the Queensland Conservatorium of Music with Emma asking Georgia to gig with her. Since then, they have grown together – studying, creating music, and challenging the expectations of their instrumental styles. In their down time, they are mounting a campaign to stamp out jelly beans from their diet.
+      > [[Emma Dean]] (lead vocals, piano, violin) and Georgia Weber (double bass, vocals, piano) have not looked back since early 2002. Classically trained musicians, their professional association started at the Queensland Conservatorium of Music with Emma asking Georgia to gig with her. Since then, they have grown together – studying, creating music, and challenging the expectations of their instrumental styles. In their down time, they are mounting a campaign to stamp out jelly beans from their diet.
       >
       > Taking inspiration from Tori Amos, Fiona Apple, Jeff Buckley, Sarah McLachlan, George, Carol King, Muse, and a multitude of musical voices from the jazz world, Bittersuite has created a unique sound fusing jazz, folk, and rock. Emma and Georgia consider improvisation an integral part of their arrangements.
       >
@@ -52,3 +52,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090917004931id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=309"
         extra: "Archived 2009-09-17"
+  - name: "Emma Dean"
+    properties:
+      - key: "Mention"
+        value: "Bittersuite"

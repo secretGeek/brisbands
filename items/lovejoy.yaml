@@ -9,7 +9,7 @@ items:
       >
       > Lovejoy emerged in Brisbane late 2002. It all started when Kylie Lovejoy (x System 13) had the idea of starting a band with her brother Jeff (x Lavish and producer extraordinaire - see www.blackboxrecording.com.au). They invited friends Daniel Hack and Ross McLennan to join on vocals and drums respectively.
       >
-      > Ross’ stix history includes Turtlebox, The Far Out Corporation, Tomboy and touring drummer for The Go-Betweens.
+      > Ross’ stix history includes [[Turtlebox]], The [[Far Out Corporation]], Tomboy and touring drummer for [[The Go-Betweens]].
       >
       > Daniel is Brisbane’s best keep secret. An enigmatic and mercurial vocalist with a stage presence to match.
       >
@@ -70,6 +70,12 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080824170246id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=363"
         extra: "Archived 2008-08-24"
+      - key: "Mention"
+        value: "Turtlebox"
+      - key: "Mention"
+        value: "Far Out Corporation"
+      - key: "Mention"
+        value: "The Go-Betweens"
   - name: "4ZZZ Hot 100 2004"
     properties:
       - key: "Chart-Band"
@@ -84,3 +90,7 @@ items:
     properties:
       - key: "Band"
         value: "LoveJoy"
+  - name: "The 9th Wave"
+    properties:
+      - key: "Mention"
+        value: "Lovejoy"

@@ -1,6 +1,6 @@
 items:
   - name: "Grant & I"
-    extra: "Memoir of The Go-Betweens."
+    extra: "Memoir of [[The Go-Betweens]]."
     properties:
       - key: "Category"
         value: "Book"
@@ -10,3 +10,5 @@ items:
         value: "2016"
       - key: "Topic"
         value: "Brisbane cultural history"
+      - key: "Mention"
+        value: "The Go-Betweens"

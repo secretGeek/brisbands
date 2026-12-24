@@ -7,15 +7,15 @@ items:
 
       > A quaint four piece pop-art band with a colourful three year history, unlikely Gold Coast residents Arbuckle are a group with a lyrical bent. Weaving honest, often dryly amusing and bookish lyrics to immediate pop hooks, Arbuckle possess a subtlety remiss most current bands.
       >
-      > Perhaps owing to the modest, self-titled E.P recorded in May 2000 at Red Zedz studios in Brisbane (Joe Panetta), Arbuckle have recently garnered several noteworthy supports. A few of these include The Fauves, Sekiden, Pollen, Ice Cream Hands, The Tenants, Spencer P. Jones and The Last Gasp, Cow Penalty and Lavish.
+      > Perhaps owing to the modest, self-titled E.P recorded in May 2000 at Red Zedz studios in Brisbane (Joe Panetta), Arbuckle have recently garnered several noteworthy supports. A few of these include The Fauves, [[Sekiden]], Pollen, Ice Cream Hands, The Tenants, Spencer P. Jones and The Last Gasp, Cow Penalty and Lavish.
       >
       > Unperturbed by the recurrent concussion of hard hitting failure, Arbuckle have played many a poorly attended show throughout Brisbane and the Gold Coast at venues such as The Zoo, The Orient, Queens Arms, The Playroom, Hard Rock Cafe and The Palladium (Troccadero).
       >
-      > It is the band's live set, brimming with fun loving rock'n'roll excess that sets them apart from peers. With their natural charisma and blooded nose charm, the band's likeably eccentric approach has slowly fostered a loyal following for such a young group, and since sharing the acoustically atrocious Miami Tavern stage with cronies Watership Down and Toast, their glinting future has never looked so promising. Love songs for disillusioned romantics.
+      > It is the band's live set, brimming with fun loving rock'n'roll excess that sets them apart from peers. With their natural charisma and blooded nose charm, the band's likeably eccentric approach has slowly fostered a loyal following for such a young group, and since sharing the acoustically atrocious Miami Tavern stage with cronies Watership Down and [[Toast]], their glinting future has never looked so promising. Love songs for disillusioned romantics.
       >
       > Like most Brisbane bands, Arbuckle went though a few line up changes before settling on the solid foundation of Matthew Lobb (guitar/vocals), Trevor Ludlow (bass), Jason Pickering (guitar/vocals) and Luke Renouf (drums). After locking themselves in Milk Bar Studios in Sydney for three days, the band emerged with their follow-up EP.
       >
-      > No Heroics contains seven pop gems including the always popular Computers Are The New Rock 'n' Roll which has been rerecorded by non other than former Custard frontman David McCormack. This reworking of Computers... features in Andrew Lancaster's latest award winning short film Syntax Error.
+      > No Heroics contains seven pop gems including the always popular Computers Are The New Rock 'n' Roll which has been rerecorded by non other than former [[Custard]] frontman David McCormack. This reworking of Computers... features in Andrew Lancaster's latest award winning short film Syntax Error.
       >
       > No Heroics has garnered the interest of Sydney based label Non Zero Records (home to Bluebottle Kiss and Peabody), and is set to be released in March. The band plans to tour the east coast of Australia to coincide with the release of No Heroics and to spread the gospel of Arbuckle to the people.
 
@@ -86,7 +86,17 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
+      - key: "Mention"
+        value: "Sekiden"
+      - key: "Mention"
+        value: "Toast"
+      - key: "Mention"
+        value: "Custard"
   - name: "Arbuckle at The Hanger (2011-02-26)"
     properties:
       - key: "Band"
+        value: "Arbuckle"
+  - name: "Rival Flight"
+    properties:
+      - key: "Mention"
         value: "Arbuckle"

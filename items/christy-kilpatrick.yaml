@@ -13,9 +13,9 @@ items:
       >
       > Perhaps this is a product of Christy's commuting between Brisbane and the Sunshine Coast during the gestation of this record - performing residencies at established Noosa and hinterland venues, amid regular shows at key Valley venues.
       >
-      > Kilpatrick assembled an eviable ensemble to perform on this stunning debut, borrowing the likes of Ben McCarthy and Pete Williamson (from Pete Murray's band The Stonemasons), Tim Webb and Dave Sanders (Acre), Silas Palmer (Women in Docs, The Daybridges) and Peter Golikov (Pty Ltd). With a music degree from the Queensland Conservatorium, Kilpatrick is no slouch on the instruments herself - but making a record is so much more fun with a posse. And the richness of that vibe comes through in the finished product.
+      > Kilpatrick assembled an eviable ensemble to perform on this stunning debut, borrowing the likes of Ben McCarthy and Pete Williamson (from [[Pete Murray]]'s band The Stonemasons), Tim Webb and Dave Sanders ([[Acre]]), Silas Palmer (Women in Docs, [[The Daybridges]]) and Peter Golikov ([[Pty Ltd]]). With a music degree from the Queensland Conservatorium, Kilpatrick is no slouch on the instruments herself - but making a record is so much more fun with a posse. And the richness of that vibe comes through in the finished product.
       >
-      > Recorded at Rockinghorse Studios in the Byron Bay hinterland, and guided by the magic ears of Anthony Lycenko (who recorded Pete Murray's indie debut), Christy Kilpatrick's debut album will be released independently in early 2007. Selected songs are published by Daniel Jones (Savage Garden)'s production company Werk Publishing.
+      > Recorded at Rockinghorse Studios in the Byron Bay hinterland, and guided by the magic ears of Anthony Lycenko (who recorded [[Pete Murray]]'s indie debut), Christy Kilpatrick's debut album will be released independently in early 2007. Selected songs are published by Daniel Jones ([[Savage Garden]])'s production company Werk Publishing.
       >
       > Keep an ear out for the advance singles, available soon.
 
@@ -56,3 +56,13 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20080824111013id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=640"
         extra: "Archived 2008-08-24"
+      - key: "Mention"
+        value: "Pete Murray"
+      - key: "Mention"
+        value: "Acre"
+      - key: "Mention"
+        value: "The Daybridges"
+      - key: "Mention"
+        value: "Pty Ltd"
+      - key: "Mention"
+        value: "Savage Garden"

@@ -13,7 +13,7 @@ items:
       >
       > 2007 saw the release of her sophomore album ‘STRANGER IN THE DIVIDE’ bringing Kristy back to her rock roots. Stranger in the Divide is a shot to the heart – a stripped bare and ‘honest to a fault’ representation of pure Kristy Apps. The album received rave reviews and was regularly featured on Brisbane’s independent 4ZzZfm.
       >
-      > Still touring and performing locally Kristy spent much of 2008 and 2009 creating her next release ‘Pour Me Out’ with 2009 ARIA nominee, Producer Anthony Lycenko ( Pete Murray, Women in Docs, Giants of Science). Due for release in August 2009, Pour Me Out was recorded and mixed in The Backroom 301, The Ranch and Rockinghorse Studios. Kristy wanted this album to capture the intensity of her live performance – and so invited her friends to contribute to the creation of the album. The result is an exciting journey that has a sense of immediacy while being breathtakingly honest and universal, Kristy’s most mature offering to date.
+      > Still touring and performing locally Kristy spent much of 2008 and 2009 creating her next release ‘Pour Me Out’ with 2009 ARIA nominee, Producer Anthony Lycenko ( [[Pete Murray]], Women in Docs, [[Giants of Science]]). Due for release in August 2009, Pour Me Out was recorded and mixed in The Backroom 301, The Ranch and Rockinghorse Studios. Kristy wanted this album to capture the intensity of her live performance – and so invited her friends to contribute to the creation of the album. The result is an exciting journey that has a sense of immediacy while being breathtakingly honest and universal, Kristy’s most mature offering to date.
       >
       > Kristy’s unique balance of power and sensitivity ignores conventional boundaries of song writing – inviting you to live through her music. One minute you’re ten feet tall and bullet proof – the next naked, vulnerable and as raw as her remarkable and unforgettable voice.
       >
@@ -80,6 +80,10 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090925142424id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=144"
         extra: "Archived 2009-09-25"
+      - key: "Mention"
+        value: "Pete Murray"
+      - key: "Mention"
+        value: "Giants of Science"
   - name: "4ZZZ Market Day (23 October 1999)"
     properties:
       - key: "Band"

@@ -19,7 +19,7 @@ items:
       >
       > Producer Jeff Lovejoy proved the perfect ears to steer the album project, capturing a vintage live performance vibe and preserving that gutsy, raw feeling by minimising studio overdubs. With uncommon nous and maturity, he prioritised emotion and performance ahead of “shimmer”, to cut to the heart of what the band are about. The result is a straight shooting, no frills, deeply refreshing record, and an outstanding debut.
       >
-      > People who remember fondly the heyday of You Am I will find much to love here. The token singles Rosalina’s, Today, Borderline and Turn Off the Radio (difficult to choose, nestled amongst an arsenal of hummable tunes) would defy even the most jaded indie kid to restrain their inner footstomper.
+      > People who remember fondly the heyday of [[You Am I]] will find much to love here. The token singles Rosalina’s, Today, Borderline and Turn Off the Radio (difficult to choose, nestled amongst an arsenal of hummable tunes) would defy even the most jaded indie kid to restrain their inner footstomper.
       >
       > More subtle, mellow tracks like Soul Singer hint subtly at an untapped reservoir of sensitivity and complexity, prompting salivating anticipation of the band’s next album, which is already in preproduction.
       >
@@ -63,3 +63,5 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090925175515id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=874"
         extra: "Archived 2009-09-25"
+      - key: "Mention"
+        value: "You Am I"

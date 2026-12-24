@@ -1,6 +1,6 @@
 items:
   - name: "You Ruined My Revolution"
-    extra: "BMG catalogue credit: The Teapot Dome Scandal"
+    extra: "BMG catalogue credit: [[The Teapot Dome Scandal]]"
     properties:
       - key: "Category"
         value: "Release"
