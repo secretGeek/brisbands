@@ -24,3 +24,7 @@ items:
         value: "Christian"
       - key: "Member"
         value: "Sess"
+  - name: "A Horse By Any Other Name"
+    properties:
+      - key: "Band"
+        value: "4 Horse Town"

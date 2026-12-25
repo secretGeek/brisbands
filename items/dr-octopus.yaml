@@ -1,0 +1,37 @@
+items:
+  - name: "Dr Octopus"
+    extra: "Ska-punk band. Their second single was used in two US Burger King commercials."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Gold Coast"
+      - key: "Source"
+        value: "Brisbane Music Graveyard"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/album/monaco-street-crime-syndicate-ep"
+  - name: "2003-06-28 - Rapid Festival"
+    properties:
+      - key: "Band"
+        value: "Dr Octopus"
+  - name: "4ZZZ Hot 100 2004"
+    properties:
+      - key: "Chart-Band"
+        value: "Dr Octopus"
+        extra: "52"
+      - key: "Chart-Band"
+        value: "Dr Octopus"
+        extra: "80"
+  - name: "4ZZZ Market Day (26 October 2002)"
+    properties:
+      - key: "Band"
+        value: "Dr Octopus"
+  - name: "Big Day Out (Gold Coast, 2004)"
+    properties:
+      - key: "Band"
+        value: "Dr Octopus"
+        extra: "Local Stage, scheduled 5:15 pm"
+  - name: "Monaco Street Crime Syndicate [EP]"
+    properties:
+      - key: "Band"
+        value: "Dr Octopus"

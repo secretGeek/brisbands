@@ -1,0 +1,84 @@
+items:
+  - name: "Soma Rasa"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/release/533402-Soma-Rasa-Soma-Rasa"
+  - name: "4ZZZ Hot 100 1997"
+    properties:
+      - key: "Chart-Band"
+        value: "Soma Rasa"
+        extra: "20"
+  - name: "4ZZZ Hot 100 2000"
+    properties:
+      - key: "Chart-Band"
+        value: "Soma Rasa"
+        extra: "50"
+  - name: "4ZZZ Market Day (18 October 1997)"
+    properties:
+      - key: "Band"
+        value: "Soma Rasa"
+  - name: "4ZZZ Market Day (23 October 1999)"
+    properties:
+      - key: "Band"
+        value: "Soma Rasa"
+  - name: "Big Day Out (Gold Coast, 1999)"
+    properties:
+      - key: "Band"
+        value: "Soma Rasa"
+        extra: "Boiler Room, scheduled 12:00 pm"
+  - name: "Big Day Out (Gold Coast, 2000)"
+    properties:
+      - key: "Band"
+        value: "Soma Rasa"
+        extra: "Boiler Room, scheduled 12:30 pm"
+  - name: "Big Day Out (Gold Coast, 2006)"
+    properties:
+      - key: "Band"
+        value: "Soma Rasa"
+        extra: "Hot House, scheduled 6:00 pm"
+  - name: "Big Day Out (Gold Coast, 2010)"
+    properties:
+      - key: "Band"
+        value: "Soma Rasa"
+        extra: "Hot Produce, scheduled 8:30 pm"
+  - name: "Big Day Out (Sydney, 1999)"
+    properties:
+      - key: "Band"
+        value: "Soma Rasa"
+  - name: "BNE - The Definitive Archive (Compilation)"
+    properties:
+      - key: "Track-band"
+        value: "Soma Rasa"
+        extra: "160"
+      - key: "Track-band"
+        value: "Soma Rasa"
+        extra: "167"
+  - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
+    properties:
+      - key: "Band"
+        value: "Soma Rasa"
+  - name: "BNE Launch (2014)"
+    properties:
+      - key: "Band"
+        value: "Soma Rasa"
+  - name: "Livid (1997)"
+    properties:
+      - key: "Band"
+        value: "Soma Rasa"
+  - name: "Livid (1998)"
+    properties:
+      - key: "Band"
+        value: "Soma Rasa"
+  - name: "Livid (2001)"
+    properties:
+      - key: "Band"
+        value: "Soma Rasa"
+        extra: "Annex · scheduled 4:40 pm"
+  - name: "Soma Rasa (Soma Rasa EP)"
+    properties:
+      - key: "Band"
+        value: "Soma Rasa"

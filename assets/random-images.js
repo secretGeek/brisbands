@@ -15,14 +15,14 @@ pick(all,COUNT).forEach(function(r){var f=document.createElement("figure");
 f.appendChild(link(root,r[2],img(root,r)));
 var c=document.createElement("figcaption");var a=document.createElement("a");a.href=root+enc(r[2]);a.textContent=r[1];c.appendChild(a);f.appendChild(c);box.appendChild(f);});
 }).catch(function(){box.textContent="The images couldn\u2019t be loaded. This page needs the site to be served from a web server.";});}
-function fillStrip(box){var root=box.getAttribute("data-root")||"",page=box.getAttribute("data-page");
-return rows(root).then(function(all){box.textContent="";
-pick(all,STRIP).forEach(function(r){box.appendChild(link(root,page,img(root,r)));});
+function fillStrip(box){var root=box.getAttribute("data-root")||"",tiles=box.querySelectorAll(".bl-tile");
+return rows(root).then(function(all){
+pick(all,STRIP).forEach(function(r,n){var t=tiles[n];if(!t)return;t.textContent="";t.href=root+enc(r[2]);t.title=r[1];t.removeAttribute("aria-hidden");t.appendChild(img(root,r));});
 }).catch(function(){});}
 var page=document.querySelector("[data-random-images]");
 if(page){fillPage(page);var b=document.querySelector("[data-shuffle]");if(b)b.addEventListener("click",function(){fillPage(page);});}
 var strip=document.querySelector("[data-random-strip]");
-if(strip){var go=function(){fillStrip(strip);};
+if(strip){var go=function(){fillStrip(strip);};var sb=document.querySelector("[data-strip-shuffle]");if(sb)sb.addEventListener("click",go);
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting;})){io.disconnect();go();}},{rootMargin:"200px"});io.observe(strip);}
 else window.addEventListener("load",go);}
 })();

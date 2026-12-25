@@ -9,6 +9,14 @@ items:
     properties:
       - key: "Category"
         value: "Source"
+  - name: "Alchemist"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Area-7"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "Big Day Out"
     properties:
       - key: "Source"
@@ -509,6 +517,26 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Big Heavy Stuff"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Blood Duster"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Blueline Medic"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Cash Savage & The Last Drinks"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Cosmic Psychos"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "Discrespective"
     properties:
       - key: "Attachment-source-site"
@@ -619,6 +647,14 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Frenzal Rhomb"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "I Heart Hiroshima"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "Livid"
     properties:
       - key: "Source"
@@ -696,6 +732,10 @@ items:
       - key: "Source-site"
         value: "Wikipedia"
   - name: "Splendour in the Grass"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "The Red Paintings"
     properties:
       - key: "Source"
         value: "Wikipedia"

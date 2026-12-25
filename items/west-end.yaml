@@ -20,7 +20,6 @@ items:
         extra: "west-end-1.jpg"
       - key: "Attachment"
         value: "west-end-1.jpg"
-        extra: "download failed"
       - key: "Location-type"
         value: "Suburb"
   - name: "2003-07-05 - Overcranked 3"

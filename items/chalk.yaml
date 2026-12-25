@@ -1,0 +1,39 @@
+items:
+  - name: "Chalk"
+    extra: "Listed on Discogs as \"Chalk (13)\". No line-up is given there. James Kliemt wrote three of the songs on *Burlesque*."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/release/12881037-Chalk-Burlesque"
+  - name: "4ZZZ Market Day (18 February 1995)"
+    properties:
+      - key: "Band"
+        value: "Chalk"
+  - name: "4ZZZ Market Day (28–29 October 1995)"
+    properties:
+      - key: "Band"
+        value: "Chalk"
+        extra: "Sunday 29 October"
+  - name: "4ZZZ Market Day (30 October 1993)"
+    properties:
+      - key: "Band"
+        value: "Chalk"
+  - name: "Burlesque (Chalk EP)"
+    properties:
+      - key: "Band"
+        value: "Chalk"
+  - name: "Iris (Chalk EP)"
+    properties:
+      - key: "Band"
+        value: "Chalk"
+  - name: "Livid (1994)"
+    properties:
+      - key: "Band"
+        value: "Chalk"
+  - name: "Spark"
+    properties:
+      - key: "Band"
+        value: "Chalk"

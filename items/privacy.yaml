@@ -1,0 +1,48 @@
+items:
+  - name: "Privacy"
+    extra: |-
+      Hello! My name is Leon. Thank you for looking into the privacy of this site.
+
+      Brisbands is a hobby site about Brisbane bands. It is run by one person. It has no accounts, no ads and nothing for sale. This page covers two things: what happens when you visit, and what the site says about people.
+
+      ## When you visit
+
+      - **No tracking.** Brisbands doesn't use analytics or advertising, and doesn't set cookies.
+      - **Anything you type stays with you..** Search runs in your own browser. What you type isn't sent to me.
+      - **The web host.** Like any website, this one sits on a hosting company's servers. They may log visits, including your IP address, to keep the service running, and secure. Our host is github.com. Their own privacy policy covers that.
+      - **Videos.** Some pages show YouTube videos. The video doesn't play until you click it, but its preview picture may come from YouTube, which would then see your IP address. Once you press play, YouTube's own privacy policy applies.
+      - **Links.** Many pages link to other sites, which have their own policies.
+
+      ## People named on this site
+
+      Brisbands records who played in which band, on which release, at which gig. That means it names real people. The information comes mostly from public sources: record sleeves, flyers, posters, books, music databases, websites, and the memories of people who were there. Where I can, I say where it came from.
+
+      - I stick to people's part in the music. I don't publish home addresses, phone numbers, email addresses or other private details.
+      - Most stories and photos were first shared on public websites and social media. I usually name the person who shared them and link to where I found them. If something comes from a private group, I leave out the person's name or change it, unless they're a public figure or have said they're happy to be named.
+      - My working notes may record who said something and where, so I can check it later. Those notes aren't published.
+
+      ## Ask me to fix it or take it down
+
+      If something here is about you, or belongs to you, you can ask me to:
+
+      - correct it
+      - add your name to it, or take your name off it
+      - remove a story, a quote or a photo
+      - tell you what I've recorded about you, and where it came from
+
+      Just tell me, and I'll sort it out. You don't have to give a reason. If you don't know me, I'm at leon bambrick (all one word) at gmail dot com.
+
+      If I remove something, copies may linger for a while in search engines and web archives, which I don't control.
+
+      ## If you write to me
+
+      I'll use your message and email address to reply to you and to fix the site. I won't pass them on, or add you to a mailing list. If you send a story or a photo, I'll check how you'd like to be credited before I publish it.
+
+      ## Changes
+
+      If this policy changes, the new version will be on this page.
+
+      *Last updated: 25 December 2026 (Christmas!)*
+    properties:
+      - key: "Category"
+        value: "Meta"

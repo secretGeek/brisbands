@@ -62,7 +62,6 @@ items:
         extra: "10"
       - key: "Attachment"
         value: "bmg-endlost.jpg"
-        extra: "download failed"
       - key: "Attachment-source-url"
         value: "https://f4.bcbits.com/img/a3375791722_10.jpg"
         extra: "bmg-endlost.jpg"

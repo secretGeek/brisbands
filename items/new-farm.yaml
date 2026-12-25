@@ -23,4 +23,3 @@ items:
         extra: "new-farm-1.jpg"
       - key: "Attachment"
         value: "new-farm-1.jpg"
-        extra: "download failed"

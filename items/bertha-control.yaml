@@ -1,0 +1,24 @@
+items:
+  - name: "Bertha Control"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/release/8409147-Bertha-Control-Out-Of-Control"
+  - name: "4ZZZ Hot 100 2005"
+    properties:
+      - key: "Chart-Band"
+        value: "Bertha Control"
+        extra: "68"
+  - name: "4ZZZ Market Day (21 October 2006)"
+    properties:
+      - key: "Band"
+        value: "Bertha Control"
+  - name: "Out Of Control (Bertha Control album)"
+    properties:
+      - key: "Band"
+        value: "Bertha Control"

@@ -29,10 +29,8 @@ items:
         extra: "brunswick-street-mall-2.jpg"
       - key: "Attachment"
         value: "brunswick-street-mall-1.jpg"
-        extra: "download failed"
       - key: "Attachment"
         value: "brunswick-street-mall-2.jpg"
-        extra: "download failed"
   - name: "Fortitude Valley"
     properties:
       - key: "Location"

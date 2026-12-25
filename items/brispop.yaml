@@ -135,6 +135,10 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "Aampirellas"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "Acre"
     properties:
       - key: "Attachment-source-site"

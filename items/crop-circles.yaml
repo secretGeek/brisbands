@@ -1,0 +1,43 @@
+items:
+  - name: "Crop Circles"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Evan Dean"
+        extra: "vocals, bass"
+      - key: "Member"
+        value: "Andrew Hillhouse"
+        extra: "guitar, vocals"
+      - key: "Member"
+        value: "Paul Holland"
+        extra: "drums, percussion"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/release/1930349-Crop-Circles-Crop-Circles"
+  - name: "4ZZZ Hot 100 1995"
+    properties:
+      - key: "Chart-Band"
+        value: "Crop Circles"
+        extra: "56"
+  - name: "4ZZZ Market Day (18 February 1995)"
+    properties:
+      - key: "Band"
+        value: "Crop Circles"
+  - name: "Crop Circles (Crop Circles EP)"
+    properties:
+      - key: "Band"
+        value: "Crop Circles"
+  - name: "High In The Sky (Crop Circles EP)"
+    properties:
+      - key: "Band"
+        value: "Crop Circles"
+  - name: "Livid (1996)"
+    properties:
+      - key: "Band"
+        value: "Crop Circles"
+  - name: "Spark"
+    properties:
+      - key: "Band"
+        value: "Crop Circles"

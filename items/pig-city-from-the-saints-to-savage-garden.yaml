@@ -87,3 +87,7 @@ items:
         value: "pig-city-2024.jpg"
       - key: "Attachment"
         value: "andrew-stafford.jpg"
+  - name: "4ZZZ Market Day (19 October 1996)"
+    properties:
+      - key: "See also"
+        value: "Pig City: From the Saints to Savage Garden"

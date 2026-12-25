@@ -1,5 +1,11 @@
 items:
   - name: "Whose riot? Collective memory of an iconic event in a local music scene"
+    extra: |-
+      > Abstract
+      >
+      > The application of memory studies to music scenes has so far had a material focus, favouring places and objects. This article critically examines the role of an iconic event in scene identity, through a case study of the ‘Cybernana’ music festival, hosted by Brisbane community radio station 4ZZZfm in 1996 and marked by what has been characterised, alternately, as an audience riot and a police riot. Based on ethnographic research and analysis of cultural texts it is shown that, against official findings and wider disinterest, there exists an intergenerational counter-memory of Cybernana as an iconic event, within a politicised narrative that defines both the radio station and the local music scene. The factors involved in constructing this iconicity are considered, including the role of media. This mediated, cultural memory provides a narrative frame for individual experiences, through which people locate themselves within the scene and reaffirm its collective identity.
+
+      See also [[4ZZZ Market Day (19 October 1996)]] and [[Cybernana Market Day Police Riot]]
     properties:
       - key: "Category"
         value: "Scholarly"
@@ -19,8 +25,6 @@ items:
         value: "4ZZZ"
       - key: "Topic"
         value: "Cybernana Market Day Police Riot"
-      - key: "Topic"
-        value: "Cybernana Market Day"
       - key: "Journal"
         value: "Journal of Sociology"
       - key: "Volume"
@@ -33,3 +37,9 @@ items:
         value: "10.1177/1440783318773531"
       - key: "Online-Publication-Date"
         value: "2018-05-15"
+      - key: "Mention"
+        value: "4ZZZ Market Day (19 October 1996)"
+  - name: "4ZZZ Market Day (19 October 1996)"
+    properties:
+      - key: "Mention"
+        value: "Whose riot? Collective memory of an iconic event in a local music scene"

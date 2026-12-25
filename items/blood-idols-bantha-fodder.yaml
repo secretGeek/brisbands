@@ -12,3 +12,11 @@ items:
       - key: "Member"
         value: "Paul Coleman"
         extra: "(Van Lustbader)"
+  - name: "AAIEEEEEEEEEEE (Bantha Fodder EP)"
+    properties:
+      - key: "Band"
+        value: "Blood Idols/Bantha Fodder"
+  - name: "La Sangre Del Vampiro (Bantha Fodder EP)"
+    properties:
+      - key: "Band"
+        value: "Blood Idols/Bantha Fodder"

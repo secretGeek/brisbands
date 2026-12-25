@@ -5780,6 +5780,7 @@ function am(e) {
   if (t === "orphans") return { page: "orphans" };
   if (t === "random-images") return { page: "randomImages" };
   if (t === "conventions") return { page: "conventions" };
+  if (t === "introductions") return { page: "introductions" };
   if (t === "check-conventions") return { page: "checkConventions" };
   if (t === "attachment-problems") return { page: "attachmentProblems" };
   if (t === "data-summary") return { page: "summary" };
@@ -5832,6 +5833,7 @@ const fm = {
   orphans: () => "#/orphans",
   randomImages: () => "#/random-images",
   conventions: () => "#/conventions",
+  introductions: () => "#/introductions",
   checkConventions: () => "#/check-conventions",
   attachmentProblems: () => "#/attachment-problems",
   summary: () => "#/data-summary",

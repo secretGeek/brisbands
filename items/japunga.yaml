@@ -1,0 +1,33 @@
+items:
+  - name: "Japunga"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Jef Carter"
+        extra: "guitar, vocals, bongos"
+      - key: "Member"
+        value: "Luke Lawrence"
+        extra: "bass"
+      - key: "Member"
+        value: "Dave Bell"
+        extra: "drums"
+      - key: "Source"
+        value: "Brisbane Music Graveyard"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/album/beginnings-ep"
+  - name: "4ZZZ Market Day (26 October 2002)"
+    properties:
+      - key: "Band"
+        value: "Japunga"
+  - name: "Beginnings [EP]"
+    properties:
+      - key: "Band"
+        value: "Japunga"
+  - name: "Big Day Out (Gold Coast, 2006)"
+    properties:
+      - key: "Band"
+        value: "Japunga"
+        extra: "Local Stage, scheduled 7:00 pm"

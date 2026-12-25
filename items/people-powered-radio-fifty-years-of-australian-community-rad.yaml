@@ -42,3 +42,7 @@ items:
         value: "4ZZZ Market Days"
       - key: "Topic"
         value: "4ZZZ"
+  - name: "4ZZZ Market Day (19 October 1996)"
+    properties:
+      - key: "Mention"
+        value: "People Powered Radio: Fifty Years of Australian Community Radio Station 4ZZZ"

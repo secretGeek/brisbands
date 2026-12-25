@@ -1,6 +1,6 @@
 items:
   - name: "4ZZZ Market Day (19 October 1996)"
-    extra: "Cybernana Police intervened during the event. The bill does not confirm which sets were completed."
+    extra: "Cybernana Police intervened during the event, in a turn of events that came to be known as The [[Cybernana Market Day Police Riot]], covered in books such as [[Pig City: From the Saints to Savage Garden]] and [[People Powered Radio: Fifty Years of Australian Community Radio Station 4ZZZ]] as well as articles such as [[Whose riot? Collective memory of an iconic event in a local music scene]]"
     properties:
       - key: "Attachment"
         value: "4zzz-1996-10-19-poster.jpg"
@@ -87,3 +87,15 @@ items:
         value: "Festival"
       - key: "Festival-series"
         value: "4ZZZ Market Day"
+      - key: "See also"
+        value: "Cybernana Market Day Police Riot"
+      - key: "See also"
+        value: "Pig City: From the Saints to Savage Garden"
+      - key: "Mention"
+        value: "People Powered Radio: Fifty Years of Australian Community Radio Station 4ZZZ"
+      - key: "Mention"
+        value: "Whose riot? Collective memory of an iconic event in a local music scene"
+  - name: "Whose riot? Collective memory of an iconic event in a local music scene"
+    properties:
+      - key: "Mention"
+        value: "4ZZZ Market Day (19 October 1996)"
