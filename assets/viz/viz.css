@@ -1341,6 +1341,9 @@ button.swatch-button { background: none; border: none; padding: 0; cursor: point
 .introductions-page .code-editor { width: 100%; font-family: ui-monospace, Consolas, monospace; font-size: 0.9rem; }
 .introduction-failures { font-size: 0.9rem; }
 
+/* The cover picture opens in the image viewer. */
+img.item-cover-image { cursor: zoom-in; }
+
 }
 /* What the app's stylesheet (wrapped to apply below .viz-root) expects of the page: its colour names. */
 :root{--input-bg:var(--panel);--code-bg:var(--code);--danger:#b3342b;--star:#c98a00}

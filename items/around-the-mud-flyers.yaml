@@ -169,3 +169,5 @@ items:
       - key: "Attachment-uploader"
         value: "Jeff Grehan"
         extra: "around-the-mud-flyers-10163908448704773.jpg"
+      - key: "Category"
+        value: "Flyer"

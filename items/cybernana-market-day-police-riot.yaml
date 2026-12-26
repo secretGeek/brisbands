@@ -242,6 +242,8 @@ items:
         extra: "cybernana-maret-day-police-riot-917596111029832.jpg"
       - key: "YouTube-url"
         value: "https://www.youtube.com/watch?v=DNVLYwkLQWo"
+      - key: "Category"
+        value: "Festival"
   - name: "4ZZZ Market Day (19 October 1996)"
     properties:
       - key: "See also"
