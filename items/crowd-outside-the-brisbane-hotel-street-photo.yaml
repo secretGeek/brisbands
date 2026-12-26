@@ -1,6 +1,6 @@
 items:
   - name: "Crowd outside the Brisbane Hotel (street photo)"
-    extra: "![1979-brisbane-hotel-street-photo.jpg](attachment:1979-brisbane-hotel-street-photo.jpg)"
+    extra: "![1979-brisbane-hotel-street-photo.jpg](attachment:1979-brisbane-hotel-street-photo.jpg){.img}"
     properties:
       - key: "Category"
         value: "Street-photo"

@@ -1,6 +1,6 @@
 items:
   - name: "Custard at Livid Festival (gig photo)"
-    extra: "![1998-10-03-custard-livid-gig-photo.jpg](attachment:1998-10-03-custard-livid-gig-photo.jpg)"
+    extra: "![1998-10-03-custard-livid-gig-photo.jpg](attachment:1998-10-03-custard-livid-gig-photo.jpg){.img}"
     properties:
       - key: "Category"
         value: "Gig-photo"

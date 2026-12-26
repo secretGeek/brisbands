@@ -1,6 +1,6 @@
 items:
   - name: "Fad (Brisbane zine)"
-    extra: "![1978-fad-brisbane-fanzine-cover.jpg](attachment:1978-fad-brisbane-fanzine-cover.jpg)"
+    extra: "![1978-fad-brisbane-fanzine-cover.jpg](attachment:1978-fad-brisbane-fanzine-cover.jpg){.img}"
     properties:
       - key: "Category"
         value: "Zine"

@@ -1,6 +1,6 @@
 items:
   - name: "The Riptides at the Griffith University Refectory (gig photo)"
-    extra: "![1979-09-21-the-riptides-griffith-university-gig-photo.jpg](attachment:1979-09-21-the-riptides-griffith-university-gig-photo.jpg)"
+    extra: "![1979-09-21-the-riptides-griffith-university-gig-photo.jpg](attachment:1979-09-21-the-riptides-griffith-university-gig-photo.jpg){.img}"
     properties:
       - key: "Category"
         value: "Gig-photo"

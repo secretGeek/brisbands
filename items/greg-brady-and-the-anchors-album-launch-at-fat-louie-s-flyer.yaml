@@ -1,6 +1,6 @@
 items:
   - name: "Greg Brady and the Anchors album launch at Fat Louie’s (flyer)"
-    extra: "![2007-09-15-greg-brady-and-the-anchors-fat-louies-flyer.jpg](attachment:2007-09-15-greg-brady-and-the-anchors-fat-louies-flyer.jpg)"
+    extra: "![2007-09-15-greg-brady-and-the-anchors-fat-louies-flyer.jpg](attachment:2007-09-15-greg-brady-and-the-anchors-fat-louies-flyer.jpg){.img}"
     properties:
       - key: "Category"
         value: "Flyer"

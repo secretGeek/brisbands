@@ -1,6 +1,6 @@
 items:
   - name: "The Go-Betweens onstage at The Zoo (gig photo)"
-    extra: "![1995-12-10-the-go-betweens-the-zoo-gig-photo.jpg](attachment:1995-12-10-the-go-betweens-the-zoo-gig-photo.jpg)"
+    extra: "![1995-12-10-the-go-betweens-the-zoo-gig-photo.jpg](attachment:1995-12-10-the-go-betweens-the-zoo-gig-photo.jpg){.img}"
     properties:
       - key: "Category"
         value: "Gig-photo"

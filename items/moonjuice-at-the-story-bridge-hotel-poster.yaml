@@ -1,6 +1,6 @@
 items:
   - name: "Moonjuice at the Story Bridge Hotel (poster)"
-    extra: "![1997-09-19-moonjuice-story-bridge-hotel-poster.jpg](attachment:1997-09-19-moonjuice-story-bridge-hotel-poster.jpg)"
+    extra: "![1997-09-19-moonjuice-story-bridge-hotel-poster.jpg](attachment:1997-09-19-moonjuice-story-bridge-hotel-poster.jpg){.img}"
     properties:
       - key: "Category"
         value: "Poster"

@@ -1,6 +1,6 @@
 items:
   - name: "Hateman, Daisygrinders and The Melniks at The Zoo (flyer)"
-    extra: "![1994-04-29-hateman-daisygrinders-melniks-zoo-flyer.jpg](attachment:1994-04-29-hateman-daisygrinders-melniks-zoo-flyer.jpg)"
+    extra: "![1994-04-29-hateman-daisygrinders-melniks-zoo-flyer.jpg](attachment:1994-04-29-hateman-daisygrinders-melniks-zoo-flyer.jpg){.img}"
     properties:
       - key: "Category"
         value: "Flyer"

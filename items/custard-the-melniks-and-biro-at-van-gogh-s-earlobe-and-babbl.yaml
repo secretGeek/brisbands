@@ -1,6 +1,6 @@
 items:
   - name: "Custard, The Melniks and Biro at Van Gogh’s Earlobe and Babble-On (flyer)"
-    extra: "![1995-09-custard-melniks-biro-brisbane-flyer.jpg](attachment:1995-09-custard-melniks-biro-brisbane-flyer.jpg)"
+    extra: "![1995-09-custard-melniks-biro-brisbane-flyer.jpg](attachment:1995-09-custard-melniks-biro-brisbane-flyer.jpg){.img}"
     properties:
       - key: "Category"
         value: "Flyer"

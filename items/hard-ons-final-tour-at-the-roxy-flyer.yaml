@@ -1,6 +1,6 @@
 items:
   - name: "Hard-Ons final tour at The Roxy (flyer)"
-    extra: "![1994-10-14-hard-ons-final-tour-roxy-flyer.jpg](attachment:1994-10-14-hard-ons-final-tour-roxy-flyer.jpg)"
+    extra: "![1994-10-14-hard-ons-final-tour-roxy-flyer.jpg](attachment:1994-10-14-hard-ons-final-tour-roxy-flyer.jpg){.img}"
     properties:
       - key: "Category"
         value: "Flyer"

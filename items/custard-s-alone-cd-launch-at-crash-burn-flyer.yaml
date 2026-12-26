@@ -1,6 +1,6 @@
 items:
   - name: "Custard’s Alone CD launch at Crash & Burn (flyer)"
-    extra: "![1995-04-07-custard-alone-launch-flyer.jpg](attachment:1995-04-07-custard-alone-launch-flyer.jpg)"
+    extra: "![1995-04-07-custard-alone-launch-flyer.jpg](attachment:1995-04-07-custard-alone-launch-flyer.jpg){.img}"
     properties:
       - key: "Category"
         value: "Flyer"

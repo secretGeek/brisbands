@@ -1,6 +1,6 @@
 items:
   - name: "Crowd outside the Exchange Hotel, Edward Street (street photo)"
-    extra: "![1978-exchange-hotel-edward-street-street-photo.jpg](attachment:1978-exchange-hotel-edward-street-street-photo.jpg)"
+    extra: "![1978-exchange-hotel-edward-street-street-photo.jpg](attachment:1978-exchange-hotel-edward-street-street-photo.jpg){.img}"
     properties:
       - key: "Category"
         value: "Street-photo"

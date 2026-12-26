@@ -1,6 +1,6 @@
 items:
   - name: "Stephen Swift featuring The Melniks (zine excerpt)"
-    extra: "![stephen-swift-melniks-zine-excerpt.jpg](attachment:stephen-swift-melniks-zine-excerpt.jpg)"
+    extra: "![stephen-swift-melniks-zine-excerpt.jpg](attachment:stephen-swift-melniks-zine-excerpt.jpg){.img}"
     properties:
       - key: "Category"
         value: "Zine"

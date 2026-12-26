@@ -1,6 +1,6 @@
 items:
   - name: "Gentle Ben & His Sensitive Side at The Troubadour and Ric’s (flyer)"
-    extra: "![2006-gentle-ben-troubadour-and-rics-flyer.jpg](attachment:2006-gentle-ben-troubadour-and-rics-flyer.jpg)"
+    extra: "![2006-gentle-ben-troubadour-and-rics-flyer.jpg](attachment:2006-gentle-ben-troubadour-and-rics-flyer.jpg){.img}"
     properties:
       - key: "Category"
         value: "Flyer"

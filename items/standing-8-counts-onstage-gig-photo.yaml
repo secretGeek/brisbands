@@ -1,6 +1,6 @@
 items:
   - name: "Standing 8 Counts onstage (gig photo)"
-    extra: "![standing-8-counts-gig-photo.jpg](attachment:standing-8-counts-gig-photo.jpg)"
+    extra: "![standing-8-counts-gig-photo.jpg](attachment:standing-8-counts-gig-photo.jpg){.img}"
     properties:
       - key: "Category"
         value: "Gig-photo"

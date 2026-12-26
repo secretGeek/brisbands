@@ -1,6 +1,6 @@
 items:
   - name: "News of the Custard World (zine)"
-    extra: "![news-of-the-custard-world-cover.jpg](attachment:news-of-the-custard-world-cover.jpg)"
+    extra: "![news-of-the-custard-world-cover.jpg](attachment:news-of-the-custard-world-cover.jpg){.img}"
     properties:
       - key: "Category"
         value: "Zine"

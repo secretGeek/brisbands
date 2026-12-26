@@ -1,6 +1,6 @@
 items:
   - name: "The Melniks’ advertised last show at The Chelsea (poster)"
-    extra: "![1998-05-03-melniks-chelsea-last-show-poster.jpg](attachment:1998-05-03-melniks-chelsea-last-show-poster.jpg)"
+    extra: "![1998-05-03-melniks-chelsea-last-show-poster.jpg](attachment:1998-05-03-melniks-chelsea-last-show-poster.jpg){.img}"
     properties:
       - key: "Category"
         value: "Poster"

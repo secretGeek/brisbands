@@ -1,6 +1,6 @@
 items:
   - name: "Clag onstage (gig photo)"
-    extra: "![clag-onstage-gig-photo.jpg](attachment:clag-onstage-gig-photo.jpg)"
+    extra: "![clag-onstage-gig-photo.jpg](attachment:clag-onstage-gig-photo.jpg){.img}"
     properties:
       - key: "Category"
         value: "Gig-photo"

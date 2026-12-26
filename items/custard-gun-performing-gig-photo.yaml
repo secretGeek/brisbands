@@ -1,6 +1,6 @@
 items:
   - name: "Custard Gun performing (gig photo)"
-    extra: "![1990-custard-gun-gig-photo.jpg](attachment:1990-custard-gun-gig-photo.jpg)"
+    extra: "![1990-custard-gun-gig-photo.jpg](attachment:1990-custard-gun-gig-photo.jpg){.img}"
     properties:
       - key: "Category"
         value: "Gig-photo"

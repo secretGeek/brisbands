@@ -1,6 +1,6 @@
 items:
   - name: "Robert Forster and Grant McLennan at the Legions Club (gig photo)"
-    extra: "![1996-05-the-go-betweens-legions-club-gig-photo.jpg](attachment:1996-05-the-go-betweens-legions-club-gig-photo.jpg)"
+    extra: "![1996-05-the-go-betweens-legions-club-gig-photo.jpg](attachment:1996-05-the-go-betweens-legions-club-gig-photo.jpg){.img}"
     properties:
       - key: "Category"
         value: "Gig-photo"

@@ -1,6 +1,6 @@
 items:
   - name: "Gentle Ben & His Sensitive Side with Spencer P. Jones at Ric’s (flyer)"
-    extra: "![2006-08-06-gentle-ben-rics-flyer.jpg](attachment:2006-08-06-gentle-ben-rics-flyer.jpg)"
+    extra: "![2006-08-06-gentle-ben-rics-flyer.jpg](attachment:2006-08-06-gentle-ben-rics-flyer.jpg){.img}"
     properties:
       - key: "Category"
         value: "Flyer"

@@ -1,6 +1,6 @@
 items:
   - name: "Roshambo at The Rev on Easter Saturday (flyer)"
-    extra: "![2006-04-15-roshambo-easter-the-rev-flyer.jpg](attachment:2006-04-15-roshambo-easter-the-rev-flyer.jpg)"
+    extra: "![2006-04-15-roshambo-easter-the-rev-flyer.jpg](attachment:2006-04-15-roshambo-easter-the-rev-flyer.jpg){.img}"
     properties:
       - key: "Category"
         value: "Flyer"
