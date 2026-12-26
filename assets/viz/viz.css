@@ -124,6 +124,7 @@ nav.admin-menu {
 .admin-menu li a { display: block; padding: 0.3rem 0.8rem; margin-left: -1px; border-left: 2px solid transparent; color: var(--fg); }
 .admin-menu li a:hover { text-decoration: none; background: var(--code-bg); }
 .admin-menu li a[aria-current="page"] { border-left-color: var(--accent); color: var(--accent); font-weight: 600; }
+.admin-menu-flag { color: #d12b2b; font-weight: 700; }
 .admin-menu-heading { font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted, inherit); margin: 0.8rem 0 0.2rem 0.8rem; }
 .admin-menu section:first-child .admin-menu-heading { margin-top: 0; }
 .admin-menu-toggle { display: none; }
@@ -1343,6 +1344,8 @@ button.swatch-button { background: none; border: none; padding: 0; cursor: point
 
 /* The cover picture opens in the image viewer. */
 img.item-cover-image { cursor: zoom-in; }
+
+.split-table input { width: 100%; box-sizing: border-box; }
 
 }
 /* What the app's stylesheet (wrapped to apply below .viz-root) expects of the page: its colour names. */

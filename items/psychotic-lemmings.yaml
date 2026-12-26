@@ -1,0 +1,38 @@
+items:
+  - name: "Psychotic Lemmings"
+    extra: "Formed in Central Queensland, later played in Brisbane."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/artist/3450458"
+  - name: "4ZZZ Hot 100 1997"
+    properties:
+      - key: "Chart-Band"
+        value: "Psychotic Lemmings"
+        extra: "56"
+  - name: "4ZZZ Hot 100 2000"
+    properties:
+      - key: "Chart-Band"
+        value: "Psychotic Lemmings"
+        extra: "11"
+  - name: "4ZZZ Market Day (18 October 1997)"
+    properties:
+      - key: "Band"
+        value: "Psychotic Lemmings"
+  - name: "4ZZZ Market Day (7 October 2000)"
+    properties:
+      - key: "Band"
+        value: "Psychotic Lemmings"
+  - name: "A Minor Psychosis (Psychotic Lemmings EP)"
+    properties:
+      - key: "Band"
+        value: "Psychotic Lemmings"
+  - name: "Fruity (Psychotic Lemmings album)"
+    properties:
+      - key: "Band"
+        value: "Psychotic Lemmings"

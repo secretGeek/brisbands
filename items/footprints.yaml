@@ -12,3 +12,8 @@ items:
         value: "Brisbane cultural history"
       - key: "Mention"
         value: "Powderfinger"
+  - name: "Whoever Wants to Be Born Must Destroy a World (Elevation album)"
+    properties:
+      - key: "Track-name"
+        value: "Footprints"
+        extra: "6"

@@ -1,6 +1,14 @@
 items:
   - name: "Gardenesque + Sound Asleep (Minimum Chips album)"
     properties:
+      - key: "Attachment"
+        value: "a4144538781_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://minimumchips.bandcamp.com/album/gardenesque-sound-asleep"
+        extra: "a4144538781_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://minimumchips.bandcamp.com"
+        extra: "a4144538781_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

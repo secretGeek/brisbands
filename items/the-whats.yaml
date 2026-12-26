@@ -49,6 +49,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=420"
       - key: "Release"
         value: "All Mouth No Trousers"
+      - key: "Attachment"
+        value: "2006whats250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080820102914id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=420"
         extra: "2006whats250.jpg"

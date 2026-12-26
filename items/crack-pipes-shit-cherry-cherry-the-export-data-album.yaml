@@ -1,6 +1,14 @@
 items:
   - name: "Crack Pipes & Shit (Cherry Cherry & the Export Data album)"
     properties:
+      - key: "Attachment"
+        value: "a0594052027_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://cherrycherryandtheexportdata.bandcamp.com/album/crack-pipes-shit"
+        extra: "a0594052027_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://cherrycherryandtheexportdata.bandcamp.com"
+        extra: "a0594052027_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

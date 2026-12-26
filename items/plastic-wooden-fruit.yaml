@@ -46,6 +46,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=148"
       - key: "Release"
         value: "Full"
+      - key: "Attachment"
+        value: "PWFBioBandPhoto.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20071020124557id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=148"
         extra: "PWFBioBandPhoto.jpg"

@@ -55,6 +55,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=868"
       - key: "Release"
         value: "Going is Finding"
+      - key: "Attachment"
+        value: "mardi250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916225745id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=868"
         extra: "mardi250.jpg"
@@ -77,3 +79,8 @@ items:
     properties:
       - key: "Mention"
         value: "Mardi Lumsden"
+  - name: "Pseudo Llama"
+    properties:
+      - key: "Member"
+        value: "Mardi Lumsden"
+        extra: "1998-"

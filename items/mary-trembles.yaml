@@ -41,6 +41,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=589"
       - key: "Release"
         value: "ps...situation"
+      - key: "Attachment"
+        value: "MTlive.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919030238id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=589"
         extra: "MTlive.jpg"

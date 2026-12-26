@@ -37,6 +37,8 @@ items:
         value: "383"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=383"
+      - key: "Attachment"
+        value: "meadows250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080719035124id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=383"
         extra: "meadows250.jpg"

@@ -37,6 +37,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=338"
       - key: "Release"
         value: "The Marlows (demo, 2003)"
+      - key: "Attachment"
+        value: "2003TheMarlows150.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916224811id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=338"
         extra: "2003TheMarlows150.jpg"

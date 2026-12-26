@@ -1,0 +1,34 @@
+items:
+  - name: "The Bird"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Simon Durrington"
+      - key: "Member"
+        value: "Ben Walsh"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/9ee35a16-1b0d-42ad-b51e-184604bc512c"
+  - name: "4ZZZ Market Day (21 October 2006)"
+    properties:
+      - key: "Band"
+        value: "The Bird"
+  - name: "4ZZZ Market Day (23 October 1999)"
+    properties:
+      - key: "Band"
+        value: "The Bird"
+  - name: "Livid (2000)"
+    properties:
+      - key: "Band"
+        value: "The Bird"
+        extra: "Annex · scheduled 3:25 pm"
+  - name: "Livid (2003)"
+    properties:
+      - key: "Band"
+        value: "The Bird"
+  - name: "The Bird at 4ZZZ Market Day 2006 (gig photo)"
+    properties:
+      - key: "Band"
+        value: "The Bird"

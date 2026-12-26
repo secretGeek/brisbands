@@ -50,6 +50,8 @@ items:
         value: "927"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=927"
+      - key: "Attachment"
+        value: "Thebeans250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916220459id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=927"
         extra: "Thebeans250.jpg"

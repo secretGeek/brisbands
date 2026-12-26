@@ -37,6 +37,8 @@ items:
         value: "952"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=952"
+      - key: "Attachment"
+        value: "Biff co-Brispop images.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919030724id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=952"
         extra: "Biff co-Brispop images.jpg"

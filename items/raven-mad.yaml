@@ -37,6 +37,8 @@ items:
         extra: "Pop Factory, Transcontinental Hotel, 11 April 2001"
       - key: "Release"
         value: "Raven Mad (demo)"
+      - key: "Attachment"
+        value: "ravenmad2003150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916220310id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=68"
         extra: "ravenmad2003150x250.jpg"

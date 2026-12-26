@@ -25,6 +25,8 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20080731033843id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=741)
     properties:
+      - key: "Band"
+        value: "Star Sludge"
       - key: "Category"
         value: "Band"
       - key: "Genre"
@@ -54,11 +56,6 @@ items:
         value: "741"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=741"
-      - key: "Attachment-source-url"
-        value: "https://web.archive.org/web/20080731033843id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=741"
-        extra: "God is saying Remember the holiday in Vona VonaCD.jpg"
-      - key: "Attachment-source-site"
-        value: "Brispop"
       - key: "Source"
         value: "Brispop"
       - key: "Source-url"
@@ -70,14 +67,6 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923082729id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=741"
         extra: "Archived 2009-09-23"
-      - key: "Category"
-        value: "Release"
-      - key: "Source-site"
-        value: "Brisbane Music Graveyard (Bandcamp)"
-      - key: "Source-url"
-        value: "https://thebmg.bandcamp.com/music"
-      - key: "Band"
-        value: "Star Sludge"
   - name: "4ZZZ Hot 100 2007"
     properties:
       - key: "Chart-Band"
@@ -88,3 +77,7 @@ items:
       - key: "Chart-Band"
         value: "Star Sludge"
         extra: "21"
+  - name: "Star Sludge (self-titled album)"
+    properties:
+      - key: "Band"
+        value: "Star Sludge"

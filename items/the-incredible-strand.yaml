@@ -47,6 +47,8 @@ items:
         value: "The Name Of This Band Is The Incredible Strand"
       - key: "Release"
         value: "'The Girl Who Wants To Be With The Girls'"
+      - key: "Attachment"
+        value: "incrediblestrandphoto250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20071024212106id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=788"
         extra: "incrediblestrandphoto250.jpg"

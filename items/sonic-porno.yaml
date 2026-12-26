@@ -90,6 +90,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=780"
       - key: "Release"
         value: "Grunge Is Not Dead"
+      - key: "Attachment"
+        value: "New Lineup.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916223628id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=780"
         extra: "New Lineup.jpg"

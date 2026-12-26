@@ -1,6 +1,14 @@
 items:
   - name: "HEADROXX (Regurgitator album)"
     properties:
+      - key: "Attachment"
+        value: "a2587116431_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://regurgitator.bandcamp.com/album/headroxx"
+        extra: "a2587116431_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://regurgitator.bandcamp.com"
+        extra: "a2587116431_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

@@ -1,0 +1,35 @@
+items:
+  - name: "Pure Bunk"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Andy Bagley"
+      - key: "Member"
+        value: "Michael Nolan"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/cc95d058-dbf4-4a7f-8004-32358bc34227"
+  - name: "4ZZZ Market Day (18 October 1997)"
+    properties:
+      - key: "Band"
+        value: "Pure Bunk"
+  - name: "4ZZZ Market Day (19 March 1994)"
+    properties:
+      - key: "Band"
+        value: "Pure Bunk"
+  - name: "BNE - The Definitive Archive (Compilation)"
+    properties:
+      - key: "Track-band"
+        value: "Pure Bunk"
+        extra: "96"
+      - key: "Track-band"
+        value: "Pure Bunk"
+        extra: "127"
+  - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
+    properties:
+      - key: "Band"
+        value: "Pure Bunk"

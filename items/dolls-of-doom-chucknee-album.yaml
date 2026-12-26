@@ -1,6 +1,14 @@
 items:
   - name: "dolls of doom (Chucknee album)"
     properties:
+      - key: "Attachment"
+        value: "a0926874548_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://chucknee.bandcamp.com/album/dolls-of-doom"
+        extra: "a0926874548_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://chucknee.bandcamp.com"
+        extra: "a0926874548_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

@@ -1,6 +1,14 @@
 items:
   - name: "Sakkuth"
     properties:
+      - key: "Attachment"
+        value: "MoisesSakkuth.jpg"
+      - key: "Attachment-source-url"
+        value: "https://en.wikipedia.org/wiki/File:MoisesSakkuth.jpg"
+        extra: "MoisesSakkuth.jpg"
+      - key: "Attachment-source-site"
+        value: "https://en.wikipedia.org"
+        extra: "MoisesSakkuth.jpg"
       - key: "Category"
         value: "Band"
       - key: "Origin"

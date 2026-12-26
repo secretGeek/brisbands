@@ -1,6 +1,14 @@
 items:
   - name: "archival and live recordings (Not From There album)"
     properties:
+      - key: "Attachment"
+        value: "a1899249792_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://notfromthere.bandcamp.com/album/archival-and-live-recordings"
+        extra: "a1899249792_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://notfromthere.bandcamp.com"
+        extra: "a1899249792_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

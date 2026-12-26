@@ -51,6 +51,8 @@ items:
         value: "nothing comes of thinking"
       - key: "Release"
         value: "Restore Factory Settings"
+      - key: "Attachment"
+        value: "1160807802_l.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080822014012id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=126"
         extra: "1160807802_l.jpg"

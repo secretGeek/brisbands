@@ -1,6 +1,14 @@
 items:
   - name: "the iddy biddy big time polka band polka (Chucknee album)"
     properties:
+      - key: "Attachment"
+        value: "a1508048902_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://chucknee.bandcamp.com/album/the-iddy-biddy-big-time-polka-band-polka"
+        extra: "a1508048902_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://chucknee.bandcamp.com"
+        extra: "a1508048902_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

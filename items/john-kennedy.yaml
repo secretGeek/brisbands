@@ -48,6 +48,8 @@ items:
         value: "Have Songs Will Travel (John Kennedy)"
       - key: "Release"
         value: "From Woe to Go"
+      - key: "Attachment"
+        value: "johnkennedy150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919032412id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=336"
         extra: "johnkennedy150x250.jpg"
@@ -64,6 +66,21 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919032412id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=336"
         extra: "Archived 2009-09-19"
+  - name: "J.F.K. and the Cuban Crisis"
+    properties:
+      - key: "Member"
+        value: "John Kennedy"
+        extra: "vocals, guitar, 1980-1984"
+  - name: "John Kennedy and the Honeymooners"
+    properties:
+      - key: "Member"
+        value: "John Kennedy"
+        extra: "vocals"
+  - name: "John Kennedy's Love Gone Wrong"
+    properties:
+      - key: "Member"
+        value: "John Kennedy"
+        extra: "vocals, 1984-1988"
   - name: "Livid (1990)"
     properties:
       - key: "Band"

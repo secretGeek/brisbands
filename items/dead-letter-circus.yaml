@@ -71,9 +71,6 @@ items:
       - key: "Attachment-license"
         value: "CC BY 2.0"
         extra: "dead-letter-circus.jpg"
-      - key: "Attachment-license-url"
-        value: "https://creativecommons.org/licenses/by/2.0"
-        extra: "dead-letter-circus.jpg"
   - name: "Big Day Out (Adelaide, 2011)"
     properties:
       - key: "Band"

@@ -1,6 +1,14 @@
 items:
   - name: "Late to the Party (zuckr's always late mix) (Screamfeeder single)"
     properties:
+      - key: "Attachment"
+        value: "a3527788175_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://screamfeeder.bandcamp.com/track/late-to-the-party-zuckrs-always-late-mix"
+        extra: "a3527788175_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://screamfeeder.bandcamp.com"
+        extra: "a3527788175_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

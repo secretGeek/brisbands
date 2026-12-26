@@ -1,6 +1,14 @@
 items:
   - name: "Lessons In Posture (Sandpit album)"
     properties:
+      - key: "Attachment"
+        value: "a3932101327_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://sandpit.bandcamp.com/album/lessons-in-posture"
+        extra: "a3932101327_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://sandpit.bandcamp.com"
+        extra: "a3932101327_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

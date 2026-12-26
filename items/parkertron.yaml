@@ -41,6 +41,8 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=192"
         extra: "Abdoujaparov, Lancaster, The Re-Runs and Parkertron @ The Healer, Saturday 16 March 2002"
+      - key: "Attachment"
+        value: "parkertronjuly2002.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916230427id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=142"
         extra: "parkertronjuly2002.jpg"

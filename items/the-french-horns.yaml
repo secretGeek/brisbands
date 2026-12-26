@@ -1,0 +1,17 @@
+items:
+  - name: "The French Horns"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/d3d413d6-0cd3-4334-8f2f-8965ce5ae740"
+  - name: "4ZZZ Market Day (17 December 2005)"
+    properties:
+      - key: "Band"
+        value: "The French Horns"
+  - name: "Measurably Sweeter (The French Horns EP)"
+    properties:
+      - key: "Band"
+        value: "The French Horns"

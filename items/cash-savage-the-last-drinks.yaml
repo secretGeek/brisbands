@@ -1,6 +1,14 @@
 items:
   - name: "Cash Savage & The Last Drinks"
     properties:
+      - key: "Attachment"
+        value: "Cash_Savage_and_the_Last_Drinks_OBSF_(1).jpg"
+      - key: "Attachment-source-url"
+        value: "https://en.wikipedia.org/wiki/File:Cash_Savage_and_the_Last_Drinks_OBSF_(1).jpg"
+        extra: "Cash_Savage_and_the_Last_Drinks_OBSF_(1).jpg"
+      - key: "Attachment-source-site"
+        value: "https://en.wikipedia.org"
+        extra: "Cash_Savage_and_the_Last_Drinks_OBSF_(1).jpg"
       - key: "Category"
         value: "Band"
       - key: "Based-in"

@@ -1,6 +1,14 @@
 items:
   - name: "the beast of yucca flats (Chucknee album)"
     properties:
+      - key: "Attachment"
+        value: "a2425137622_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://chucknee.bandcamp.com/album/the-beast-of-yucca-flats"
+        extra: "a2425137622_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://chucknee.bandcamp.com"
+        extra: "a2425137622_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

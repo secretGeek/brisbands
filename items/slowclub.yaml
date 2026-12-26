@@ -40,6 +40,8 @@ items:
         value: "Slowclub (demo 2001)"
       - key: "Release"
         value: "Slowclub (demo 2000)"
+      - key: "Attachment"
+        value: "slowclub150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080814063613id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=131"
         extra: "slowclub150x250.jpg"

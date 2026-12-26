@@ -1,6 +1,14 @@
 items:
   - name: "'The Tyranny Of Creeps' Guitar Tab eBook (Sandpit single)"
     properties:
+      - key: "Attachment"
+        value: "a0174965094_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://sandpit.bandcamp.com/album/the-tyranny-of-creeps-guitar-tab-ebook"
+        extra: "a0174965094_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://sandpit.bandcamp.com"
+        extra: "a0174965094_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

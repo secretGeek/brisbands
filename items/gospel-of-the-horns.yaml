@@ -1,6 +1,14 @@
 items:
   - name: "Gospel of the Horns"
     properties:
+      - key: "Attachment"
+        value: "Gospel_of_the_Horns,_Marcus_H.K._02.jpg"
+      - key: "Attachment-source-url"
+        value: "https://en.wikipedia.org/wiki/File:Gospel_of_the_Horns,_Marcus_H.K._02.jpg"
+        extra: "Gospel_of_the_Horns,_Marcus_H.K._02.jpg"
+      - key: "Attachment-source-site"
+        value: "https://en.wikipedia.org"
+        extra: "Gospel_of_the_Horns,_Marcus_H.K._02.jpg"
       - key: "Category"
         value: "Band"
       - key: "Origin"

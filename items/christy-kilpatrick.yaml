@@ -40,6 +40,8 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=278"
         extra: "Brispop PR Photos"
+      - key: "Attachment"
+        value: "2006-07-07ChristyKilpatrick.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080808153906id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=640"
         extra: "2006-07-07ChristyKilpatrick.jpg"

@@ -29,6 +29,8 @@ items:
         value: "770"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=770"
+      - key: "Attachment"
+        value: "denzel.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917012021id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=770"
         extra: "denzel.jpg"

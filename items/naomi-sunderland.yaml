@@ -11,6 +11,11 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20090919025351id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=944)
     properties:
+      - key: "Band-type"
+        value: "solo"
+      - key: "Member"
+        value: "Naomi Sunderland"
+        extra: "vocals, songwriter. Source: Brispop biography"
       - key: "Category"
         value: "Band"
       - key: "Genre"
@@ -25,6 +30,8 @@ items:
         value: "944"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=944"
+      - key: "Attachment"
+        value: "naomi 043_crop_250 wide.png"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919025351id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=944"
         extra: "naomi 043_crop_250 wide.png"

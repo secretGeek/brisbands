@@ -50,6 +50,8 @@ items:
         value: "865"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=865"
+      - key: "Attachment"
+        value: "PUNXIE postcard.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919031917id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=865"
         extra: "PUNXIE postcard.jpg"

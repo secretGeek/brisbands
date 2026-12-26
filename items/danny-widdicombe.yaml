@@ -44,6 +44,8 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=275"
         extra: "Livespark Photos 2006"
+      - key: "Attachment"
+        value: "2006widdicombe260.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080719182415id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=569"
         extra: "2006widdicombe260.jpg"
@@ -79,6 +81,11 @@ items:
       - key: "Member"
         value: "Danny Widdicombe"
         extra: "Guitar, Vocals"
+  - name: "George's Bush"
+    properties:
+      - key: "Member"
+        value: "Danny Widdicombe"
+        extra: "guitar, vocals"
   - name: "Livid (1997)"
     properties:
       - key: "Band"

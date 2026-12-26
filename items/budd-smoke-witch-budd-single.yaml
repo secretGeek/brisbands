@@ -1,6 +1,14 @@
 items:
   - name: "Budd // Smoke Witch (Budd single)"
     properties:
+      - key: "Attachment"
+        value: "a2055668132_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://buddjawa.bandcamp.com/album/budd-smoke-witch"
+        extra: "a2055668132_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://buddjawa.bandcamp.com"
+        extra: "a2055668132_5.jpg"
       - key: "Bandcamp-url"
         value: "https://buddjawa.bandcamp.com/album/budd-smoke-witch"
       - key: "Category"

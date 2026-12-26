@@ -39,6 +39,8 @@ items:
         value: "202"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=202"
+      - key: "Attachment"
+        value: "asteroids.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916222040id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=202"
         extra: "asteroids.jpg"

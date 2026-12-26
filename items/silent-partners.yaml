@@ -1,0 +1,28 @@
+items:
+  - name: "Silent Partners"
+    extra: "Improvised experimental group that lasted eight years. They performed anonymously, in masks and face paint, and never used their names, so no members are listed. Between them they had one to three core members and 20 to 30 members overall, including players from The Red Paintings, Headkase, The Art and Thonk."
+    properties:
+      - key: "Attachment"
+        value: "a0979645577_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://thebmg.bandcamp.com/album/the-marriage-of-porcelain-and-nightmares"
+        extra: "a0979645577_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://thebmg.bandcamp.com"
+        extra: "a0979645577_5.jpg"
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Source"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+      - key: "Source-url"
+        value: "https://thebmg.bandcamp.com/album/the-marriage-of-porcelain-and-nightmares"
+  - name: "Caroma"
+    properties:
+      - key: "Band"
+        value: "Silent Partners"
+  - name: "The Marriage Of Porcelain And Nightmares"
+    properties:
+      - key: "Band"
+        value: "Silent Partners"

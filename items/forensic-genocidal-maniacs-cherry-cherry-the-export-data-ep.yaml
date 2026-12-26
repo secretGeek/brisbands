@@ -1,6 +1,14 @@
 items:
   - name: "Forensic Genocidal Maniacs (Cherry Cherry & the Export Data EP)"
     properties:
+      - key: "Attachment"
+        value: "a1226820868_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://cherrycherryandtheexportdata.bandcamp.com/album/forensic-genocidal-maniacs"
+        extra: "a1226820868_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://cherrycherryandtheexportdata.bandcamp.com"
+        extra: "a1226820868_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

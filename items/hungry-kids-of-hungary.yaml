@@ -41,9 +41,6 @@ items:
       - key: "Attachment-license"
         value: "CC BY-SA 3.0"
         extra: "hungry-kids-of-hungary.jpg"
-      - key: "Attachment-license-url"
-        value: "https://creativecommons.org/licenses/by-sa/3.0"
-        extra: "hungry-kids-of-hungary.jpg"
   - name: "4ZZZ Hot 100 2009"
     properties:
       - key: "Chart-Band"

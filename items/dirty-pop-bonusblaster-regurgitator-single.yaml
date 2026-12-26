@@ -1,6 +1,14 @@
 items:
   - name: "Dirty Pop BONUSBLASTER (Regurgitator single)"
     properties:
+      - key: "Attachment"
+        value: "a3478980795_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://regurgitator.bandcamp.com/album/dirty-pop-bonusblaster"
+        extra: "a3478980795_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://regurgitator.bandcamp.com"
+        extra: "a3478980795_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

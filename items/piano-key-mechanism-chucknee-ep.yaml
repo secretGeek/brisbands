@@ -1,6 +1,14 @@
 items:
   - name: "piano/key/mechanism (Chucknee EP)"
     properties:
+      - key: "Attachment"
+        value: "a3922500024_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://chucknee.bandcamp.com/album/piano-key-mechanism"
+        extra: "a3922500024_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://chucknee.bandcamp.com"
+        extra: "a3922500024_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

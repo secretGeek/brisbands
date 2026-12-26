@@ -1,0 +1,39 @@
+items:
+  - name: "Low Key Operations"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Genre"
+        value: "Electronic"
+      - key: "Member"
+        value: "Michael Hogg"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/1affb553-9a26-412e-939e-e50edf7dc92d"
+  - name: "4ZZZ Market Day (17 October 1998)"
+    properties:
+      - key: "Band"
+        value: "Low Key Operations"
+  - name: "Architechtronic (Low Key Operations album)"
+    properties:
+      - key: "Band"
+        value: "Low Key Operations"
+  - name: "BNE - The Definitive Archive (Compilation)"
+    properties:
+      - key: "Track-band"
+        value: "low key operations"
+        extra: "123"
+      - key: "Track-band"
+        value: "low key operations"
+        extra: "130"
+  - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
+    properties:
+      - key: "Band"
+        value: "low key operations"
+  - name: "Concrete (Low Key Operations album)"
+    properties:
+      - key: "Band"
+        value: "Low Key Operations"

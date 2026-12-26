@@ -1,6 +1,14 @@
 items:
   - name: "no scandal - no future - in heaven (Panel of Judges album)"
     properties:
+      - key: "Attachment"
+        value: "a1695858926_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://panel.bandcamp.com/album/no-scandal-no-future-in-heaven"
+        extra: "a1695858926_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://panel.bandcamp.com"
+        extra: "a1695858926_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

@@ -40,6 +40,8 @@ items:
         extra: "Palo Alto - Everything's Under Control"
       - key: "Release"
         value: "Everything's Under Control (E.P.)"
+      - key: "Attachment"
+        value: "PaloAltoProfilePhoto.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919025517id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=137"
         extra: "PaloAltoProfilePhoto.jpg"

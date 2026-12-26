@@ -1,6 +1,21 @@
 items:
   - name: "Bertha Control"
     properties:
+      - key: "Member"
+        value: "Patty Bom"
+        extra: "drums, rhymes. Source: https://www.abc.net.au/triplejunearthed/artist/bertha-control"
+      - key: "Member"
+        value: "JC Basey"
+        extra: "bass, vocals. Source: https://www.abc.net.au/triplejunearthed/artist/bertha-control"
+      - key: "Member"
+        value: "MaTHRILLda"
+        extra: "sax, vocals. Source: https://www.abc.net.au/triplejunearthed/artist/bertha-control"
+      - key: "Member"
+        value: "Flawless"
+        extra: "guitars, trumpet, drums, vocals. Source: https://www.abc.net.au/triplejunearthed/artist/bertha-control"
+      - key: "Member"
+        value: "CC the Cat"
+        extra: "vocals, guitars, keys, flute. Source: https://www.abc.net.au/triplejunearthed/artist/bertha-control"
       - key: "Category"
         value: "Band"
       - key: "Based-in"
@@ -19,6 +34,10 @@ items:
       - key: "Band"
         value: "Bertha Control"
   - name: "Out Of Control (Bertha Control album)"
+    properties:
+      - key: "Band"
+        value: "Bertha Control"
+  - name: "Songs Of Sedition"
     properties:
       - key: "Band"
         value: "Bertha Control"

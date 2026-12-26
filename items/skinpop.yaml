@@ -41,6 +41,8 @@ items:
         extra: "Livid 2002 (Brisbane) Part One"
       - key: "Release"
         value: "Skinpop (self-titled EP)"
+      - key: "Attachment"
+        value: "skinpop.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919033931id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=38"
         extra: "skinpop.jpg"

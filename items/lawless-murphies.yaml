@@ -1,0 +1,17 @@
+items:
+  - name: "Lawless Murphies"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Siobhan Lawless"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/bab2550a-0813-48d2-8914-bdf6ba61a9df"
+  - name: "4ZZZ Market Day (19 March 1994)"
+    properties:
+      - key: "Band"
+        value: "Lawless Murphies"

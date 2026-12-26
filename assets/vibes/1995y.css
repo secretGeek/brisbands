@@ -29,6 +29,7 @@
 .vibe-decor[data-period="1995y"] .vibe-z-cornerBL{left:0;bottom:0;width:18%;height:20%}
 .vibe-decor[data-period="1995y"] .vibe-z-cornerBR{right:0;bottom:0;width:18%;height:20%}
 .vibe-decor[data-period="1995y"] .vibe-piece{position:absolute;display:block;max-width:none;mix-blend-mode:var(--vibe-blend)}
+.vibe-decor[data-period="1995y"] img.vibe-piece:not([src]){visibility:hidden}
 .vibe-decor[data-period="1995y"] .vibe-z-left .vibe-piece,.vibe-decor[data-period="1995y"] .vibe-z-right .vibe-piece{height:auto}
 .vibe-decor[data-period="1995y"] .vibe-z-top .vibe-piece,.vibe-decor[data-period="1995y"] .vibe-z-foot .vibe-piece{width:auto}
 .vibe-decor[data-period="1995y"] .vibe-shape{background:var(--vibe-accent);aspect-ratio:1;height:auto;opacity:.55}

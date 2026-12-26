@@ -46,6 +46,8 @@ items:
         value: "833"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=833"
+      - key: "Attachment"
+        value: "_MG_1570bnbetrouge_29cm copie.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919033408id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=833"
         extra: "_MG_1570bnbetrouge_29cm copie.jpg"

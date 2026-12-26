@@ -1,6 +1,14 @@
 items:
   - name: "Crop Circles"
     properties:
+      - key: "Attachment"
+        value: "a0714949148_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://thebmg.bandcamp.com/album/spark"
+        extra: "a0714949148_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://thebmg.bandcamp.com"
+        extra: "a0714949148_5.jpg"
       - key: "Category"
         value: "Band"
       - key: "Member"

@@ -54,6 +54,8 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=211"
         extra: "Indie Label Profiles - Part 1: Toupee Records"
+      - key: "Attachment"
+        value: "217336455_l.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919023815id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=49"
         extra: "217336455_l.jpg"

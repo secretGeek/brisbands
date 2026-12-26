@@ -51,3 +51,8 @@ items:
     properties:
       - key: "Band"
         value: "Hateman"
+  - name: "Walking Stick (Animal Boy EP)"
+    properties:
+      - key: "Track-name"
+        value: "Hateman"
+        extra: "2"

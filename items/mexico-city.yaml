@@ -63,6 +63,8 @@ items:
         value: "Lost Gospel"
       - key: "Release"
         value: "Big Black Car"
+      - key: "Attachment"
+        value: "ACF1F29.gif"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080812124937id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=334"
         extra: "ACF1F29.gif"

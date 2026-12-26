@@ -1,0 +1,17 @@
+items:
+  - name: "Leadfoot Fairies"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Brian Bennion"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/f201a9a5-0aea-41b7-ac3c-2a9691f42ecf"
+  - name: "4ZZZ Market Day (30 October 1993)"
+    properties:
+      - key: "Band"
+        value: "Leadfoot Fairies"

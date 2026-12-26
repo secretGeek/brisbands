@@ -77,6 +77,8 @@ items:
         value: "Gabriel + Drugflowers"
       - key: "Release"
         value: "Fear of the Sea"
+      - key: "Attachment"
+        value: "ginclub250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919033301id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=384"
         extra: "ginclub250.jpg"

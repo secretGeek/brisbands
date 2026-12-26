@@ -1,6 +1,11 @@
 items:
   - name: "Tara Simmons"
     properties:
+      - key: "Band-type"
+        value: "solo"
+      - key: "Member"
+        value: "Tara Simmons"
+        extra: "vocals, songwriter. Source: https://en.wikipedia.org/wiki/Tara_Simmons"
       - key: "Category"
         value: "Band"
       - key: "Brispop-artist-id"
@@ -9,6 +14,8 @@ items:
         value: "Pendulum"
       - key: "Release"
         value: "All The Amendments"
+      - key: "Attachment"
+        value: "DSC_9331_print_en.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919052746id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=779"
         extra: "DSC_9331_print_en.jpg"

@@ -1,6 +1,14 @@
 items:
   - name: "drunkle (Chucknee album)"
     properties:
+      - key: "Attachment"
+        value: "a2048136270_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://chucknee.bandcamp.com/album/drunkle"
+        extra: "a2048136270_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://chucknee.bandcamp.com"
+        extra: "a2048136270_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

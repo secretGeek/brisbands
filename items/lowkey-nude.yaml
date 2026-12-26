@@ -1,0 +1,45 @@
+items:
+  - name: "lowkey+nude"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Michael Hogg"
+      - key: "Member"
+        value: "Clare McGrogan"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/4dbc2bd4-4568-4f51-a058-9056a7037586"
+  - name: "4ZZZ Hot 100 1999"
+    properties:
+      - key: "Chart-Band"
+        value: "lowkey+nude"
+        extra: "75"
+      - key: "Chart-Band"
+        value: "lowkey+nude"
+        extra: "88"
+  - name: "4ZZZ Market Day (21 October 2006)"
+    properties:
+      - key: "Band"
+        value: "lowkey+nude"
+  - name: "BNE - The Definitive Archive (Compilation)"
+    properties:
+      - key: "Track-band"
+        value: "lowkey+nude"
+        extra: "132"
+      - key: "Track-band"
+        value: "lowkey+nude"
+        extra: "216"
+  - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
+    properties:
+      - key: "Band"
+        value: "lowkey+nude"
+  - name: "Empiricism 7̶ (lowkey+nude album)"
+    properties:
+      - key: "Band"
+        value: "lowkey+nude"
+  - name: "lowkey+nude (lowkey+nude album)"
+    properties:
+      - key: "Band"
+        value: "lowkey+nude"

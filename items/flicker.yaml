@@ -1,0 +1,22 @@
+items:
+  - name: "Flicker"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Bruce Begley"
+      - key: "Member"
+        value: "Gina Hearnden"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/51715a4f-e395-404d-baf3-1636537cfa71"
+  - name: "4ZZZ Market Day (29 April 1995)"
+    properties:
+      - key: "Band"
+        value: "Flicker"
+  - name: "Juice (Midget single)"
+    properties:
+      - key: "Track-name"
+        value: "Flicker"
+        extra: "2"

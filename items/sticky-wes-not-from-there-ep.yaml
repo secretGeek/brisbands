@@ -1,6 +1,14 @@
 items:
   - name: "Sticky Wes (Not From There EP)"
     properties:
+      - key: "Attachment"
+        value: "a3684780618_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://notfromthere.bandcamp.com/album/sticky-wes"
+        extra: "a3684780618_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://notfromthere.bandcamp.com"
+        extra: "a3684780618_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

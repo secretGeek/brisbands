@@ -27,6 +27,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=152"
       - key: "Release"
         value: "Bec'n'Dan Demo"
+      - key: "Attachment"
+        value: "BecWillisband150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916225853id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=152"
         extra: "BecWillisband150x250.jpg"

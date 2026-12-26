@@ -1,6 +1,14 @@
 items:
   - name: "Emporium"
     properties:
+      - key: "Attachment"
+        value: "a3371984478_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://thebmg.bandcamp.com/album/semper-in-sound"
+        extra: "a3371984478_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://thebmg.bandcamp.com"
+        extra: "a3371984478_5.jpg"
       - key: "Category"
         value: "Band"
       - key: "Member"

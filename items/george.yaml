@@ -68,6 +68,8 @@ items:
         value: "Bastard Son/Holiday EP"
       - key: "Release"
         value: "Polyserena"
+      - key: "Attachment"
+        value: "georgeoct01-150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080818074731id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=25"
         extra: "georgeoct01-150x250.jpg"

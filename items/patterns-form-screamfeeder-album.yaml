@@ -1,6 +1,14 @@
 items:
   - name: "Patterns Form (Screamfeeder album)"
     properties:
+      - key: "Attachment"
+        value: "a3639953972_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://screamfeeder.bandcamp.com/album/patterns-form"
+        extra: "a3639953972_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://screamfeeder.bandcamp.com"
+        extra: "a3639953972_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

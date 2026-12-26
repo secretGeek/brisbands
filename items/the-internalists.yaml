@@ -44,6 +44,8 @@ items:
         value: "850"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=850"
+      - key: "Attachment"
+        value: "internalists pic brispop.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080719183114id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=850"
         extra: "internalists pic brispop.jpg"

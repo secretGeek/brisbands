@@ -1,0 +1,22 @@
+items:
+  - name: "The Flying Chimnees"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Emma Bosworth"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/adc39b4f-b840-4c52-8c3f-338c8908ef32"
+  - name: "4ZZZ Hot 100 2000"
+    properties:
+      - key: "Chart-Band"
+        value: "The Flying Chimnees"
+        extra: "93"
+  - name: "4ZZZ Market Day (7 October 2000)"
+    properties:
+      - key: "Band"
+        value: "The Flying Chimnees"

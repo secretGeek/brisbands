@@ -30,6 +30,7 @@
 .vibe-decor[data-period="1900c"] .vibe-z-cornerBL{left:0;bottom:0;width:18%;height:20%}
 .vibe-decor[data-period="1900c"] .vibe-z-cornerBR{right:0;bottom:0;width:18%;height:20%}
 .vibe-decor[data-period="1900c"] .vibe-piece{position:absolute;display:block;max-width:none;mix-blend-mode:var(--vibe-blend)}
+.vibe-decor[data-period="1900c"] img.vibe-piece:not([src]){visibility:hidden}
 .vibe-decor[data-period="1900c"] .vibe-z-left .vibe-piece,.vibe-decor[data-period="1900c"] .vibe-z-right .vibe-piece{height:auto}
 .vibe-decor[data-period="1900c"] .vibe-z-top .vibe-piece,.vibe-decor[data-period="1900c"] .vibe-z-foot .vibe-piece{width:auto}
 .vibe-decor[data-period="1900c"] .vibe-shape{background:var(--vibe-accent);aspect-ratio:1;height:auto;opacity:.55}

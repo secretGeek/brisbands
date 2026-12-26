@@ -1,6 +1,14 @@
 items:
   - name: "Jawa (Budd album)"
     properties:
+      - key: "Attachment"
+        value: "a0190649172_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://buddjawa.bandcamp.com/album/jawa"
+        extra: "a0190649172_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://buddjawa.bandcamp.com"
+        extra: "a0190649172_5.jpg"
       - key: "Bandcamp-url"
         value: "https://buddjawa.bandcamp.com/album/jawa"
       - key: "Category"

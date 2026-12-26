@@ -3,6 +3,8 @@ items:
     extra: "Inner-city riverside suburb, home to Brisbane Powerhouse."
     properties:
       - key: "Category"
+        value: "Location"
+      - key: "Location-type"
         value: "Suburb"
       - key: "City"
         value: "Brisbane"

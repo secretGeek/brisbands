@@ -1,0 +1,26 @@
+items:
+  - name: "Disneyfist"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Sydney"
+      - key: "Member"
+        value: "Gynia Favot"
+      - key: "Member"
+        value: "Simon Robert Gibson"
+      - key: "Member"
+        value: "Pete Kelly"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/af57794e-ea96-4cf7-8250-fc87edafeb38"
+  - name: "4ZZZ Market Day (29 October 1994)"
+    properties:
+      - key: "Band"
+        value: "Disneyfist"
+  - name: "Big Day Out (Sydney, 1995)"
+    properties:
+      - key: "Band"
+        value: "Disneyfist"
+        extra: "Skate Stage, scheduled 12:30 pm"

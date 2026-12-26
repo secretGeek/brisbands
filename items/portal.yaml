@@ -67,6 +67,3 @@ items:
       - key: "Attachment-license"
         value: "CC BY 2.0"
         extra: "portal.jpg"
-      - key: "Attachment-license-url"
-        value: "https://creativecommons.org/licenses/by/2.0"
-        extra: "portal.jpg"

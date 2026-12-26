@@ -44,6 +44,8 @@ items:
         value: "Silver Side Up"
       - key: "Release"
         value: "Plug Me In"
+      - key: "Attachment"
+        value: "shwasea2150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919024211id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=266"
         extra: "shwasea2150x250.jpg"

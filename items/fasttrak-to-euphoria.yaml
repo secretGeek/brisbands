@@ -30,6 +30,8 @@ items:
         value: "912"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=912"
+      - key: "Attachment"
+        value: "big night in.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916224605id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=912"
         extra: "big night in.jpg"

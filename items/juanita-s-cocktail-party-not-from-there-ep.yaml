@@ -1,6 +1,14 @@
 items:
   - name: "Juanita's Cocktail Party (Not From There EP)"
     properties:
+      - key: "Attachment"
+        value: "a1050520812_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://notfromthere.bandcamp.com/album/juanitas-cocktail-party"
+        extra: "a1050520812_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://notfromthere.bandcamp.com"
+        extra: "a1050520812_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

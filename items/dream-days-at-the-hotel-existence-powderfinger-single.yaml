@@ -1,6 +1,14 @@
 items:
   - name: "Dream Days at the Hotel Existence (Powderfinger single)"
     properties:
+      - key: "Attachment"
+        value: "a0359284219_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://powderfinger.bandcamp.com/album/dream-days-at-the-hotel-existence"
+        extra: "a0359284219_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://powderfinger.bandcamp.com"
+        extra: "a0359284219_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

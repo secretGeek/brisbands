@@ -1203,7 +1203,7 @@ function hc(e) {
   }
   return null;
 }
-var mc = rt.unstable_scheduleCallback, yu = rt.unstable_cancelCallback, wp = rt.unstable_shouldYield, xp = rt.unstable_requestPaint, de = rt.unstable_now, kp = rt.unstable_getCurrentPriorityLevel, cs = rt.unstable_ImmediatePriority, gc = rt.unstable_UserBlockingPriority, Io = rt.unstable_NormalPriority, Sp = rt.unstable_LowPriority, yc = rt.unstable_IdlePriority, ol = null, jt = null;
+var mc = rt.unstable_scheduleCallback, yu = rt.unstable_cancelCallback, wp = rt.unstable_shouldYield, xp = rt.unstable_requestPaint, pe = rt.unstable_now, kp = rt.unstable_getCurrentPriorityLevel, cs = rt.unstable_ImmediatePriority, gc = rt.unstable_UserBlockingPriority, Io = rt.unstable_NormalPriority, Sp = rt.unstable_LowPriority, yc = rt.unstable_IdlePriority, ol = null, jt = null;
 function Ep(e) {
   if (jt && typeof jt.onCommitFiberRoot == "function") try {
     jt.onCommitFiberRoot(ol, e, void 0, (e.current.flags & 128) === 128);
@@ -3930,15 +3930,15 @@ function Uh(e, t, n) {
           }
           e = e.sibling;
         }
-        l.tail !== null && de() > qn && (t.flags |= 128, r = !0, ur(l, !1), t.lanes = 4194304);
+        l.tail !== null && pe() > qn && (t.flags |= 128, r = !0, ur(l, !1), t.lanes = 4194304);
       }
       else {
         if (!r) if (e = Yo(i), e !== null) {
           if (t.flags |= 128, r = !0, n = e.updateQueue, n !== null && (t.updateQueue = n, t.flags |= 4), ur(l, !0), l.tail === null && l.tailMode === "hidden" && !i.alternate && !oe) return Pe(t), null;
-        } else 2 * de() - l.renderingStartTime > qn && n !== 1073741824 && (t.flags |= 128, r = !0, ur(l, !1), t.lanes = 4194304);
+        } else 2 * pe() - l.renderingStartTime > qn && n !== 1073741824 && (t.flags |= 128, r = !0, ur(l, !1), t.lanes = 4194304);
         l.isBackwards ? (i.sibling = t.child, t.child = i) : (n = l.last, n !== null ? n.sibling = i : t.child = i, l.last = i);
       }
-      return l.tail !== null ? (t = l.tail, l.rendering = t, l.tail = t.sibling, l.renderingStartTime = de(), t.sibling = null, n = le.current, b(le, r ? n & 1 | 2 : n & 1), t) : (Pe(t), null);
+      return l.tail !== null ? (t = l.tail, l.rendering = t, l.tail = t.sibling, l.renderingStartTime = pe(), t.sibling = null, n = le.current, b(le, r ? n & 1 | 2 : n & 1), t) : (Pe(t), null);
     case 22:
     case 23:
       return Us(), r = t.memoizedState !== null, e !== null && e.memoizedState !== null !== r && (t.flags |= 8192), r && t.mode & 1 ? qe & 1073741824 && (Pe(t), t.subtreeFlags & 6 && (t.flags |= 8192)) : Pe(t), null;
@@ -4317,7 +4317,7 @@ function Rf(e, t) {
       ht(t, e), St(e);
       break;
     case 13:
-      ht(t, e), St(e), o = e.child, o.flags & 8192 && (l = o.memoizedState !== null, o.stateNode.isHidden = l, !l || o.alternate !== null && o.alternate.memoizedState !== null || (Ds = de())), r & 4 && la(e);
+      ht(t, e), St(e), o = e.child, o.flags & 8192 && (l = o.memoizedState !== null, o.stateNode.isHidden = l, !l || o.alternate !== null && o.alternate.memoizedState !== null || (Ds = pe())), r & 4 && la(e);
       break;
     case 22:
       if (h = n !== null && n.memoizedState !== null, e.mode & 1 ? (Te = (a = Te) || h, ht(t, e), Te = a) : ht(t, e), St(e), r & 8192) {
@@ -4620,14 +4620,14 @@ function ua(e) {
 }
 var Gh = Math.ceil, Jo = Bt.ReactCurrentDispatcher, Os = Bt.ReactCurrentOwner, ct = Bt.ReactCurrentBatchConfig, Y = 0, Ee = null, me = null, Me = 0, qe = 0, Dn = un(0), xe = 0, Gr = null, kn = 0, pl = 0, Fs = 0, Er = null, Ge = null, Ds = 0, qn = 1 / 0, Lt = null, qo = !1, Vi = null, tn = null, mo = !1, Yt = null, bo = 0, Cr = 0, Hi = null, No = -1, zo = 0;
 function Ae() {
-  return Y & 6 ? de() : No !== -1 ? No : No = de();
+  return Y & 6 ? pe() : No !== -1 ? No : No = pe();
 }
 function nn(e) {
   return e.mode & 1 ? Y & 2 && Me !== 0 ? Me & -Me : Nh.transition !== null ? (zo === 0 && (zo = vc()), zo) : (e = J, e !== 0 || (e = window.event, e = e === void 0 ? 16 : jc(e.type)), e) : 1;
 }
 function wt(e, t, n, r) {
   if (50 < Cr) throw Cr = 0, Hi = null, Error(M(185));
-  Yr(e, n, r), (!(Y & 2) || e !== Ee) && (e === Ee && (!(Y & 2) && (pl |= n), xe === 4 && Qt(e, Me)), Xe(e, r), n === 1 && Y === 0 && !(t.mode & 1) && (qn = de() + 500, al && an()));
+  Yr(e, n, r), (!(Y & 2) || e !== Ee) && (e === Ee && (!(Y & 2) && (pl |= n), xe === 4 && Qt(e, Me)), Xe(e, r), n === 1 && Y === 0 && !(t.mode & 1) && (qn = pe() + 500, al && an()));
 }
 function Xe(e, t) {
   var n = e.callbackNode;
@@ -4672,7 +4672,7 @@ function Of(e, t) {
     var o = Y;
     Y |= 2;
     var l = Df();
-    (Ee !== e || Me !== t) && (Lt = null, qn = de() + 500, gn(e, t));
+    (Ee !== e || Me !== t) && (Lt = null, qn = pe() + 500, gn(e, t));
     do
       try {
         Yh();
@@ -4684,10 +4684,10 @@ function Of(e, t) {
     Es(), Jo.current = l, Y = o, me !== null ? t = 0 : (Ee = null, Me = 0, t = xe);
   }
   if (t !== 0) {
-    if (t === 2 && (o = gi(e), o !== 0 && (r = o, t = Wi(e, o))), t === 1) throw n = Gr, gn(e, 0), Qt(e, r), Xe(e, de()), n;
+    if (t === 2 && (o = gi(e), o !== 0 && (r = o, t = Wi(e, o))), t === 1) throw n = Gr, gn(e, 0), Qt(e, r), Xe(e, pe()), n;
     if (t === 6) Qt(e, r);
     else {
-      if (o = e.current.alternate, !(r & 30) && !Qh(o) && (t = el(e, r), t === 2 && (l = gi(e), l !== 0 && (r = l, t = Wi(e, l))), t === 1)) throw n = Gr, gn(e, 0), Qt(e, r), Xe(e, de()), n;
+      if (o = e.current.alternate, !(r & 30) && !Qh(o) && (t = el(e, r), t === 2 && (l = gi(e), l !== 0 && (r = l, t = Wi(e, l))), t === 1)) throw n = Gr, gn(e, 0), Qt(e, r), Xe(e, pe()), n;
       switch (e.finishedWork = o, e.finishedLanes = r, t) {
         case 0:
         case 1:
@@ -4696,7 +4696,7 @@ function Of(e, t) {
           dn(e, Ge, Lt);
           break;
         case 3:
-          if (Qt(e, r), (r & 130023424) === r && (t = Ds + 500 - de(), 10 < t)) {
+          if (Qt(e, r), (r & 130023424) === r && (t = Ds + 500 - pe(), 10 < t)) {
             if (Oo(e, 0) !== 0) break;
             if (o = e.suspendedLanes, (o & r) !== r) {
               Ae(), e.pingedLanes |= e.suspendedLanes & o;
@@ -4713,7 +4713,7 @@ function Of(e, t) {
             var i = 31 - vt(r);
             l = 1 << i, i = t[i], i > o && (o = i), r &= ~l;
           }
-          if (r = o, r = de() - r, r = (120 > r ? 120 : 480 > r ? 480 : 1080 > r ? 1080 : 1920 > r ? 1920 : 3e3 > r ? 3e3 : 4320 > r ? 4320 : 1960 * Gh(r / 1960)) - r, 10 < r) {
+          if (r = o, r = pe() - r, r = (120 > r ? 120 : 480 > r ? 480 : 1080 > r ? 1080 : 1920 > r ? 1920 : 3e3 > r ? 3e3 : 4320 > r ? 4320 : 1960 * Gh(r / 1960)) - r, 10 < r) {
             e.timeoutHandle = Ci(dn.bind(null, e, Ge, Lt), r);
             break;
           }
@@ -4727,7 +4727,7 @@ function Of(e, t) {
       }
     }
   }
-  return Xe(e, de()), e.callbackNode === n ? Of.bind(null, e) : null;
+  return Xe(e, pe()), e.callbackNode === n ? Of.bind(null, e) : null;
 }
 function Wi(e, t) {
   var n = Er;
@@ -4772,15 +4772,15 @@ function aa(e) {
   if (Y & 6) throw Error(M(327));
   Wn();
   var t = Oo(e, 0);
-  if (!(t & 1)) return Xe(e, de()), null;
+  if (!(t & 1)) return Xe(e, pe()), null;
   var n = el(e, t);
   if (e.tag !== 0 && n === 2) {
     var r = gi(e);
     r !== 0 && (t = r, n = Wi(e, r));
   }
-  if (n === 1) throw n = Gr, gn(e, 0), Qt(e, t), Xe(e, de()), n;
+  if (n === 1) throw n = Gr, gn(e, 0), Qt(e, t), Xe(e, pe()), n;
   if (n === 6) throw Error(M(345));
-  return e.finishedWork = e.current.alternate, e.finishedLanes = t, dn(e, Ge, Lt), Xe(e, de()), null;
+  return e.finishedWork = e.current.alternate, e.finishedLanes = t, dn(e, Ge, Lt), Xe(e, pe()), null;
 }
 function As(e, t) {
   var n = Y;
@@ -4788,7 +4788,7 @@ function As(e, t) {
   try {
     return e(t);
   } finally {
-    Y = n, Y === 0 && (qn = de() + 500, al && an());
+    Y = n, Y === 0 && (qn = pe() + 500, al && an());
   }
 }
 function Sn(e) {
@@ -5015,7 +5015,7 @@ function Xh(e, t, n, r) {
     var s = Y;
     Y |= 4, Os.current = null, Hh(e, n), Rf(n, e), mh(Si), Fo = !!ki, Si = ki = null, e.current = n, Wh(n), xp(), Y = s, J = i, ct.transition = l;
   } else e.current = n;
-  if (mo && (mo = !1, Yt = e, bo = o), l = e.pendingLanes, l === 0 && (tn = null), Ep(n.stateNode), Xe(e, de()), t !== null) for (r = e.onRecoverableError, n = 0; n < t.length; n++) o = t[n], r(o.value, { componentStack: o.stack, digest: o.digest });
+  if (mo && (mo = !1, Yt = e, bo = o), l = e.pendingLanes, l === 0 && (tn = null), Ep(n.stateNode), Xe(e, pe()), t !== null) for (r = e.onRecoverableError, n = 0; n < t.length; n++) o = t[n], r(o.value, { componentStack: o.stack, digest: o.digest });
   if (qo) throw qo = !1, e = Vi, Vi = null, e;
   return bo & 1 && e.tag !== 0 && Wn(), l = e.pendingLanes, l & 1 ? e === Hi ? Cr++ : (Cr = 0, Hi = e) : Cr = 0, an(), null;
 }
@@ -5151,7 +5151,7 @@ function ae(e, t, n) {
 }
 function Zh(e, t, n) {
   var r = e.pingCache;
-  r !== null && r.delete(t), t = Ae(), e.pingedLanes |= e.suspendedLanes & n, Ee === e && (Me & n) === n && (xe === 4 || xe === 3 && (Me & 130023424) === Me && 500 > de() - Ds ? gn(e, 0) : Fs |= n), Xe(e, t);
+  r !== null && r.delete(t), t = Ae(), e.pingedLanes |= e.suspendedLanes & n, Ee === e && (Me & n) === n && (xe === 4 || xe === 3 && (Me & 130023424) === Me && 500 > pe() - Ds ? gn(e, 0) : Fs |= n), Xe(e, t);
 }
 function Bf(e, t) {
   t === 0 && (e.mode & 1 ? (t = oo, oo <<= 1, !(oo & 130023424) && (oo = 4194304)) : t = 1);
@@ -5554,7 +5554,7 @@ xc = function(e) {
       var t = e.stateNode;
       if (t.current.memoizedState.isDehydrated) {
         var n = pr(t.pendingLanes);
-        n !== 0 && (fs(t, n | 1), Xe(t, de()), !(Y & 6) && (qn = de() + 500, an()));
+        n !== 0 && (fs(t, n | 1), Xe(t, pe()), !(Y & 6) && (qn = pe() + 500, an()));
       }
       break;
     case 13:
@@ -5792,21 +5792,21 @@ function am(e) {
     const [l, i] = n.map(jr).concat("", "");
     return l === "cutouts" && i ? { page: "cutouts", file: i } : { page: "stylotron" };
   }
-  return t === "merge" ? r ? { page: "mergePair", primary: r, duplicate: o } : { page: "merge" } : t === "keys" ? r ? { page: "keyPair", keep: r, old: o } : { page: "keys" } : { page: "home" };
+  return t === "merge" ? r ? { page: "mergePair", primary: r, duplicate: o } : { page: "merge" } : t === "split" ? r ? { page: "split", name: r } : { page: "home" } : t === "keys" ? r ? { page: "keyPair", keep: r, old: o } : { page: "keys" } : { page: "home" };
 }
-const he = encodeURIComponent;
+const de = encodeURIComponent;
 function Zf(e) {
   const t = e.map((n) => n.trim()).filter(Boolean);
-  return t.length ? `/${t.map(he).join(",")}` : "";
+  return t.length ? `/${t.map(de).join(",")}` : "";
 }
 function ga(e) {
   return e.split(`
-`).map((t) => t.trim()).filter(Boolean).map(he).join(",") || he(e);
+`).map((t) => t.trim()).filter(Boolean).map(de).join(",") || de(e);
 }
 function cm(e, t) {
   var l;
   const n = (l = t == null ? void 0 : t.layout) == null ? void 0 : l.trim(), r = (t == null ? void 0 : t.dimension) === "3d" || (t == null ? void 0 : t.dimension) === "2d" ? t.dimension : "";
-  return !n && !r ? Zf(e) : `/${e.map((i) => i.trim()).filter(Boolean).map(he).join(",")}/${n ? he(n) : ""}${r ? `/${r}` : ""}`;
+  return !n && !r ? Zf(e) : `/${e.map((i) => i.trim()).filter(Boolean).map(de).join(",")}/${n ? de(n) : ""}${r ? `/${r}` : ""}`;
 }
 const fm = {
   home: () => "#/",
@@ -5821,15 +5821,16 @@ const fm = {
   /** The log of previous imports. */
   importLog: () => "#/import/log",
   export: () => "#/export",
-  item: (e) => `#/item/${he(e)}`,
-  key: (e) => `#/key/${he(e)}`,
-  value: (e) => `#/value/${he(e)}`,
-  graph: (e, t, n = []) => `#/graph/${he(e)}/${ga(t)}${Zf(n)}`,
-  network: (e, t, n = [], r) => `#/network/${he(e)}/${ga(t)}${cm(n, r)}`,
+  item: (e) => `#/item/${de(e)}`,
+  key: (e) => `#/key/${de(e)}`,
+  value: (e) => `#/value/${de(e)}`,
+  graph: (e, t, n = []) => `#/graph/${de(e)}/${ga(t)}${Zf(n)}`,
+  network: (e, t, n = [], r) => `#/network/${de(e)}/${ga(t)}${cm(n, r)}`,
   merge: () => "#/merge",
-  mergePair: (e, t = "") => `#/merge/${he(e)}/${he(t)}`,
+  split: (e) => `#/split/${de(e)}`,
+  mergePair: (e, t = "") => `#/merge/${de(e)}/${de(t)}`,
   keys: () => "#/keys",
-  sameValue: (e = "", t = "") => e || t ? `#/same-value/${he(e)}/${he(t)}` : "#/same-value",
+  sameValue: (e = "", t = "") => e || t ? `#/same-value/${de(e)}/${de(t)}` : "#/same-value",
   orphans: () => "#/orphans",
   randomImages: () => "#/random-images",
   conventions: () => "#/conventions",
@@ -5838,16 +5839,16 @@ const fm = {
   attachmentProblems: () => "#/attachment-problems",
   summary: () => "#/data-summary",
   /** The Data dictionary, at `table`'s section if given (not a plain #anchor: that would be a route). */
-  dictionary: (e = "", t = "") => e ? `#/data-dictionary/${he(e)}${t ? `/${he(t)}` : ""}` : "#/data-dictionary",
-  keyPair: (e, t = "") => `#/keys/${he(e)}/${he(t)}`,
+  dictionary: (e = "", t = "") => e ? `#/data-dictionary/${de(e)}${t ? `/${de(t)}` : ""}` : "#/data-dictionary",
+  keyPair: (e, t = "") => `#/keys/${de(e)}/${de(t)}`,
   /** The Help page, at `topic`'s section if given. */
-  help: (e = "") => e ? `#/help/${he(e)}` : "#/help",
+  help: (e = "") => e ? `#/help/${de(e)}` : "#/help",
   databases: () => "#/databases",
   /** The full Acknowledgement of Country (linked from every page's footer). */
   acknowledgement: () => "#/acknowledgement",
   stylotron: () => "#/stylotron",
   /** One image's cut-outs (the Stylotron's Manage page). */
-  cutouts: (e) => `#/stylotron/cutouts/${he(e)}`
+  cutouts: (e) => `#/stylotron/cutouts/${de(e)}`
 }, Kl = (e) => e ?? "#";
 function dm(e, t) {
   return {
@@ -6738,16 +6739,16 @@ function vg({
         rendererConfig: { preserveDrawingBuffer: !0, antialias: !0, alpha: !0 }
       }), ug(R.controls()), import("./three.module-UXXxHMEP.js").then((W) => W.dl).then(({ Fog: W }) => {
         if (!N || !R) return;
-        const pe = new W(ja(), 1, 2e3);
-        Ne.current = pe, R.scene().fog = pe;
+        const he = new W(ja(), 1, 2e3);
+        Ne.current = he, R.scene().fog = he;
       }), R.backgroundColor("rgba(0,0,0,0)").width(s.current.clientWidth || 800).height(s.current.clientHeight || 500).nodeId("id").nodeLabel(() => "").linkLabel(() => "").linkOpacity(0.35).linkHoverPrecision(4).onLinkHover((W) => w(W ?? null)).onNodeHover((W) => x(W ? W.id : null)).onNodeClick((W) => {
-        const pe = W;
+        const he = W;
         if (Ve.current) {
-          clearTimeout(Ve.current), Ve.current = void 0, He(pe.id);
+          clearTimeout(Ve.current), Ve.current = void 0, He(he.id);
           return;
         }
         Ve.current = setTimeout(() => {
-          Ve.current = void 0, window.location.assign($e.item(pe.name));
+          Ve.current = void 0, window.location.assign($e.item(he.name));
         }, hg);
       }).onNodeRightClick((W) => {
         Oe.current.busy || Oe.current.onToggle(W.name);
@@ -6783,8 +6784,8 @@ function vg({
       }
     }
     h.current = V;
-    const pe = ce.nodes.length > 1e3;
-    N.nodeResolution(pe ? 6 : 12).nodeVal((Z) => Z.isStart ? 4 : Z.expandable ? 2 : 1).graphData({ nodes: [...V.values()], links: ce.links.map((Z) => ({ ...Z })) });
+    const he = ce.nodes.length > 1e3;
+    N.nodeResolution(he ? 6 : 12).nodeVal((Z) => Z.isStart ? 4 : Z.expandable ? 2 : 1).graphData({ nodes: [...V.values()], links: ce.links.map((Z) => ({ ...Z })) });
   }, [g, ce]), j.useEffect(() => {
     const N = a.current;
     !g || !N || N.nodeColor((R) => {
@@ -6806,7 +6807,7 @@ function vg({
     const N = a.current, R = u.current;
     if (!g || !N || !R) return;
     const V = /* @__PURE__ */ new Map();
-    let W = 0, pe = 0, Z = [];
+    let W = 0, he = 0, Z = [];
     const _t = (ve, Nt) => {
       const Fe = h.current.get(ve), pt = document.createElement("div");
       pt.className = "net3d-label", pt.dataset.id = ve;
@@ -6820,7 +6821,7 @@ function vg({
       return pt.dataset.detail = Nt ? "true" : "false", pt;
     }, ke = () => {
       const ve = H.current, Nt = [...h.current.values()].filter((re) => re.x !== void 0), Fe = N.camera().position, pt = { x: Number(Fe.x) || 0, y: Number(Fe.y) || 0, z: Number(Fe.z) || 0 }, cn = Nt.length > mg ? gg : 1;
-      if (pe++ % cn === 0) {
+      if (he++ % cn === 0) {
         const re = ng({
           nodes: Nt.map((K) => ({ id: K.id, x: K.x, y: K.y ?? 0, z: K.z ?? 0 })),
           camera: pt,
@@ -6865,14 +6866,14 @@ function vg({
     var W;
     if (!g) return;
     const N = () => {
-      var pe;
-      return (pe = Ne.current) == null ? void 0 : pe.color.set(ja());
+      var he;
+      return (he = Ne.current) == null ? void 0 : he.color.set(ja());
     }, R = new MutationObserver(N);
     R.observe(document.documentElement, { attributes: !0, attributeFilter: ["data-theme", "class"] });
     const V = typeof matchMedia == "function" ? matchMedia("(prefers-color-scheme: dark)") : void 0;
     return (W = V == null ? void 0 : V.addEventListener) == null || W.call(V, "change", N), () => {
-      var pe;
-      R.disconnect(), (pe = V == null ? void 0 : V.removeEventListener) == null || pe.call(V, "change", N);
+      var he;
+      R.disconnect(), (he = V == null ? void 0 : V.removeEventListener) == null || he.call(V, "change", N);
     };
   }, [g]);
   const ye = (N) => {
@@ -6888,7 +6889,7 @@ function vg({
     try {
       const R = await bs(o, [{ name: "PNG image", extensions: ["png"] }]), V = (N = a.current) == null ? void 0 : N.renderer().domElement;
       if (!R || !V) return;
-      const W = await new Promise((pe) => V.toBlob(pe, "image/png"));
+      const W = await new Promise((he) => V.toBlob(he, "image/png"));
       if (!W) throw new Error("The picture couldn’t be made");
       await be.saveFile(R, new Uint8Array(await W.arrayBuffer())), i(Js("the current view", R, qs()));
     } catch (R) {
@@ -7531,7 +7532,7 @@ function Gg({
     const S = /* @__PURE__ */ new Map();
     if (s) for (const C of s.visible) S.set(C, Ma(s.nodes.get(C)));
     return S;
-  }, [s]), pe = j.useMemo(() => s ? Xi(s) : [], [s]), Z = j.useMemo(() => Re(t), [t]), _t = j.useCallback((S) => s ? Yl(s, S) : !1, [s]), ke = s == null ? void 0 : s.nodes.get(s.start), ve = (S) => {
+  }, [s]), he = j.useMemo(() => s ? Xi(s) : [], [s]), Z = j.useMemo(() => Re(t), [t]), _t = j.useCallback((S) => s ? Yl(s, S) : !1, [s]), ke = s == null ? void 0 : s.nodes.get(s.start), ve = (S) => {
     var C, I;
     return /* @__PURE__ */ d.jsxs("header", { className: "graph-header", children: [
       ke && Oe !== void 0 && /* @__PURE__ */ d.jsx(
@@ -7809,7 +7810,7 @@ function Gg({
               ),
               S.label && /* @__PURE__ */ d.jsx("text", { className: "net-group-label", x: S.b.x + 12, y: S.b.y - mr + 15, fill: S.colour, children: Qr(S.label, 48) })
             ] }, S.key)),
-            pe.map((S) => {
+            he.map((S) => {
               const C = g.get(S.a), I = g.get(S.b);
               if (!C || !I) return null;
               const U = Qm(S), B = `${s.nodes.get(S.a).name} and ${s.nodes.get(S.b).name}`;

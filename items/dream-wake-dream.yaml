@@ -1,0 +1,20 @@
+items:
+  - name: "Dream Wake Dream"
+    extra: "MusicBrainz names the member as Tom Smith."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Brother Man Dude"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080821153924id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=424"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/b810b3f1-6afe-48ec-8293-578c7eff8d65"
+  - name: "Blow Yer Load (Dream Wake Dream)"
+    properties:
+      - key: "Band"
+        value: "Dream Wake Dream"

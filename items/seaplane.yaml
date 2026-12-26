@@ -60,6 +60,8 @@ items:
         value: "Laugh at the World (Seaplane)"
       - key: "Release"
         value: "Technical Difficulties"
+      - key: "Attachment"
+        value: "seaplane-w-devil250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916215742id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=33"
         extra: "seaplane-w-devil250.jpg"

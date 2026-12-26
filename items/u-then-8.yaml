@@ -48,6 +48,8 @@ items:
         value: "Demo (u-then 8)"
       - key: "Release"
         value: "Liar (a)"
+      - key: "Attachment"
+        value: "uthen8.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090914012054id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=165"
         extra: "uthen8.jpg"

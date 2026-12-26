@@ -46,6 +46,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=305"
       - key: "Release"
         value: "New School Hero (EP)"
+      - key: "Attachment"
+        value: "newschoolhero150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919023504id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=305"
         extra: "newschoolhero150x250.jpg"

@@ -1,0 +1,26 @@
+items:
+  - name: "Peeled Hearts Paste"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Lucas Abela"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/6101c3c5-814f-4481-8cc5-b5f9489a9f91"
+  - name: "4ZZZ Market Day (23 October 1999)"
+    properties:
+      - key: "Band"
+        value: "Peeled Hearts Paste"
+  - name: "Big Day Out (Sydney, 1997)"
+    properties:
+      - key: "Band"
+        value: "Peeled Hearts Paste"
+        extra: "Listed by Wikipedia for this city. Performance unconfirmed."
+  - name: "Plover Brand (Peeled Hearts Paste album)"
+    properties:
+      - key: "Band"
+        value: "Peeled Hearts Paste"

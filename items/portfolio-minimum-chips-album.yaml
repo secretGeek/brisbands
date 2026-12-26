@@ -1,6 +1,14 @@
 items:
   - name: "Portfolio (Minimum Chips album)"
     properties:
+      - key: "Attachment"
+        value: "a1374419389_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://minimumchips.bandcamp.com/album/portfolio"
+        extra: "a1374419389_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://minimumchips.bandcamp.com"
+        extra: "a1374419389_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

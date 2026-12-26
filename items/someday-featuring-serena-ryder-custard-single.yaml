@@ -1,6 +1,14 @@
 items:
   - name: "Someday (featuring Serena Ryder) (Custard single)"
     properties:
+      - key: "Attachment"
+        value: "a1975086483_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://custar0.bandcamp.com/track/someday-featuring-serena-ryder"
+        extra: "a1975086483_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://custar0.bandcamp.com"
+        extra: "a1975086483_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

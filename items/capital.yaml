@@ -56,6 +56,8 @@ items:
         value: "Demo (Capital)"
       - key: "Release"
         value: "The Sunshine Sessions"
+      - key: "Attachment"
+        value: "ACFE758.JPG"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080811143133id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=805"
         extra: "ACFE758.JPG"

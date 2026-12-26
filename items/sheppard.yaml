@@ -61,6 +61,3 @@ items:
       - key: "Attachment-license"
         value: "CC BY-SA 2.0"
         extra: "sheppard.jpg"
-      - key: "Attachment-license-url"
-        value: "https://creativecommons.org/licenses/by-sa/2.0"
-        extra: "sheppard.jpg"

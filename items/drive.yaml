@@ -65,6 +65,8 @@ items:
         extra: "Drive - Plastic"
       - key: "Release"
         value: "Plastic"
+      - key: "Attachment"
+        value: "2004drive150250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20071029203321id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=29"
         extra: "2004drive150250.jpg"
@@ -86,3 +88,8 @@ items:
       - key: "Chart-Song"
         value: "Drive"
         extra: "35"
+  - name: "HMAS Australia (Fat album)"
+    properties:
+      - key: "Track-name"
+        value: "Drive"
+        extra: "18"

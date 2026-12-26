@@ -1,6 +1,14 @@
 items:
   - name: "danpen (Chucknee single)"
     properties:
+      - key: "Attachment"
+        value: "a3194790552_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://chucknee.bandcamp.com/album/danpen"
+        extra: "a3194790552_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://chucknee.bandcamp.com"
+        extra: "a3194790552_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

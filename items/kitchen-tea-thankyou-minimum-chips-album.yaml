@@ -1,6 +1,14 @@
 items:
   - name: "Kitchen Tea Thankyou (Minimum Chips album)"
     properties:
+      - key: "Attachment"
+        value: "a2556939785_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://minimumchips.bandcamp.com/album/kitchen-tea-thankyou"
+        extra: "a2556939785_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://minimumchips.bandcamp.com"
+        extra: "a2556939785_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

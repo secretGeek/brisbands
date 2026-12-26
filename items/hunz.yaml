@@ -1,6 +1,14 @@
 items:
   - name: "Hunz"
     properties:
+      - key: "Attachment"
+        value: "Hunz_live.jpg"
+      - key: "Attachment-source-url"
+        value: "https://en.wikipedia.org/wiki/File:Hunz_live.jpg"
+        extra: "Hunz_live.jpg"
+      - key: "Attachment-source-site"
+        value: "https://en.wikipedia.org"
+        extra: "Hunz_live.jpg"
       - key: "Category"
         value: "Band"
       - key: "Genre"

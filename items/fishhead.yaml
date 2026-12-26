@@ -1,0 +1,36 @@
+items:
+  - name: "Fishhead"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/artist/279646-Fishhead-2"
+  - name: "4ZZZ Hot 100 2004"
+    properties:
+      - key: "Chart-Band"
+        value: "FishHead"
+        extra: "85"
+  - name: "4ZZZ Market Day (23 October 1999)"
+    properties:
+      - key: "Band"
+        value: "Fishhead"
+  - name: "BNE - The Definitive Archive (Compilation)"
+    properties:
+      - key: "Track-band"
+        value: "FiShHeaD"
+        extra: "125"
+      - key: "Track-band"
+        value: "FiShHeaD"
+        extra: "141"
+  - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
+    properties:
+      - key: "Band"
+        value: "FiShHeaD"
+  - name: "FiShHeaD (Fishhead album)"
+    properties:
+      - key: "Band"
+        value: "Fishhead"

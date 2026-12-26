@@ -77,6 +77,8 @@ items:
         value: "Twelve Plus 1"
       - key: "Release"
         value: "Air Balloon"
+      - key: "Attachment"
+        value: "gorgeousportrait11-2002.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916233338id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=150"
         extra: "gorgeousportrait11-2002.jpg"

@@ -61,6 +61,8 @@ items:
         value: "Intercontinental Ballistic Missile"
       - key: "Release"
         value: "Holding Air"
+      - key: "Attachment"
+        value: "LLB2003150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917003952id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=72"
         extra: "LLB2003150x250.jpg"

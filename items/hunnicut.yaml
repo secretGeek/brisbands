@@ -45,6 +45,8 @@ items:
         extra: "Lancaster, Hunnicut, Love Lies Bleeding @ The Healer, 27 April 2002"
       - key: "Release"
         value: "Michael"
+      - key: "Attachment"
+        value: "Hunnnicut2003150.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919033039id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=134"
         extra: "Hunnnicut2003150.jpg"

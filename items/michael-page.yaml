@@ -21,6 +21,8 @@ items:
         value: "114"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=114"
+      - key: "Attachment"
+        value: "MichaelPage.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919023715id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=114"
         extra: "MichaelPage.jpg"

@@ -92,6 +92,8 @@ items:
         value: "History of Warfare"
       - key: "Release"
         value: "Core Sample '03 (Giants of Science)"
+      - key: "Attachment"
+        value: "GOS150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919033657id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=45"
         extra: "GOS150x250.jpg"

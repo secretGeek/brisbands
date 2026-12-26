@@ -43,6 +43,8 @@ items:
         value: "Last House On The Left - demo"
       - key: "Release"
         value: "Last House On The Left (Last House On The Left, Brispop release 43)"
+      - key: "Attachment"
+        value: "lasthouseontheleft.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080812072722id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=31"
         extra: "lasthouseontheleft.jpg"

@@ -55,6 +55,3 @@ items:
       - key: "Attachment-license"
         value: "CC BY-SA 4.0"
         extra: "disentomb.jpg"
-      - key: "Attachment-license-url"
-        value: "https://creativecommons.org/licenses/by-sa/4.0"
-        extra: "disentomb.jpg"

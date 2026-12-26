@@ -31,6 +31,8 @@ items:
         value: "804"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=804"
+      - key: "Attachment"
+        value: "kels 042.JPG"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919025929id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=804"
         extra: "kels 042.JPG"

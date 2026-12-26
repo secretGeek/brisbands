@@ -29,6 +29,8 @@ items:
         value: "644"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=644"
+      - key: "Attachment"
+        value: "xanaatguitar[1].jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919023927id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=644"
         extra: "xanaatguitar[1].jpg"

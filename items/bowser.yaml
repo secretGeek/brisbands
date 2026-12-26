@@ -64,6 +64,8 @@ items:
         value: "810"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=810"
+      - key: "Attachment"
+        value: "Brispop.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917010309id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=810"
         extra: "Brispop.jpg"

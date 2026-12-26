@@ -61,9 +61,6 @@ items:
       - key: "Attachment-license"
         value: "CC BY 2.0"
         extra: "confidence-man.jpg"
-      - key: "Attachment-license-url"
-        value: "https://creativecommons.org/licenses/by/2.0"
-        extra: "confidence-man.jpg"
   - name: "4ZZZ Hot 100 2016"
     properties:
       - key: "Chart-Band"

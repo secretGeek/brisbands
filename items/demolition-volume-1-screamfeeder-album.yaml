@@ -1,6 +1,14 @@
 items:
   - name: "Demolition Volume 1 (Screamfeeder album)"
     properties:
+      - key: "Attachment"
+        value: "a2399187083_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://screamfeeder.bandcamp.com/album/demolition-volume-1"
+        extra: "a2399187083_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://screamfeeder.bandcamp.com"
+        extra: "a2399187083_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

@@ -45,6 +45,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=356"
       - key: "Release"
         value: "Think You're Something"
+      - key: "Attachment"
+        value: "sixinabox150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917005428id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=356"
         extra: "sixinabox150x250.jpg"

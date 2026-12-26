@@ -1,6 +1,14 @@
 items:
   - name: "prana (Budd album)"
     properties:
+      - key: "Attachment"
+        value: "a0570893864_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://buddjawa.bandcamp.com/album/prana"
+        extra: "a0570893864_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://buddjawa.bandcamp.com"
+        extra: "a0570893864_5.jpg"
       - key: "Bandcamp-url"
         value: "https://buddjawa.bandcamp.com/album/prana"
       - key: "Category"

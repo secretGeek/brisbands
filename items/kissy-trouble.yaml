@@ -36,6 +36,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=957"
       - key: "Release"
         value: "Wabi Sabi"
+      - key: "Attachment"
+        value: "KissyTroubleByBeesley.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917003811id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=957"
         extra: "KissyTroubleByBeesley.jpg"

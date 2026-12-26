@@ -29,12 +29,19 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20080724035035id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=949)
     properties:
+      - key: "Band-type"
+        value: "solo"
+      - key: "Member"
+        value: "Sue-Anne"
+        extra: "vocals. Source: Brispop biography"
       - key: "Category"
         value: "Band"
       - key: "Brispop-artist-id"
         value: "949"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=949"
+      - key: "Attachment"
+        value: "IE1E0598.JPG"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080724035035id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=949"
         extra: "IE1E0598.JPG"

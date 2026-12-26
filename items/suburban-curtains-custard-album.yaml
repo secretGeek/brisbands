@@ -1,6 +1,14 @@
 items:
   - name: "Suburban Curtains (Custard album)"
     properties:
+      - key: "Attachment"
+        value: "a0281110545_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://custar0.bandcamp.com/album/suburban-curtains"
+        extra: "a0281110545_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://custar0.bandcamp.com"
+        extra: "a0281110545_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

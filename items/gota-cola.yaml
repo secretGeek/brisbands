@@ -46,6 +46,8 @@ items:
         extra: "Trinkets, Brothers Stoney, Native Ryme Syndicate, Gota Cola @ The Zoo October 19 2001"
       - key: "Release"
         value: "Guaranteed Rustless"
+      - key: "Attachment"
+        value: "gotacola250x150.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916213151id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=27"
         extra: "gotacola250x150.jpg"

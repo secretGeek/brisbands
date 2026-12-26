@@ -36,6 +36,8 @@ items:
         value: "781"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=781"
+      - key: "Attachment"
+        value: "Band Photosmallerest.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916232517id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=781"
         extra: "Band Photosmallerest.jpg"

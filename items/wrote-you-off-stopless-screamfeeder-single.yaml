@@ -1,6 +1,14 @@
 items:
   - name: "Wrote You Off / Stopless (Screamfeeder single)"
     properties:
+      - key: "Attachment"
+        value: "a0174362914_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://screamfeeder.bandcamp.com/album/wrote-you-off-stopless"
+        extra: "a0174362914_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://screamfeeder.bandcamp.com"
+        extra: "a0174362914_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

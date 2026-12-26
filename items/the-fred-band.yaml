@@ -1,0 +1,39 @@
+items:
+  - name: "The Fred Band"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Fred Noonan"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/artist/1993876"
+  - name: "4ZZZ Hot 100 1992"
+    properties:
+      - key: "Chart-Band"
+        value: "The Fred Band"
+        extra: "79"
+  - name: "4ZZZ Hot 100 1993"
+    properties:
+      - key: "Chart-Band"
+        value: "The Fred Band"
+        extra: "7"
+  - name: "4ZZZ Hot 100 1994"
+    properties:
+      - key: "Chart-Band"
+        value: "The Fred Band"
+        extra: "46"
+      - key: "Chart-Band"
+        value: "The Fred Band"
+        extra: "47"
+  - name: "4ZZZ Market Day (19 March 1994)"
+    properties:
+      - key: "Band"
+        value: "The Fred Band"
+  - name: "C.R.A.P. (The Fred Band album)"
+    properties:
+      - key: "Band"
+        value: "The Fred Band"

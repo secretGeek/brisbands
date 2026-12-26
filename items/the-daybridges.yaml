@@ -74,6 +74,8 @@ items:
         value: "Girls Girls Girls"
       - key: "Release"
         value: "I Want You"
+      - key: "Attachment"
+        value: "daybridges.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917004727id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=89"
         extra: "daybridges.jpg"

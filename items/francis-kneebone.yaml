@@ -31,6 +31,8 @@ items:
         value: "684"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=684"
+      - key: "Attachment"
+        value: "mespace.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917005815id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=684"
         extra: "mespace.jpg"

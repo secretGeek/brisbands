@@ -45,6 +45,8 @@ items:
         value: "689"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=689"
+      - key: "Attachment"
+        value: "Andrew_Kennedy.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916232420id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=689"
         extra: "Andrew_Kennedy.jpg"
@@ -65,3 +67,8 @@ items:
         value: "Crowded House"
       - key: "Mention"
         value: "Mardi Lumsden"
+  - name: "Pseudo Llama"
+    properties:
+      - key: "Member"
+        value: "Andrew Kennedy"
+        extra: "1998-2003"

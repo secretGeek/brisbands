@@ -49,6 +49,8 @@ items:
         value: "Transport (Self-Titled)"
       - key: "Release"
         value: "Stone Hearted"
+      - key: "Attachment"
+        value: "ACF1E94.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919034300id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=375"
         extra: "ACF1E94.jpg"

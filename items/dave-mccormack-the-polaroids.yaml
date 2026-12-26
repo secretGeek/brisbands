@@ -1,8 +1,26 @@
 items:
   - name: "Dave McCormack & The Polaroids"
     properties:
+      - key: "Attachment"
+        value: "mbid-2a36ae0b-5161-4f52-9633-126eaf9b95f5-43250722502.jpg"
+      - key: "Attachment-source-url"
+        value: "https://archive.org/download/mbid-2a36ae0b-5161-4f52-9633-126eaf9b95f5/"
+        extra: "mbid-2a36ae0b-5161-4f52-9633-126eaf9b95f5-43250722502.jpg"
+      - key: "Attachment-source-site"
+        value: "https://archive.org"
+        extra: "mbid-2a36ae0b-5161-4f52-9633-126eaf9b95f5-43250722502.jpg"
       - key: "Category"
         value: "Band"
+      - key: "Member"
+        value: "Matt Galvin"
+        extra: "guitar"
+      - key: "Member"
+        value: "Patrick Matthews"
+        extra: "bass"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/327c4b24-b8f7-4243-bd13-fc23d3c15ca2"
       - key: "Source"
         value: "DF tree of Brisbane bands"
       - key: "Based in"
@@ -29,3 +47,39 @@ items:
       - key: "Chart-Band"
         value: "Dave McCormack & The Polaroids"
         extra: "56"
+  - name: "A Complete History of Popular Music (Dave McCormack & The Polaroids album)"
+    properties:
+      - key: "Band"
+        value: "Dave McCormack & The Polaroids"
+  - name: "Candy (Dave McCormack & The Polaroids album)"
+    properties:
+      - key: "Band"
+        value: "Dave McCormack & The Polaroids"
+  - name: "David McCormack and the Polaroids (live at the Hopetoun Hotel, 29/04/2002) (Dave McCormack & The Polaroids album)"
+    properties:
+      - key: "Band"
+        value: "Dave McCormack & The Polaroids"
+  - name: "Get Old (Dave McCormack & The Polaroids EP)"
+    properties:
+      - key: "Band"
+        value: "Dave McCormack & The Polaroids"
+  - name: "Save Dave: Live at the Hopetoun Hotel Sydney June 2003 (Dave McCormack & The Polaroids album)"
+    properties:
+      - key: "Band"
+        value: "Dave McCormack & The Polaroids"
+  - name: "Short Leash (Dave McCormack & The Polaroids EP)"
+    properties:
+      - key: "Band"
+        value: "Dave McCormack & The Polaroids"
+  - name: "The Faith Healer (Dave McCormack & The Polaroids single)"
+    properties:
+      - key: "Band"
+        value: "Dave McCormack & The Polaroids"
+  - name: "The Inner West (Dave McCormack & The Polaroids single)"
+    properties:
+      - key: "Band"
+        value: "Dave McCormack & The Polaroids"
+  - name: "The Truth About Love (Dave McCormack & The Polaroids album)"
+    properties:
+      - key: "Band"
+        value: "Dave McCormack & The Polaroids"

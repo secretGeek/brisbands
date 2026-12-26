@@ -1,0 +1,29 @@
+items:
+  - name: "Shock Fungus"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Chris Bosley"
+      - key: "Member"
+        value: "Paddy Dempsey"
+        extra: "lead vocals"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/ce0d1b6a-f621-4511-9fb3-3f940a5d89c0"
+  - name: "4ZZZ Market Day (18 February 1995)"
+    properties:
+      - key: "Band"
+        value: "Shock Fungus"
+  - name: "4ZZZ Market Day (29 October 1994)"
+    properties:
+      - key: "Band"
+        value: "Shock Fungus"
+  - name: "Livid (1996)"
+    properties:
+      - key: "Band"
+        value: "Shock Fungus"
+        extra: "Wikipedia line-up only. Performance unconfirmed."

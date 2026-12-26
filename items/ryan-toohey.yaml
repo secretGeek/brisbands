@@ -39,6 +39,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=372"
       - key: "Release"
         value: "Space In Your Stride"
+      - key: "Attachment"
+        value: "ryantoohey250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916230737id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=372"
         extra: "ryantoohey250.jpg"

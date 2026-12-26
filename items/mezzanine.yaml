@@ -50,6 +50,8 @@ items:
         value: "Mezzanine (Demo)"
       - key: "Release"
         value: "Mezzanine (EP)"
+      - key: "Attachment"
+        value: "mezzanine.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919032321id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=167"
         extra: "mezzanine.jpg"

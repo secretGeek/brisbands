@@ -45,6 +45,8 @@ items:
         value: "128"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=128"
+      - key: "Attachment"
+        value: "Skippy250x150.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919030816id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=128"
         extra: "Skippy250x150.jpg"

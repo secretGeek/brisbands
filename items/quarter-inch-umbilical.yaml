@@ -34,6 +34,8 @@ items:
         value: "634"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=634"
+      - key: "Attachment"
+        value: "QI_b w 17_50_200_250 pixels wide.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916225537id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=634"
         extra: "QI_b w 17_50_200_250 pixels wide.jpg"

@@ -1,6 +1,14 @@
 items:
   - name: "Sand on Seven (Not From There album)"
     properties:
+      - key: "Attachment"
+        value: "a2580071798_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://notfromthere.bandcamp.com/album/sand-on-seven"
+        extra: "a2580071798_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://notfromthere.bandcamp.com"
+        extra: "a2580071798_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

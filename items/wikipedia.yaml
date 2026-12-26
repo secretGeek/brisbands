@@ -9,11 +9,19 @@ items:
     properties:
       - key: "Category"
         value: "Source"
+  - name: "Air Supply"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "Alchemist"
     properties:
       - key: "Source"
         value: "Wikipedia"
   - name: "Area-7"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Ariel"
     properties:
       - key: "Source"
         value: "Wikipedia"
@@ -533,7 +541,15 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Clowns of Decadence"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "Cosmic Psychos"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Curse ov Dialect"
     properties:
       - key: "Source"
         value: "Wikipedia"
@@ -541,6 +557,10 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Wikipedia"
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Evermore"
+    properties:
       - key: "Source"
         value: "Wikipedia"
   - name: "Falls Festival"
@@ -647,11 +667,43 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "feedtime"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "Frenzal Rhomb"
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Grinspoon"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Gyan"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Hard‐Ons"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "I Heart Hiroshima"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "J.F.K. and the Cuban Crisis"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "John Kennedy and the Honeymooners"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "John Kennedy's Love Gone Wrong"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Laura"
     properties:
       - key: "Source"
         value: "Wikipedia"
@@ -727,15 +779,171 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Man Bites God"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Massappeal"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Mixed Relations"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Mudhoney"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Mutiny"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Nancy Vandal"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Nitocris"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "Out of the Unknown: Brisbane Bands 1976–1988"
     properties:
       - key: "Source-site"
+        value: "Wikipedia"
+  - name: "Party Dozen"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Pollyanna"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Rose Tattoo"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Segression"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Shapeshifter"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Shihad"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Shonen Knife"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Smudge"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Snout"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Solid Citizens"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Spdfgh"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Spencer P. Jones and the Last Gasp"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Spiderbait"
+    properties:
+      - key: "Source"
         value: "Wikipedia"
   - name: "Splendour in the Grass"
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Stonehenge"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Swirl"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Tamam Shud"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Tenzin Choegyal"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "The Candy Harlots"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "The Celibate Rifles"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "The Dukes"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "The Exponents"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "The Fauves"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "The Glam Savages"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "The Jackson Code"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "The Mark Of Cain"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "The Mavis’s"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "The Meanies"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "The Porkers"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "The Red Paintings"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "The Ten Tenors"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Tropical Fuck Storm"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Ups & Downs"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Venom P. Stinger"
     properties:
       - key: "Source"
         value: "Wikipedia"

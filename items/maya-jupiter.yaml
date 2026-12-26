@@ -1,0 +1,55 @@
+items:
+  - name: "Maya Jupiter"
+    properties:
+      - key: "Attachment"
+        value: "MayaJupiter2010A.jpg"
+      - key: "Attachment-source-url"
+        value: "https://commons.wikimedia.org/wiki/File:MayaJupiter2010A.jpg"
+        extra: "MayaJupiter2010A.jpg"
+      - key: "Attachment-source-site"
+        value: "https://commons.wikimedia.org"
+        extra: "MayaJupiter2010A.jpg"
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "La Paz"
+      - key: "Member"
+        value: "Melissha Martinez"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/eec2fd84-9364-43e4-a86a-43aae89e472f"
+  - name: "4ZZZ Market Day (21 October 2006)"
+    properties:
+      - key: "Band"
+        value: "Maya Jupiter"
+  - name: "Big Day Out (Adelaide, 2010)"
+    properties:
+      - key: "Band"
+        value: "Maya Jupiter"
+  - name: "Big Day Out (Auckland, 2010)"
+    properties:
+      - key: "Band"
+        value: "Maya Jupiter"
+  - name: "Big Day Out (Gold Coast, 2010)"
+    properties:
+      - key: "Band"
+        value: "Maya Jupiter"
+        extra: "Lilyworld, scheduled 3:00 pm"
+  - name: "Big Day Out (Melbourne, 2010)"
+    properties:
+      - key: "Band"
+        value: "Maya Jupiter"
+  - name: "Big Day Out (Perth, 2010)"
+    properties:
+      - key: "Band"
+        value: "Maya Jupiter"
+  - name: "Big Day Out (Sydney, 2010)"
+    properties:
+      - key: "Band"
+        value: "Maya Jupiter"
+        extra: "23 January, Lilyworld, scheduled 3:00 pm"
+  - name: "Foreign Heights"
+    properties:
+      - key: "Member"
+        value: "Maya Jupiter"

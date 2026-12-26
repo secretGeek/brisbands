@@ -51,6 +51,8 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=52"
         extra: "Carousel CD Launch (with Spintop Ashtray and Lancaster)"
+      - key: "Attachment"
+        value: "spintop150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080806155955id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=113"
         extra: "spintop150x250.jpg"

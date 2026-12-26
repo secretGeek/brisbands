@@ -36,6 +36,8 @@ items:
         value: "709"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=709"
+      - key: "Attachment"
+        value: "IMG_0671_web.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916222423id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=709"
         extra: "IMG_0671_web.jpg"

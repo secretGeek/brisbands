@@ -1,0 +1,32 @@
+items:
+  - name: "The Gilberts"
+    properties:
+      - key: "Attachment"
+        value: "mbid-0616df50-cc92-49d3-babf-cf2f6e5b8d19-21734036629.png"
+      - key: "Attachment-source-url"
+        value: "https://archive.org/download/mbid-0616df50-cc92-49d3-babf-cf2f6e5b8d19/"
+        extra: "mbid-0616df50-cc92-49d3-babf-cf2f6e5b8d19-21734036629.png"
+      - key: "Attachment-source-site"
+        value: "https://archive.org"
+        extra: "mbid-0616df50-cc92-49d3-babf-cf2f6e5b8d19-21734036629.png"
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/140e89d7-bf6b-430b-ad9a-a5f4e031853d"
+  - name: "4ZZZ Hot 100 1993"
+    properties:
+      - key: "Chart-Band"
+        value: "The Gilberts"
+        extra: "40"
+  - name: "4ZZZ Market Day (18 February 1995)"
+    properties:
+      - key: "Band"
+        value: "The Gilberts"
+  - name: "Life Is Just This Very Big Thing and It's All Getting Out of Control (The Gilberts EP)"
+    properties:
+      - key: "Band"
+        value: "The Gilberts"

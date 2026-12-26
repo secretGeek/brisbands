@@ -1,6 +1,14 @@
 items:
   - name: "They Say The Owl (Sandpit album)"
     properties:
+      - key: "Attachment"
+        value: "a2898236554_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://sandpit.bandcamp.com/album/they-say-the-owl"
+        extra: "a2898236554_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://sandpit.bandcamp.com"
+        extra: "a2898236554_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

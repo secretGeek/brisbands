@@ -66,6 +66,8 @@ items:
         value: "Arbuckle (Arbuckle, Brispop release 126)"
       - key: "Release"
         value: "No Heroics (EP)"
+      - key: "Attachment"
+        value: "2004arbuckle150250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080817232157id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=117"
         extra: "2004arbuckle150250.jpg"

@@ -33,6 +33,8 @@ items:
         value: "907"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=907"
+      - key: "Attachment"
+        value: "the med show2.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916233036id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=907"
         extra: "the med show2.jpg"

@@ -1,0 +1,13 @@
+items:
+  - name: "Evil Little Man (George's Bush)"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Band"
+        value: "George's Bush"
+      - key: "Year"
+        value: "2004"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080719182415id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=569"

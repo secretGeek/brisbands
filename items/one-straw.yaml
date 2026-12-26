@@ -1,0 +1,23 @@
+items:
+  - name: "One Straw"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Jevan Cole"
+      - key: "Member"
+        value: "Annie Peterson"
+      - key: "Member"
+        value: "Michael Peterson"
+      - key: "Member"
+        value: "Bill Rodgers"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/bfe48d2e-2205-4da4-a824-093f3be13712"
+  - name: "4ZZZ Market Day (19 March 1994)"
+    properties:
+      - key: "Band"
+        value: "One Straw"

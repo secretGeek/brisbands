@@ -1,6 +1,14 @@
 items:
   - name: "in your car (Chucknee single)"
     properties:
+      - key: "Attachment"
+        value: "a2593356867_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://chucknee.bandcamp.com/album/in-your-car"
+        extra: "a2593356867_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://chucknee.bandcamp.com"
+        extra: "a2593356867_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

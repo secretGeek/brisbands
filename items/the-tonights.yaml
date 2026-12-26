@@ -41,6 +41,8 @@ items:
         value: "The Tonights (The Tonights, Brispop release 727)"
       - key: "Release"
         value: "Tiptoes Remix EP"
+      - key: "Attachment"
+        value: "2006tonights250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080814043914id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=421"
         extra: "2006tonights250.jpg"

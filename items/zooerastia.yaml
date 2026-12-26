@@ -1,0 +1,18 @@
+items:
+  - name: "Zooerastia"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Contributor"
+        value: "Quan Yeomans"
+        extra: "drums, 1993"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/c74a9ee0-a9fc-431b-8985-481cf02f9f43"
+  - name: "4ZZZ Market Day (30 October 1993)"
+    properties:
+      - key: "Band"
+        value: "Zooerastia"

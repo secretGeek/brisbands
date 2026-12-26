@@ -27,6 +27,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=306"
       - key: "Release"
         value: "Spicer / Drake (EP)"
+      - key: "Attachment"
+        value: "spicerdrake150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919024121id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=306"
         extra: "spicerdrake150x250.jpg"

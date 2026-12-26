@@ -1,6 +1,14 @@
 items:
   - name: "Take You Apart (Deluxe) (Screamfeeder album)"
     properties:
+      - key: "Attachment"
+        value: "a2803340925_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://screamfeeder.bandcamp.com/album/take-you-apart-deluxe"
+        extra: "a2803340925_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://screamfeeder.bandcamp.com"
+        extra: "a2803340925_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

@@ -5,9 +5,17 @@ items:
 
       Note: Track numbers follow the original compilation. ["Rounding The Bend" (Small World Experience)](https://smallworldexperience.bandcamp.com/track/rounding-the-bend), original track 7, is absent from the BMG digital edition, where the other tracks are numbered 1-15 instead of 1-6 and 8-16.
     properties:
+      - key: "Attachment"
+        value: "a1816999853_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://thebmg.bandcamp.com/album/fuck-the-white-race"
+        extra: "a1816999853_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://thebmg.bandcamp.com"
+        extra: "a1816999853_5.jpg"
       - key: "Category"
         value: "Release"
-      - key: "Source-site"
+      - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/fuck-the-white-race"

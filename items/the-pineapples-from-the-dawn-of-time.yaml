@@ -1,6 +1,14 @@
 items:
   - name: "The Pineapples from the Dawn of Time"
     properties:
+      - key: "Attachment"
+        value: "a4156187883_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://thebmg.bandcamp.com/album/shocker"
+        extra: "a4156187883_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://thebmg.bandcamp.com"
+        extra: "a4156187883_5.jpg"
       - key: "Category"
         value: "Band"
       - key: "Origin"
@@ -80,6 +88,11 @@ items:
       - key: "Chart-Band"
         value: "The Pineapples From The Dawn of Time"
         extra: "61"
+  - name: "Music From the State of Corruption"
+    properties:
+      - key: "Track-band"
+        value: "The Pineapples from the Dawn of Time"
+        extra: "4"
   - name: "Pig City at the University of Queensland (ticket)"
     properties:
       - key: "Band"

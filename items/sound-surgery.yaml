@@ -1,0 +1,15 @@
+items:
+  - name: "Sound Surgery"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Adam Keane"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/7bd0b212-0197-4e74-985f-81ca88dd3f67"
+  - name: "4ZZZ Market Day (29 October 1994)"
+    properties:
+      - key: "Band"
+        value: "Sound Surgery"

@@ -53,6 +53,8 @@ items:
         value: "Off The Record"
       - key: "Release"
         value: "What Makes You Rock"
+      - key: "Attachment"
+        value: "webster.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919024639id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=48"
         extra: "webster.jpg"

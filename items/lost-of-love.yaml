@@ -53,6 +53,8 @@ items:
         value: "759"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=759"
+      - key: "Attachment"
+        value: "lostoflove2007.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080720053506id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=759"
         extra: "lostoflove2007.jpg"

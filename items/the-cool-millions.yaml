@@ -31,6 +31,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=17"
       - key: "Release"
         value: "Feelin' Single Seein' Double"
+      - key: "Attachment"
+        value: "coolmillions.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917000417id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=17"
         extra: "coolmillions.jpg"

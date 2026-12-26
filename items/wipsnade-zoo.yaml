@@ -62,6 +62,8 @@ items:
         value: "Wetherby Street"
       - key: "Release"
         value: "The Coldest Day"
+      - key: "Attachment"
+        value: "brispop pic.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916225646id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=103"
         extra: "brispop pic.jpg"

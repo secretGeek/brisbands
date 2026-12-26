@@ -15,6 +15,12 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20080724040102id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=941)
     properties:
+      - key: "Member"
+        value: "Ben Eckersley"
+        extra: "songwriter, vocals. Source: https://web.archive.org/web/20080724040102id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=941"
+      - key: "Member"
+        value: "Josh Eckersley"
+        extra: "songwriter, vocals. Source: https://web.archive.org/web/20080724040102id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=941"
       - key: "Category"
         value: "Band"
       - key: "Genre"
@@ -28,6 +34,8 @@ items:
         value: "941"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=941"
+      - key: "Attachment"
+        value: "ACF617.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080724040102id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=941"
         extra: "ACF617.jpg"

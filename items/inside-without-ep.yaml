@@ -4,7 +4,7 @@ items:
     properties:
       - key: "Category"
         value: "Release"
-      - key: "Source-site"
+      - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/inside-without-ep"

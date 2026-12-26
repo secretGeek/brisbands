@@ -1,6 +1,14 @@
 items:
   - name: "THIS IS NOT A POP SONG (featuring Peaches) (Regurgitator single)"
     properties:
+      - key: "Attachment"
+        value: "a3081292969_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://regurgitator.bandcamp.com/track/this-is-not-a-pop-song-featuring-peaches"
+        extra: "a3081292969_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://regurgitator.bandcamp.com"
+        extra: "a3081292969_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

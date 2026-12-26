@@ -1,6 +1,14 @@
 items:
   - name: "Alchemist"
     properties:
+      - key: "Attachment"
+        value: "Alchemist_live.jpg"
+      - key: "Attachment-source-url"
+        value: "https://en.wikipedia.org/wiki/File:Alchemist_live.jpg"
+        extra: "Alchemist_live.jpg"
+      - key: "Attachment-source-site"
+        value: "https://en.wikipedia.org"
+        extra: "Alchemist_live.jpg"
       - key: "Category"
         value: "Band"
       - key: "Based-in"

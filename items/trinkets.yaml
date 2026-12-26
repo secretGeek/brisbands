@@ -50,6 +50,8 @@ items:
         value: "The Old Museum"
       - key: "Release"
         value: "Resonate 2001 Compilation CD (Trinkets)"
+      - key: "Attachment"
+        value: "trinkets2002brispop.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919031733id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=149"
         extra: "trinkets2002brispop.jpg"

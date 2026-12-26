@@ -1,0 +1,27 @@
+items:
+  - name: "Further"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Sydney"
+      - key: "Member"
+        value: "Leo Coyte"
+      - key: "Member"
+        value: "Matt Coyte"
+      - key: "Member"
+        value: "Darren Skelsey"
+        extra: "drums"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/ad195918-6287-4797-a6d4-6c62bd300eb7"
+  - name: "4ZZZ Market Day (26 October 2002)"
+    properties:
+      - key: "Band"
+        value: "Further"
+  - name: "Big Day Out (Sydney, 2004)"
+    properties:
+      - key: "Band"
+        value: "Further"
+        extra: "23 January, Essential Stage, scheduled 11:00 am"

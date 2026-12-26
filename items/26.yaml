@@ -57,11 +57,15 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=415"
       - key: "Release"
         value: "The King Must Die"
+      - key: "Attachment"
+        value: "26 Publicity Shot A.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917004138id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=415"
         extra: "26 Publicity Shot A.jpg"
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Attachment"
+        value: "200626250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080829093437id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=415"
         extra: "200626250.jpg"
@@ -112,9 +116,6 @@ items:
         extra: "26.jpg"
       - key: "Attachment-license"
         value: "CC BY 2.0"
-        extra: "26.jpg"
-      - key: "Attachment-license-url"
-        value: "https://creativecommons.org/licenses/by/2.0"
         extra: "26.jpg"
   - name: "4ZZZ Hot 100 1976"
     properties:
@@ -309,7 +310,16 @@ items:
       - key: "Track"
         value: "26"
         extra: "4:51"
+  - name: "Brisbane Bands Of The Early 80s"
+    properties:
+      - key: "Track"
+        value: "26"
+        extra: "3:36"
   - name: "Demolition Volume 4 (Screamfeeder album)"
+    properties:
+      - key: "Track"
+        value: "26"
+  - name: "FiShHeaD (Fishhead album)"
     properties:
       - key: "Track"
         value: "26"
@@ -317,6 +327,16 @@ items:
     properties:
       - key: "Track"
         value: "26"
+  - name: "Queensland in Quarantine"
+    properties:
+      - key: "Track"
+        value: "26"
+        extra: "2:53"
+  - name: "Starstruck: Music for Films & Adverts (Ed Kuepper album)"
+    properties:
+      - key: "Track"
+        value: "26"
+        extra: "9:03"
   - name: "Swots (Screamfeeder album)"
     properties:
       - key: "Track"

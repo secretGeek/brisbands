@@ -1,6 +1,14 @@
 items:
   - name: "DOUBLE A 7 INCH ala digital (Regurgitator single)"
     properties:
+      - key: "Attachment"
+        value: "a4167694846_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://regurgitator.bandcamp.com/album/double-a-7-inch-ala-digital"
+        extra: "a4167694846_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://regurgitator.bandcamp.com"
+        extra: "a4167694846_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

@@ -40,6 +40,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=275"
       - key: "Release"
         value: "Starling (PreRelease Demo)"
+      - key: "Attachment"
+        value: "starlingbandphoto.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917011321id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=275"
         extra: "starlingbandphoto.jpg"

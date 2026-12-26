@@ -1,0 +1,33 @@
+items:
+  - name: "Foreign Heights"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Maya Jupiter"
+      - key: "Member"
+        value: "Nick Toth"
+      - key: "Member"
+        value: "MC Trey"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/c886911f-61a1-4434-bba0-86b8b7709328"
+  - name: "4ZZZ Market Day (21 October 2006)"
+    properties:
+      - key: "Band"
+        value: "Foreign Heights"
+  - name: "Big Day Out (Gold Coast, 2007)"
+    properties:
+      - key: "Band"
+        value: "Foreign Heights"
+        extra: "Hot House, scheduled 1:30 pm"
+  - name: "Big Day Out (Melbourne, 2007)"
+    properties:
+      - key: "Band"
+        value: "Foreign Heights"
+  - name: "Big Day Out (Sydney, 2007)"
+    properties:
+      - key: "Band"
+        value: "Foreign Heights"
+        extra: "Hot House, scheduled 2:15 pm"

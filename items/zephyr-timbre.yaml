@@ -69,6 +69,8 @@ items:
         value: "Zephyr Timbre (EP)"
       - key: "Release"
         value: "Spirit Level"
+      - key: "Attachment"
+        value: "zephyrtimbre2003150.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916204236id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=271"
         extra: "zephyrtimbre2003150.jpg"

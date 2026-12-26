@@ -1,6 +1,14 @@
 items:
   - name: "BEN ELY AND THE MUNGO FUNGO BAND - Crazy Time (Regurgitator single)"
     properties:
+      - key: "Attachment"
+        value: "a4165430354_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://regurgitator.bandcamp.com/track/ben-ely-and-the-mungo-fungo-band-crazy-time"
+        extra: "a4165430354_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://regurgitator.bandcamp.com"
+        extra: "a4165430354_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

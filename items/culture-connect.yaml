@@ -1,0 +1,15 @@
+items:
+  - name: "Culture Connect"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Mark Smith"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/artist/919669"
+  - name: "4ZZZ Market Day (21 October 2006)"
+    properties:
+      - key: "Band"
+        value: "Culture Connect"

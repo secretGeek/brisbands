@@ -1,0 +1,16 @@
+items:
+  - name: "Rubberbug"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Ross McLennan"
+        extra: "drums"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/e8b95b35-551f-45f2-840f-ec3cdda53cc5"
+  - name: "4ZZZ Market Day (30 October 1993)"
+    properties:
+      - key: "Band"
+        value: "Rubberbug"

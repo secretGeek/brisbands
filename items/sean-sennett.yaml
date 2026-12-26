@@ -65,6 +65,8 @@ items:
         value: "Mrs John Henry"
       - key: "Release"
         value: "5 Songs That Start with the Letter 'S'"
+      - key: "Attachment"
+        value: "seansennett.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916234503id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=214"
         extra: "seansennett.jpg"
@@ -87,8 +89,24 @@ items:
     properties:
       - key: "Mention"
         value: "Sean Sennett"
+  - name: "Sean Sennett & Crush 76"
+    properties:
+      - key: "Member"
+        value: "Sean Sennett"
+        extra: "vocals"
+      - key: "Producer"
+        value: "Sean Sennett"
+        extra: "The Sun King, This Boy's Life"
   - name: "The Incredible Strand"
     properties:
       - key: "Member"
         value: "Sean Sennett"
         extra: "Violincello"
+  - name: "The Sun King"
+    properties:
+      - key: "Producer"
+        value: "Sean Sennett"
+  - name: "This Boy's Life"
+    properties:
+      - key: "Producer"
+        value: "Sean Sennett"

@@ -22,6 +22,10 @@ items:
         value: "Dylan McCormack"
       - key: "Member"
         value: "Nick Naughton"
+  - name: "Biro as the Magic Manatee Band (Biro album)"
+    properties:
+      - key: "Band"
+        value: "Biro/Small Fantasy"
   - name: "Custard, Alone CD launch, 1995-04-07 (flyer)"
     properties:
       - key: "Band"
@@ -40,3 +44,11 @@ items:
       - key: "Band"
         value: "Biro/Small Fantasy"
         extra: "Billed as Biro."
+  - name: "Small Fantasy"
+    properties:
+      - key: "Band"
+        value: "Biro/Small Fantasy"
+  - name: "Spare Parts For Broken Hearts [EP]"
+    properties:
+      - key: "Band"
+        value: "Biro/Small Fantasy"

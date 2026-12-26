@@ -32,6 +32,8 @@ items:
         value: "956"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=956"
+      - key: "Attachment"
+        value: "FranceFrikenHecksBy Beesley.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20081025141757id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=956"
         extra: "FranceFrikenHecksBy Beesley.jpg"

@@ -72,6 +72,8 @@ items:
         value: "Downstairs King EP"
       - key: "Release"
         value: "Now We're Happy"
+      - key: "Attachment"
+        value: "2005-1-11Nathan178.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080813004903id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=86"
         extra: "2005-1-11Nathan178.jpg"

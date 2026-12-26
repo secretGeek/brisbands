@@ -1,6 +1,14 @@
 items:
   - name: "disks are inserted into the drive thus: (Chucknee EP)"
     properties:
+      - key: "Attachment"
+        value: "a1264057357_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://chucknee.bandcamp.com/album/disks-are-inserted-into-the-drive-thus"
+        extra: "a1264057357_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://chucknee.bandcamp.com"
+        extra: "a1264057357_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

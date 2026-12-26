@@ -69,6 +69,8 @@ items:
         value: "Laugh at the World (Dollar Bar)"
       - key: "Release"
         value: "Journey to the Centre of Attention"
+      - key: "Attachment"
+        value: "dollarbar.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080808082934id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=34"
         extra: "dollarbar.jpg"

@@ -54,6 +54,8 @@ items:
         extra: "Live Photos: The Frankie Band CD Launch"
       - key: "Release"
         value: "Another Place To Live"
+      - key: "Attachment"
+        value: "2007-03-30FrankieCDLaunch298300.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20081025141737id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=602"
         extra: "2007-03-30FrankieCDLaunch298300.jpg"

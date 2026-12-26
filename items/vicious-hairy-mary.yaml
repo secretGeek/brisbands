@@ -1,0 +1,21 @@
+items:
+  - name: "Vicious Hairy Mary"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Sydney"
+      - key: "Member"
+        value: "James Douglas"
+        extra: "guitar"
+      - key: "Member"
+        value: "Michael Lira"
+        extra: "bass, lead vocals"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/c87c8e16-2438-4696-8fa1-b8f39173f86e"
+  - name: "4ZZZ Market Day (18 February 1995)"
+    properties:
+      - key: "Band"
+        value: "Vicious Hairy Mary"

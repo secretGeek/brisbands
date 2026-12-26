@@ -13,6 +13,11 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20080805195933id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=270)
     properties:
+      - key: "Band-type"
+        value: "solo"
+      - key: "Member"
+        value: "Leigh-Chantelle"
+        extra: "vocals, guitar. Source: Brispop biography"
       - key: "Category"
         value: "Band"
       - key: "Website"
@@ -24,6 +29,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=270"
       - key: "Release"
         value: "Inspiration Relocation"
+      - key: "Attachment"
+        value: "l-c forest.jpeg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080805195933id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=270"
         extra: "l-c forest.jpeg"

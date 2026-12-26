@@ -1,0 +1,19 @@
+items:
+  - name: "Recipe 4 Disaster"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/c4379aa8-edc5-4884-bce2-7d7e5c0213fe"
+  - name: "4ZZZ Market Day (17 October 1998)"
+    properties:
+      - key: "Band"
+        value: "Recipe 4 Disaster"
+  - name: "Swing (Recipe 4 Disaster single)"
+    properties:
+      - key: "Band"
+        value: "Recipe 4 Disaster"

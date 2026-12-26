@@ -95,6 +95,8 @@ items:
         extra: "The Butterfly Effect @ The Evelyn Hotel, Fitzroy - 9 May 2002"
       - key: "Release"
         value: "The Butterfly Effect (EP)"
+      - key: "Attachment"
+        value: "TBE2003250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916224315id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=170"
         extra: "TBE2003250.jpg"
@@ -158,9 +160,6 @@ items:
         extra: "the-butterfly-effect.jpg"
       - key: "Attachment-license"
         value: "CC BY-SA 4.0"
-        extra: "the-butterfly-effect.jpg"
-      - key: "Attachment-license-url"
-        value: "https://creativecommons.org/licenses/by-sa/4.0"
         extra: "the-butterfly-effect.jpg"
   - name: "Big Day Out (Adelaide, 2004)"
     properties:

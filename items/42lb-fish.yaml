@@ -50,6 +50,8 @@ items:
         value: "Attention"
       - key: "Release"
         value: "forthcoming release"
+      - key: "Attachment"
+        value: "42lbfish.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080820103108id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=60"
         extra: "42lbfish.jpg"

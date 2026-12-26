@@ -1,6 +1,14 @@
 items:
   - name: "Taxi"
     properties:
+      - key: "Attachment"
+        value: "a3559465668_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://thebmg.bandcamp.com/album/petty-hate-scene-ep"
+        extra: "a3559465668_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://thebmg.bandcamp.com"
+        extra: "a3559465668_5.jpg"
       - key: "Category"
         value: "Band"
       - key: "Based-in"
@@ -36,7 +44,7 @@ items:
         value: "Katie Noonan"
         extra: "additional vocals, 1998"
       - key: "Source"
-        value: "Brisbane Music Graveyard"
+        value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/petty-hate-scene-ep"
       - key: "Source-url"

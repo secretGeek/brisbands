@@ -64,6 +64,8 @@ items:
         value: "07 Seven"
       - key: "Release"
         value: "Sides"
+      - key: "Attachment"
+        value: "FF5bandphoto.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080719182523id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=143"
         extra: "FF5bandphoto.jpg"

@@ -1,0 +1,26 @@
+items:
+  - name: "Puzzlehouse"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Anthony Lay"
+        extra: "bass, vocals"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20080810084225id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=118"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/5894b0fb-0868-438e-b547-04816b417da8"
+  - name: "Great Barbeque, Love The Band (Puzzlehouse album)"
+    properties:
+      - key: "Band"
+        value: "Puzzlehouse"
+  - name: "Puzzlehouse (Puzzlehouse EP)"
+    properties:
+      - key: "Band"
+        value: "Puzzlehouse"

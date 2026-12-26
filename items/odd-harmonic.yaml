@@ -1,0 +1,31 @@
+items:
+  - name: "Odd Harmonic"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Andrew Stephens"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/301ab281-0b47-4bfc-873c-316ed79faa5d"
+  - name: "4ZZZ Market Day (17 December 2005)"
+    properties:
+      - key: "Band"
+        value: "Odd Harmonic"
+  - name: "BNE - The Definitive Archive (Compilation)"
+    properties:
+      - key: "Track-band"
+        value: "Odd Harmonic"
+        extra: "202"
+      - key: "Track-band"
+        value: "Odd Harmonic"
+        extra: "235"
+  - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
+    properties:
+      - key: "Band"
+        value: "Odd Harmonic"
+  - name: "Coincidentalism (Odd Harmonic album)"
+    properties:
+      - key: "Band"
+        value: "Odd Harmonic"

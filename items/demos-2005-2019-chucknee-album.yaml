@@ -1,6 +1,14 @@
 items:
   - name: "demos (2005 - 2019) (Chucknee album)"
     properties:
+      - key: "Attachment"
+        value: "a3754369214_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://chucknee.bandcamp.com/album/demos-2005-2019"
+        extra: "a3754369214_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://chucknee.bandcamp.com"
+        extra: "a3754369214_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

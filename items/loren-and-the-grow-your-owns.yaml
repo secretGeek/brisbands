@@ -32,6 +32,8 @@ items:
         value: "live n kicking"
       - key: "Release"
         value: "community"
+      - key: "Attachment"
+        value: "epiphany 250 pix wide.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916220604id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=256"
         extra: "epiphany 250 pix wide.jpg"

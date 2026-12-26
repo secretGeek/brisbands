@@ -1,6 +1,14 @@
 items:
   - name: "Chucknee"
     properties:
+      - key: "Attachment"
+        value: "a0848648761_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://chucknee.bandcamp.com/album/re-pulse"
+        extra: "a0848648761_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://chucknee.bandcamp.com"
+        extra: "a0848648761_5.jpg"
       - key: "Category"
         value: "Band"
       - key: "Source"

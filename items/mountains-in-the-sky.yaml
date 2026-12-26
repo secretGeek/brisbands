@@ -1,0 +1,15 @@
+items:
+  - name: "Mountains in the Sky"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "John Lee"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/8dd4af78-befe-48e2-8b65-afa2f9cb28dc"
+  - name: "4ZZZ Market Day (21 October 2006)"
+    properties:
+      - key: "Band"
+        value: "Mountains in the Sky"

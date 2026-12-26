@@ -1,0 +1,18 @@
+items:
+  - name: "Conation"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Genna Pyewacket"
+      - key: "Member"
+        value: "Dale Townsend"
+        extra: "bass"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/7dbb5ae6-66f6-47a1-a412-cab613f545ee"
+  - name: "4ZZZ Market Day (26 October 2002)"
+    properties:
+      - key: "Band"
+        value: "Conation"

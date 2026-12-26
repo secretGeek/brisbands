@@ -30,6 +30,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=123"
       - key: "Release"
         value: "Boo to the Gooses"
+      - key: "Attachment"
+        value: "dilbt.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917005911id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=123"
         extra: "dilbt.jpg"

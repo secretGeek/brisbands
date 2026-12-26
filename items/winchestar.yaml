@@ -42,6 +42,8 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=66"
         extra: "Winchester, Brindle at Pop Factory/The Zoo, 27 June 2001"
+      - key: "Attachment"
+        value: "Breaky 02.JPG"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919030451id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=115"
         extra: "Breaky 02.JPG"

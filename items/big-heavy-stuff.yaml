@@ -1,6 +1,14 @@
 items:
   - name: "Big Heavy Stuff"
     properties:
+      - key: "Attachment"
+        value: "Gregatkinson.jpg"
+      - key: "Attachment-source-url"
+        value: "https://en.wikipedia.org/wiki/File:Gregatkinson.jpg"
+        extra: "Gregatkinson.jpg"
+      - key: "Attachment-source-site"
+        value: "https://en.wikipedia.org"
+        extra: "Gregatkinson.jpg"
       - key: "Category"
         value: "Band"
       - key: "Based-in"

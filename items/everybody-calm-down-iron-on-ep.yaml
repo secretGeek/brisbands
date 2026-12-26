@@ -1,6 +1,14 @@
 items:
   - name: "Everybody Calm Down (Iron On EP)"
     properties:
+      - key: "Attachment"
+        value: "a0499344360_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://ironon.bandcamp.com/album/everybody-calm-down-2"
+        extra: "a0499344360_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://ironon.bandcamp.com"
+        extra: "a0499344360_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

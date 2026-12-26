@@ -41,6 +41,8 @@ items:
         value: "Without Latitude"
       - key: "Release"
         value: "Toupee Records Compilation - Histology (Breathing Autumn)"
+      - key: "Attachment"
+        value: "breathingautumn150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20071026123955id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=295"
         extra: "breathingautumn150x250.jpg"

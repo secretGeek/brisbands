@@ -29,6 +29,12 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20090919034041id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=693)
     properties:
+      - key: "Member"
+        value: "James O'Brien"
+        extra: "bass. Source: https://web.archive.org/web/20090919034041id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=693"
+      - key: "Member"
+        value: "Andy Sylvio"
+        extra: "drums. Source: https://web.archive.org/web/20090919034041id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=693"
       - key: "Category"
         value: "Band"
       - key: "Genre"
@@ -55,6 +61,8 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=301"
         extra: "Live Photos: Fi Claus (CD Launch) + Tim Steward @ Livespark"
+      - key: "Attachment"
+        value: "BootyPromo1bFi.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919034041id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=693"
         extra: "BootyPromo1bFi.jpg"

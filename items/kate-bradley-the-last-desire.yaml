@@ -59,6 +59,8 @@ items:
         extra: "Brispop PR Photos"
       - key: "Release"
         value: "Don't You Choose Me"
+      - key: "Attachment"
+        value: "lastdesire206.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919032634id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=419"
         extra: "lastdesire206.jpg"

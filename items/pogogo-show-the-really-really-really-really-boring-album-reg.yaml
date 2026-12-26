@@ -1,6 +1,14 @@
 items:
   - name: "POGOGO SHOW The Really Really Really Really Boring Album (Regurgitator album)"
     properties:
+      - key: "Attachment"
+        value: "a1203776224_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://regurgitator.bandcamp.com/album/pogogo-show-the-really-really-really-really-boring-album"
+        extra: "a1203776224_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://regurgitator.bandcamp.com"
+        extra: "a1203776224_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

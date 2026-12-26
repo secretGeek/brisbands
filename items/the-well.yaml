@@ -1,0 +1,15 @@
+items:
+  - name: "The Well"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Peter Koppes"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/a0cb4b84-b8c7-4ff7-b86e-bb3dcb82df32"
+  - name: "4ZZZ Market Day (30 October 1993)"
+    properties:
+      - key: "Band"
+        value: "The Well"

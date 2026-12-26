@@ -44,6 +44,8 @@ items:
         value: "Cartel (EP)"
       - key: "Release"
         value: "Core Sample '03 (Cartel)"
+      - key: "Attachment"
+        value: "cartel150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917004640id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=244"
         extra: "cartel150x250.jpg"

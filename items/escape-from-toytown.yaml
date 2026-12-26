@@ -2,6 +2,14 @@ items:
   - name: "Escape From Toytown"
     extra: "Punk band formed in 1995. The name came from Cal Crilly's song \"Fuckhead Zone\", which was already on 4ZZZ before the band had a name."
     properties:
+      - key: "Attachment"
+        value: "a1756393862_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://thebmg.bandcamp.com/album/pockets-of-resistance"
+        extra: "a1756393862_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://thebmg.bandcamp.com"
+        extra: "a1756393862_5.jpg"
       - key: "Category"
         value: "Band"
       - key: "Based-in"
@@ -29,7 +37,7 @@ items:
       - key: "Source-url"
         value: "https://www.discogs.com/artist/531633-Escape-From-Toytown"
       - key: "Source"
-        value: "Brisbane Music Graveyard"
+        value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/pockets-of-resistance"
   - name: "4ZZZ Hot 100"
@@ -81,3 +89,8 @@ items:
     properties:
       - key: "Band"
         value: "Escape From Toytown"
+  - name: "Star Sludge (self-titled album)"
+    properties:
+      - key: "Track-name"
+        value: "Escape From Toytown"
+        extra: "5"

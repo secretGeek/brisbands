@@ -1,0 +1,30 @@
+items:
+  - name: "i nation"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Dylan Nation"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/7310ff9f-193d-4441-a620-1c1effde5dea"
+  - name: "4ZZZ Market Day (23 October 1999)"
+    properties:
+      - key: "Band"
+        value: "i nation"
+  - name: "Sounds From the Sea (i nation album)"
+    properties:
+      - key: "Band"
+        value: "i nation"
+  - name: "Splendid Isolate (i nation EP)"
+    properties:
+      - key: "Band"
+        value: "i nation"
+      - key: "Track-name"
+        value: "i nation"
+        extra: "5"
+  - name: "The Last Summer (i nation single)"
+    properties:
+      - key: "Band"
+        value: "i nation"

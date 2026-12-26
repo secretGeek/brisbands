@@ -49,6 +49,8 @@ items:
         value: "894"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=894"
+      - key: "Attachment"
+        value: "action shot.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080107060446id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=894"
         extra: "action shot.jpg"

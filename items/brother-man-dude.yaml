@@ -82,6 +82,9 @@ items:
         value: "Losing Generations (The Moonies)"
       - key: "Release"
         value: "Dream Wake Dream (self-titled)"
+      - key: "Attachment"
+        value: "mooniesrics1.JPG"
+        extra: "download failed"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080821153924id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=424"
         extra: "mooniesrics1.JPG"
@@ -98,3 +101,15 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090925154437id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=424"
         extra: "Archived 2009-09-25"
+  - name: "Dream Wake Dream"
+    properties:
+      - key: "Member"
+        value: "Brother Man Dude"
+  - name: "The Moonies"
+    properties:
+      - key: "Member"
+        value: "Brother Man Dude"
+  - name: "The Weary Drivers"
+    properties:
+      - key: "Member"
+        value: "Brother Man Dude"

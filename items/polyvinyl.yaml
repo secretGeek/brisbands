@@ -59,6 +59,8 @@ items:
         extra: "Polyvinyl - 3 Minutes and a Cigarette Later"
       - key: "Release"
         value: "3 Minutes and a Cigarette Later"
+      - key: "Attachment"
+        value: "polyvinylsept03.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916222714id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=54"
         extra: "polyvinylsept03.jpg"

@@ -1,6 +1,14 @@
 items:
   - name: "Purple Avengers"
     properties:
+      - key: "Attachment"
+        value: "a3709718994_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://thebmg.bandcamp.com/album/the-unreleased-demos-1989"
+        extra: "a3709718994_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://thebmg.bandcamp.com"
+        extra: "a3709718994_5.jpg"
       - key: "Category"
         value: "Band"
       - key: "Origin"

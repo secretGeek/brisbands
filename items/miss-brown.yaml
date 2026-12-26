@@ -1,0 +1,28 @@
+items:
+  - name: "Miss Brown"
+    extra: "Hip hop act."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "DCE"
+        extra: "turntables"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090916204328id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=330"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/release/995559-Miss-Brown-Home-Made"
+  - name: "4ZZZ Hot 100 2005"
+    properties:
+      - key: "Chart-Band"
+        value: "Miss Brown"
+        extra: "88"
+  - name: "Home Made (Miss Brown EP)"
+    properties:
+      - key: "Band"
+        value: "Miss Brown"

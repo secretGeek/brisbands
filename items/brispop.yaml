@@ -145,10 +145,18 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "Adlerseri"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "AfroDizziAct"
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "Air Supply"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "Aitch"
@@ -193,6 +201,10 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "Animal Boy"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "Antibody"
     properties:
       - key: "Attachment-source-site"
@@ -203,6 +215,10 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "Ariel"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "As We Are"
@@ -335,6 +351,7 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+        extra: "teapot.jpg"
       - key: "Source"
         value: "Brispop"
   - name: "Brindle"
@@ -353,6 +370,10 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "Bumperscuffs"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "BusbyMarou"
@@ -576,6 +597,10 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "Dream Wake Dream"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "Drive"
     properties:
       - key: "Attachment-source-site"
@@ -584,9 +609,9 @@ items:
         value: "Brispop"
   - name: "Dubdoubt"
     properties:
-      - key: "Attachment-source-site"
-        value: "Brispop"
       - key: "Source"
+        value: "Brispop"
+      - key: "Attachment-source-site"
         value: "Brispop"
   - name: "Dumpster"
     properties:
@@ -640,6 +665,10 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "Evil Little Man (George's Bush)"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "FAQ"
@@ -730,6 +759,10 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "George's Bush"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "Giants of Science"
     properties:
       - key: "Attachment-source-site"
@@ -794,6 +827,10 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "Gyan"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "Halfday"
@@ -874,6 +911,10 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "J.F.K. and the Cuban Crisis"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "Jackie Marshall & The Black Alles Band"
     properties:
       - key: "Attachment-source-site"
@@ -928,6 +969,14 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "John Kennedy and the Honeymooners"
+    properties:
+      - key: "Source"
+        value: "Brispop"
+  - name: "John Kennedy's Love Gone Wrong"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "John Malcolm"
     properties:
       - key: "Attachment-source-site"
@@ -938,6 +987,10 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "Kate Bradley & the Goodbye Horses"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "Kate Bradley & The Last Desire"
@@ -1066,6 +1119,10 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "Lovs é Blur"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "Luminous Humbug"
     properties:
       - key: "Attachment-source-site"
@@ -1082,6 +1139,10 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "Man Bites God"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "Mardi Lumsden"
@@ -1174,6 +1235,10 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "Miss Brown"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "Mo Phillips"
     properties:
       - key: "Attachment-source-site"
@@ -1190,6 +1255,10 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "Mr Rascal"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "Naomi Sunderland"
@@ -1268,6 +1337,10 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "Pharaoh's Playground"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "Phil Graham"
     properties:
       - key: "Attachment-source-site"
@@ -1328,6 +1401,10 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "Pseudo Llama"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "Pty Ltd"
     properties:
       - key: "Attachment-source-site"
@@ -1338,6 +1415,10 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "Puzzlehouse"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "Quarter Inch Umbilical"
@@ -1388,6 +1469,10 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "Rose Tattoo"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "Royal Engineers"
     properties:
       - key: "Attachment-source-site"
@@ -1436,6 +1521,10 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "Sean Sennett & Crush 76"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "Seaplane"
     properties:
       - key: "Attachment-source-site"
@@ -1464,6 +1553,10 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "Shin Ki Row"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "Shutterspeed"
@@ -1514,10 +1607,18 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "Softly Spoken Lies (Pseudo Llama EP)"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "Soldiers of the Sun"
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "Solid Citizens"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "Something / Nothing"
@@ -1536,6 +1637,10 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "Spacejunk"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "Speedstar"
@@ -1570,8 +1675,6 @@ items:
         value: "Brispop"
   - name: "Star Sludge"
     properties:
-      - key: "Attachment-source-site"
-        value: "Brispop"
       - key: "Source"
         value: "Brispop"
   - name: "Starling"
@@ -1584,6 +1687,10 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "Stonehenge"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "Stringmansassy"
@@ -1622,6 +1729,14 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "System 13"
+    properties:
+      - key: "Source"
+        value: "Brispop"
+  - name: "Tamam Shud"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "Tara Simmons"
     properties:
       - key: "Attachment-source-site"
@@ -1632,6 +1747,10 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "Tex Perkins' Dark Horses"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "The 9th Wave"
@@ -1676,6 +1795,10 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "The Candy Harlots"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "The Carousel"
     properties:
       - key: "Attachment-source-site"
@@ -1701,6 +1824,10 @@ items:
       - key: "Source"
         value: "Brispop"
   - name: "The Divas"
+    properties:
+      - key: "Source"
+        value: "Brispop"
+  - name: "The Dukes"
     properties:
       - key: "Source"
         value: "Brispop"
@@ -1738,6 +1865,10 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "The Glam Savages"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "The Gonzo Show"
@@ -1858,6 +1989,10 @@ items:
     properties:
       - key: "Source"
         value: "Brispop"
+  - name: "The Moonies"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "The Neurotransmitters"
     properties:
       - key: "Attachment-source-site"
@@ -1930,6 +2065,10 @@ items:
         value: "Brispop"
       - key: "Source"
         value: "Brispop"
+  - name: "The Ten Tenors"
+    properties:
+      - key: "Source"
+        value: "Brispop"
   - name: "The Tidemills"
     properties:
       - key: "Attachment-source-site"
@@ -1946,6 +2085,10 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "The Weary Drivers"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "The Wells"
@@ -1988,6 +2131,10 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+      - key: "Source"
+        value: "Brispop"
+  - name: "Tonjip"
+    properties:
       - key: "Source"
         value: "Brispop"
   - name: "Transport"

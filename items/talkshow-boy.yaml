@@ -1,0 +1,22 @@
+items:
+  - name: "Talkshow Boy"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Melbourne"
+      - key: "Member"
+        value: "Adrian Trajstman"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/artist/354104"
+  - name: "4ZZZ Hot 100 2005"
+    properties:
+      - key: "Chart-Band"
+        value: "Talkshow Boy"
+        extra: "25"
+  - name: "4ZZZ Market Day (21 October 2006)"
+    properties:
+      - key: "Band"
+        value: "Talkshow Boy"

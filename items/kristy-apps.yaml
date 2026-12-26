@@ -64,6 +64,8 @@ items:
         extra: "Valley Mall Gigs - March, April 2002"
       - key: "Release"
         value: "Hey Mr Lion"
+      - key: "Attachment"
+        value: "0201-Kristy Appsa.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916230643id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=144"
         extra: "0201-Kristy Appsa.jpg"

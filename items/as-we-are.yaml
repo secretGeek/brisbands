@@ -37,6 +37,8 @@ items:
         value: "753"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=753"
+      - key: "Attachment"
+        value: "ACF538.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916232210id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=753"
         extra: "ACF538.jpg"

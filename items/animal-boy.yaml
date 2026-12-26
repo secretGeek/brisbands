@@ -1,0 +1,27 @@
+items:
+  - name: "Animal Boy"
+    extra: "Supported Skunk Anansie, K's Choice, Powderfinger and Frenzal Rhomb. \"Nicotine\" was played on Triple J and Rage."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Ian Pool"
+        extra: "vocals"
+      - key: "Source"
+        value: "Brispop"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20090914012054id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=165"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/release/10682017-Animal-Boy-Walking-Stick"
+  - name: "Attack Of The Stick Men (Animal Boy EP)"
+    properties:
+      - key: "Band"
+        value: "Animal Boy"
+  - name: "Walking Stick (Animal Boy EP)"
+    properties:
+      - key: "Band"
+        value: "Animal Boy"

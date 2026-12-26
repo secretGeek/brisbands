@@ -36,6 +36,8 @@ items:
         value: "Bittersuite Live at the Music Platform"
       - key: "Release"
         value: "Front Row Seat (EP)"
+      - key: "Attachment"
+        value: "bittersuitemay2003150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917004931id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=309"
         extra: "bittersuitemay2003150x250.jpg"

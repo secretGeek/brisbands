@@ -23,6 +23,10 @@ items:
     properties:
       - key: "Band"
         value: "David McCormack"
+  - name: "Automatic Graphic"
+    properties:
+      - key: "Member"
+        value: "David McCormack"
   - name: "Clag"
     properties:
       - key: "Member"

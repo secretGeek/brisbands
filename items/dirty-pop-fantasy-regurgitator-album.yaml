@@ -1,6 +1,14 @@
 items:
   - name: "Dirty Pop Fantasy (Regurgitator album)"
     properties:
+      - key: "Attachment"
+        value: "a1658682264_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://regurgitator.bandcamp.com/album/dirty-pop-fantasy"
+        extra: "a1658682264_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://regurgitator.bandcamp.com"
+        extra: "a1658682264_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

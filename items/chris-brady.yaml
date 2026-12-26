@@ -55,6 +55,8 @@ items:
         value: "272"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=272"
+      - key: "Attachment"
+        value: "2006chrisbrady250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20071022224848id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=272"
         extra: "2006chrisbrady250.jpg"

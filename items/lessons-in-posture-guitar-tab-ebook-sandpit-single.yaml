@@ -1,6 +1,14 @@
 items:
   - name: "'Lessons In Posture' Guitar Tab eBook (Sandpit single)"
     properties:
+      - key: "Attachment"
+        value: "a2730516661_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://sandpit.bandcamp.com/album/lessons-in-posture-guitar-tab-ebook"
+        extra: "a2730516661_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://sandpit.bandcamp.com"
+        extra: "a2730516661_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

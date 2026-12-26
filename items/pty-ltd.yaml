@@ -54,6 +54,8 @@ items:
         extra: "Valley Mall Gigs - March, April 2002"
       - key: "Release"
         value: "You Should Be Like This More Often"
+      - key: "Attachment"
+        value: "ptyltdinc260.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916222902id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=203"
         extra: "ptyltdinc260.jpg"

@@ -1,0 +1,59 @@
+items:
+  - name: "Honeysmack"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "David Haberfeld"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/bd41cde9-d2ff-4e86-87fb-f0455e7f821e"
+  - name: "4ZZZ Market Day (23 October 1999)"
+    properties:
+      - key: "Band"
+        value: "Honeysmack"
+  - name: "Big Day Out (Adelaide, 2000)"
+    properties:
+      - key: "Band"
+        value: "Honeysmack"
+  - name: "Big Day Out (Gold Coast, 2000)"
+    properties:
+      - key: "Band"
+        value: "Honeysmack"
+        extra: "Boiler Room, scheduled 3:45 pm"
+  - name: "Big Day Out (Gold Coast, 2002)"
+    properties:
+      - key: "Band"
+        value: "Honeysmack"
+        extra: "Hot House, scheduled 7:30 pm"
+  - name: "Big Day Out (Melbourne, 1999)"
+    properties:
+      - key: "Band"
+        value: "Honeysmack"
+        extra: "Boiler Room, scheduled 12:30 pm"
+  - name: "Big Day Out (Melbourne, 2000)"
+    properties:
+      - key: "Band"
+        value: "Honeysmack"
+        extra: "Boiler Room, scheduled 3:30 pm"
+  - name: "Big Day Out (Melbourne, 2002)"
+    properties:
+      - key: "Band"
+        value: "Honeysmack"
+        extra: "Hot House, scheduled 6:30 pm"
+  - name: "Big Day Out (Perth, 2000)"
+    properties:
+      - key: "Band"
+        value: "Honeysmack"
+        extra: "Boiler Room, scheduled 3:15 pm"
+  - name: "Big Day Out (Sydney, 2000)"
+    properties:
+      - key: "Band"
+        value: "Honeysmack"
+        extra: "Boiler Room, scheduled 4:15 pm"
+  - name: "Big Day Out (Sydney, 2002)"
+    properties:
+      - key: "Band"
+        value: "Honeysmack"
+        extra: "Hot House, scheduled 7:30 pm"

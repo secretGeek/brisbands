@@ -36,6 +36,8 @@ items:
         value: "967"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=967"
+      - key: "Attachment"
+        value: "Sunas_Brispop_Medium_Shot.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917001713id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=967"
         extra: "Sunas_Brispop_Medium_Shot.jpg"

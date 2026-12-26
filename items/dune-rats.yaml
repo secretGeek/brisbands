@@ -49,9 +49,6 @@ items:
       - key: "Attachment-license"
         value: "CC BY 2.0"
         extra: "dune-rats.jpg"
-      - key: "Attachment-license-url"
-        value: "https://creativecommons.org/licenses/by/2.0"
-        extra: "dune-rats.jpg"
   - name: "4ZZZ Hot 100 2013"
     properties:
       - key: "Chart-Band"

@@ -1,6 +1,14 @@
 items:
   - name: "Mr Bastard"
     properties:
+      - key: "Attachment"
+        value: "a2221403729_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://thebmg.bandcamp.com/album/weel-you-wank-me"
+        extra: "a2221403729_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://thebmg.bandcamp.com"
+        extra: "a2221403729_5.jpg"
       - key: "Category"
         value: "Band"
       - key: "Based-in"
@@ -27,7 +35,7 @@ items:
         value: "Richard Stanley"
         extra: "harmonica, guest, 1995"
       - key: "Source"
-        value: "Brisbane Music Graveyard"
+        value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/weel-you-wank-me"
   - name: "4ZZZ Hot 100 1996"

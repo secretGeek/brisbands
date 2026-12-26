@@ -1,6 +1,14 @@
 items:
   - name: "ashiato (Chucknee album)"
     properties:
+      - key: "Attachment"
+        value: "a0168850018_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://chucknee.bandcamp.com/album/ashiato"
+        extra: "a0168850018_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://chucknee.bandcamp.com"
+        extra: "a0168850018_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

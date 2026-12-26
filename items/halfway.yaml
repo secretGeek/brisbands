@@ -87,6 +87,8 @@ items:
         value: "The Golden Halfway - 2002 LP Demo"
       - key: "Release"
         value: "Core Sample '03 (Halfway)"
+      - key: "Attachment"
+        value: "halfway.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080808133956id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=5"
         extra: "halfway.jpg"

@@ -1,6 +1,14 @@
 items:
   - name: "Regurgitator - INVADER (Regurgitator album)"
     properties:
+      - key: "Attachment"
+        value: "a1629860903_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://regurgitator.bandcamp.com/album/regurgitator-invader"
+        extra: "a1629860903_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://regurgitator.bandcamp.com"
+        extra: "a1629860903_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

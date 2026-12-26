@@ -1,6 +1,14 @@
 items:
   - name: "I Heart Hiroshima"
     properties:
+      - key: "Attachment"
+        value: "mbid-d8a08f0e-fe14-495e-90a3-95d0e948218d-7022999537.jpg"
+      - key: "Attachment-source-url"
+        value: "https://archive.org/download/mbid-d8a08f0e-fe14-495e-90a3-95d0e948218d/"
+        extra: "mbid-d8a08f0e-fe14-495e-90a3-95d0e948218d-7022999537.jpg"
+      - key: "Attachment-source-site"
+        value: "https://archive.org"
+        extra: "mbid-d8a08f0e-fe14-495e-90a3-95d0e948218d-7022999537.jpg"
       - key: "Category"
         value: "Band"
       - key: "Based-in"
@@ -69,6 +77,10 @@ items:
     properties:
       - key: "Band"
         value: "I Heart Hiroshima"
+  - name: "A Three Letter Word for Candy (I Heart Hiroshima EP)"
+    properties:
+      - key: "Band"
+        value: "I Heart Hiroshima"
   - name: "Big Day Out (Gold Coast, 2007)"
     properties:
       - key: "Band"
@@ -93,3 +105,31 @@ items:
       - key: "Band"
         value: "I Heart Hiroshima"
         extra: "Essential Stage, scheduled 11:00 am"
+  - name: "Cut In Colour (I Heart Hiroshima EP)"
+    properties:
+      - key: "Band"
+        value: "I Heart Hiroshima"
+  - name: "Dreamin' Heavy (I Heart Hiroshima EP)"
+    properties:
+      - key: "Band"
+        value: "I Heart Hiroshima"
+  - name: "Punks (I Heart Hiroshima EP)"
+    properties:
+      - key: "Band"
+        value: "I Heart Hiroshima"
+  - name: "Shakeytown (I Heart Hiroshima single)"
+    properties:
+      - key: "Band"
+        value: "I Heart Hiroshima"
+  - name: "Spillin' the Light (I Heart Hiroshima EP)"
+    properties:
+      - key: "Band"
+        value: "I Heart Hiroshima"
+  - name: "The Rip (I Heart Hiroshima album)"
+    properties:
+      - key: "Band"
+        value: "I Heart Hiroshima"
+  - name: "Tuff Teef (I Heart Hiroshima album)"
+    properties:
+      - key: "Band"
+        value: "I Heart Hiroshima"

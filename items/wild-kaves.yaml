@@ -1,0 +1,15 @@
+items:
+  - name: "Wild Kaves"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Zuni Drake"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/1cbb4a79-ad82-4525-9c86-1d9ac371fce7"
+  - name: "4ZZZ Market Day (30 October 1993)"
+    properties:
+      - key: "Band"
+        value: "Wild Kaves"

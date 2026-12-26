@@ -1,0 +1,18 @@
+items:
+  - name: "Capital Y"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Paul Hannan"
+        extra: "lead vocals"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/75e2abee-6167-457c-9d40-84728761fc7f"
+  - name: "4ZZZ Market Day (23 October 1999)"
+    properties:
+      - key: "Band"
+        value: "Capital Y"

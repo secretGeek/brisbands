@@ -64,6 +64,8 @@ items:
         value: "641"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=641"
+      - key: "Attachment"
+        value: "_MG_22363btif.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919025016id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=641"
         extra: "_MG_22363btif.jpg"

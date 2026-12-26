@@ -39,6 +39,9 @@ items:
         value: "Motion Picture Soundtrack"
       - key: "Release"
         value: "Phoebe on Roundabout"
+      - key: "Attachment"
+        value: "peterays150x250.jpg"
+        extra: "download failed"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080805011309id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=260"
         extra: "peterays150x250.jpg"
@@ -55,3 +58,8 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919073632id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=260"
         extra: "Archived 2009-09-19"
+  - name: "The Glam Savages"
+    properties:
+      - key: "Member"
+        value: "Peter Ayscough"
+        extra: "drums"

@@ -44,6 +44,8 @@ items:
         value: "Sky-Fi"
       - key: "Release"
         value: "Toupee Records Compilation - Histology (Dumpster)"
+      - key: "Attachment"
+        value: "dumpster.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917011918id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=28"
         extra: "dumpster.jpg"

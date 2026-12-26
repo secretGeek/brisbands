@@ -52,6 +52,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=311"
       - key: "Release"
         value: "Songs From Toohey Road"
+      - key: "Attachment"
+        value: "becwillis150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919032106id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=311"
         extra: "becwillis150x250.jpg"

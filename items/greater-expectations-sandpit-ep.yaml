@@ -1,6 +1,15 @@
 items:
   - name: "Greater Expectations (Sandpit EP)"
     properties:
+      - key: "Attachment"
+        value: "a0608846613_5.jpg"
+        extra: "download failed"
+      - key: "Attachment-source-url"
+        value: "https://sandpit.bandcamp.com/album/greater-expectations"
+        extra: "a0608846613_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://sandpit.bandcamp.com"
+        extra: "a0608846613_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

@@ -1,0 +1,29 @@
+items:
+  - name: "Dharma Buffer"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Member"
+        value: "James Clark"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/artist/98988"
+  - name: "4ZZZ Market Day (17 October 1998)"
+    properties:
+      - key: "Band"
+        value: "Dharma Buffer"
+  - name: "BNE - The Definitive Archive (Compilation)"
+    properties:
+      - key: "Track-band"
+        value: "Dharma Buffer"
+        extra: "111"
+      - key: "Track-band"
+        value: "Dharma Buffer"
+        extra: "138"
+  - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
+    properties:
+      - key: "Band"
+        value: "Dharma Buffer"

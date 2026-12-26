@@ -43,6 +43,8 @@ items:
         value: "750"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=750"
+      - key: "Attachment"
+        value: "Pinstripe.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919031130id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=750"
         extra: "Pinstripe.jpg"

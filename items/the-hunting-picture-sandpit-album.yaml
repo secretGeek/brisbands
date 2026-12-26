@@ -1,6 +1,14 @@
 items:
   - name: "The Hunting Picture (Sandpit album)"
     properties:
+      - key: "Attachment"
+        value: "a3060358098_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://sandpit.bandcamp.com/album/the-hunting-picture-2"
+        extra: "a3060358098_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://sandpit.bandcamp.com"
+        extra: "a3060358098_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

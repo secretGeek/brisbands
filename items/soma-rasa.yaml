@@ -1,8 +1,24 @@
 items:
   - name: "Soma Rasa"
     properties:
+      - key: "Attachment"
+        value: "mbid-93b3058e-c83d-44f9-ba12-a6cc5f7ab576-22165210257.jpg"
+      - key: "Attachment-source-url"
+        value: "https://archive.org/download/mbid-93b3058e-c83d-44f9-ba12-a6cc5f7ab576/"
+        extra: "mbid-93b3058e-c83d-44f9-ba12-a6cc5f7ab576-22165210257.jpg"
+      - key: "Attachment-source-site"
+        value: "https://archive.org"
+        extra: "mbid-93b3058e-c83d-44f9-ba12-a6cc5f7ab576-22165210257.jpg"
       - key: "Category"
         value: "Band"
+      - key: "Member"
+        value: "Bill Hazard"
+      - key: "Member"
+        value: "Daniel Hazard"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/56d9a760-32db-4baf-94c9-48d9e41cd4cf"
       - key: "Source"
         value: "Discogs"
       - key: "Source-url"
@@ -65,6 +81,14 @@ items:
     properties:
       - key: "Band"
         value: "Soma Rasa"
+  - name: "Future of Der Funk (Soma Rasa single)"
+    properties:
+      - key: "Band"
+        value: "Soma Rasa"
+  - name: "I Mix Therefore I Am (Soma Rasa album)"
+    properties:
+      - key: "Band"
+        value: "Soma Rasa"
   - name: "Livid (1997)"
     properties:
       - key: "Band"
@@ -78,6 +102,10 @@ items:
       - key: "Band"
         value: "Soma Rasa"
         extra: "Annex · scheduled 4:40 pm"
+  - name: "On The Run (Soma Rasa EP)"
+    properties:
+      - key: "Band"
+        value: "Soma Rasa"
   - name: "Soma Rasa (Soma Rasa EP)"
     properties:
       - key: "Band"

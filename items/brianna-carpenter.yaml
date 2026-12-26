@@ -1,8 +1,6 @@
 items:
   - name: "Brianna Carpenter"
     extra: |-
-      Pop band.
-
       ## Biography
 
       > Brianna Carpenter remembers her childhood and the times she used to play Barbies whilst listening to Elton John. Ever since then Brianna has been fascinated by song writing and has developed through other musical influences such as Jamie Cullum, Ben Folds Regina Spektor and Bic Runga. Brianna now creates a mix of Folky Alternative Pop. Even though she was born completely deaf in one ear this has not stopped Brianna’s drive to compose. Brianna began song writing at the age of 13 and after writing her first real song "The Web" people started to recognize her talent. Her stage pursuits have also stretched into musical theatre, acting and pantomime, which proved to be a great way to gain invaluable lessons in stagecraft.
@@ -19,6 +17,11 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20090917002631id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=658)
     properties:
+      - key: "Band-type"
+        value: "solo"
+      - key: "Member"
+        value: "Brianna Carpenter"
+        extra: "vocals, songwriter. Source: Brispop biography"
       - key: "Category"
         value: "Band"
       - key: "Genre"
@@ -46,11 +49,12 @@ items:
         value: "658"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=658"
-      - key: "Attachment-source-url"
-        value: "https://web.archive.org/web/20090917002631id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=658"
-        extra: "colourdress1.JPG"
       - key: "Attachment-source-site"
         value: "Brispop"
+        extra: "teapot.jpg"
+      - key: "Attachment"
+        value: "teapot.jpg"
+        extra: "Credit: Helen Carpenter"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080825050307id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=658"
         extra: "teapot.jpg"

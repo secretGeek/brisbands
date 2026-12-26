@@ -64,9 +64,6 @@ items:
       - key: "Attachment-license"
         value: "CC BY 2.0"
         extra: "dz-deathrays.jpg"
-      - key: "Attachment-license-url"
-        value: "https://creativecommons.org/licenses/by/2.0"
-        extra: "dz-deathrays.jpg"
   - name: "4ZZZ Hot 100 2010"
     properties:
       - key: "Chart-Band"

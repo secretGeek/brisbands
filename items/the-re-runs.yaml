@@ -63,6 +63,8 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=44"
         extra: "Pop Factory, Transcontinental Hotel, 04 April 2001"
+      - key: "Attachment"
+        value: "NiceWigTed_Healer2.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919022640id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=14"
         extra: "NiceWigTed_Healer2.jpg"

@@ -1,0 +1,38 @@
+items:
+  - name: "Brothers Stoney"
+    properties:
+      - key: "Attachment"
+        value: "mbid-05a9120c-d892-4eba-98b1-0c11366a63fb-42212197809.jpg"
+      - key: "Attachment-source-url"
+        value: "https://archive.org/download/mbid-05a9120c-d892-4eba-98b1-0c11366a63fb/"
+        extra: "mbid-05a9120c-d892-4eba-98b1-0c11366a63fb-42212197809.jpg"
+      - key: "Attachment-source-site"
+        value: "https://archive.org"
+        extra: "mbid-05a9120c-d892-4eba-98b1-0c11366a63fb-42212197809.jpg"
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Lazy Grey"
+      - key: "Member"
+        value: "Len One"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/9cc17f14-f95e-4ab9-a364-ab74e96643e4"
+  - name: "4ZZZ Market Day (26 October 2002)"
+    properties:
+      - key: "Band"
+        value: "Brothers Stoney"
+  - name: "Livid (2001)"
+    properties:
+      - key: "Band"
+        value: "Brothers Stoney"
+        extra: "Livid Lounge · scheduled 3:00 pm"
+  - name: "Stone Broke (Brothers Stoney album)"
+    properties:
+      - key: "Band"
+        value: "Brothers Stoney"
+  - name: "Tappin Buttons Brothers Stoney Instrumentals 1998-2003 (Brothers Stoney album)"
+    properties:
+      - key: "Band"
+        value: "Brothers Stoney"

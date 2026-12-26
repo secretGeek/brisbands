@@ -41,6 +41,8 @@ items:
         extra: "Hyperstation - Straight To Video"
       - key: "Release"
         value: "Does It Really Matter?"
+      - key: "Attachment"
+        value: "hyperstation.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916212015id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=61"
         extra: "hyperstation.jpg"

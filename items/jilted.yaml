@@ -50,6 +50,8 @@ items:
         extra: "Jilted - Jilted"
       - key: "Release"
         value: "Jilted... (EP)"
+      - key: "Attachment"
+        value: "Jilted250x150Dec01.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919024914id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=92"
         extra: "Jilted250x150Dec01.jpg"

@@ -1,0 +1,19 @@
+items:
+  - name: "Anubian Lights"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Los Angeles"
+      - key: "Member"
+        value: "Adele Bertei"
+      - key: "Member"
+        value: "Len Del Rio"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/f4ce54b6-a9fd-4d81-9d5a-4d0dc07e7d23"
+  - name: "4ZZZ Market Day (26 October 2002)"
+    properties:
+      - key: "Band"
+        value: "Anubian Lights"

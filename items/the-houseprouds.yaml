@@ -59,6 +59,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=194"
       - key: "Release"
         value: "Open House"
+      - key: "Attachment"
+        value: "Houseprouds2003250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917002018id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=194"
         extra: "Houseprouds2003250.jpg"

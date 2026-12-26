@@ -38,6 +38,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=389"
       - key: "Release"
         value: "Wesley Davidson (demo)"
+      - key: "Attachment"
+        value: "wesdavidson2502nd.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916203004id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=389"
         extra: "wesdavidson2502nd.jpg"

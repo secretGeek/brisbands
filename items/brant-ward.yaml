@@ -11,6 +11,11 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20080730092230id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=916)
     properties:
+      - key: "Band-type"
+        value: "solo"
+      - key: "Member"
+        value: "Brant Ward"
+        extra: "vocals, guitar. Source: Brispop biography (solo, after Palladium split in 2003)"
       - key: "Category"
         value: "Band"
       - key: "Genre"
@@ -25,6 +30,9 @@ items:
         value: "916"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=916"
+      - key: "Attachment"
+        value: "pics 007.jpg"
+        extra: "download failed"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080730092230id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=916"
         extra: "pics 007.jpg"
@@ -47,5 +55,8 @@ items:
         value: "Pete Murray"
   - name: "Palladium"
     properties:
+      - key: "Member"
+        value: "Brant Ward"
+        extra: "vocals, guitar, 1997-2003. Source: http://www.brispop.com/index.cfm?action=dsp_bio&artistID=64"
       - key: "Mention"
         value: "Brant Ward"

@@ -1,6 +1,14 @@
 items:
   - name: "strange tale from east of the river (Chucknee album)"
     properties:
+      - key: "Attachment"
+        value: "a3817012036_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://chucknee.bandcamp.com/album/strange-tale-from-east-of-the-river"
+        extra: "a3817012036_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://chucknee.bandcamp.com"
+        extra: "a3817012036_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

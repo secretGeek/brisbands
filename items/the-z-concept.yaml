@@ -49,6 +49,8 @@ items:
         value: "Ember"
       - key: "Release"
         value: "Violent Pop"
+      - key: "Attachment"
+        value: "zconcept.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916235848id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=63"
         extra: "zconcept.jpg"

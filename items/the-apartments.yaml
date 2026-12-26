@@ -93,9 +93,6 @@ items:
       - key: "Attachment-license"
         value: "CC BY-SA 3.0"
         extra: "the-apartments.jpg"
-      - key: "Attachment-license-url"
-        value: "https://creativecommons.org/licenses/by-sa/3.0"
-        extra: "the-apartments.jpg"
   - name: "Nowhere Fast: Punk and Post-punk Brisbane 1978–1982"
     properties:
       - key: "Band"

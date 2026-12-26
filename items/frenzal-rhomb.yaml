@@ -1,6 +1,14 @@
 items:
   - name: "Frenzal Rhomb"
     properties:
+      - key: "Attachment"
+        value: "JasonWhalley.jpg"
+      - key: "Attachment-source-url"
+        value: "https://en.wikipedia.org/wiki/File:JasonWhalley.jpg"
+        extra: "JasonWhalley.jpg"
+      - key: "Attachment-source-site"
+        value: "https://en.wikipedia.org"
+        extra: "JasonWhalley.jpg"
       - key: "Category"
         value: "Band"
       - key: "Based-in"

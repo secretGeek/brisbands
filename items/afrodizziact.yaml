@@ -55,6 +55,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=332"
       - key: "Release"
         value: "Audio Cookie"
+      - key: "Attachment"
+        value: "afro150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916220116id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=332"
         extra: "afro150x250.jpg"

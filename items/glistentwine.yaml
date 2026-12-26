@@ -39,6 +39,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=340"
       - key: "Release"
         value: "GLiStENtWiNE (EP)"
+      - key: "Attachment"
+        value: "glistentwine200.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916225029id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=340"
         extra: "glistentwine200.jpg"

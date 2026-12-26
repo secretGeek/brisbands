@@ -1,0 +1,16 @@
+items:
+  - name: "Cruciform"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Contributor"
+        value: "Simon Gruer"
+        extra: "keyboards, other vocals, 1994-1995"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/9a7e2e6b-d9d2-4391-b315-d4b9a6d583bf"
+  - name: "4ZZZ Market Day (29 April 1995)"
+    properties:
+      - key: "Band"
+        value: "Cruciform"

@@ -113,6 +113,8 @@ items:
         value: "Bewilder Me EP"
       - key: "Release"
         value: "Self Titled Debut"
+      - key: "Attachment"
+        value: "ACF1F15.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20071028042617id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=1"
         extra: "ACF1F15.jpg"

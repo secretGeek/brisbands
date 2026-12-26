@@ -1,6 +1,14 @@
 items:
   - name: "naf (Budd EP)"
     properties:
+      - key: "Attachment"
+        value: "a1099227215_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://buddjawa.bandcamp.com/album/naf"
+        extra: "a1099227215_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://buddjawa.bandcamp.com"
+        extra: "a1099227215_5.jpg"
       - key: "Bandcamp-url"
         value: "https://buddjawa.bandcamp.com/album/naf"
       - key: "Category"

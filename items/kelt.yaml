@@ -43,6 +43,8 @@ items:
         extra: "Kelt - Incomplete"
       - key: "Release"
         value: "Incomplete (EP)"
+      - key: "Attachment"
+        value: "kelt.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080820064740id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=91"
         extra: "kelt.jpg"

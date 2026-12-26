@@ -33,6 +33,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=948"
       - key: "Release"
         value: "Lost Boy"
+      - key: "Attachment"
+        value: "IMG_0584.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917005015id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=948"
         extra: "IMG_0584.jpg"

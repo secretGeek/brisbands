@@ -1,6 +1,15 @@
 items:
   - name: "Along The Moors (Sandpit EP)"
     properties:
+      - key: "Attachment"
+        value: "a2943840424_5.jpg"
+        extra: "download failed"
+      - key: "Attachment-source-url"
+        value: "https://sandpit.bandcamp.com/album/along-the-moors"
+        extra: "a2943840424_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://sandpit.bandcamp.com"
+        extra: "a2943840424_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

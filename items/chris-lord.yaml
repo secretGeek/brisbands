@@ -34,6 +34,8 @@ items:
         value: "Subconsciousness"
       - key: "Release"
         value: "Masked"
+      - key: "Attachment"
+        value: "Chris 2.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916205446id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=785"
         extra: "Chris 2.jpg"

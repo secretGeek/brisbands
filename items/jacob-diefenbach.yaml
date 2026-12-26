@@ -68,6 +68,8 @@ items:
         extra: "Brispop PR Photos"
       - key: "Release"
         value: "Ripping Stories For Boys"
+      - key: "Attachment"
+        value: "04_brispop.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916215928id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=439"
         extra: "04_brispop.jpg"

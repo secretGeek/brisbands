@@ -1,0 +1,17 @@
+items:
+  - name: "Purr"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Sydney"
+      - key: "Member"
+        value: "Kylie Rowsell"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/artist/3443301"
+  - name: "4ZZZ Market Day (29 April 1995)"
+    properties:
+      - key: "Band"
+        value: "Purr"

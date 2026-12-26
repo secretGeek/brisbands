@@ -1,0 +1,24 @@
+items:
+  - name: "Loin Groin"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Melbourne"
+      - key: "Genre"
+        value: "Ska punk"
+      - key: "Member"
+        value: "David O'Brien"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/artist/266470"
+  - name: "4ZZZ Hot 100 2000"
+    properties:
+      - key: "Chart-Band"
+        value: "Loin Groin"
+        extra: "47"
+  - name: "4ZZZ Market Day (7 October 2000)"
+    properties:
+      - key: "Band"
+        value: "Loin Groin"

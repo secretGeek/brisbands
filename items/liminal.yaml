@@ -27,6 +27,8 @@ items:
         value: "225"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=225"
+      - key: "Attachment"
+        value: "liminal150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919024339id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=225"
         extra: "liminal150x250.jpg"

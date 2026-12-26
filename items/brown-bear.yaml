@@ -39,6 +39,8 @@ items:
         value: "The Casual"
       - key: "Release"
         value: "Music To Swim To"
+      - key: "Attachment"
+        value: "silouhette03.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916230221id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=695"
         extra: "silouhette03.jpg"

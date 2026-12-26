@@ -56,6 +56,8 @@ items:
         value: "Resonate 2001 Compilation CD (Tuffnel)"
       - key: "Release"
         value: "Airport Mornings"
+      - key: "Attachment"
+        value: "tuffnel.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916223720id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=120"
         extra: "tuffnel.jpg"

@@ -1,0 +1,33 @@
+items:
+  - name: "Vile"
+    properties:
+      - key: "Attachment"
+        value: "mbid-33e838f2-3bf2-45c3-9945-72aeffbd5d31-42233452763.jpg"
+      - key: "Attachment-source-url"
+        value: "https://archive.org/download/mbid-33e838f2-3bf2-45c3-9945-72aeffbd5d31/"
+        extra: "mbid-33e838f2-3bf2-45c3-9945-72aeffbd5d31-42233452763.jpg"
+      - key: "Attachment-source-site"
+        value: "https://archive.org"
+        extra: "mbid-33e838f2-3bf2-45c3-9945-72aeffbd5d31-42233452763.jpg"
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/10d67174-4e4f-4b67-adfe-f54fd730c6ae"
+  - name: "... This Wont Hurt A Bit... (Vile EP)"
+    properties:
+      - key: "Band"
+        value: "Vile"
+  - name: "4ZZZ Hot 100 2019"
+    properties:
+      - key: "Chart-Song"
+        value: "Vile"
+        extra: "58"
+  - name: "4ZZZ Market Day (28–29 October 1995)"
+    properties:
+      - key: "Band"
+        value: "Vile"
+        extra: "Saturday 28 October"

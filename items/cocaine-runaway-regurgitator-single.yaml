@@ -1,6 +1,14 @@
 items:
   - name: "COCAINE RUNAWAY (Regurgitator single)"
     properties:
+      - key: "Attachment"
+        value: "a1615406916_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://regurgitator.bandcamp.com/track/cocaine-runaway-2"
+        extra: "a1615406916_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://regurgitator.bandcamp.com"
+        extra: "a1615406916_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

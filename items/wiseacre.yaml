@@ -63,3 +63,7 @@ items:
     properties:
       - key: "Band"
         value: "Wiseacre"
+  - name: "Over-reaction (Wiseacre EP)"
+    properties:
+      - key: "Band"
+        value: "Wiseacre"

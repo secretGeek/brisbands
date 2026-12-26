@@ -48,6 +48,8 @@ items:
         value: "699"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=699"
+      - key: "Attachment"
+        value: "hoffmanpressrelease.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916232710id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=699"
         extra: "hoffmanpressrelease.jpg"

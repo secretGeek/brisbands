@@ -1,6 +1,14 @@
 items:
   - name: "SuperHappyFuntimesFriends (Regurgitator album)"
     properties:
+      - key: "Attachment"
+        value: "a1029130713_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://regurgitator.bandcamp.com/album/superhappyfuntimesfriends"
+        extra: "a1029130713_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://regurgitator.bandcamp.com"
+        extra: "a1029130713_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

@@ -1,0 +1,37 @@
+items:
+  - name: "The Coalition Crew"
+    properties:
+      - key: "Attachment"
+        value: "mbid-5a92856d-fe59-43e0-a4d4-f240154fa1ae-33656937678.jpg"
+      - key: "Attachment-source-url"
+        value: "https://archive.org/download/mbid-5a92856d-fe59-43e0-a4d4-f240154fa1ae/"
+        extra: "mbid-5a92856d-fe59-43e0-a4d4-f240154fa1ae-33656937678.jpg"
+      - key: "Attachment-source-site"
+        value: "https://archive.org"
+        extra: "mbid-5a92856d-fe59-43e0-a4d4-f240154fa1ae-33656937678.jpg"
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "NIKK‐C"
+        extra: "turntable"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/320fa057-b068-41fa-8150-aa69596744fc"
+  - name: "4ZZZ Hot 100 2009"
+    properties:
+      - key: "Chart-Band"
+        value: "The Coalition Crew"
+        extra: "33"
+  - name: "4ZZZ Market Day (17 December 2005)"
+    properties:
+      - key: "Band"
+        value: "The Coalition Crew"
+  - name: "Known Unknowns (The Coalition Crew album)"
+    properties:
+      - key: "Band"
+        value: "The Coalition Crew"
+  - name: "The Coalition Crew (The Coalition Crew album)"
+    properties:
+      - key: "Band"
+        value: "The Coalition Crew"

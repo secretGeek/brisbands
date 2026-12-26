@@ -37,6 +37,8 @@ items:
         value: "Where is Your Love?"
       - key: "Release"
         value: "Coconut Milk"
+      - key: "Attachment"
+        value: "wlebihan150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917005520id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=199"
         extra: "wlebihan150x250.jpg"
@@ -53,3 +55,8 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090917005520id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=199"
         extra: "Archived 2009-09-17"
+  - name: "Pharaoh's Playground"
+    properties:
+      - key: "Member"
+        value: "William Lebihan"
+        extra: "bass, vocals"

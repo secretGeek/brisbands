@@ -1,0 +1,40 @@
+items:
+  - name: "Dead Flowers"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Bryan Bell"
+      - key: "Member"
+        value: "Darryn Harkness"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/e0eaa1c5-3cf2-4fb8-ae2f-782f3e7f1fa6"
+  - name: "4ZZZ Market Day (30 October 1993)"
+    properties:
+      - key: "Band"
+        value: "Dead Flowers"
+  - name: "Big Day Out (Auckland, 1994)"
+    properties:
+      - key: "Band"
+        value: "Dead Flowers"
+        extra: "scheduled 7:30 pm"
+  - name: "Big Day Out (Auckland, 1995)"
+    properties:
+      - key: "Band"
+        value: "Dead Flowers"
+        extra: "Stage 4, scheduled 2:15 pm"
+  - name: "Big Day Out (Auckland, 1996)"
+    properties:
+      - key: "Band"
+        value: "Dead Flowers"
+  - name: "Big Day Out (Auckland, 1997)"
+    properties:
+      - key: "Band"
+        value: "Dead Flowers"
+        extra: "scheduled 2:00 pm"
+  - name: "Big Day Out (Auckland, 1999)"
+    properties:
+      - key: "Band"
+        value: "Dead Flowers"

@@ -1,0 +1,25 @@
+items:
+  - name: "Still Full From Lunch"
+    properties:
+      - key: "Member"
+        value: "Jess Archibald"
+        extra: "lead vocals. Source: https://www.cageriot.com/post/the-aus-list-1-with-brisbane-based-7-piece-still-full-from-lunch"
+      - key: "Member"
+        value: "Matilda McEwan"
+        extra: "flute. Source: https://www.cageriot.com/post/the-aus-list-1-with-brisbane-based-7-piece-still-full-from-lunch"
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/44dde55c-c1bf-4702-9bce-82fc98e4ee0c"
+  - name: "4ZZZ Market Day (24 October 2026) ZED51"
+    properties:
+      - key: "Band"
+        value: "Still Full From Lunch"
+  - name: "Hills Hoist (Still Full From Lunch EP)"
+    properties:
+      - key: "Band"
+        value: "Still Full From Lunch"

@@ -53,6 +53,8 @@ items:
         value: "The Underground Groove"
       - key: "Release"
         value: "Namaste Jake"
+      - key: "Attachment"
+        value: "the jake - 250x125.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916204522id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=706"
         extra: "the jake - 250x125.jpg"
@@ -85,3 +87,7 @@ items:
         value: "Powderfinger"
       - key: "Mention"
         value: "Resin Dogs"
+  - name: "The Underground Groove"
+    properties:
+      - key: "Band"
+        value: "The Jake"

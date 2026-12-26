@@ -1,6 +1,14 @@
 items:
   - name: "Latvian Lovers (Not From There album)"
     properties:
+      - key: "Attachment"
+        value: "a3266398654_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://notfromthere.bandcamp.com/album/latvian-lovers"
+        extra: "a3266398654_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://notfromthere.bandcamp.com"
+        extra: "a3266398654_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

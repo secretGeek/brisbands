@@ -58,6 +58,9 @@ items:
         extra: "Live Photos: Groove'n'Grape Festival"
       - key: "Release"
         value: "Little By Little"
+      - key: "Attachment"
+        value: "track-good.jpg"
+        extra: "download failed"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080803174600id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=400"
         extra: "track-good.jpg"
@@ -100,8 +103,16 @@ items:
     properties:
       - key: "Mention"
         value: "Andrew Morris"
+  - name: "Feebles Junky"
+    properties:
+      - key: "Contributor"
+        value: "Andrew Morris"
+        extra: "guitar on Panticlrevgator"
   - name: "Palladium"
     properties:
+      - key: "Member"
+        value: "Andrew Morris"
+        extra: "vocals, guitar, 1997-2003. Source: http://www.brispop.com/index.cfm?action=dsp_bio&artistID=64"
       - key: "Mention"
         value: "Andrew Morris"
   - name: "Son of Sea"

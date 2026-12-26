@@ -1,6 +1,14 @@
 items:
   - name: "ep 5 (Chucknee album)"
     properties:
+      - key: "Attachment"
+        value: "a0274164418_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://chucknee.bandcamp.com/album/ep-5"
+        extra: "a0274164418_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://chucknee.bandcamp.com"
+        extra: "a0274164418_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

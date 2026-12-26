@@ -75,9 +75,6 @@ items:
       - key: "Attachment-license"
         value: "CC BY-SA 3.0"
         extra: "last-dinosaurs.jpg"
-      - key: "Attachment-license-url"
-        value: "https://creativecommons.org/licenses/by-sa/3.0"
-        extra: "last-dinosaurs.jpg"
   - name: "4ZZZ Hot 100 2012"
     properties:
       - key: "Chart-Band"

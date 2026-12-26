@@ -1,0 +1,38 @@
+items:
+  - name: "Del Toro"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/0200010e-a9e3-4384-9ea5-0e1652a98cbc"
+  - name: "4ZZZ Hot 100 2006"
+    properties:
+      - key: "Chart-Band"
+        value: "Del Toro"
+        extra: "59"
+  - name: "4ZZZ Hot 100 2007"
+    properties:
+      - key: "Chart-Band"
+        value: "Del Toro"
+        extra: "36"
+  - name: "4ZZZ Hot 100 2008"
+    properties:
+      - key: "Chart-Band"
+        value: "Del Toro"
+        extra: "58"
+  - name: "4ZZZ Market Day (21 October 2006)"
+    properties:
+      - key: "Band"
+        value: "Del Toro"
+  - name: "Formicae (Del Toro EP)"
+    properties:
+      - key: "Band"
+        value: "Del Toro"
+  - name: "Hydra (Del Toro album)"
+    properties:
+      - key: "Band"
+        value: "Del Toro"

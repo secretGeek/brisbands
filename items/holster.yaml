@@ -70,6 +70,8 @@ items:
         value: "Four Songs"
       - key: "Release"
         value: "The Relative Theories of Blue & Brown"
+      - key: "Attachment"
+        value: "2004Holster150250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080818172549id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=176"
         extra: "2004Holster150250.jpg"

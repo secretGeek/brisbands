@@ -56,3 +56,7 @@ items:
     properties:
       - key: "Band"
         value: "Community Cervix"
+  - name: "Ordinary Community"
+    properties:
+      - key: "Band"
+        value: "Community Cervix"

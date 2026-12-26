@@ -60,6 +60,8 @@ items:
         value: "Vibe"
       - key: "Release"
         value: "Cool Young Thing / Wrecking Ball"
+      - key: "Attachment"
+        value: "radiodolls.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080805145130id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=2"
         extra: "radiodolls.jpg"

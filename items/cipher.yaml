@@ -32,6 +32,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=201"
       - key: "Release"
         value: "Do Not Look Directly Into the Sun"
+      - key: "Attachment"
+        value: "cipher.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919033842id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=201"
         extra: "cipher.jpg"

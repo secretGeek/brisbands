@@ -73,6 +73,8 @@ items:
         value: "Core Sample '03 (Tylea)"
       - key: "Release"
         value: "Colour Your Insecurities"
+      - key: "Attachment"
+        value: "2006tylea250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917004831id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=196"
         extra: "2006tylea250.jpg"

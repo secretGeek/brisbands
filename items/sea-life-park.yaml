@@ -1,0 +1,24 @@
+items:
+  - name: "Sea Life Park"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Pete Kelly"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/32b80ccc-17d4-403d-841b-8a44229f7712"
+  - name: "4ZZZ Market Day (26 October 2002)"
+    properties:
+      - key: "Band"
+        value: "Sea Life Park"
+  - name: "Livid (2001)"
+    properties:
+      - key: "Band"
+        value: "Sea Life Park"
+        extra: "Zoo Stage · scheduled 2:50 pm"
+  - name: "Livid (2003, Sydney)"
+    properties:
+      - key: "Band"
+        value: "Sea Life Park"

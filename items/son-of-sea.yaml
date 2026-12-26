@@ -50,6 +50,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=904"
       - key: "Release"
         value: "Some Reasonable Fiction"
+      - key: "Attachment"
+        value: "Still_1_250x200.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090225193916id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=904"
         extra: "Still_1_250x200.jpg"

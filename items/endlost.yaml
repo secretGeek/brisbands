@@ -2,7 +2,7 @@ items:
   - name: "Endlost"
     extra: "BMG catalogue credit: [more]"
     properties:
-      - key: "Source-site"
+      - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/endlost"

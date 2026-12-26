@@ -56,6 +56,8 @@ items:
         value: "Hanging Out The Washing"
       - key: "Release"
         value: "Face Painter"
+      - key: "Attachment"
+        value: "EmmaDeanTreePressShot(2).jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916235544id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=648"
         extra: "EmmaDeanTreePressShot(2).jpg"

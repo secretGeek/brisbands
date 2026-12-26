@@ -1,6 +1,14 @@
 items:
   - name: "Lost & Running (Powderfinger single)"
     properties:
+      - key: "Attachment"
+        value: "a1789333353_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://powderfinger.bandcamp.com/track/lost-running"
+        extra: "a1789333353_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://powderfinger.bandcamp.com"
+        extra: "a1789333353_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

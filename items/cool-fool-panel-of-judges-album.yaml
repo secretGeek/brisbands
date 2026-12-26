@@ -1,6 +1,14 @@
 items:
   - name: "cool fool (Panel of Judges album)"
     properties:
+      - key: "Attachment"
+        value: "a2519263345_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://panel.bandcamp.com/album/cool-fool"
+        extra: "a2519263345_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://panel.bandcamp.com"
+        extra: "a2519263345_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

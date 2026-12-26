@@ -57,6 +57,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=385"
       - key: "Release"
         value: "Now For the Free"
+      - key: "Attachment"
+        value: "potatoes250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080819184559id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=385"
         extra: "potatoes250.jpg"

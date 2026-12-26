@@ -1,6 +1,14 @@
 items:
   - name: "Landing In Brainz (Cherry Cherry & the Export Data album)"
     properties:
+      - key: "Attachment"
+        value: "a0799766466_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://cherrycherryandtheexportdata.bandcamp.com/album/landing-in-brainz"
+        extra: "a0799766466_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://cherrycherryandtheexportdata.bandcamp.com"
+        extra: "a0799766466_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

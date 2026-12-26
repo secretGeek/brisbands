@@ -30,6 +30,8 @@ items:
       - key: "Related-article-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=274"
         extra: "Grehan Day"
+      - key: "Attachment"
+        value: "Brispop2.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919023246id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=647"
         extra: "Brispop2.jpg"

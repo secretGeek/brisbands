@@ -1,0 +1,38 @@
+items:
+  - name: "Debaser"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Genre"
+        value: "Punk"
+      - key: "Member"
+        value: "Kristian Hartung"
+      - key: "Member"
+        value: "Michael Cusack"
+      - key: "Member"
+        value: "Mick Sheedy"
+      - key: "Member"
+        value: "Shane Ernst"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/artist/3450469"
+  - name: "4ZZZ Hot 100 1989"
+    properties:
+      - key: "Chart-Song"
+        value: "Debaser"
+        extra: "4"
+  - name: "4ZZZ Hot 100 1990"
+    properties:
+      - key: "Chart-Song"
+        value: "Debaser"
+        extra: "89"
+  - name: "4ZZZ Hot 100 1992"
+    properties:
+      - key: "Chart-Song"
+        value: "Debaser"
+        extra: "95"
+  - name: "4ZZZ Market Day (29 April 1995)"
+    properties:
+      - key: "Band"
+        value: "Debaser"

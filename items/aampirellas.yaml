@@ -47,6 +47,10 @@ items:
       - key: "Band"
         value: "Aampirellas"
         extra: "Converse Essential Stage, scheduled 12:00 pm"
+  - name: "Fuck Yeah! (Aampirellas demo)"
+    properties:
+      - key: "Band"
+        value: "Aampirellas"
   - name: "Snatching Defeat From The Jaws Of Victory (Aampirellas album)"
     properties:
       - key: "Band"

@@ -1,6 +1,14 @@
 items:
   - name: "Oh The Romance (Iron On album)"
     properties:
+      - key: "Attachment"
+        value: "a2682875477_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://ironon.bandcamp.com/album/oh-the-romance"
+        extra: "a2682875477_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://ironon.bandcamp.com"
+        extra: "a2682875477_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

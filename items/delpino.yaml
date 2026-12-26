@@ -38,6 +38,8 @@ items:
         value: "367"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=367"
+      - key: "Attachment"
+        value: "delpino250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916230131id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=367"
         extra: "delpino250.jpg"

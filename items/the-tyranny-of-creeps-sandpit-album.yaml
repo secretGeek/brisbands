@@ -1,6 +1,14 @@
 items:
   - name: "The Tyranny Of Creeps (Sandpit album)"
     properties:
+      - key: "Attachment"
+        value: "a2776781748_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://sandpit.bandcamp.com/album/the-tyranny-of-creeps"
+        extra: "a2776781748_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://sandpit.bandcamp.com"
+        extra: "a2776781748_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

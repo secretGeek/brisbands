@@ -63,9 +63,6 @@ items:
       - key: "Attachment-license"
         value: "CC BY 2.0"
         extra: "cub-sport.jpg"
-      - key: "Attachment-license-url"
-        value: "https://creativecommons.org/licenses/by/2.0"
-        extra: "cub-sport.jpg"
   - name: "4ZZZ Hot 100 2018"
     properties:
       - key: "Chart-Band"

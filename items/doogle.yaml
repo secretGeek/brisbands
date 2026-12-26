@@ -75,6 +75,8 @@ items:
         value: "Resonate 2001 Compilation CD"
       - key: "Release"
         value: "711 Ann St"
+      - key: "Attachment"
+        value: "doogle2002_150x250_2.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919023052id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=59"
         extra: "doogle2002_150x250_2.jpg"

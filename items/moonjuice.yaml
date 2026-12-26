@@ -71,6 +71,8 @@ items:
         extra: "Pop Factory, Transcontinental Hotel, 23 May 2001"
       - key: "Release"
         value: "Sero Sed Serio"
+      - key: "Attachment"
+        value: "ACF347.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080719182920id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=101"
         extra: "ACF347.jpg"

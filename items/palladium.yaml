@@ -69,6 +69,18 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20090919023343id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=64)
     properties:
+      - key: "Member"
+        value: "Andrew Morris"
+        extra: "vocals, guitar, 1997-2003. Source: http://www.brispop.com/index.cfm?action=dsp_bio&artistID=64"
+      - key: "Member"
+        value: "Brant Ward"
+        extra: "vocals, guitar, 1997-2003. Source: http://www.brispop.com/index.cfm?action=dsp_bio&artistID=64"
+      - key: "Member"
+        value: "Justin Sykes"
+        extra: "bass, 1997-2003. Source: http://www.brispop.com/index.cfm?action=dsp_bio&artistID=64"
+      - key: "Member"
+        value: "Chris Chalk"
+        extra: "drums, 1997-2003. Source: http://www.brispop.com/index.cfm?action=dsp_bio&artistID=64"
       - key: "Category"
         value: "Band"
       - key: "Brispop-artist-id"
@@ -101,6 +113,8 @@ items:
         value: "Good Girl"
       - key: "Release"
         value: "Everybody Loves New Fashion"
+      - key: "Attachment"
+        value: "palladium.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919023343id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=64"
         extra: "palladium.jpg"

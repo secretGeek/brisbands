@@ -1,6 +1,14 @@
 items:
   - name: "ovit (Budd EP)"
     properties:
+      - key: "Attachment"
+        value: "a2711095322_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://buddjawa.bandcamp.com/album/ovit"
+        extra: "a2711095322_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://buddjawa.bandcamp.com"
+        extra: "a2711095322_5.jpg"
       - key: "Bandcamp-url"
         value: "https://buddjawa.bandcamp.com/album/ovit"
       - key: "Category"

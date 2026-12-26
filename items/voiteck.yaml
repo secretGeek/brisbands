@@ -1,0 +1,20 @@
+items:
+  - name: "Voiteck"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Voiteck Andersen"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/24731cc9-87d5-48fa-95b1-ec8433255433"
+  - name: "4ZZZ Market Day (17 October 1998)"
+    properties:
+      - key: "Band"
+        value: "Voiteck"
+  - name: "Big Day Out (Melbourne, 1999)"
+    properties:
+      - key: "Band"
+        value: "Voiteck"
+        extra: "Boiler Room, scheduled 11:15 am"

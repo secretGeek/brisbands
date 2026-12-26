@@ -33,6 +33,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=592"
       - key: "Release"
         value: "nightlight ep"
+      - key: "Attachment"
+        value: "CRW_7720.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919024026id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=592"
         extra: "CRW_7720.jpg"

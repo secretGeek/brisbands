@@ -1,6 +1,14 @@
 items:
   - name: "Don't Get Me Started - Remix (Screamfeeder single)"
     properties:
+      - key: "Attachment"
+        value: "a2153447550_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://screamfeeder.bandcamp.com/track/dont-get-me-started-remix"
+        extra: "a2153447550_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://screamfeeder.bandcamp.com"
+        extra: "a2153447550_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

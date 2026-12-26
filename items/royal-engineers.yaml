@@ -49,6 +49,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=613"
       - key: "Release"
         value: "ROYAL ENGINEERS EP"
+      - key: "Attachment"
+        value: "EPcovertop.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080814085850id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=613"
         extra: "EPcovertop.jpg"

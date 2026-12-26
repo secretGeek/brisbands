@@ -10,6 +10,8 @@ items:
         value: "2019"
       - key: "Topic"
         value: "Brisbane cultural history"
+      - key: "Attachment"
+        value: "andrew-stafford.jpg"
       - key: "Attachment-source-url"
         value: "https://d3f44jafdqsrtg.cloudfront.net/authors/_1600x1600_crop_center-center_none/andrew-stafford-jpg-1560999490resized.jpg"
         extra: "andrew-stafford.jpg"

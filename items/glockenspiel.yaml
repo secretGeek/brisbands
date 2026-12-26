@@ -62,6 +62,8 @@ items:
         value: "Glockenspiel - Blumph EP"
       - key: "Release"
         value: "Resonate 2001 Compilation CD (Glockenspiel)"
+      - key: "Attachment"
+        value: "GlockAug2002_150x250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916231110id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=106"
         extra: "GlockAug2002_150x250.jpg"

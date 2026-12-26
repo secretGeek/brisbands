@@ -43,6 +43,8 @@ items:
         value: "Already Late"
       - key: "Release"
         value: "Lies Will Keep You Out"
+      - key: "Attachment"
+        value: "Handssmall.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916231930id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=899"
         extra: "Handssmall.jpg"

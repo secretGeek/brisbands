@@ -31,6 +31,8 @@ items:
         value: "110"
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=110"
+      - key: "Attachment"
+        value: "aitch.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916235735id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=110"
         extra: "aitch.jpg"

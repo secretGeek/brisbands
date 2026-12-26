@@ -46,6 +46,8 @@ items:
         value: "Drunken Boat EP"
       - key: "Release"
         value: "Tokyo Sushi Suicide"
+      - key: "Attachment"
+        value: "bluewine.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080806205557id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=100"
         extra: "bluewine.jpg"

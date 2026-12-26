@@ -69,6 +69,8 @@ items:
         value: "A Safer Place"
       - key: "Release"
         value: "Ghost City"
+      - key: "Attachment"
+        value: "2005-04-07ChrisPickering361.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919030912id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=404"
         extra: "2005-04-07ChrisPickering361.jpg"

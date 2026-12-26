@@ -41,9 +41,6 @@ items:
       - key: "Attachment-license"
         value: "CC BY-SA 4.0"
         extra: "the-goon-sax.jpg"
-      - key: "Attachment-license-url"
-        value: "https://creativecommons.org/licenses/by-sa/4.0"
-        extra: "the-goon-sax.jpg"
   - name: "4ZZZ Hot 100 2015"
     properties:
       - key: "Chart-Band"

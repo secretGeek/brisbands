@@ -40,6 +40,8 @@ items:
         extra: "Elsewhere @ The Valley Mall 24 February 2002"
       - key: "Release"
         value: "Elsewhere (self-titled EP)"
+      - key: "Attachment"
+        value: "Elsewhere2002.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080820102451id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=124"
         extra: "Elsewhere2002.jpg"

@@ -40,6 +40,8 @@ items:
         extra: "Pop Factory, Transcontinental Hotel, 16 May 2001"
       - key: "Release"
         value: "Puff, the Magic Wagon"
+      - key: "Attachment"
+        value: "EmptyQuarterAug2001.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916231712id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=44"
         extra: "EmptyQuarterAug2001.jpg"

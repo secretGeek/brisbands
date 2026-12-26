@@ -500,10 +500,6 @@ items:
     properties:
       - key: "Source"
         value: "DF tree of Brisbane bands"
-  - name: "Kt26ers"
-    properties:
-      - key: "Source"
-        value: "DF tree of Brisbane bands"
   - name: "La Cosa Nostra"
     properties:
       - key: "Source"
@@ -953,6 +949,10 @@ items:
       - key: "Source"
         value: "DF tree of Brisbane bands"
   - name: "The Informants"
+    properties:
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+  - name: "The KT26ers"
     properties:
       - key: "Source"
         value: "DF tree of Brisbane bands"

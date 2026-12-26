@@ -1,6 +1,14 @@
 items:
   - name: "InvisiBL (Sandpit album)"
     properties:
+      - key: "Attachment"
+        value: "a2392846202_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://sandpit.bandcamp.com/album/invisibl"
+        extra: "a2392846202_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://sandpit.bandcamp.com"
+        extra: "a2392846202_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

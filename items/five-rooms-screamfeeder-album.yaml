@@ -1,6 +1,14 @@
 items:
   - name: "Five Rooms (Screamfeeder album)"
     properties:
+      - key: "Attachment"
+        value: "a1486712264_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://screamfeeder.bandcamp.com/album/five-rooms"
+        extra: "a1486712264_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://screamfeeder.bandcamp.com"
+        extra: "a1486712264_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

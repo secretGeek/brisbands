@@ -50,6 +50,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=387"
       - key: "Release"
         value: "Live June 2004"
+      - key: "Attachment"
+        value: "loveless250.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090917000320id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=387"
         extra: "loveless250.jpg"

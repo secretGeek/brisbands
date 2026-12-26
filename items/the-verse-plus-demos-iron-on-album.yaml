@@ -1,6 +1,14 @@
 items:
   - name: "The Verse (Plus Demos) (Iron On album)"
     properties:
+      - key: "Attachment"
+        value: "a0786977340_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://ironon.bandcamp.com/album/the-verse-plus-demos"
+        extra: "a0786977340_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://ironon.bandcamp.com"
+        extra: "a0786977340_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

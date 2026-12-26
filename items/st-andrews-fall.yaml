@@ -56,6 +56,8 @@ items:
         value: "Julia Smiles"
       - key: "Release"
         value: "...if only i meant what i mean"
+      - key: "Attachment"
+        value: "brispop.StAndrewsFall.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090916211927id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=612"
         extra: "brispop.StAndrewsFall.jpg"

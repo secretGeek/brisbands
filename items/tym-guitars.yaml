@@ -14,3 +14,8 @@ items:
     properties:
       - key: "Venue"
         value: "Tym Guitars"
+  - name: "Gouge Out Your Eyes (Flangipanis album)"
+    properties:
+      - key: "Track-name"
+        value: "Tym Guitars"
+        extra: "3"

@@ -44,6 +44,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=611"
       - key: "Release"
         value: "Self Titled EP"
+      - key: "Attachment"
+        value: "photo1_lge.jpeg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080818003442id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=611"
         extra: "photo1_lge.jpeg"

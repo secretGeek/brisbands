@@ -1,6 +1,14 @@
 items:
   - name: "UNIT20 (Live 2017 Gold Coast) (Regurgitator album)"
     properties:
+      - key: "Attachment"
+        value: "a0837609684_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://regurgitator.bandcamp.com/album/unit20-live-2017-gold-coast"
+        extra: "a0837609684_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://regurgitator.bandcamp.com"
+        extra: "a0837609684_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

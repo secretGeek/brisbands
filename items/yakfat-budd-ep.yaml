@@ -1,6 +1,14 @@
 items:
   - name: "yakfat (Budd EP)"
     properties:
+      - key: "Attachment"
+        value: "a0607824654_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://buddjawa.bandcamp.com/album/yakfat"
+        extra: "a0607824654_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://buddjawa.bandcamp.com"
+        extra: "a0607824654_5.jpg"
       - key: "Bandcamp-url"
         value: "https://buddjawa.bandcamp.com/album/yakfat"
       - key: "Category"

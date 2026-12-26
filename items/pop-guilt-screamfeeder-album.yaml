@@ -1,6 +1,14 @@
 items:
   - name: "Pop Guilt (Screamfeeder album)"
     properties:
+      - key: "Attachment"
+        value: "a0009015310_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://screamfeeder.bandcamp.com/album/pop-guilt"
+        extra: "a0009015310_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://screamfeeder.bandcamp.com"
+        extra: "a0009015310_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

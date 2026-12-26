@@ -1,0 +1,16 @@
+items:
+  - name: "Rip Van Hippy"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Geoffrey Hales"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/c9c5dd6e-2ecb-4383-ab5b-98151d741fc1"
+  - name: "4ZZZ Market Day (7 October 2000)"
+    properties:
+      - key: "Band"
+        value: "Rip Van Hippy"
+        extra: "Doof tent, poster transcription. Some names are hard to read."

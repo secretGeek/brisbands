@@ -17,6 +17,15 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20090919031023id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=943)
     properties:
+      - key: "Member"
+        value: "Tim Gaze"
+        extra: "lead guitar. Source: https://web.archive.org/web/20090919031023id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=943"
+      - key: "Member"
+        value: "Peter (Willy) Willersdorf"
+        extra: "bass. Source: https://web.archive.org/web/20090919031023id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=943"
+      - key: "Member"
+        value: "Steve Roy"
+        extra: "drums, vocals. Source: https://web.archive.org/web/20090919031023id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=943"
       - key: "Category"
         value: "Band"
       - key: "Management"
@@ -30,6 +39,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=943"
       - key: "Release"
         value: "Reunion"
+      - key: "Attachment"
+        value: "p3 acousic on table pic_250 pix w.png"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20090919031023id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=943"
         extra: "p3 acousic on table pic_250 pix w.png"

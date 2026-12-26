@@ -11,3 +11,8 @@ items:
         value: "Dave Gilbert"
       - key: "Member"
         value: "Jason Seymour"
+  - name: "Star Sludge (self-titled album)"
+    properties:
+      - key: "Track-name"
+        value: "Slide"
+        extra: "6"

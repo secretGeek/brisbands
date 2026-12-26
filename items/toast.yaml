@@ -39,6 +39,8 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=111"
       - key: "Release"
         value: "Toast (Toast, Brispop release 125)"
+      - key: "Attachment"
+        value: "toast.jpg"
       - key: "Attachment-source-url"
         value: "https://web.archive.org/web/20080820062552id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=111"
         extra: "toast.jpg"

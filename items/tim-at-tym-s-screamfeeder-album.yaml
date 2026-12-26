@@ -1,6 +1,14 @@
 items:
   - name: "Tim at Tym's (Screamfeeder album)"
     properties:
+      - key: "Attachment"
+        value: "a2629393136_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://screamfeeder.bandcamp.com/album/tim-at-tyms"
+        extra: "a2629393136_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://screamfeeder.bandcamp.com"
+        extra: "a2629393136_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

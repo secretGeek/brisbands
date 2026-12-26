@@ -1,0 +1,15 @@
+items:
+  - name: "Fred Leone"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Fred Leone"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/43cc119a-f8c5-4319-be7a-7c0eb938a0ae"
+  - name: "4ZZZ Market Day (24 October 2026) ZED51"
+    properties:
+      - key: "Band"
+        value: "Fred Leone"

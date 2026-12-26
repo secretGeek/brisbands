@@ -1,6 +1,14 @@
 items:
   - name: "'On Second Thought' Guitar Tab eBook (Sandpit single)"
     properties:
+      - key: "Attachment"
+        value: "a1021306616_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://sandpit.bandcamp.com/album/on-second-thought-guitar-tab-ebook"
+        extra: "a1021306616_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://sandpit.bandcamp.com"
+        extra: "a1021306616_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

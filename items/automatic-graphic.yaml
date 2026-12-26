@@ -1,0 +1,13 @@
+items:
+  - name: "Automatic Graphic"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Scott Younger"
+      - key: "Member"
+        value: "Cathy Atthow"
+      - key: "Member"
+        value: "Paul Medew"
+      - key: "Member"
+        value: "David McCormack"

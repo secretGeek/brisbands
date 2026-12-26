@@ -1,0 +1,31 @@
+items:
+  - name: "Lewd"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Queensland"
+      - key: "Genre"
+        value: "Alternative rock"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/artist/10929929-Lewd-5"
+  - name: "4ZZZ Market Day (29 April 1995)"
+    properties:
+      - key: "Band"
+        value: "Lewd"
+  - name: "Livid (1995)"
+    properties:
+      - key: "Band"
+        value: "Lewd"
+        extra: "Wikipedia line-up only. Performance unconfirmed."
+  - name: "Livid (1997)"
+    properties:
+      - key: "Band"
+        value: "Lewd"
+        extra: "Wikipedia line-up only. Performance unconfirmed."
+  - name: "Machine (Lewd EP)"
+    properties:
+      - key: "Band"
+        value: "Lewd"

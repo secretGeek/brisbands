@@ -1,0 +1,48 @@
+items:
+  - name: "Devolved"
+    properties:
+      - key: "Attachment"
+        value: "TAMA3.jpeg"
+      - key: "Attachment-source-url"
+        value: "https://commons.wikimedia.org/wiki/File:TAMA3.jpeg"
+        extra: "TAMA3.jpeg"
+      - key: "Attachment-source-site"
+        value: "https://commons.wikimedia.org"
+        extra: "TAMA3.jpeg"
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "John Sankey"
+        extra: "drums, 1996-"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/artist/bebc9e3d-ef27-4b02-94be-8f1e0cc550db"
+  - name: "4ZZZ Market Day (26 October 2002)"
+    properties:
+      - key: "Band"
+        value: "Devolved"
+  - name: "Automation EP 001 (Devolved EP)"
+    properties:
+      - key: "Band"
+        value: "Devolved"
+  - name: "Calculated (Devolved album)"
+    properties:
+      - key: "Band"
+        value: "Devolved"
+  - name: "Oblivion (Devolved album)"
+    properties:
+      - key: "Band"
+        value: "Devolved"
+  - name: "Reprisal (Devolved album)"
+    properties:
+      - key: "Band"
+        value: "Devolved"
+  - name: "Technologies (Devolved album)"
+    properties:
+      - key: "Band"
+        value: "Devolved"
+  - name: "Truth (Devolved album)"
+    properties:
+      - key: "Band"
+        value: "Devolved"

@@ -1,6 +1,14 @@
 items:
   - name: "moods on the move (Panel of Judges album)"
     properties:
+      - key: "Attachment"
+        value: "a1515410335_5.jpg"
+      - key: "Attachment-source-url"
+        value: "https://panel.bandcamp.com/album/moods-on-the-move"
+        extra: "a1515410335_5.jpg"
+      - key: "Attachment-source-site"
+        value: "https://panel.bandcamp.com"
+        extra: "a1515410335_5.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"
