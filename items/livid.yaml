@@ -11,9 +11,21 @@ items:
         value: "https://en.wikipedia.org"
       - key: "Source-url"
         value: "https://en.wikipedia.org/wiki/Livid_%28festival%29"
+  - name: "Adalita of Magic Dirt at Livid 2001 (gig photo)"
+    properties:
+      - key: "Festival"
+        value: "Livid"
+  - name: "Crowd at Livid 2000 (gig photo)"
+    properties:
+      - key: "Festival"
+        value: "Livid"
   - name: "Custard at Livid Festival (gig photo)"
     properties:
       - key: "Festival-series"
+        value: "Livid"
+  - name: "Gerling at Livid 2001 (gig photo)"
+    properties:
+      - key: "Festival"
         value: "Livid"
   - name: "Indie Brisbane"
     properties:
@@ -102,6 +114,10 @@ items:
   - name: "Livid (January 1989)"
     properties:
       - key: "Festival-series"
+        value: "Livid"
+  - name: "Simon and Tim at Livid 1999 (gig photo)"
+    properties:
+      - key: "Festival"
         value: "Livid"
   - name: "Sunday Stories: Livid Festival (Museum of Brisbane)"
     properties:

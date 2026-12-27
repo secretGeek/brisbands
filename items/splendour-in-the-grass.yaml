@@ -1,6 +1,14 @@
 items:
   - name: "Splendour in the Grass"
     properties:
+      - key: "Attachment"
+        value: "Editors_performing_at_2007_Splendor_in_the_Grass_Festival.jpg"
+      - key: "Attachment-source-site"
+        value: "https://en.wikipedia.org"
+        extra: "Editors_performing_at_2007_Splendor_in_the_Grass_Festival.jpg"
+      - key: "Attachment-source-url"
+        value: "https://en.wikipedia.org/wiki/File:Editors_performing_at_2007_Splendor_in_the_Grass_Festival.jpg"
+        extra: "Editors_performing_at_2007_Splendor_in_the_Grass_Festival.jpg"
       - key: "Category"
         value: "Festival"
       - key: "Wikipedia-url"

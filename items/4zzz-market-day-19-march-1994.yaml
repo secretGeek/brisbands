@@ -17,8 +17,6 @@ items:
         value: "Albert Park"
       - key: "City"
         value: "Brisbane"
-      - key: "Line-up"
-        value: "Advertised or documented acts. May be incomplete. Individual performances are not all confirmed."
       - key: "Band"
         value: "A I M"
       - key: "Band"

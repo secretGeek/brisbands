@@ -1,6 +1,14 @@
 items:
   - name: "Greasy Times (Fat album)"
     properties:
+      - key: "Attachment"
+        value: "mbid-ecabea55-6a33-45ed-8577-1149c491608c-44568472384.jpg"
+      - key: "Attachment-source-site"
+        value: "https://archive.org"
+        extra: "mbid-ecabea55-6a33-45ed-8577-1149c491608c-44568472384.jpg"
+      - key: "Attachment-source-url"
+        value: "https://archive.org/download/mbid-ecabea55-6a33-45ed-8577-1149c491608c/"
+        extra: "mbid-ecabea55-6a33-45ed-8577-1149c491608c-44568472384.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

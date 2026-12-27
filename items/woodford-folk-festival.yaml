@@ -1,6 +1,14 @@
 items:
   - name: "Woodford Folk Festival"
     properties:
+      - key: "Attachment"
+        value: "Woodford_Folk_Festival_2023-2024_05.jpg"
+      - key: "Attachment-source-site"
+        value: "https://en.wikipedia.org"
+        extra: "Woodford_Folk_Festival_2023-2024_05.jpg"
+      - key: "Attachment-source-url"
+        value: "https://en.wikipedia.org/wiki/File:Woodford_Folk_Festival_2023-2024_05.jpg"
+        extra: "Woodford_Folk_Festival_2023-2024_05.jpg"
       - key: "Category"
         value: "Festival"
       - key: "Wikipedia-url"

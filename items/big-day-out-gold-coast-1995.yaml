@@ -169,7 +169,7 @@ items:
         extra: "Accessed 2026-12-14"
       - key: "Attachment"
         value: "big-day-out-1995-artwork.jpg"
-        extra: "Festival artwork for 1995. Promotional billing may differ from the final local line-up."
+        extra: "Festival artwork for 1995."
       - key: "Attachment-source-site"
         value: "https://www.abc.net.au"
         extra: "big-day-out-1995-artwork.jpg"

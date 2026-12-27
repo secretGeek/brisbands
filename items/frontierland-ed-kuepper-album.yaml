@@ -1,6 +1,14 @@
 items:
   - name: "Frontierland (Ed Kuepper album)"
     properties:
+      - key: "Attachment"
+        value: "mbid-a976d4a9-7ad8-4bd8-813e-1d06f7602fd9-1832563934.jpg"
+      - key: "Attachment-source-site"
+        value: "https://archive.org"
+        extra: "mbid-a976d4a9-7ad8-4bd8-813e-1d06f7602fd9-1832563934.jpg"
+      - key: "Attachment-source-url"
+        value: "https://archive.org/download/mbid-a976d4a9-7ad8-4bd8-813e-1d06f7602fd9/"
+        extra: "mbid-a976d4a9-7ad8-4bd8-813e-1d06f7602fd9-1832563934.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

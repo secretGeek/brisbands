@@ -193,6 +193,9 @@ items:
     properties:
       - key: "Attachment-source-site"
         value: "Brispop"
+        extra: "track-good.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
       - key: "Source"
         value: "Brispop"
   - name: "Ange Takats"

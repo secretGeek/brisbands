@@ -1,6 +1,14 @@
 items:
   - name: "Death Or Hell (Full Flower Moon Band EP)"
     properties:
+      - key: "Attachment"
+        value: "mbid-4a647745-6b32-4f9a-abd0-cdca9e71b936-32690318787.jpg"
+      - key: "Attachment-source-site"
+        value: "https://archive.org"
+        extra: "mbid-4a647745-6b32-4f9a-abd0-cdca9e71b936-32690318787.jpg"
+      - key: "Attachment-source-url"
+        value: "https://archive.org/download/mbid-4a647745-6b32-4f9a-abd0-cdca9e71b936/"
+        extra: "mbid-4a647745-6b32-4f9a-abd0-cdca9e71b936-32690318787.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"

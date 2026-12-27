@@ -41,6 +41,14 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20080803174600id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=400)
     properties:
+      - key: "Attachment"
+        value: "track-good.jpg"
+      - key: "Attachment-source-site"
+        value: "Brispop"
+        extra: "track-good.jpg"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20080803174600/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=400"
+        extra: "track-good.jpg"
       - key: "Category"
         value: "Band"
       - key: "Member"
@@ -58,12 +66,6 @@ items:
         extra: "Live Photos: Groove'n'Grape Festival"
       - key: "Release"
         value: "Little By Little"
-      - key: "Attachment"
-        value: "track-good.jpg"
-        extra: "download failed"
-      - key: "Attachment-source-url"
-        value: "https://web.archive.org/web/20080803174600id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=400"
-        extra: "track-good.jpg"
       - key: "Attachment-source-site"
         value: "Brispop"
       - key: "Source"

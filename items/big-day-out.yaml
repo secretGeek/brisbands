@@ -1,6 +1,14 @@
 items:
   - name: "Big Day Out"
     properties:
+      - key: "Attachment"
+        value: "2010_Big_Day_Out_in_Sydney.jpg"
+      - key: "Attachment-source-site"
+        value: "https://en.wikipedia.org"
+        extra: "2010_Big_Day_Out_in_Sydney.jpg"
+      - key: "Attachment-source-url"
+        value: "https://en.wikipedia.org/wiki/File:2010_Big_Day_Out_in_Sydney.jpg"
+        extra: "2010_Big_Day_Out_in_Sydney.jpg"
       - key: "Category"
         value: "Festival"
       - key: "Wikipedia-url"

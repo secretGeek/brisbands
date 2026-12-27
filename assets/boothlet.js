@@ -35,6 +35,7 @@ c.setAttribute("data-cover-shape",h>0&&w/h>=1.3&&w>=1000?"wide":"narrow");}
 if(img.complete){if(img.naturalWidth)shape();else img.style.display="none";}
 img.addEventListener("load",shape);
 img.addEventListener("error",function(){img.style.display="none";});
+c.addEventListener("click",function(ev){if(c.getAttribute("data-cover-shape")!=="wide"||ev.target===img||(ev.target.closest&&ev.target.closest("a,button")))return;img.click();});
 });
 (function(){
 var all=Array.prototype.slice.call(document.querySelectorAll("[data-lightbox]")).filter(function(e){return e.tagName!=="IMG"||!e.closest("a");});

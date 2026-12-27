@@ -1,6 +1,14 @@
 items:
   - name: "The Glorious Couch Life"
     properties:
+      - key: "Attachment"
+        value: "mbid-0a0b5526-836f-4bbe-94f9-1a4b443059a8-38551662865.jpg"
+      - key: "Attachment-source-site"
+        value: "https://archive.org"
+        extra: "mbid-0a0b5526-836f-4bbe-94f9-1a4b443059a8-38551662865.jpg"
+      - key: "Attachment-source-url"
+        value: "https://archive.org/download/mbid-0a0b5526-836f-4bbe-94f9-1a4b443059a8/"
+        extra: "mbid-0a0b5526-836f-4bbe-94f9-1a4b443059a8-38551662865.jpg"
       - key: "Category"
         value: "Release"
       - key: "Band"
