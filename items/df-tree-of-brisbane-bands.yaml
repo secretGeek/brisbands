@@ -592,7 +592,7 @@ items:
     properties:
       - key: "Source"
         value: "DF tree of Brisbane bands"
-  - name: "Ninety-Nine"
+  - name: "ninetynine"
     properties:
       - key: "Source"
         value: "DF tree of Brisbane bands"

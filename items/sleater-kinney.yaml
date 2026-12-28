@@ -11,8 +11,9 @@ items:
         value: "Band"
       - key: "Source"
         value: "DF tree of Brisbane bands"
-      - key: "Member"
-        value: "Laura McFarlane"
+      - key: "Contributor"
+        value: "Laura MacFarlane"
+        extra: "Drums (1995-1996), aka Lora MacFarlane"
   - name: "4ZZZ Hot 100 2002"
     properties:
       - key: "Chart-Band"

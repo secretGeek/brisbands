@@ -165,6 +165,10 @@ items:
       - key: "Track-band"
         value: "Blowhard"
         extra: "7"
+  - name: "Cybernana Market Day Police Riot"
+    properties:
+      - key: "Mention"
+        value: "Blowhard"
   - name: "Dead of Winter Festival at the Jubilee Hotel (poster)"
     properties:
       - key: "Band"

@@ -1,0 +1,31 @@
+items:
+  - name: "Woozy Fanzine"
+    extra: |-
+      Amazing Melbourne-based Zine.
+
+      > Woozy fanzine ran from 1992 to 2001 and encompassed 22 issues in a variety of formats from mini zines to books as well as a tape and a cd. Bringing together a variety of DIY currents in music, art, comics and politics, Woozy was a mainstay of the Melbourne zine scene involving over 100 contributors with the majority of issues partially or wholly laid out by hand. More than 20 launches and benefits were also organised by the co-editors Iain McIntyre and Laura MacFarlane who also ran Choozy which distributed a number of zines and musical works in the 90's.
+      >
+      > &mdash; [source](https://web.archive.org/web/20150922030708/http://wemakezines.ning.com/events/i-was-a-zinester-in-the-90s) (archived from the original)
+
+      > Woozy magazine was published in Melbourne from 1992 to 2001 as an "anti-profit zine dedicated to fostering and reflecting 'do-it-yourself' and grassroots political and cultural scenes." It was co-edited and published by Iain McIntyre and Laura MacFarlane
+      >
+      > &mdash; [Reason in Revolt: Woozy](https://www.reasoninrevolt.net.au/biogs/E000642b.htm)
+    properties:
+      - key: "Category"
+        value: "Zine"
+      - key: "Creator"
+        value: "Laura MacFarlane"
+      - key: "Creator"
+        value: "Iain McIntyre"
+      - key: "Source-url"
+        value: "https://web.archive.org/web/20150922030708/http://wemakezines.ning.com/events/i-was-a-zinester-in-the-90s"
+      - key: "Attachment"
+        value: "Woozy_issue_1_d0858_Page_001.jpg"
+      - key: "Attachment-source-url"
+        value: "https://www.reasoninrevolt.net.au/objects/images/image_viewer.html?d0858,39,1,S,"
+        extra: "Woozy_issue_1_d0858_Page_001.jpg"
+      - key: "Attachment"
+        value: "woozy_100_1587.jpg"
+      - key: "Attachment-source-url"
+        value: "woozy_100_1587.jpg"
+        extra: "woozy_100_1587.jpg"

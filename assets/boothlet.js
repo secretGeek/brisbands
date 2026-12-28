@@ -1,5 +1,5 @@
 (function(){
-var COUNT=2297;
+var COUNT=2298;
 var script=document.currentScript;
 if(!script)return;
 var root=new URL("../",script.src);
@@ -56,7 +56,7 @@ box.addEventListener("click",function(e){if(e.target!==box.querySelector("img"))
 document.body.appendChild(box);document.addEventListener("keydown",key,true);show(n);x.focus();}
 all.forEach(function(e,n){e.addEventListener("click",function(ev){if(ev.metaKey||ev.ctrlKey||ev.shiftKey)return;ev.preventDefault();open(n);});});
 })();
-document.querySelectorAll(".markdown blockquote.comment").forEach(function(q){var t=q.textContent||"",h=2166136261;for(var i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619);}q.style.setProperty("--comment-hue",String((h>>>0)%360));});
+document.querySelectorAll(".markdown blockquote:is(.comment,:has(>.comment))").forEach(function(q){var t=q.textContent||"",h=2166136261;for(var i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619);}var u=h>>>0;q.style.setProperty("--comment-hue",String(u%360));q.style.setProperty("--comment-tilt",((((u>>>9)%321)-160)/100)+"deg");q.style.setProperty("--comment-sat",(45+(u>>>15)%35)+"%");q.style.setProperty("--comment-alpha",(0.12+((u>>>21)%11)/100).toFixed(2));});
 document.querySelectorAll(".markdown blockquote").forEach(function(q){
 if(q.parentNode.closest&&q.parentNode.closest("blockquote"))return;
 var b=null;function check(){var tall=q.scrollHeight>220;

@@ -1,0 +1,23 @@
+items:
+  - name: "ninetynine"
+    properties:
+      - key: "Attachment"
+        value: "ninety-nine-photo.jpg"
+      - key: "Attachment-source-site"
+        value: "https://historyofaussiemusic.blogspot.com"
+      - key: "Category"
+        value: "Band"
+      - key: "Source"
+        value: "DF tree of Brisbane bands"
+      - key: "Member"
+        value: "Laura MacFarlane"
+      - key: "Member"
+        value: "Iain McIntyre"
+      - key: "Member"
+        value: "Cameron Potts"
+      - key: "Member"
+        value: "Meg Butler"
+  - name: "Ninety-Nine at Ric's (2008-11-16)"
+    properties:
+      - key: "Band"
+        value: "ninetynine"

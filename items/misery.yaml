@@ -87,3 +87,7 @@ items:
       - key: "Band"
         value: "Misery"
         extra: "Skate Stage, scheduled 11:30 am"
+  - name: "Cybernana Market Day Police Riot"
+    properties:
+      - key: "Mention"
+        value: "Misery"

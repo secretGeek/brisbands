@@ -317,6 +317,10 @@ items:
     properties:
       - key: "Venue"
         value: "4ZZZ"
+  - name: "Cybernana Market Day Police Riot"
+    properties:
+      - key: "Mention"
+        value: "4ZZZ"
   - name: "Hard-Ons final tour at The Roxy (flyer)"
     properties:
       - key: "Promoter"

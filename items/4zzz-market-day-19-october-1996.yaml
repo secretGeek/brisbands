@@ -93,6 +93,10 @@ items:
         value: "People Powered Radio: Fifty Years of Australian Community Radio Station 4ZZZ"
       - key: "Mention"
         value: "Whose riot? Collective memory of an iconic event in a local music scene"
+  - name: "Cybernana Market Day Police Riot"
+    properties:
+      - key: "Mention"
+        value: "4ZZZ Market Day (19 October 1996)"
   - name: "Whose riot? Collective memory of an iconic event in a local music scene"
     properties:
       - key: "Mention"

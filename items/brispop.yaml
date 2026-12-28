@@ -1,7 +1,11 @@
 items:
   - name: "Brispop"
     extra: |-
-      Brispop was a site celebrating all bands in Brisbane, recording a bio, gig information, discography, a photo, and reviews for each of them. It's defunct now, and any Brispop-related information has been retrieved from the Wayback Machine at [[archive.org]].
+      Brispop was a labour of love, and one of the finest records ever made of Brisbane's bands. [Joanne Bell](#/value/Joanne%20Bell), [Mark King](#/value/Mark%20King) and their contributors gave hundreds of local acts a page of their own, with a biography, photo, discography, gigs and reviews, whether they were headlining or just starting out.
+
+      It was online by 2002. In October 2009, after a run of hacker attacks, its makers promised a new and improved version 3.0: "We're back, baby." Sadly, that's the last glimpse the archive has of it. By May 2014 the site was gone, and all that work had slipped beneath the surface, like a jewel in a shipwreck: still sparkling, but only for those who knew where to dive.
+
+      What you'll find here was brought back to the surface by trawling through the Wayback Machine at [[archive.org]], with thanks to everyone who made it.
 
       Here's the info from their "about" page:
 
@@ -15,8 +19,8 @@ items:
 
       People behind Brispop included:
 
-      - Joanne Bell
-      - Mark King ([[Lancaster]] guitarist)
+      - [Joanne Bell](#/value/Joanne%20Bell) (aka [Jo Bell](#/value/Jo%20Bell))
+      - [Mark King](#/value/Mark%20King) ([[Lancaster]] guitarist)
 
       Other contributors included:
 
@@ -32,7 +36,7 @@ items:
       - Derrin Cason
       - Stacey Bolton
       - Chanel Lucas
-      - Claire Hanney.
+      - Claire Hanney
     properties:
       - key: "Website"
         value: "http://www.brispop.com"
@@ -41,6 +45,15 @@ items:
         value: "https://web.archive.org/web/20090925190002/http://www.brispop.com/index.cfm"
       - key: "Category"
         value: "Source"
+      - key: "Mention"
+        value: "archive.org"
+      - key: "Mention"
+        value: "Lancaster"
+      - key: "Creator"
+        value: "Joanne Bell"
+        extra: "(aka Jo Bell)"
+      - key: "Creator"
+        value: "Mark King"
   - name: "11 Hour Limit"
     properties:
       - key: "Source"
