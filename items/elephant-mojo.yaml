@@ -37,7 +37,7 @@ items:
       - key: "Track-band"
         value: "Elephant Mojo"
         extra: "1"
-  - name: "Cool In America [EP]"
+  - name: "Cool In America (EP)"
     properties:
       - key: "Band"
         value: "Elephant Mojo"

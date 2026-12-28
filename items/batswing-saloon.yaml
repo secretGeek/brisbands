@@ -57,7 +57,7 @@ items:
       - key: "Chart-Band"
         value: "Batswing Saloon"
         extra: "69"
-  - name: "Harold And Maude [Single]"
+  - name: "Harold And Maude (Single)"
     properties:
       - key: "Band"
         value: "Batswing Saloon"

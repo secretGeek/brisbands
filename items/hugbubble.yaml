@@ -34,7 +34,7 @@ items:
     properties:
       - key: "Band"
         value: "Hugbubble"
-  - name: "Brainiac [EP]"
+  - name: "Brainiac (EP)"
     properties:
       - key: "Band"
         value: "HUGbubble"
@@ -42,7 +42,7 @@ items:
     properties:
       - key: "Mention"
         value: "Hugbubble"
-  - name: "Melodophobia [EP]"
+  - name: "Melodophobia (EP)"
     properties:
       - key: "Band"
         value: "HUGbubble"

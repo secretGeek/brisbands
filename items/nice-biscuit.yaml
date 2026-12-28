@@ -1,6 +1,18 @@
 items:
   - name: "Nice Biscuit"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=5LxplKLzshU"
+        extra: "Nice Biscuit Live The Windmill Brixton"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=5l5yIMKVcWg"
+        extra: "Love That Takes You Up"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=TD7GVsZbru8"
+        extra: "The Tower"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=R7UuLWZRxU0"
+        extra: "live at the Metro, Sydney 8/6/2018"
       - key: "Attachment"
         value: "0024050685_23.jpg"
       - key: "Attachment-source-url"

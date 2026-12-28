@@ -76,7 +76,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/22004599-Sean-Sennett--Crush76-this-boys-life"
-  - name: "Sean Sennett"
+  - name: "Sean Sennett (solo)"
     properties:
       - key: "Release"
         value: "This Boy's Life"

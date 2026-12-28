@@ -44,7 +44,7 @@ items:
     properties:
       - key: "Band"
         value: "Ironing Music"
-  - name: "Ironing Music [EP]"
+  - name: "Ironing Music (EP)"
     properties:
       - key: "Band"
         value: "Ironing Music"

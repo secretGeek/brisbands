@@ -2,6 +2,12 @@ items:
   - name: "Pollen"
     extra: "Indie pop band from Brisbane that later moved to Finland."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=UHZqIOvI0sc"
+        extra: "The Glorious Couch Life | 90s Album Review"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=UrSRoi1oepg"
+        extra: "Million Destinations"
       - key: "Category"
         value: "Band"
       - key: "Based-in"

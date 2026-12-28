@@ -3,7 +3,7 @@ items:
     extra: |-
       Country band.
 
-      ## Biography
+      ## Biography (Brispop)
 
       > Anyone who has seen Pete Murray perform already knows what the rest of the country is about to discover when they hear his extraordinary Sony debut album, Feeler.
       >
@@ -147,19 +147,19 @@ items:
     properties:
       - key: "Mention"
         value: "Pete Murray"
-  - name: "Brant Ward"
+  - name: "Brant Ward (solo)"
     properties:
       - key: "Mention"
         value: "Pete Murray"
-  - name: "Christy Kilpatrick"
+  - name: "Christy Kilpatrick (solo)"
     properties:
       - key: "Mention"
         value: "Pete Murray"
-  - name: "Danny Widdicombe"
+  - name: "Danny Widdicombe (solo)"
     properties:
       - key: "Mention"
         value: "Pete Murray"
-  - name: "Emma Heeney"
+  - name: "Emma Heeney (solo)"
     properties:
       - key: "Mention"
         value: "Pete Murray"
@@ -171,7 +171,7 @@ items:
     properties:
       - key: "Mention"
         value: "Pete Murray"
-  - name: "Kristy Apps"
+  - name: "Kristy Apps (solo)"
     properties:
       - key: "Mention"
         value: "Pete Murray"

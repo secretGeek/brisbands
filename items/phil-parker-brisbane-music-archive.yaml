@@ -1,6 +1,6 @@
 items:
   - name: "Phil Parker Brisbane music archive"
-    extra: "Correspondence, clippings, ephemera, notes and CDs on the history of 4ZZZ and the Brisbane music scene."
+    extra: "Correspondence, clippings, ephemera, notes and CDs on the history of [[4ZZZ]] and the Brisbane music scene."
     properties:
       - key: "Category"
         value: "Archive"

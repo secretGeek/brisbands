@@ -2,6 +2,9 @@ items:
   - name: "Animal Boy"
     extra: "Supported Skunk Anansie, K's Choice, Powderfinger and Frenzal Rhomb. \"Nicotine\" was played on Triple J and Rage."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=vvMCNBAutdE"
+        extra: "Nicotine"
       - key: "Category"
         value: "Band"
       - key: "Based-in"

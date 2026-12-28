@@ -1,6 +1,15 @@
 items:
   - name: "Talkshow Boy"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=McpEEJkQ84A"
+        extra: "Fry Me In A Pan (Testosterone!)"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=IpZGDbLX5Jo"
+        extra: "More Me In The Foldback (Testosterone!)"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=zRCXrwZPYGA"
+        extra: "I Got A Melody (Testosterone!)"
       - key: "Category"
         value: "Band"
       - key: "Based-in"

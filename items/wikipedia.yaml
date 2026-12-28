@@ -17,6 +17,26 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Algy Ward"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Alternative Nation (Brisbane, 1995)"
+    properties:
+      - key: "source"
+        value: "Wikipedia"
+  - name: "Alternative Nation (Melbourne, 1995)"
+    properties:
+      - key: "source"
+        value: "Wikipedia"
+  - name: "Alternative Nation (Sydney, 1995)"
+    properties:
+      - key: "source"
+        value: "Wikipedia"
+  - name: "Angry Anderson"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "Area-7"
     properties:
       - key: "Source"
@@ -529,6 +549,10 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Billy Thorpe"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "Blood Duster"
     properties:
       - key: "Source"
@@ -537,7 +561,15 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Carol Lloyd"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "Cash Savage & The Last Drinks"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Chris Bailey"
     properties:
       - key: "Source"
         value: "Wikipedia"
@@ -550,6 +582,14 @@ items:
       - key: "Source"
         value: "Wikipedia"
   - name: "Curse ov Dialect"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Dallas Royall"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Damien Lovelock"
     properties:
       - key: "Source"
         value: "Wikipedia"
@@ -671,7 +711,15 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Fred Noonan"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "Frenzal Rhomb"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Grant McLennan"
     properties:
       - key: "Source"
         value: "Wikipedia"
@@ -687,11 +735,27 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Harvey James"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "I Heart Hiroshima"
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Iain Shedden"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Ian Rilen"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "J.F.K. and the Cuban Crisis"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Janine Hall"
     properties:
       - key: "Source"
         value: "Wikipedia"
@@ -700,6 +764,10 @@ items:
       - key: "Source"
         value: "Wikipedia"
   - name: "John Kennedy's Love Gone Wrong"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Jordan Brunoli"
     properties:
       - key: "Source"
         value: "Wikipedia"
@@ -783,7 +851,15 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Mana Nishiura"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "Massappeal"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Mick Cocks"
     properties:
       - key: "Source"
         value: "Wikipedia"
@@ -815,7 +891,19 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Peter Wells"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
   - name: "Pollyanna"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Ron Peno"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Ronnie Peel"
     properties:
       - key: "Source"
         value: "Wikipedia"
@@ -879,7 +967,7 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
-  - name: "Tenzin Choegyal"
+  - name: "Tenzin Choegyal (solo)"
     properties:
       - key: "Source"
         value: "Wikipedia"
@@ -932,6 +1020,10 @@ items:
       - key: "Source"
         value: "Wikipedia"
   - name: "The Ten Tenors"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Tracy Pew"
     properties:
       - key: "Source"
         value: "Wikipedia"

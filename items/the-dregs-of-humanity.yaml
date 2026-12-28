@@ -2,6 +2,9 @@ items:
   - name: "The Dregs of Humanity"
     extra: "Active from 1994 to 2004."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=mCoRqXTy_G4"
+        extra: "Dregs of Humanity @ The Orient Hotel 16/10/1994"
       - key: "Category"
         value: "Band"
       - key: "Based-in"

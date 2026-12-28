@@ -2,6 +2,12 @@ items:
   - name: "Seven Ballerinas"
     extra: "Active from 1981 to 1984 on the Gold Coast, in Brisbane and in Sydney. Formed from the remnants of The Strands and Ratpak. Supported Simple Minds, The Birthday Party and Ultravox."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=jUgNPk8oVdg"
+        extra: "Sometimes I Feel (1981)"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=uULeuvTS5HU"
+        extra: "Dragged Through The Daylight --- Transmission (live 1983)"
       - key: "Attachment"
         value: "a2147509156_5.jpg"
       - key: "Attachment-source-url"
@@ -48,7 +54,7 @@ items:
     properties:
       - key: "Band"
         value: "Seven Ballerinas"
-  - name: "Sometimes I Feel / Circles [Single]"
+  - name: "Sometimes I Feel / Circles (Single)"
     properties:
       - key: "Band"
         value: "Seven Ballerinas"

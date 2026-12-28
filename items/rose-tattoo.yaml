@@ -43,3 +43,28 @@ items:
         value: "Wikipedia"
       - key: "Source-url"
         value: "https://en.wikipedia.org/wiki/Rose_Tattoo"
+  - name: "Angry Anderson"
+    properties:
+      - key: "Member-of"
+        value: "Rose Tattoo"
+        extra: "vocals, 1976-1987, 1992-1993, 1998-"
+  - name: "Dallas Royall"
+    properties:
+      - key: "Member-of"
+        value: "Rose Tattoo"
+        extra: "drums, known as Digger"
+  - name: "Ian Rilen"
+    properties:
+      - key: "Contributor-to"
+        value: "Rose Tattoo"
+        extra: "bass, 1976-1977, 1998"
+  - name: "Mick Cocks"
+    properties:
+      - key: "Member-of"
+        value: "Rose Tattoo"
+        extra: "guitar"
+  - name: "Peter Wells"
+    properties:
+      - key: "Member-of"
+        value: "Rose Tattoo"
+        extra: "slide guitar"

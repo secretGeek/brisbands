@@ -33,7 +33,7 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/drawing-a-cat-with-the-aid-of-two-coins-ep"
-  - name: "Drawing A Cat With The Aid Of Two Coins [EP]"
+  - name: "Drawing A Cat With The Aid Of Two Coins (EP)"
     properties:
       - key: "Band"
         value: "Marlinchen"

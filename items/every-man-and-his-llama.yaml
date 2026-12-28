@@ -2,6 +2,9 @@ items:
   - name: "Every Man And His Llama"
     extra: "Progressive funk fusion group active from 1999 to 2004."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=mGyZ98kcZb8"
+        extra: "The Conspiracy"
       - key: "Attachment"
         value: "a2616492156_5.jpg"
       - key: "Attachment-source-url"

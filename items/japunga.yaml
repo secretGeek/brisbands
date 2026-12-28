@@ -1,6 +1,9 @@
 items:
   - name: "Japunga"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=A4fKxJK6paw"
+        extra: "Theory of My Life"
       - key: "Attachment"
         value: "a2626818755_5.jpg"
       - key: "Attachment-source-url"
@@ -30,7 +33,7 @@ items:
     properties:
       - key: "Band"
         value: "Japunga"
-  - name: "Beginnings [EP]"
+  - name: "Beginnings (EP)"
     properties:
       - key: "Band"
         value: "Japunga"

@@ -1,6 +1,12 @@
 items:
   - name: "Brisbane Municipal Concert Band"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=fRPWazRVw4E"
+        extra: "Orion, Jan Van der Roost"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=2BLwKBFyeyc"
+        extra: "BMCB Brisbane City Hall 031 Blazing Saddles"
       - key: "Category"
         value: "Band"
       - key: "Origin"

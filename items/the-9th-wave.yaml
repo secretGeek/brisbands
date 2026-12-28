@@ -1,7 +1,7 @@
 items:
   - name: "The 9th Wave"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > As the lights dim over the smoky stage, the singer is perched upon her stool, glass of red wine in hand. Her crystal clear vocals gently fill the room, lulling the gathered crowd to a hush. Letting the music wash over them, the audience soon discover themselves on a journey, floating along with the ebbs and flows of The 9th Wave.
       >
@@ -81,7 +81,7 @@ items:
         value: "Tylea"
       - key: "Mention"
         value: "Powderfinger"
-  - name: "Falling From A Cliff [EP]"
+  - name: "Falling From A Cliff (EP)"
     properties:
       - key: "Band"
         value: "The 9th Wave"

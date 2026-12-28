@@ -3,7 +3,7 @@ items:
     extra: |-
       Rock band.
 
-      ## Biography
+      ## Biography (Brispop)
 
       > "Halfday have produced one of the city's finest indie-pop albums yet. Now We're Happy is ripe with the spirit of rock classics."
       >
@@ -94,7 +94,7 @@ items:
     properties:
       - key: "Mention"
         value: "Halfday"
-  - name: "Chris Brady"
+  - name: "Chris Brady (solo)"
     properties:
       - key: "Mention"
         value: "Halfday"

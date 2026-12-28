@@ -51,7 +51,7 @@ items:
     properties:
       - key: "Band"
         value: "Gerald"
-  - name: "Blue Horizon [EP]"
+  - name: "Blue Horizon (EP)"
     properties:
       - key: "Band"
         value: "Gerald"
@@ -63,11 +63,11 @@ items:
     properties:
       - key: "Member"
         value: "Gerald"
-  - name: "Rockin' In The Big Smoke [EP]"
+  - name: "Rockin' In The Big Smoke (EP)"
     properties:
       - key: "Band"
         value: "Gerald"
-  - name: "Who? [EP]"
+  - name: "Who? (EP)"
     properties:
       - key: "Band"
         value: "Gerald"

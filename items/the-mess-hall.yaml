@@ -61,7 +61,7 @@ items:
     properties:
       - key: "Band"
         value: "The Mess Hall"
-  - name: "Andrew Morris"
+  - name: "Andrew Morris (solo)"
     properties:
       - key: "Mention"
         value: "The Mess Hall"

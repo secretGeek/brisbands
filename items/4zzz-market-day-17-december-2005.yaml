@@ -1,6 +1,6 @@
 items:
   - name: "4ZZZ Market Day (17 December 2005)"
-    extra: "4ZZZ Market Day, Brisbane"
+    extra: "[[4ZZZ Market Day]], Brisbane"
     properties:
       - key: "Attachment"
         value: "4zzz-2005-12-17-poster.jpg"
@@ -35,7 +35,7 @@ items:
       - key: "Band"
         value: "Doch"
       - key: "Band"
-        value: "Ed Kuepper"
+        value: "Ed Kuepper (solo)"
       - key: "Band"
         value: "Flamingo Crash"
       - key: "Band"

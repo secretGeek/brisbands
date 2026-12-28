@@ -229,14 +229,29 @@ items:
       - key: "Chart-Band"
         value: "The Saints"
         extra: "80"
+  - name: "Algy Ward"
+    properties:
+      - key: "Member-of"
+        value: "The Saints"
+        extra: "bass (1977-1980)"
   - name: "Bands and Brisbane Music Culture recollection 20"
     properties:
       - key: "Mention"
         value: "The Saints"
+  - name: "Chris Bailey"
+    properties:
+      - key: "Member-of"
+        value: "The Saints"
+        extra: "lead vocals (1973-2022), guitar (1980-1983, 1984-1986, 1989-1990, 1991-1996, 1996-2012, 2016-2022), bass (1973-1974, 1989-1996, 2010-2016)"
   - name: "Guitar & Vocals. Ed Kuepper & Chris Bailey: Lives of the Saints"
     properties:
       - key: "Band"
         value: "The Saints"
+  - name: "Iain Shedden"
+    properties:
+      - key: "Member-of"
+        value: "The Saints"
+        extra: "drums (1982-1983, 1984-1985, 1988-1990, 2002, 2004, 2016-2017)"
   - name: "Indie Brisbane"
     properties:
       - key: "Band"
@@ -245,6 +260,11 @@ items:
     properties:
       - key: "Band"
         value: "The Saints"
+  - name: "Janine Hall"
+    properties:
+      - key: "Member-of"
+        value: "The Saints"
+        extra: "bass (1979-1982, 1984-1985)"
   - name: "More Brisbane bands"
     properties:
       - key: "Mention"
@@ -281,3 +301,8 @@ items:
     properties:
       - key: "Mention"
         value: "The Saints"
+  - name: "Tracy Pew"
+    properties:
+      - key: "Contributor-to"
+        value: "The Saints"
+        extra: "bass (1984)"

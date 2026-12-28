@@ -103,7 +103,7 @@ items:
       - key: "Band"
         value: "The Melniks"
         extra: "Skate Stage, scheduled 8:30 pm"
-  - name: "Chunky Doh / Anna [Single]"
+  - name: "Chunky Doh / Anna (Single)"
     properties:
       - key: "Band"
         value: "The Melniks"
@@ -123,11 +123,11 @@ items:
     properties:
       - key: "Band"
         value: "The Melniks"
-  - name: "Drew Romance [EP]"
+  - name: "Drew Romance (EP)"
     properties:
       - key: "Band"
         value: "The Melniks"
-  - name: "Fairway To Seven [EP]"
+  - name: "Fairway To Seven (EP)"
     properties:
       - key: "Band"
         value: "The Melniks"
@@ -147,7 +147,7 @@ items:
     properties:
       - key: "Band"
         value: "The Melniks"
-  - name: "I Was A Cartoon Pornstar [EP]"
+  - name: "I Was A Cartoon Pornstar (EP)"
     properties:
       - key: "Band"
         value: "The Melniks"
@@ -155,11 +155,11 @@ items:
     properties:
       - key: "Band"
         value: "The Melniks"
-  - name: "Melniks Are Uncool! (zine)"
+  - name: "Melniks Are Uncool! (EP)"
     properties:
       - key: "Band"
         value: "The Melniks"
-  - name: "Melniks Are Uncool! [EP]"
+  - name: "Melniks Are Uncool! (zine)"
     properties:
       - key: "Band"
         value: "The Melniks"

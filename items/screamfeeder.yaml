@@ -1,7 +1,7 @@
 items:
   - name: "Screamfeeder"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > Screamfeeder may be old dogs on the Australian music scene but their pedigree remains impeccable - 2004 saw the release of their 21 track “singles and more” album, demonstrating their furious work ethic and consistent stream of great output from over a decade.
       >
@@ -488,7 +488,7 @@ items:
     properties:
       - key: "Band"
         value: "Screamfeeder"
-  - name: "Tim Steward"
+  - name: "Tim Steward (solo)"
     properties:
       - key: "Mention"
         value: "Screamfeeder"

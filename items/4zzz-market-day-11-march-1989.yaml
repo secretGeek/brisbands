@@ -1,6 +1,6 @@
 items:
   - name: "4ZZZ Market Day (11 March 1989)"
-    extra: "4ZZZ Market Day, Brisbane"
+    extra: "[[4ZZZ Market Day]], Brisbane"
     properties:
       - key: "Date"
         value: "1989-03-11"

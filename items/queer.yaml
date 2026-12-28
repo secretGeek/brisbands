@@ -1,6 +1,15 @@
 items:
   - name: "Queer"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=AamkyGf3tOk"
+        extra: "Blacklight"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=sJe_uZuoJv8"
+        extra: "Monkey Farm - Queer. 1994"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=yULMUreFoos"
+        extra: "Queer at Metropolis 1994"
       - key: "Attachment"
         value: "a1816999853_5.jpg"
       - key: "Attachment-source-url"

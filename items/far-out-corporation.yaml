@@ -35,6 +35,10 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Based in"
         value: "Brisbane"
+  - name: "Grant McLennan"
+    properties:
+      - key: "Member-of"
+        value: "Far Out Corporation"
   - name: "Livid (1998)"
     properties:
       - key: "Band"

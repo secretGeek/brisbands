@@ -1,6 +1,15 @@
 items:
   - name: "Butcher Birds"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=RXFhiPEhtnQ"
+        extra: "The Gate.wmv"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=qocknWxL2yQ"
+        extra: "Queensland Australia"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=1Qf6pbeW7js"
+        extra: "Bare Arms"
       - key: "Category"
         value: "Band"
       - key: "Based-in"

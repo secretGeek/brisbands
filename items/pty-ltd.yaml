@@ -1,7 +1,7 @@
 items:
   - name: "Pty Ltd"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > Pty Ltd is on the up.
       >
@@ -74,7 +74,7 @@ items:
         extra: "Archived 2009-09-16"
       - key: "Mention"
         value: "Resin Dogs"
-  - name: "Christy Kilpatrick"
+  - name: "Christy Kilpatrick (solo)"
     properties:
       - key: "Mention"
         value: "Pty Ltd"

@@ -1,6 +1,6 @@
 items:
   - name: "People Powered Radio: Fifty Years of Australian Community Radio Station 4ZZZ"
-    extra: "History of Brisbane community radio station 4ZZZ."
+    extra: "History of Brisbane community radio station [[4ZZZ]]."
     properties:
       - key: "Category"
         value: "Book"

@@ -1,7 +1,7 @@
 items:
   - name: "Zephyr Timbre"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > The words may conjure up a sense of exotic intrigue, but in actual fact their meaning is as eloquent as it is relevant.
       >
@@ -27,14 +27,23 @@ items:
       >
       > Supports: As well as supporting Jamiroquai nationally in 2002, ZT have shared the stage with the likes of Spearhead, Nelly Furtado, Blackalicious, Endorphin, george and Alex Lloyd - with Moby soon to be added to the list.
       >
-      > Festivals: The Big Day Out 2000/01/02, Livid 2001/02, The Falls Festival 2002, Vibes on a Summer’s Day 2002, HeadFUNK (with DJs Roger Sanchez & Mark Farina), Gatecrasher & Woodford Folk Festival 2001/02.
+      > Festivals: The [[Big Day Out]] 2000/01/02, Livid 2001/02, The Falls Festival 2002, Vibes on a Summer’s Day 2002, HeadFUNK (with DJs Roger Sanchez & Mark Farina), Gatecrasher & Woodford Folk Festival 2001/02.
       >
-      > Radio and Television: Zephyr Timbre have received frequent and ongoing radio play on Triple J, as well as numerous local stations (such as 4ZZZ & Bay FM). Their Abstrakt Fusion Video has also received play on Rage, Fly TV, MTV and Channel V, and they’ve clocked up two mind-blowing live performances on Channel V’s ‘The Bus Show’ and ‘The Gig’.
+      > Radio and Television: Zephyr Timbre have received frequent and ongoing radio play on Triple J, as well as numerous local stations (such as [[4ZZZ]] & Bay FM). Their Abstrakt Fusion Video has also received play on Rage, Fly TV, MTV and Channel V, and they’ve clocked up two mind-blowing live performances on Channel V’s ‘The Bus Show’ and ‘The Gig’.
       >
       > Other Stuff: > YB Blue – An awareness campaign highlighting the early warning signs of depression in young people, which can in some cases lead to suicide. YB Blue is a National Campaign, which will be launched on April 8th in Brisbane; Zephyr Timbre will be playing at the launch. The campaign will feature “Awe” in all TV and radio commercials, which also go to air week commencing April 8th. Zephyr Timbre support this initiative as
 
       [Biography from Brispop](https://web.archive.org/web/20090916204236id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=271)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=dbH-b244pEc"
+        extra: "Awe"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=SbXKZ744qFA"
+        extra: "'Awe' (Live on Channel V)"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=W5AE9evPYCg"
+        extra: "'Hindu Hop' (Live on Channel V)"
       - key: "Category"
         value: "Band"
       - key: "Member"
@@ -128,11 +137,11 @@ items:
       - key: "Band"
         value: "Zephyr Timbre"
         extra: "Annex · scheduled 12:45 pm"
-  - name: "Spirit Level [EP]"
+  - name: "Spirit Level (EP)"
     properties:
       - key: "Band"
         value: "Zephyr Timbre"
-  - name: "Zephyr Timbre [EP]"
+  - name: "Zephyr Timbre (EP)"
     properties:
       - key: "Band"
         value: "Zephyr Timbre"

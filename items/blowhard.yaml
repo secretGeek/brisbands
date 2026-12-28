@@ -169,6 +169,11 @@ items:
     properties:
       - key: "Band"
         value: "Blowhard"
+  - name: "Fred Noonan"
+    properties:
+      - key: "Member-of"
+        value: "Blowhard"
+        extra: "drums, 1989-1993"
   - name: "Livid (1994)"
     properties:
       - key: "Band"
@@ -182,6 +187,11 @@ items:
       - key: "Band"
         value: "Blowhard"
         extra: "Loudmouth Stage · scheduled 11:35 am"
+  - name: "Rollo"
+    properties:
+      - key: "Member-of"
+        value: "Blowhard"
+        extra: "vocals, 1989-2019"
   - name: "Six Ft Hick recollection 2406"
     properties:
       - key: "Band"

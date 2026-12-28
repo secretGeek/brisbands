@@ -1,7 +1,7 @@
 items:
   - name: "The Medicine Show"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > These guys always perform as an act you'd expect to see down south in Texas, in a small bar somewhere on route 66 with a couple of pool tables and some heavy drinkin' clientele propping up the bar and eyeing everyone else in the room with a dangerous stare. Totally live and totally authentic - uniquely bluesy and perfect for bars.
       >
@@ -15,6 +15,9 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20090916233036id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=907)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=MI0zQSJRCP8"
+        extra: "Dig Deep"
       - key: "Category"
         value: "Band"
       - key: "Member"

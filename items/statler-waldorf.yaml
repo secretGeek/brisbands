@@ -1,6 +1,9 @@
 items:
   - name: "Statler & Waldorf"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=HbP7FnARltU"
+        extra: "Arena 2006 - Fascination Street"
       - key: "Category"
         value: "Band"
       - key: "Origin"

@@ -1,6 +1,9 @@
 items:
   - name: "The Escorts"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=L8hJbSjIFlM"
+        extra: "The House on Soul Hill"
       - key: "Attachment"
         value: "a3105167524_5.jpg"
       - key: "Attachment-source-url"
@@ -29,7 +32,7 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-house-on-soul-hill-single"
-  - name: "The House On Soul Hill [Single]"
+  - name: "The House On Soul Hill (Single)"
     properties:
       - key: "Band"
         value: "The Escorts"

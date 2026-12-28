@@ -1,6 +1,15 @@
 items:
   - name: "Big Day Out (Gold Coast, 2013)"
     properties:
+      - key: "Attachment"
+        value: "ace8c7dd0de8999b96aadac727843954-640x476.jpg"
+        extra: "Program: Official set times for the Gold Coast Parklands show, as published by Music Feeds (Wayback Machine copy, 22 Jan 2013)."
+      - key: "Attachment-source-site"
+        value: "Music Feeds"
+        extra: "ace8c7dd0de8999b96aadac727843954-640x476.jpg"
+      - key: "Attachment-source-url"
+        value: "https://web.archive.org/web/20130122052356/http://musicfeeds.com.au/news/big-day-out-2013-gold-coast-set-times-maps-transport-info/"
+        extra: "ace8c7dd0de8999b96aadac727843954-640x476.jpg"
       - key: "Category"
         value: "Festival"
       - key: "Festival-series"

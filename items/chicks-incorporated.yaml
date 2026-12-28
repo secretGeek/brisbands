@@ -1,6 +1,12 @@
 items:
   - name: "Chicks Incorporated"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=5jAMBGOYNr0"
+        extra: "Jive To Stay Alive"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=kDPTSEx2jG8"
+        extra: "“B Side The C Side”"
       - key: "Category"
         value: "Band"
       - key: "Origin"

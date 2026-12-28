@@ -1,7 +1,10 @@
 items:
   - name: "Kate Bradley & the Goodbye Horses"
-    extra: "Won a place on the 2009 Big Day Out tour through the Tooheys Uncharted competition."
+    extra: "Won a place on the [[Big Day Out (Gold Coast, 2009)|2009 Big Day Out]] tour through the Tooheys Uncharted competition."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=SV3SsyUGupo"
+        extra: "'Some Storms Have Names' Official Video"
       - key: "Category"
         value: "Band"
       - key: "Based-in"

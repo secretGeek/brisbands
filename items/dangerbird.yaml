@@ -3,7 +3,7 @@ items:
     extra: |-
       Soul band.
 
-      ## Biography
+      ## Biography (Brispop)
 
       > Dangerbird is a freedom flight - it’s a musical ride into the unknown – a journey that can reach real places like joy and fear, satisfaction and desperation. It’s all about playing music. Waking up empty each day and picking up an instrument – energizing the soul – that’s what it’s about.
       >
@@ -72,7 +72,7 @@ items:
         value: "Andrew Morris"
       - key: "Mention"
         value: "Rollerball"
-  - name: "Danny Widdicombe"
+  - name: "Danny Widdicombe (solo)"
     properties:
       - key: "Mention"
         value: "Dangerbird"

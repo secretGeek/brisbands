@@ -1,6 +1,9 @@
 items:
   - name: "Krud"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=eZC3Qb4fiz8"
+        extra: "Krud at The Treasury Hotel 1991"
       - key: "Category"
         value: "Band"
       - key: "Source"

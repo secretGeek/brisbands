@@ -3,7 +3,7 @@ items:
     extra: |-
       Indie pop band.
 
-      ## Biography
+      ## Biography (Brispop)
 
       > Take four classically trained musicians, add five original indie pop artists and you get some incredible tensions. A little dangerous? Perhaps. A little chaotic? Most definitely. But it's just this kind of eccentric mayhem driven by the energy and passion of performance that is the catalyst for change.
       >
@@ -11,6 +11,9 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20080107060446id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=894)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=4wBmmbeNbg4"
+        extra: "Russian Girls and Their Cotton Tails (live) - Jimmy Styles and the Easy Company"
       - key: "Category"
         value: "Band"
       - key: "Genre"
@@ -67,7 +70,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923074148id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=894"
         extra: "Archived 2009-09-23"
-  - name: "Brunswick Street 3.31am [Single]"
+  - name: "Brunswick Street 3.31am (Single)"
     properties:
       - key: "Band"
         value: "Jimmy Styles & The Easy Company"

@@ -1,6 +1,9 @@
 items:
   - name: "Hipakusha"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=R1oh5n5_ZlY"
+        extra: "HIPAKUSHA live at the Zoo Brisbane"
       - key: "Attachment"
         value: "a0798740661_5.jpg"
       - key: "Attachment-source-url"
@@ -52,11 +55,11 @@ items:
         value: "https://thebmg.bandcamp.com/album/the-lowdown-scrimmage-single"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-grand-royale-ep"
-  - name: "The Grand Royale [EP]"
+  - name: "The Grand Royale (EP)"
     properties:
       - key: "Band"
         value: "Hipakusha"
-  - name: "The Lowdown / Scrimmage [Single]"
+  - name: "The Lowdown / Scrimmage (Single)"
     properties:
       - key: "Band"
         value: "Hipakusha"

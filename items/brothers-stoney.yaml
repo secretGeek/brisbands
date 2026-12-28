@@ -1,6 +1,18 @@
 items:
   - name: "Brothers Stoney"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=jZ9dKvUX25w"
+        extra: "Stone Broke (Link In Description)"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=je0MAIxKThw"
+        extra: "Detonation"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=IbYwFVEde1s"
+        extra: "Stonebroke 01"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=MD0a9_NaBMU"
+        extra: "Brothers Stoney & Bias B - Eureka"
       - key: "Attachment"
         value: "mbid-05a9120c-d892-4eba-98b1-0c11366a63fb-42212197809.jpg"
       - key: "Attachment-source-url"

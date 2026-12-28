@@ -1,5 +1,5 @@
 items:
-  - name: "Zephyr Timbre [EP]"
+  - name: "Zephyr Timbre (EP)"
     extra: "BMG catalogue credit: [[Zephyr Timbre]]"
     properties:
       - key: "Attachment"
@@ -44,3 +44,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Zephyr Timbre"
+  - name: "Zephyr Timbre"
+    properties:
+      - key: "Release"
+        value: "Zephyr Timbre (EP)"

@@ -3,7 +3,7 @@ items:
     extra: |-
       Pop band.
 
-      ## Biography
+      ## Biography (Brispop)
 
       > Weezal are a Brisbane guitar pop band featuring some old faces and some young tunes.
       >
@@ -17,6 +17,12 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20090916221901id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=265)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=HaXfCxq4hiw"
+        extra: "No Mercy - from the EP 'plunge'"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=IOW1iZREX5A"
+        extra: "Weezal Song"
       - key: "Category"
         value: "Band"
       - key: "Genre"

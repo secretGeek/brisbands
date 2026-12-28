@@ -1,6 +1,15 @@
 items:
   - name: "Sakkuth"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=9n2y7Inwv7g"
+        extra: "Metal For The Brain 9 1999-11-27"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=RwEw-OZdv6I"
+        extra: "Time And Sweet Nectar"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=IWCGELThkVQ"
+        extra: "Restless"
       - key: "Attachment"
         value: "MoisesSakkuth.jpg"
       - key: "Attachment-source-url"

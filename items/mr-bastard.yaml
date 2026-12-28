@@ -1,6 +1,12 @@
 items:
   - name: "Mr Bastard"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=JpBhVzZI3D0"
+        extra: "Mr Bastard @ 4ZZZ Market Day 1995"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=hy-X_q2Uk8U"
+        extra: "Mr Bastard live to air @ 4ZZZ Radio 1995"
       - key: "Attachment"
         value: "a2221403729_5.jpg"
       - key: "Attachment-source-url"

@@ -1,6 +1,9 @@
 items:
   - name: "Bad Ronald"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=g3zTr2SXoVY"
+        extra: "Bad Ronald @ The Treasury Hotel 1991?"
       - key: "Attachment"
         value: "a0389737600_5.jpg"
       - key: "Attachment-source-url"

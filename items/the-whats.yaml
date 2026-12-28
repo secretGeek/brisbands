@@ -1,7 +1,7 @@
 items:
   - name: "The Whats"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > From Brixton to Brisbane...
       >
@@ -27,6 +27,9 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20080820102914id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=420)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=f6k06oRXfDw"
+        extra: "OH"
       - key: "Category"
         value: "Band"
       - key: "Member"

@@ -2,6 +2,9 @@ items:
   - name: "Toy Watches"
     extra: "Punk/pop band based in Ipswich and Brisbane from 1979 to 1981, and a popular live act. Members went on to Players Please Twist."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=xR8t2PMifrE"
+        extra: "Toy Watches Too Long"
       - key: "Attachment"
         value: "a3278002633_5.jpg"
       - key: "Attachment-source-url"
@@ -51,7 +54,7 @@ items:
         extra: "24"
       - key: "Band"
         value: "Toy Watches"
-  - name: "Too Long [Single]"
+  - name: "Too Long (Single)"
     properties:
       - key: "Band"
         value: "Toy Watches"

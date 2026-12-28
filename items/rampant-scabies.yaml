@@ -1,6 +1,9 @@
 items:
   - name: "Rampant Scabies"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=0ksgyWXcxpw"
+        extra: "Rampant Scabies live to air @ 4ZZZ radio 14.3.1991"
       - key: "Category"
         value: "Band"
       - key: "Source"

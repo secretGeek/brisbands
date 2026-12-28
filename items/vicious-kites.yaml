@@ -1,6 +1,15 @@
 items:
   - name: "Vicious Kites"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=uSImQYCe7hQ"
+        extra: "Kiss"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=-KgjvsAORZw"
+        extra: "Taking Care of You"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=80qA-GV7wLA"
+        extra: "Diamond"
       - key: "Attachment"
         value: "a2286898046_5.jpg"
       - key: "Attachment-source-url"
@@ -74,7 +83,7 @@ items:
         extra: "26"
       - key: "Band"
         value: "Vicious Kites"
-  - name: "Sold [EP]"
+  - name: "Sold (EP)"
     properties:
       - key: "Band"
         value: "Vicious Kites"

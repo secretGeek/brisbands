@@ -1,6 +1,12 @@
 items:
   - name: "Invisible Empire"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=DBbjrW2OE8U"
+        extra: "Two Trains Running... Brisbane 1990's"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=3QmhHt4wzpk"
+        extra: "Invisible Empire @ Lands Office Hotel 1991"
       - key: "Category"
         value: "Band"
       - key: "Member"

@@ -1,6 +1,9 @@
 items:
   - name: "Wondrous Fair"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=6c2CIZORaoU"
+        extra: "Right Here, Right Now | 4ZZZ"
       - key: "Attachment"
         value: "mbid-d558c1de-42ea-4100-92d0-0ee49c5cc04c-30615557703.jpg"
       - key: "Attachment-source-url"

@@ -2,6 +2,9 @@ items:
   - name: "Lemmings"
     extra: "Part of the \"Bremerbeat\" group of bands from Ipswich. Not the same band as Psychotic Lemmings."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=KaZbXj2ZLyY"
+        extra: "Nigel Kimber The Lemmings story (Brisbane 1980s band)"
       - key: "Attachment"
         value: "a2828483175_5.jpg"
       - key: "Attachment-source-url"

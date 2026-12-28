@@ -21,6 +21,15 @@ items:
     properties:
       - key: "Band"
         value: "Downtime"
+  - name: "Alternative Nation (Brisbane, 1995)"
+    properties:
+      - key: "band"
+        value: "Downtime"
+        extra: "Thursday 13 April"
+  - name: "Alternative Nation (Sydney, 1995)"
+    properties:
+      - key: "band"
+        value: "Downtime"
   - name: "Big Day Out (Sydney, 1995)"
     properties:
       - key: "Band"

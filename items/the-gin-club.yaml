@@ -3,7 +3,7 @@ items:
     extra: |-
       Folk band.
 
-      ## Biography
+      ## Biography (Brispop)
 
       > Since forming in Brisbane in 2003, The Gin Club have quickly garnered a reputation as one of Australia's finest ensembles. Their sound is an eclectic mix of traditional folk, blues and country styles, featuring five distinctive song-writing voices backed by cello, accordion, piano, acoustic and electric guitar, drums, harmonica and saxophone. Their influences include The Band, Bob Dylan, [[Crowded House]], and Neil Young.
       >
@@ -207,7 +207,7 @@ items:
     properties:
       - key: "Mention"
         value: "The Gin Club"
-  - name: "Chris Pickering"
+  - name: "Chris Pickering (solo)"
     properties:
       - key: "Mention"
         value: "The Gin Club"

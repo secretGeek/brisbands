@@ -1,6 +1,15 @@
 items:
   - name: "Lavish"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=f85kK5oODvI"
+        extra: "Homosapien"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=y7pmUgX3UPo"
+        extra: "This Disease"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=P4zq4WVETO0"
+        extra: "Get It Together"
       - key: "Attachment"
         value: "a1230615187_5.jpg"
       - key: "Attachment-source-url"

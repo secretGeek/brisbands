@@ -123,6 +123,11 @@ items:
     properties:
       - key: "Band"
         value: "Budd"
+  - name: "Alternative Nation (Brisbane, 1995)"
+    properties:
+      - key: "band"
+        value: "Budd"
+        extra: "Thursday 13 April"
   - name: "Big Day Out (Gold Coast, 1994)"
     properties:
       - key: "Band"

@@ -1,7 +1,7 @@
 items:
   - name: "Drag"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > "The way I see music, I literally feel that songs are like gifts. You kind of breathe life into something that already exists but it just hasn't been found."
       >
@@ -23,6 +23,9 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20080809204331id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=71)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=SphhhFF0nqA"
+        extra: "Drag You and I"
       - key: "Category"
         value: "Band"
       - key: "Member"

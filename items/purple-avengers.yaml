@@ -1,6 +1,18 @@
 items:
   - name: "Purple Avengers"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=mv34mEqEWaA"
+        extra: "Leaves"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=qecLpqgBwBU"
+        extra: "Miranda (Purple Avengers)"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=fOFcNkvHZNY"
+        extra: "Polar Bearings"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=lDG-O6XrM3A"
+        extra: "Goldfish Bowl"
       - key: "Attachment"
         value: "a3709718994_5.jpg"
       - key: "Attachment-source-url"

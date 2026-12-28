@@ -33,7 +33,7 @@ items:
     properties:
       - key: "Band"
         value: "[more]"
-  - name: "Inside Without [EP]"
+  - name: "Inside Without (EP)"
     properties:
       - key: "Band"
         value: "[more]"

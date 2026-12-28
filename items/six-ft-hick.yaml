@@ -156,6 +156,11 @@ items:
       - key: "Band"
         value: "Six Ft Hick"
         extra: "Essential Stage, scheduled 7:00 pm"
+  - name: "Fred Noonan"
+    properties:
+      - key: "Member-of"
+        value: "Six Ft Hick"
+        extra: "drums, 1993-"
   - name: "Gentle Ben & His Sensitive Side at The Troubadour and Ric’s (flyer)"
     properties:
       - key: "Band"

@@ -41,7 +41,7 @@ items:
       - key: "Track-name"
         value: "The Sun King"
         extra: "2"
-  - name: "Sean Sennett"
+  - name: "Sean Sennett (solo)"
     properties:
       - key: "Release"
         value: "The Sun King"

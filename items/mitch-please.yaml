@@ -1,6 +1,18 @@
 items:
   - name: "Mitch, Please"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=pq-b6ctKoKI"
+        extra: "Polygon Pit, Live @ The Triffid"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=02pitNNiBUU"
+        extra: "Morris Mentum"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=leyscoyNx3U"
+        extra: "Bricks"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=W6NbwNsrz8Q"
+        extra: "All The Rage"
       - key: "Attachment"
         value: "a4017836995_5.jpg"
       - key: "Attachment-source-url"

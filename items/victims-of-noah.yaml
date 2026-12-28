@@ -1,6 +1,6 @@
 items:
   - name: "Victims of Noah"
-    extra: "Active 1991 to 1998. Their reworking of Jon English's \"Six Ribbons\" was made for a 4ZZZ competition, and their first live gig was the 1993 4ZZZ market day. After disbanding in late 1995, three of them played sporadically as Starkas, and Naomi went on to Tantrum."
+    extra: "Active 1991 to 1998. Their reworking of Jon English's \"Six Ribbons\" was made for a [[4ZZZ]] competition, and their first live gig was the 1993 [[4ZZZ Market Day|4ZZZ market day]]. After disbanding in late 1995, three of them played sporadically as Starkas, and Naomi went on to Tantrum."
     properties:
       - key: "Attachment"
         value: "a2999285512_5.jpg"
@@ -58,7 +58,7 @@ items:
     properties:
       - key: "Band"
         value: "Victims of Noah"
-  - name: "Ohh... The Humanity [EP]"
+  - name: "Ohh... The Humanity (EP)"
     properties:
       - key: "Band"
         value: "Victims Of Noah"

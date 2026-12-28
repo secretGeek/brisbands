@@ -42,7 +42,7 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/pauses-progressions-ep"
-  - name: "Pauses & Progressions [EP]"
+  - name: "Pauses & Progressions (EP)"
     properties:
       - key: "Band"
         value: "The Cool Calm Collective"

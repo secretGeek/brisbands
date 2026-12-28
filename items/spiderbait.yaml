@@ -86,6 +86,15 @@ items:
     properties:
       - key: "Band"
         value: "Spiderbait"
+  - name: "Alternative Nation (Brisbane, 1995)"
+    properties:
+      - key: "band"
+        value: "Spiderbait"
+        extra: "Listed by Concert Archives. Performance unconfirmed."
+  - name: "Alternative Nation (Melbourne, 1995)"
+    properties:
+      - key: "band"
+        value: "Spiderbait"
   - name: "Big Day Out (Adelaide, 1996)"
     properties:
       - key: "Band"

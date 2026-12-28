@@ -1,7 +1,7 @@
 items:
   - name: "Graham Hobson & the BRS"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > If you like your piano loud, your vocals loaded, your beer cold and your tv 80’s, then let me introduce Graham Hobson & the BRS! Your friendly neighbourhood axe-wielding pianoman and his band of merry minstrels hit the shelves in 2007 with their debut album Hairbrained Scheme; then hit the streets taking their live show across Queensland.
       >
@@ -39,6 +39,9 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20090917005720id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=955)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=mSa6vxFNDw8"
+        extra: "Super Cool"
       - key: "Category"
         value: "Band"
       - key: "Member"

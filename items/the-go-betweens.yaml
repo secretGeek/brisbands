@@ -268,6 +268,11 @@ items:
     properties:
       - key: "Mention"
         value: "The Go-Betweens"
+  - name: "Grant McLennan"
+    properties:
+      - key: "Member-of"
+        value: "The Go-Betweens"
+        extra: "lead vocals, guitar, harmonica (1977-1989; 2000-2006), bass (1977-1983)"
   - name: "Indie Brisbane"
     properties:
       - key: "Band"

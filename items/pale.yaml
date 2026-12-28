@@ -1,7 +1,7 @@
 items:
   - name: "Pale"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > Very few bands have managed to keep it together for as long as Pale without major label support and/or without compromising the integrity of their music. In a music world obsessing after “the new” and “the next big thing” Pale have always set about developing a sound, image and philosophy of song writing and performance that is distinctively their own. Their music while largely being melodic and accessible maintains an air of inventiveness, cutting artistic fortitude and spirit.
       >
@@ -9,7 +9,7 @@ items:
       >
       > Pale’s very first indie cassette release, Submerged, was launched at the historic inner-urban Spring Hill Baths in Brisbane where Pale made one of their first public live performances in the deep end of the empty swimming pool. The event captured the imagination of live music followers with over 300 people turning up to drink warm beer and be the first to experience the new Brisband on the block. Throughout the nineties Pale were an important part of Brisbane’s music culture. Their live performances have regularly integrated live video, super 8 and slide visuals with quadrophonic sound systems.
       >
-      > Pale has received national recognition and consistent airplay on Triple J and community radio stations throughout the country for their three CD releases. Their first CD EP Fade Buzz (Shock) brought Pale to National attention with strong airplay for the single Lemon Sparked, subsequently voted number 62 in the Triple J Hottest 100 in 1994. After solid support by Triple J for each of Pale’s subsequent releases Felicia’s Window (BBP) and Art of Mind Control (BBP) and, playing major events such as the Big Day Out and supports for national and international touring acts, the band’s activity began to slow down in 1998 after their label Biff! Bang! Pow! decided to call it a day. It also became clear that members needed time away from Pale to pursue other interests, musical projects and travel.
+      > Pale has received national recognition and consistent airplay on Triple J and community radio stations throughout the country for their three CD releases. Their first CD EP Fade Buzz (Shock) brought Pale to National attention with strong airplay for the single Lemon Sparked, subsequently voted number 62 in the Triple J Hottest 100 in 1994. After solid support by Triple J for each of Pale’s subsequent releases Felicia’s Window (BBP) and Art of Mind Control (BBP) and, playing major events such as the [[Big Day Out]] and supports for national and international touring acts, the band’s activity began to slow down in 1998 after their label Biff! Bang! Pow! decided to call it a day. It also became clear that members needed time away from Pale to pursue other interests, musical projects and travel.
       >
       > After an extended break and another twelve months recording and mixing Travelling Indoors, Pale are well and truly ready for a return to the live arena to promote the new album. While there is plenty of new material in the wings for a follow up release, the band are just happy to be playing live again with an album launch at The Healer on the 8th September (supports - Ides of Space and Lazy Ocean Glitters) and plans for other capital cities later in the year.
 
@@ -89,7 +89,7 @@ items:
       - key: "Band"
         value: "Pale"
         extra: "Sunday 29 October"
-  - name: "Art Of Mind Control [EP]"
+  - name: "Art Of Mind Control (EP)"
     properties:
       - key: "Band"
         value: "Pale"
@@ -98,7 +98,7 @@ items:
       - key: "Band"
         value: "Pale"
         extra: "Listed by Wikipedia for this city. Performance unconfirmed."
-  - name: "Felicia's Window [EP]"
+  - name: "Felicia's Window (EP)"
     properties:
       - key: "Band"
         value: "Pale"

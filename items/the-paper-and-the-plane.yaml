@@ -1,6 +1,9 @@
 items:
   - name: "The Paper and the Plane"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=0peZNQVvnKc"
+        extra: "All That I Had"
       - key: "Category"
         value: "Band"
       - key: "Based-in"

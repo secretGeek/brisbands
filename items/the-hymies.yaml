@@ -1,6 +1,9 @@
 items:
   - name: "The Hymies"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=5GInL1X2QFw"
+        extra: "Kipper Melting Man by The Hymies (unofficial video)"
       - key: "Category"
         value: "Band"
       - key: "Source"

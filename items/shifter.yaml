@@ -1,13 +1,13 @@
 items:
   - name: "Shifter"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > Now, let's see...where to start...Oh YEAH!
       >
       > Two Australian school friends achieve their life long dream of forming a band that screams hell-fire Aussie rock circa '77 and resonates with the harmonies of West Coast Sunshine-Pop all over raw 'n' rowdy, Rock n' Roll. They enter the Queensland Unearthed Competition sponsored by Australia's biggest radio station Triple J and beat over 1,500 bands to win the number one spot. American icons Blondie hand pick the band to open for 'em when they tour Australia and they're off on an amazing tour!
       >
-      > Soon thereafter, they get asked to play THE biggest music festival in Australia, Big Day Out and their single Butter is added into rotation at commercial radio.
+      > Soon thereafter, they get asked to play THE biggest music festival in Australia, [[Big Day Out]] and their single Butter is added into rotation at commercial radio.
       >
       > This, of course, leads to Shifter being discovered by Boo Management - one of the most successful management companies in the USA. Naturally, the Aussie government supports the band, helps fly them to the US to tour from Los Angeles to New York and back again, and of course stopping on the way to take in SXSW where they blew away an unsuspecting music industry.
       >
@@ -17,6 +17,9 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20080820145644id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=94)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=Pzs7bfCyX6o"
+        extra: "Butter Music Video"
       - key: "Category"
         value: "Band"
       - key: "Member"
@@ -109,7 +112,7 @@ items:
       - key: "Band"
         value: "Shifter"
         extra: "Local Stage, scheduled 2:00 pm"
-  - name: "Chris Brady"
+  - name: "Chris Brady (solo)"
     properties:
       - key: "Mention"
         value: "Shifter"

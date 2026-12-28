@@ -1,7 +1,13 @@
 items:
   - name: "The Parameters"
-    extra: "Formed by Tony Kneipp to record \"Pig City\" before the 1983 Queensland election. The members never played together: each part was overdubbed at 4ZZZ's studios at the University of Queensland. The song was first played live at a concert in 2007."
+    extra: "Formed by Tony Kneipp to record \"Pig City\" before the 1983 Queensland election. The members never played together: each part was overdubbed at [[4ZZZ]]'s studios at the University of Queensland. The song was first played live at a concert in 2007."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=JUJpDWLbFpc"
+        extra: "Pig City"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=Ehx4CZSsojI"
+        extra: "Pig City - 80s Super8 clip"
       - key: "Attachment"
         value: "a0001603571_5.jpg"
       - key: "Attachment-source-url"
@@ -78,7 +84,7 @@ items:
       - key: "Chart-Band"
         value: "The Parameters"
         extra: "83"
-  - name: "Pig City [Single]"
+  - name: "Pig City (Single)"
     properties:
       - key: "Band"
         value: "The Parameters"

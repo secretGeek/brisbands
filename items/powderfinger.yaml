@@ -1,7 +1,7 @@
 items:
   - name: "Powderfinger"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > Odyssey Number Five is Powderfinger's fourth studio album. If you didn't already know that, if you've sadly not yet sampled any of the extraordinary music created by these five gentlemen hailing from Brisbane, Australia, we humbly suggest you stop whatever you're doing and immediately introduce yourself to the magic of Powderfinger.
       >
@@ -202,11 +202,24 @@ items:
     properties:
       - key: "Mention"
         value: "Powderfinger"
+  - name: "Alternative Nation (Brisbane, 1995)"
+    properties:
+      - key: "band"
+        value: "Powderfinger"
+        extra: "Friday 14 April"
+  - name: "Alternative Nation (Melbourne, 1995)"
+    properties:
+      - key: "band"
+        value: "Powderfinger"
+  - name: "Alternative Nation (Sydney, 1995)"
+    properties:
+      - key: "band"
+        value: "Powderfinger"
   - name: "Bands and Brisbane Music Culture recollection 20"
     properties:
       - key: "Mention"
         value: "Powderfinger"
-  - name: "Bernard Fanning"
+  - name: "Bernard Fanning (solo)"
     properties:
       - key: "Mention"
         value: "Powderfinger"
@@ -427,7 +440,7 @@ items:
     properties:
       - key: "Mention"
         value: "Powderfinger"
-  - name: "Guy Webster"
+  - name: "Guy Webster (solo)"
     properties:
       - key: "Mention"
         value: "Powderfinger"
@@ -435,7 +448,7 @@ items:
     properties:
       - key: "Band"
         value: "Powderfinger"
-  - name: "John Harley Weston"
+  - name: "John Harley Weston (solo)"
     properties:
       - key: "Mention"
         value: "Powderfinger"

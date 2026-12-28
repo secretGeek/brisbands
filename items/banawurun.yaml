@@ -3,7 +3,7 @@ items:
     extra: |-
       Country band.
 
-      ## Biography
+      ## Biography (Brispop)
 
       > In the new world of Banawurun exists a vast spectrum of roots, rock, soul and country music where the bombast meets the beautiful and hard hitting lyrics meet stories of Indigenous Australia. Soul is the teacher, rock’n’roll is the preacher and the lesson is loud and clear.
       >
@@ -33,6 +33,9 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20090919033158id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=686)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=k8EQ71bWW2E"
+        extra: "Banawurun 2010-04-05 Brutal at Byron Bay Bluesfest"
       - key: "Category"
         value: "Band"
       - key: "Genre"

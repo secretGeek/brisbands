@@ -1,7 +1,7 @@
 items:
   - name: "George"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > It may have taken george six years to release their first album, but when they did they made history. Polyserena rocketed to the number one position on the national ARIA charts in its first week, becoming only the 10th Australian band to do so with a debut album. Within 10 days Polyserena had been certified Gold (35,000 copies) and was still selling strongly. A month later, the album had gone platinum (70,000 copies).
       >
@@ -170,7 +170,7 @@ items:
     properties:
       - key: "Mention"
         value: "George"
-  - name: "Brianna Carpenter"
+  - name: "Brianna Carpenter (solo)"
     properties:
       - key: "Mention"
         value: "George"
@@ -232,7 +232,7 @@ items:
     properties:
       - key: "Mention"
         value: "George"
-  - name: "Sean Sennett"
+  - name: "Sean Sennett (solo)"
     properties:
       - key: "Mention"
         value: "George"

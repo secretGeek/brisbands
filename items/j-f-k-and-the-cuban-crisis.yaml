@@ -2,6 +2,12 @@ items:
   - name: "J.F.K. and the Cuban Crisis"
     extra: "Formed in Brisbane in 1980 and later moved to Sydney. Active until 1984."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=Kzn6EIX6Vog"
+        extra: "JFK and the Cuban Crisis : Office Boy Meets Office Girl"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=9Bn12hJ-1tw"
+        extra: "The Texan Thing - JFK and the Cuban Crisis (1983)"
       - key: "Category"
         value: "Band"
       - key: "Based-in"

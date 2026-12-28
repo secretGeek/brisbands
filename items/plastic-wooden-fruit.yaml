@@ -1,7 +1,7 @@
 items:
   - name: "Plastic Wooden Fruit"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > PWF was formed in early '98 by Brett Evans (Sax) and Jeff van Dyck (Keys). In '99 they met James Vincent (Turntables) and the current sound of PWF was formed. PWF won the Triple J Unearthed contest in Brisbane, Australia in 1999 with their song 2 Bloody Sense.
       >
@@ -23,6 +23,9 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20071020124557id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=148)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=jS1b_BVzDIo"
+        extra: "PWF - Come On (Milk the Cow)"
       - key: "Category"
         value: "Band"
       - key: "Member"

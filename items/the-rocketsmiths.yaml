@@ -1,7 +1,7 @@
 items:
   - name: "The Rocketsmiths"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > Think of Paul Kelly playing a love song with Supergrass, Johnny Cash howling at the moon with The Cat Empire and Paul Simon getting drunk with Frenzal Rhomb and you’ve got The Rocketsmiths… five young men with an infectious live show, snappy suits and cheeky grins.
       >
@@ -23,6 +23,21 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20090919025626id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=748)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=Dbqd8d9XahE"
+        extra: "Man With A Gun"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=pBkfUqzGnn4"
+        extra: "A Shot at the Seat"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=e4F2Fq_QUIU"
+        extra: "Underground"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=OB5-Dv0j9M0"
+        extra: "Doctor [Hi Def]"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=-_iWbJtWzfk"
+        extra: "The Boy Who Cried Misery"
       - key: "Category"
         value: "Band"
       - key: "Member"

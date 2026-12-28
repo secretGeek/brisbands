@@ -2,6 +2,12 @@ items:
   - name: "Dogmachine"
     extra: "Industrial band formed in early 1993 as a two-piece."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=DW4sm_X7nGM"
+        extra: "Fetish music video"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=Clbzz8Nnuzo"
+        extra: "Dogmachine Headwound"
       - key: "Attachment"
         value: "a3495509083_5.jpg"
       - key: "Attachment-source-url"
@@ -71,7 +77,7 @@ items:
     properties:
       - key: "Band"
         value: "Dogmachine"
-  - name: "Dogmachine [EP]"
+  - name: "Dogmachine (EP)"
     properties:
       - key: "Band"
         value: "Dogmachine"

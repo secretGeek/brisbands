@@ -1,6 +1,9 @@
 items:
   - name: "Indigohusk"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=mG0wnTroImE"
+        extra: "Indigo Husk - Waste of a Year"
       - key: "Category"
         value: "Band"
       - key: "Source"

@@ -3,13 +3,13 @@ items:
     extra: |-
       Electronica band.
 
-      ## Biography
+      ## Biography (Brispop)
 
       > DIZZYGOTHECA’s bittersweet textured electronica mixes Heidi’s haunting vocals with Anthony’s artistic beats as if they were the fey children of Kate Bush and Aphex Twin. For three years they have built their reputation on intuitive lyrics, evocative sounds and striking live shows.
       >
       > Their live shows are renowned for often startling costuming, creative visual collaborations, enigmatic stage presence and high energy; innovative music lovers are switching on to DIZZYGOTHECA’s unique, textured, beautiful sound, and intelligent and thoughtful lyrics. Their songs explore their own shimmery vision of the world’s dark and light shades, ranging from soft, cinematic soundscapes to pop tinged, glitchy dance beats. They sing of love, truth, madness, hope, nature and machinery, in our complex world. They use hardware not laptops.
       >
-      > In 2008 they received local acclaim with a Q Song award nomination for their track ‘Little Beat’, which also reached 18 in local radio 4ZzZ's Hot 100. They have shared the stage with electronica luminaries such as The Bird, Severed Heads, The Hunz, My Ninja Lover, [[Ponyloaf]], Snog, MZO, [[The Rational Academy]] and Lawrence English to name just a few, along with playing at innovative festivals like Vibewire, Straight out of Brisbane, Next Level, Pride and 4ZzZ Market Day.
+      > In 2008 they received local acclaim with a Q Song award nomination for their track ‘Little Beat’, which also reached 18 in local radio [[4ZZZ Hot 100|4ZzZ's Hot 100]]. They have shared the stage with electronica luminaries such as The Bird, Severed Heads, The Hunz, My Ninja Lover, [[Ponyloaf]], Snog, MZO, [[The Rational Academy]] and Lawrence English to name just a few, along with playing at innovative festivals like Vibewire, Straight out of Brisbane, Next Level, Pride and [[4ZZZ Market Day|4ZzZ Market Day]].
       >
       > DIZZYGOTHECA's name was inspired by a local drought tolerant plant called a dizygotheca elegantissima.
       >
@@ -35,6 +35,12 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20090414100401id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=752)
     properties:
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Source"
+        value: "Triple J Unearthed"
+      - key: "Source-url"
+        value: "https://www.abc.net.au/triplejunearthed/artist/dizzygotheca"
       - key: "Category"
         value: "Band"
       - key: "Genre"
@@ -107,6 +113,10 @@ items:
       - key: "Chart-Band"
         value: "Dizzygotheca"
         extra: "92"
+  - name: "A Little Closer To The Truth"
+    properties:
+      - key: "Band"
+        value: "Dizzygotheca"
   - name: "BNE - The Definitive Archive (Compilation)"
     properties:
       - key: "Track-band"
@@ -116,6 +126,10 @@ items:
         value: "Dizzygotheca"
         extra: "206"
   - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
+    properties:
+      - key: "Band"
+        value: "Dizzygotheca"
+  - name: "Holding Pattern"
     properties:
       - key: "Band"
         value: "Dizzygotheca"

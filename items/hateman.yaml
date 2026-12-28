@@ -1,6 +1,12 @@
 items:
   - name: "Hateman"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=9eSo5C4axX4"
+        extra: "Hateman Patricide"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=8BAuE2slP8Y"
+        extra: "Crack"
       - key: "Attachment"
         value: "hateman-artwork.jpg"
         extra: "Release artwork for Triple Forte"

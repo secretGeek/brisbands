@@ -1,6 +1,9 @@
 items:
   - name: "Kooii"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=WkzJZikfd7g"
+        extra: "Kooii Concert Northey Street City Farm Brisbane Samoko performance part 1"
       - key: "Attachment"
         value: "mbid-75e2b948-9d87-4a6c-b8b6-74058adedf7b-20806921715.jpg"
       - key: "Attachment-source-url"

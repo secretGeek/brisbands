@@ -1,6 +1,15 @@
 items:
   - name: "Doch"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=eSQv-LHDgvk"
+        extra: "The Doch Gypsy Orchestra pt1"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=Qgbg-ojXYbw"
+        extra: "Doch Gypsy Orchestra - Kibori"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=0lGCsHGCNiw"
+        extra: "doch gypsy orchestra dvd promo 2006"
       - key: "Attachment"
         value: "doch-artwork.jpg"
         extra: "Release artwork for Chasing Grasshoppers"

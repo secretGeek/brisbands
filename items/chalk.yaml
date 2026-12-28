@@ -36,6 +36,11 @@ items:
     properties:
       - key: "Band"
         value: "Chalk"
+  - name: "Alternative Nation (Brisbane, 1995)"
+    properties:
+      - key: "band"
+        value: "Chalk"
+        extra: "Listed by Last.fm and Concert Archives. Day unverified."
   - name: "Burlesque (Chalk EP)"
     properties:
       - key: "Band"

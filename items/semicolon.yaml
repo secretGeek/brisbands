@@ -3,7 +3,7 @@ items:
     extra: |-
       Rock band together since 2000.
 
-      ## Biography
+      ## Biography (Brispop)
 
       > Hailing from Brisbane, Australia, semicolon are an original four piece rock outfit that have a lot more to offer than just punctuation.
       >
@@ -11,7 +11,7 @@ items:
       >
       > It's the members diverse range of influences that contribute to semicolon's unique sound, and has allowed semicolon to play alongside bands of different genres including Even, [[The Tremors]], [[Genshen]], Genevieve Maynard (Stella One Eleven), The Spazzys, [[The Daybridges]], [[Intercooler]], [[The Daisycutters]], [[Shifter]], [[Turnpike]], Dollarbar, Japan's Baraka and New Zealand's MightyScoop.
       >
-      > In May 2003, semicolon released their debut EP 'teach yourself to think', which received solid airplay across the nation on various radio stations including Nova, Triple M, 4ZZZ, RRR and even found a place on Mojo in America. The video film clip of the single from the EP received rotation on Rage, MTV and Channel [V]. The success of the EP saw semicolon hit the road on their first tour through QLD and Northern NSW. Later in the year, their Brisbane and Melbourne tour proved that semicolon are one of the most highly regarded independent rock bands around.
+      > In May 2003, semicolon released their debut EP 'teach yourself to think', which received solid airplay across the nation on various radio stations including Nova, Triple M, [[4ZZZ]], RRR and even found a place on Mojo in America. The video film clip of the single from the EP received rotation on Rage, MTV and Channel [V]. The success of the EP saw semicolon hit the road on their first tour through QLD and Northern NSW. Later in the year, their Brisbane and Melbourne tour proved that semicolon are one of the most highly regarded independent rock bands around.
       >
       > They are on the eve of releasing the new EP Heartsucker with yet another tour to Sydney and Melbourne, but this time also venturing to Cairns and Townsville later on in the year. Look out for the EP’s first single The Penisth Song, and the follow-up Be Here Now in Late September (see “gigs” link for Heartsucker tour dates, or visit the official semicolon website www.semicolon.info).
       >
@@ -89,11 +89,11 @@ items:
         value: "Shifter"
       - key: "Mention"
         value: "Turnpike"
-  - name: "Heartsucker [EP]"
+  - name: "Heartsucker (EP)"
     properties:
       - key: "Band"
         value: "Semicolon"
-  - name: "Teach Yourself To Think [EP]"
+  - name: "Teach Yourself To Think (EP)"
     properties:
       - key: "Band"
         value: "Semicolon"

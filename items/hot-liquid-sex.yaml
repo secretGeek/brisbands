@@ -1,7 +1,7 @@
 items:
   - name: "Hot Liquid Sex"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > Somewhere deep in the heart of a bouncy castle in south-east Queensland, there lived a twisted, mad scientist. Obsessed with the ancient art of alchemy, he studied all his waking hours and thrived upon the thrill of transforming one substance into another. After various failed experiments with evanescence and sublimation, one day, his dark arts succeeded, his dream was realized, and he perfected the forbidden practice of distilling, condensing and gently heating the most precious of all things - SEX - into HOT LIQUID form. The rest, as they say, is history
       >
@@ -27,6 +27,9 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20080817152911id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=866)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=cT8ZYp8mrCk"
+        extra: "You Ain't Mine"
       - key: "Category"
         value: "Band"
       - key: "Member"

@@ -1,7 +1,7 @@
 items:
   - name: "Brad McCaw"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > Catchy, Passionate and full of Feeling are just a few words I would use to describe Bradley McCaw and his music.
       >
@@ -23,6 +23,9 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20080810121514id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=840)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=aTryo4ODw0I"
+        extra: "Bradley McCaw & Paulini - Someone Like You"
       - key: "Category"
         value: "Band"
       - key: "Member"

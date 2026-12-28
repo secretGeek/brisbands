@@ -46,7 +46,7 @@ items:
       - key: "Track-band"
         value: "21 Dub Street"
         extra: "3"
-  - name: "21 Dub Street [EP]"
+  - name: "21 Dub Street (EP)"
     properties:
       - key: "Band"
         value: "21 Dub Street"

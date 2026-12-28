@@ -3,7 +3,7 @@ items:
     extra: |-
       Punk band.
 
-      ## Biography
+      ## Biography (Brispop)
 
       > Star Sludge is a 4 piece pop punk something.
       >
@@ -25,6 +25,18 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20080731033843id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=741)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=0NHLw1I1U0w"
+        extra: "Levity"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=TkWn9Tx1KQ0"
+        extra: "Crossing the Boredom Line"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=tE4tuq6bP4o"
+        extra: "Slide by Star Sludge @ Step Inn, Brisbane 2009"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=5PiOogc-azc"
+        extra: "Love Should Be This Loud"
       - key: "Band"
         value: "Star Sludge"
       - key: "Category"

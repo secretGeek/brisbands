@@ -1,6 +1,12 @@
 items:
   - name: "Metabass 'N' Breath"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=WrmZ4Qgx4cE"
+        extra: "5. Metabass 'N Breath - Perfection"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=zrFGL3sqKYQ"
+        extra: "Perfection - Metabass 'N' Breath - Perfection 12\" 1999"
       - key: "Category"
         value: "Band"
       - key: "Member"

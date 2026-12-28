@@ -1,6 +1,6 @@
 items:
   - name: "4ZZZ Market Day (21 October 2006)"
-    extra: "4ZZZ Market Day, Brisbane"
+    extra: "[[4ZZZ Market Day]], Brisbane"
     properties:
       - key: "Attachment"
         value: "4zzz-2006-10-21-poster.jpg"

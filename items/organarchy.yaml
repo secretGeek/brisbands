@@ -1,6 +1,9 @@
 items:
   - name: "Organarchy"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=fXj8zkfvTBE"
+        extra: "Organarchy Sound Systems - Filthy Jabilucre"
       - key: "Category"
         value: "Band"
       - key: "Member"

@@ -1,6 +1,12 @@
 items:
   - name: "Dreaded Rear Admiral"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=U_9HjlY0a_Y"
+        extra: "THE DREADED REAR ADMIRAL - SUPER NEW!"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=CR3TJlGRbUg"
+        extra: "THE DREADED REAR ADMIRAL - CANT SHAKE THIS"
       - key: "Category"
         value: "Band"
       - key: "Source"

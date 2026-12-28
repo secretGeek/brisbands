@@ -137,3 +137,8 @@ items:
     properties:
       - key: "Band"
         value: "The Screaming Tribesmen"
+  - name: "Ron Peno"
+    properties:
+      - key: "Contributor-to"
+        value: "The Screaming Tribesmen"
+        extra: "vocals (1981)"

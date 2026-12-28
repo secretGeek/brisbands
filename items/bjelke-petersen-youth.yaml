@@ -2,6 +2,9 @@ items:
   - name: "Bjelke-Petersen Youth"
     extra: "Hardcore punk band active from 2000 to 2002. The members are credited by first name only."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=HIPTUBiiPY8"
+        extra: "Self Titled EP [2002]"
       - key: "Attachment"
         value: "a2935446070_5.jpg"
       - key: "Attachment-source-url"
@@ -38,7 +41,7 @@ items:
         value: "https://thebmg.bandcamp.com/album/bjelke-petersen-youth-ep"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/bjelke-petersen-youth-headless-horsemen-split"
-  - name: "Bjelke-Petersen Youth [EP]"
+  - name: "Bjelke-Petersen Youth (EP)"
     properties:
       - key: "Band"
         value: "Bjelke-Petersen Youth"

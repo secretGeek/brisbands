@@ -56,6 +56,11 @@ items:
     properties:
       - key: "Band"
         value: "Fur"
+  - name: "Alternative Nation (Brisbane, 1995)"
+    properties:
+      - key: "band"
+        value: "Fur"
+        extra: "Thursday 13 April"
   - name: "Big Day Out (Adelaide, 1995)"
     properties:
       - key: "Band"
@@ -113,7 +118,7 @@ items:
     properties:
       - key: "Band"
         value: "Fur"
-  - name: "Jimmy Rogers [Single]"
+  - name: "Jimmy Rogers (Single)"
     properties:
       - key: "Band"
         value: "Fur"

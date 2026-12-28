@@ -2,6 +2,9 @@ items:
   - name: "Fat"
     extra: "Started in Melbourne in 1989 and moved to Brisbane soon after."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=XYAMY-sQnm8"
+        extra: "FAT tape @ The Treasury Hotel 1990's"
       - key: "Attachment"
         value: "mbid-9ab8ddac-427e-411a-8b34-19868a49416e-44561718486.jpg"
       - key: "Attachment-source-url"

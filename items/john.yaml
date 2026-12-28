@@ -33,7 +33,7 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-great-christian-death-snow-ep"
-  - name: "The Great Christian Death Snow [EP]"
+  - name: "The Great Christian Death Snow (EP)"
     properties:
       - key: "Band"
         value: "John"

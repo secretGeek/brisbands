@@ -141,7 +141,7 @@ items:
       - key: "Band"
         value: "Iron On"
         extra: "Local Stage, scheduled 5:00 pm"
-  - name: "Chris Pickering"
+  - name: "Chris Pickering (solo)"
     properties:
       - key: "Mention"
         value: "Iron On"

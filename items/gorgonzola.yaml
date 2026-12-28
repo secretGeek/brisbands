@@ -51,7 +51,7 @@ items:
       - key: "Track-band"
         value: "Gorgonzola"
         extra: "8"
-  - name: "Veronica [Single]"
+  - name: "Veronica (Single)"
     properties:
       - key: "Band"
         value: "Gorgonzola"

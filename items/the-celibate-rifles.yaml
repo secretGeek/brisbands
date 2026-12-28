@@ -86,3 +86,8 @@ items:
       - key: "Band"
         value: "The Celibate Rifles"
         extra: "Stage 4, scheduled 9:30 pm"
+  - name: "Damien Lovelock"
+    properties:
+      - key: "Member-of"
+        value: "The Celibate Rifles"
+        extra: "lead vocals, 1980-2019"

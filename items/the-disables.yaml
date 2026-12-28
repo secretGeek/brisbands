@@ -1,6 +1,9 @@
 items:
   - name: "The Disables"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=XpdT6fsZloM"
+        extra: "ASIO"
       - key: "Category"
         value: "Band"
   - name: "4ZZZ Hot 100"

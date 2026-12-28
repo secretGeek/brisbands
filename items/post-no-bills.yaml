@@ -40,6 +40,15 @@ items:
       >
       > *People, page 11*
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=SO-6ZafYQEU"
+        extra: "Winter Moving In clip"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=fNFqOuqEl-I"
+        extra: "Post No Bills Winter Moving In"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=_25xenrwllg"
+        extra: "Post No Bills at The Outpost 1980's"
       - key: "Category"
         value: "Band"
       - key: "Based-in"

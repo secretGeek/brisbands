@@ -1,6 +1,12 @@
 items:
   - name: "Happyland"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=K3-ge-HwQL4"
+        extra: "Don't You Know Who I Am?"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=N_CbfY445Yg"
+        extra: "Don't You Know Who I Am?/Hello! (Live on Recovery)"
       - key: "Category"
         value: "Band"
       - key: "Origin"

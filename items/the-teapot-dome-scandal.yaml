@@ -3,7 +3,7 @@ items:
     extra: |-
       Indie band from Brisbane.
 
-      ## Biography
+      ## Biography (Brispop)
 
       > We are a band from Brisbane, Australia, descendants of convicts, and we'll steal your purse, your Nanna and her cat in the blink of an eye if you're not paying attention. We formed in April 1999, and have been playing indie alternative type music since then. There's five of us : Natalie on bass; Marjorie on samples and keyboards; Phil on guitar; Todd on drums and Chris sings a bit. We've got our fourth and first full length CD which was released in August, entitled You Ruined my Revolution. And we like small rocks.
 
@@ -47,15 +47,15 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923083629id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=320"
         extra: "Archived 2009-09-23"
-  - name: "Elevator Music [EP]"
+  - name: "Elevator Music (EP)"
     properties:
       - key: "Band"
         value: "The Teapot Dome Scandal"
-  - name: "Happy Little Criminal [Single]"
+  - name: "Happy Little Criminal (Single)"
     properties:
       - key: "Band"
         value: "The Teapot Dome Scandal"
-  - name: "The Teapot Dome Scandal [EP]"
+  - name: "The Teapot Dome Scandal (EP)"
     properties:
       - key: "Band"
         value: "The Teapot Dome Scandal"

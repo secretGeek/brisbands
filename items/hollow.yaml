@@ -58,11 +58,11 @@ items:
     properties:
       - key: "Band"
         value: "Hollow"
-  - name: "AA [Single]"
+  - name: "AA (Single)"
     properties:
       - key: "Band"
         value: "Hollow"
-  - name: "Exhibit B [EP]"
+  - name: "Exhibit B (EP)"
     properties:
       - key: "Band"
         value: "Hollow"

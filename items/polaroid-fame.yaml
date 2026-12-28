@@ -3,7 +3,7 @@ items:
     extra: |-
       Indie band.
 
-      ## Biography
+      ## Biography (Brispop)
 
       > A recent with [[Pete Murray]] in Melbourne’s The Age newspaper featured a pic of ‘what’s on [[Pete Murray]]’s ipod’. First on the list, just above Credence Clearwater Revival, was a band called The Frankie Band (now Polaroid Fame) – with the words “Young exciting indie band from the Byron Bay area (of NSW)”.
       >
@@ -23,6 +23,9 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20081025141737id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=602)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=kzZvReba6aY"
+        extra: "Bowie's New Jacket Music Video"
       - key: "Category"
         value: "Band"
       - key: "Genre"

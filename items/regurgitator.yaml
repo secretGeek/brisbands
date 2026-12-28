@@ -233,6 +233,19 @@ items:
     properties:
       - key: "Band"
         value: "Regurgitator"
+  - name: "Alternative Nation (Brisbane, 1995)"
+    properties:
+      - key: "band"
+        value: "Regurgitator"
+        extra: "Friday 14 April"
+  - name: "Alternative Nation (Melbourne, 1995)"
+    properties:
+      - key: "band"
+        value: "Regurgitator"
+  - name: "Alternative Nation (Sydney, 1995)"
+    properties:
+      - key: "band"
+        value: "Regurgitator"
   - name: "Bands and Brisbane Music Culture recollection 20"
     properties:
       - key: "Mention"

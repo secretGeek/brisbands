@@ -1,6 +1,15 @@
 items:
   - name: "Full Flower Moon Band"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=t4NIZidHGuM"
+        extra: "Live At Princess Theatre ~ FULL SHOW ~"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=vR-EQfInvag"
+        extra: "Live at Bearded Lady - 2019"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=DSvEooWrO84"
+        extra: "Desert TV: FULL FLOWER MOON BAND & NICE BISCUIT (Mo's Birthday Edition)"
       - key: "Attachment"
         value: "a1417130324_5.jpg"
       - key: "Attachment-source-url"

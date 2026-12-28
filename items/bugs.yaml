@@ -51,3 +51,8 @@ items:
       - key: "Chart-Band"
         value: "Bugs"
         extra: "90"
+  - name: "Jordan Brunoli"
+    properties:
+      - key: "Member-of"
+        value: "Bugs"
+        extra: "bass"

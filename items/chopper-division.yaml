@@ -1,6 +1,9 @@
 items:
   - name: "Chopper Division"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=dr5Xz9GL_HI"
+        extra: "Chopper Division 1992"
       - key: "Category"
         value: "Band"
       - key: "Source"

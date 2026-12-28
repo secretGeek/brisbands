@@ -30,7 +30,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/15650700-Crush76-Mrs-John-Henry"
-  - name: "Sean Sennett"
+  - name: "Sean Sennett (solo)"
     properties:
       - key: "Release"
         value: "Mrs John Henry"

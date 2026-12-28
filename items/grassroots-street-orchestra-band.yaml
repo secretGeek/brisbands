@@ -2,6 +2,9 @@ items:
   - name: "Grassroots Street Orchestra (band)"
     extra: "Began as a jam band filling a set at a small folk festival in the Gold Coast hinterland in early 2005, blending Australian hip-hop with blues, roots, folk-rock and reggae. Split in 2010, leaving an album recorded but never mastered or released."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=hGVvyPBtUag"
+        extra: "City Life (live)"
       - key: "Attachment"
         value: "a3680904812_5.jpg"
       - key: "Attachment-source-url"
@@ -41,7 +44,7 @@ items:
         value: "https://thebmg.bandcamp.com/album/grassroots-street-orchestra"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/live-at-roots-rap-reggae-festival-ep"
-  - name: "Constellations / Fourth World War [Single]"
+  - name: "Constellations / Fourth World War (Single)"
     properties:
       - key: "Band"
         value: "Grassroots Street Orchestra (band)"
@@ -49,7 +52,7 @@ items:
     properties:
       - key: "Band"
         value: "Grassroots Street Orchestra (band)"
-  - name: "Live at Roots, Rap, Reggae Festival [EP]"
+  - name: "Live at Roots, Rap, Reggae Festival (EP)"
     properties:
       - key: "Band"
         value: "Grassroots Street Orchestra (band)"

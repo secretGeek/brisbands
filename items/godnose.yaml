@@ -1,6 +1,9 @@
 items:
   - name: "Godnose"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=rSs4vSLjZNc"
+        extra: "Godnose @ The Melbourne Hotel 1997"
       - key: "Attachment"
         value: "godnose-photo.jpg"
       - key: "Attachment-source-url"
@@ -69,7 +72,7 @@ items:
     properties:
       - key: "Band"
         value: "Godnose"
-  - name: "Hold The Meat!? [EP]"
+  - name: "Hold The Meat!? (EP)"
     properties:
       - key: "Band"
         value: "Godnose"

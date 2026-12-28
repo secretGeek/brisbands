@@ -1,6 +1,12 @@
 items:
   - name: "4 Horse Town"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=kDUHtlMBh_M"
+        extra: "Four Horse Town - Barnyard Disco"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=n2De6NlcvV8"
+        extra: "Four Horse Town \"A Horse By Any Other Name...\" 1999 Album"
       - key: "Attachment"
         value: "4-horse-town-artwork.jpg"
         extra: "Release artwork for A Horse By Any Other Name"

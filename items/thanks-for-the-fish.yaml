@@ -1,6 +1,6 @@
 items:
   - name: "Thanks For The Fish"
-    extra: "Four-piece formed in 1984 and named after the Douglas Adams book. Got significant airplay on 4ZZZ. Moved to Melbourne, and disbanded in 1989."
+    extra: "Four-piece formed in 1984 and named after the Douglas Adams book. Got significant airplay on [[4ZZZ]]. Moved to Melbourne, and disbanded in 1989."
     properties:
       - key: "Attachment"
         value: "a1434183709_5.jpg"
@@ -52,7 +52,7 @@ items:
     properties:
       - key: "Band"
         value: "Thanks For The Fish"
-  - name: "Is It Strange / J'ai Toujours Faim [Single]"
+  - name: "Is It Strange / J'ai Toujours Faim (Single)"
     properties:
       - key: "Band"
         value: "Thanks For The Fish"

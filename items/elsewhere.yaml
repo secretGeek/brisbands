@@ -1,7 +1,7 @@
 items:
   - name: "Elsewhere"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > This band broke up in January 2004
       >
@@ -13,6 +13,9 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20080820102451id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=124)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=Z7OtaAQz_Yg"
+        extra: "Elsewhere & Kate Miller-Heidke - Nothing Will Be Missed"
       - key: "Category"
         value: "Band"
       - key: "Member"

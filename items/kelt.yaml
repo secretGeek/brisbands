@@ -1,7 +1,7 @@
 items:
   - name: "Kelt"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > Having left the warmth and security of his own bedroom, Kelt is now sharing his tunes with the rest of the world. Though applauded for his vocal melodies, it's the quality of his lyrics that leave you with no doubt you are listening to something very real.
       >
@@ -61,7 +61,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090921090455id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=91"
         extra: "Archived 2009-09-21"
-  - name: "Scott Spark"
+  - name: "Scott Spark (solo)"
     properties:
       - key: "Mention"
         value: "Kelt"

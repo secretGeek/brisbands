@@ -30,7 +30,7 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/miss-transit-ep"
-  - name: "Miss Transit [EP]"
+  - name: "Miss Transit (EP)"
     properties:
       - key: "Band"
         value: "Fulcrum"

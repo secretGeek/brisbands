@@ -78,3 +78,8 @@ items:
       - key: "Band"
         value: "Shonen Knife"
         extra: "Stage 4, scheduled 7:00 pm"
+  - name: "Mana Nishiura"
+    properties:
+      - key: "Contributor-to"
+        value: "Shonen Knife"
+        extra: "drums, touring, 2001-2005"

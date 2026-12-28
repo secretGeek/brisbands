@@ -2,6 +2,9 @@ items:
   - name: "Splat Acrobat"
     extra: "Formed in early 1990 in a shared house in Annerley, and part of the Spark Collective of Brisbane alternative bands. Released the EP Scaleen (1991), the cassette Cracknell Road (1992) and the compilation Galore (1993). Split in mid-1993, played a final gig in 1994, and reunited for a show at The Zoo in April 2016."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=RxblTX0hdfU"
+        extra: "More Bees (1992)"
       - key: "Attachment"
         value: "a3129149431_5.jpg"
       - key: "Attachment-source-url"

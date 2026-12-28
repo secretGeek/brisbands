@@ -2,6 +2,12 @@ items:
   - name: "Gravelrash"
     extra: "Four-piece female punk band, active in the early to mid 1990s. Formerly The Fuzzbabes."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=7RXVbpOLPSo"
+        extra: "Gravelrash in 1992"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=swr2CCSFPcA"
+        extra: "Dork ....1990's"
       - key: "Category"
         value: "Band"
       - key: "Member"

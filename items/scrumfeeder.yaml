@@ -1,6 +1,12 @@
 items:
   - name: "Scrumfeeder"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=LKTsgJCuo5M"
+        extra: "Scrumfeeder @ Babble On Nightclub 11.1.1997"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=wXIEDaAm_qQ"
+        extra: "Disrupt Youth, Escape from Toytown, Scrumfeeder @ Disarmament Week gig 1997"
       - key: "Attachment"
         value: "scrumfeeder-photo.jpg"
       - key: "Attachment-source-url"

@@ -180,6 +180,20 @@ items:
     properties:
       - key: "Band"
         value: "Custard"
+  - name: "Alternative Nation (Brisbane, 1995)"
+    properties:
+      - key: "band"
+        value: "Custard"
+        extra: "Thursday 13 April"
+  - name: "Alternative Nation (Melbourne, 1995)"
+    properties:
+      - key: "band"
+        value: "Custard"
+  - name: "Alternative Nation (Sydney, 1995)"
+    properties:
+      - key: "band"
+        value: "Custard"
+        extra: "Listed by Concert Archives. Performance unconfirmed."
   - name: "Arbuckle"
     properties:
       - key: "Mention"

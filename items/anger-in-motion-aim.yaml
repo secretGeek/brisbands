@@ -1,6 +1,12 @@
 items:
   - name: "Anger in Motion (AIM)"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=yV-uy31nlgM"
+        extra: "Anger in Motion at The Treasury Hotel 1990's"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=QA8b_AsjMTU"
+        extra: "Anger in Motion live to air @ 4ZZZ Radio 12.9.1991"
       - key: "Category"
         value: "Band"
       - key: "Source"

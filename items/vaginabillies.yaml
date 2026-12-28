@@ -1,6 +1,9 @@
 items:
   - name: "Vaginabillies"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=QLJaGHR5GKI"
+        extra: "The Vaginabillies- Hot monkeywoman"
       - key: "Category"
         value: "Band"
       - key: "Source"

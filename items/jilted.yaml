@@ -1,7 +1,7 @@
 items:
   - name: "Jilted"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > This band broke up in June 2003
       >
@@ -15,7 +15,7 @@ items:
       >
       > In addition to making a name for themselves in the local scene, Jilted have been making people take notice overseas. Their music was seriously considered by the producers of Dawson's Creek for their new series last year. Also, Jilted were the new artist of the month on a music website called Melomania (http://melomania.netcabins.com) in October 2000.
       >
-      > Jilted released an independent three song self-titled EP, which went to No.7 on the RockingHorse records top 15 singles chart, with songs from the EP receiving airplay on 4zzz 102.1fm.
+      > Jilted released an independent three song self-titled EP, which went to No.7 on the RockingHorse records top 15 singles chart, with songs from the EP receiving airplay on [[4ZZZ|4zzz]] 102.1fm.
 
       [Biography from Brispop](https://web.archive.org/web/20090919024914id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=92)
     properties:
@@ -68,7 +68,7 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090919024914id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=92"
         extra: "Archived 2009-09-19"
-  - name: "Chris Brady"
+  - name: "Chris Brady (solo)"
     properties:
       - key: "Mention"
         value: "Jilted"

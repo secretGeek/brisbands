@@ -3,7 +3,7 @@ items:
     extra: |-
       Indie band together since 2000.
 
-      ## Biography
+      ## Biography (Brispop)
 
       > As one of JJJ’s Exposed Artists in 2001, Genshen have established themselves as an exciting new act on the Australian indie music scene. Having formed in 2000 from a common love for UK indie music, Genshen quickly proved themselves in the live arena by achieving the status of finalist in the Queensland Rock Awards later that year.
       >
@@ -25,7 +25,7 @@ items:
       >
       > Full reviews available on Genshen’s website www.genshen.net.
       >
-      > Key Achievements: > Selected as “exposed artist” on the JJJ Super Request show in 2001; > Repeated JJJ airplay of debut single Love is on the Radio; > Repeated RAGE airplay of video clip for debut single Love is on the Radio (click here to view); > Polled at Number 2 in the Top 5 for Brisbane radio station 4ZZZFM in April 2001; > Ripcurl purchased rights to use a GENSHEN song on a surf video soundtrack for sale worldwide (click here to view clip); > Received excellent reviews of debut single and gigs by Time Off, Tsunami, Semper and Courier Mail; > Repeated airplay on numerous community radio stations along east coast; > Finalist
+      > Key Achievements: > Selected as “exposed artist” on the JJJ Super Request show in 2001; > Repeated JJJ airplay of debut single Love is on the Radio; > Repeated RAGE airplay of video clip for debut single Love is on the Radio (click here to view); > Polled at Number 2 in the Top 5 for Brisbane radio station [[4ZZZ|4ZZZFM]] in April 2001; > Ripcurl purchased rights to use a GENSHEN song on a surf video soundtrack for sale worldwide (click here to view clip); > Received excellent reviews of debut single and gigs by Time Off, Tsunami, Semper and Courier Mail; > Repeated airplay on numerous community radio stations along east coast; > Finalist
 
       [Biography from Brispop](https://web.archive.org/web/20080820003316id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=93)
     properties:
@@ -149,7 +149,7 @@ items:
     properties:
       - key: "Mention"
         value: "Genshen"
-  - name: "Scott Spark"
+  - name: "Scott Spark (solo)"
     properties:
       - key: "Mention"
         value: "Genshen"

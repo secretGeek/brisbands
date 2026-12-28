@@ -3,7 +3,7 @@ items:
     extra: |-
       Hip-hop band.
 
-      ## Biography
+      ## Biography (Brispop)
 
       > Dubdoubt's sunshine sounds blossomed after a humble beginning as a bedroom hip-hop collective.
       >
@@ -113,7 +113,7 @@ items:
     properties:
       - key: "Band"
         value: "Dubdoubt"
-  - name: "Too Many Days [EP]"
+  - name: "Too Many Days (EP)"
     properties:
       - key: "Band"
         value: "Dubdoubt"

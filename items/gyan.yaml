@@ -2,6 +2,9 @@ items:
   - name: "Gyan"
     extra: "The solo act of Gyan Evans, with her touring band of 1989 and 1990, The Dearly Beloved."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=TmU1n2qyMQc"
+        extra: "Wait"
       - key: "Category"
         value: "Band"
       - key: "Based-in"

@@ -1,7 +1,7 @@
 items:
   - name: "Emma Dean"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > Emma Dean’s voice is as sultry as it is beautiful and her music has been described variously as quirky, original, inventive, jazzy, soulful, honest, and dynamic.
       >
@@ -85,11 +85,11 @@ items:
     properties:
       - key: "Band"
         value: "Emma Dean"
-  - name: "Emma Heeney"
+  - name: "Emma Heeney (solo)"
     properties:
       - key: "Mention"
         value: "Emma Dean"
-  - name: "Jacob Diefenbach"
+  - name: "Jacob Diefenbach (solo)"
     properties:
       - key: "Mention"
         value: "Emma Dean"

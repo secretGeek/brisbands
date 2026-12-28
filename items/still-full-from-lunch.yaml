@@ -1,6 +1,9 @@
 items:
   - name: "Still Full From Lunch"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=DooRraBMYNw"
+        extra: "Termites"
       - key: "Member"
         value: "Jess Archibald"
         extra: "lead vocals. Source: https://www.cageriot.com/post/the-aus-list-1-with-brisbane-based-7-piece-still-full-from-lunch"

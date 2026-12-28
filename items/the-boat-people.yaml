@@ -1,7 +1,7 @@
 items:
   - name: "The Boat People"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > Ears. You can put them to the ground. They can prick up.
       >
@@ -9,7 +9,7 @@ items:
       >
       > Formed in highschool, the Boat People have since developed a solid repertoire and strong live following releasing four CDs to date, The Boat People EP (2001), Squeaky Clean EP (2002), Three Pieces For Small Ensemble EP (2003) and Tell Someone Who Cares (2004), as well as touring the east coast 12 times in the last four years.
       >
-      > Appearances at the Big Day Out, Woodford Folk Festival, live to air on Triple J and supports with many of Australia’s most talented artists such as george, [[Pete Murray]], Missy Higgins, Little Birdy, The Whitlams, David Bridie, Motorace and Dallas Crane, have galvanised the band’s full potential and has taken them to new levels.
+      > Appearances at the [[Big Day Out]], Woodford Folk Festival, live to air on Triple J and supports with many of Australia’s most talented artists such as george, [[Pete Murray]], Missy Higgins, Little Birdy, The Whitlams, David Bridie, Motorace and Dallas Crane, have galvanised the band’s full potential and has taken them to new levels.
       >
       > But 2005 was the year that everyone (even the clean-eared) found out who The Boat People are. For the band, it could not have been bigger, including supports with The Shins, Dogs Die in Hot Cars, Idlewild and David Byrne and the recording and release of their debut album, yesyesyesyesyes.
       >
@@ -183,11 +183,11 @@ items:
     properties:
       - key: "Mention"
         value: "The Boat People"
-  - name: "Chris Brady"
+  - name: "Chris Brady (solo)"
     properties:
       - key: "Mention"
         value: "The Boat People"
-  - name: "Chris Pickering"
+  - name: "Chris Pickering (solo)"
     properties:
       - key: "Mention"
         value: "The Boat People"

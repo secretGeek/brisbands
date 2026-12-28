@@ -1,6 +1,12 @@
 items:
   - name: "Zooerastia"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=qjJfAakOe4c"
+        extra: "Zooerastia in King George Square 1994"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=CkjqcRmxsJs"
+        extra: "Zooerastia @ The Zoo 3.6.1994"
       - key: "Category"
         value: "Band"
       - key: "Based-in"

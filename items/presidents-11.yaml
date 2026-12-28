@@ -1,6 +1,6 @@
 items:
   - name: "Presidents 11"
-    extra: "Also written Presidents Eleven. Formed in Corinda in 1980 as a garage punk band and played until New Year's Eve 1986. \"Summer Vacation\" was the first song by a local band to reach number 1 in the 4ZZZ Hot 100, in 1984."
+    extra: "Also written Presidents Eleven. Formed in Corinda in 1980 as a garage punk band and played until New Year's Eve 1986. \"Summer Vacation\" was the first song by a local band to reach number 1 in the [[4ZZZ Hot 100 1984|4ZZZ Hot 100, in 1984]]."
     properties:
       - key: "Attachment"
         value: "a3208841752_5.jpg"
@@ -56,7 +56,7 @@ items:
     properties:
       - key: "Band"
         value: "Presidents 11"
-  - name: "Hold On [EP]"
+  - name: "Hold On (EP)"
     properties:
       - key: "Band"
         value: "Presidents 11"
@@ -73,7 +73,7 @@ items:
         extra: "13"
       - key: "Band"
         value: "Presidents 11"
-  - name: "Summer Vacation [Single]"
+  - name: "Summer Vacation (Single)"
     properties:
       - key: "Band"
         value: "Presidents 11"

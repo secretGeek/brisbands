@@ -2,6 +2,9 @@ items:
   - name: "Feebles Junky"
     extra: "Active 1993 to 1997. Also written Feeble's Junky."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=86WkRxjK3uA"
+        extra: "Innocence"
       - key: "Category"
         value: "Band"
       - key: "Based-in"

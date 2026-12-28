@@ -2,6 +2,12 @@ items:
   - name: "The Girlies"
     extra: "Active from 1986 to 1990, and popular in Brisbane's pubs and clubs. \"Tight Pants\" appeared on the 1989 compilation Hard To Beat (Twenty-One Stooges Killers)."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=oDUtEnlWMws"
+        extra: "FEELIN'S GONE - (live TV clip 1986)-[Brisbane, Australia]"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=e6nRNdXaQSc"
+        extra: "GALLEON - (live TV clip 1987/88)-[Brisbane, Australia]"
       - key: "Attachment"
         value: "a3575794616_5.jpg"
       - key: "Attachment-source-url"
@@ -49,15 +55,15 @@ items:
         value: "https://thebmg.bandcamp.com/album/common-thing-ep"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/felon-single"
-  - name: "Common Thing [EP]"
+  - name: "Common Thing (EP)"
     properties:
       - key: "Band"
         value: "The Girlies"
-  - name: "Felon [Single]"
+  - name: "Felon (Single)"
     properties:
       - key: "Band"
         value: "The Girlies"
-  - name: "Pussycat / Feelings Gone [Single]"
+  - name: "Pussycat / Feelings Gone (Single)"
     properties:
       - key: "Band"
         value: "The Girlies"

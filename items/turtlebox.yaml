@@ -42,7 +42,7 @@ items:
       - key: "Band"
         value: "Turtlebox"
         extra: "Listed by Wikipedia for this city. Performance unconfirmed."
-  - name: "Good Night Good Bye [EP]"
+  - name: "Good Night Good Bye (EP)"
     properties:
       - key: "Band"
         value: "Turtlebox"
@@ -55,11 +55,11 @@ items:
     properties:
       - key: "Mention"
         value: "Turtlebox"
-  - name: "Shameless Pop Songs [EP]"
+  - name: "Shameless Pop Songs (EP)"
     properties:
       - key: "Band"
         value: "Turtlebox"
-  - name: "UFO Jesus Returns [EP]"
+  - name: "UFO Jesus Returns (EP)"
     properties:
       - key: "Band"
         value: "Turtlebox"

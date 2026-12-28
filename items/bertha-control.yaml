@@ -1,6 +1,9 @@
 items:
   - name: "Bertha Control"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=N4UR-tj1WbY"
+        extra: "The Rock n Roll Cooking Show (Part 1)"
       - key: "Member"
         value: "Patty Bom"
         extra: "drums, rhymes. Source: https://www.abc.net.au/triplejunearthed/artist/bertha-control"

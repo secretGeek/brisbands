@@ -1,5 +1,5 @@
 items:
-  - name: "Felicia's Window [EP]"
+  - name: "Felicia's Window (EP)"
     extra: "BMG catalogue credit: [[Pale]]"
     properties:
       - key: "Attachment"
@@ -62,3 +62,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Pale"
+  - name: "Pale"
+    properties:
+      - key: "Release"
+        value: "Felicia's Window (EP)"

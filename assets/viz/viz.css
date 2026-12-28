@@ -1183,7 +1183,7 @@ button.swatch-button { background: none; border: none; padding: 0; cursor: point
   color: var(--fg);
   text-shadow: 0 0 0.35em var(--bg), 0 0 0.9em var(--bg), 0 0 1.6em var(--bg);
 }
-.item-cover[data-cover-shape="wide"] { max-height: 20rem; }
+.item-cover[data-cover-shape="wide"] { max-height: 20rem; cursor: zoom-in; }
 @media (prefers-reduced-motion: no-preference) {
   .item-cover-image { animation: cover-fade 0.25s ease-out; }
   @keyframes cover-fade { from { opacity: 0; } to { opacity: 1; } }

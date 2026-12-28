@@ -52,7 +52,7 @@ items:
     properties:
       - key: "Band"
         value: "Von Gherkin"
-  - name: "Voices [EP]"
+  - name: "Voices (EP)"
     properties:
       - key: "Band"
         value: "Von Gherkin"

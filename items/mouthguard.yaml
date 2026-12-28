@@ -1,6 +1,9 @@
 items:
   - name: "Mouthguard"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=sdzyFN5PJIo"
+        extra: "Stalingrad"
       - key: "Attachment"
         value: "mouthguard-photo.jpg"
       - key: "Attachment-source-url"

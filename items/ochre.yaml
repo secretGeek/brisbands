@@ -1,7 +1,7 @@
 items:
   - name: "Ochre"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > Ochre are leading the charge of quality bands emerging from Brisbane and are ready to make an impact with their refreshingly original sound that combines huge slabs of massive riffage, a rhythm section laden with groove and unpredictable momentum, atmospheric keys, samples, thoughtful lyrics and emotive vocals.
       >
@@ -73,11 +73,11 @@ items:
       - key: "Band"
         value: "Ochre"
         extra: "Billed; cancelled event"
-  - name: "Awakenings [EP]"
+  - name: "Awakenings (EP)"
     properties:
       - key: "Band"
         value: "Ochre"
-  - name: "Horizon [EP]"
+  - name: "Horizon (EP)"
     properties:
       - key: "Band"
         value: "Ochre"

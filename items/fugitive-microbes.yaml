@@ -39,7 +39,7 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/mad-dave-single"
-  - name: "Mad Dave [Single]"
+  - name: "Mad Dave (Single)"
     properties:
       - key: "Band"
         value: "Fugitive Microbes"

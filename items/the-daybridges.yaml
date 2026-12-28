@@ -3,7 +3,7 @@ items:
     extra: |-
       Rock band.
 
-      ## Biography
+      ## Biography (Brispop)
 
       > The latest band to have the music industry buzzing hail from a small town on the northern outskirts of Brisbane. If you haven't heard of The Daybridges (or the dbs, as the kids call them) then you've definately been living under a rock.
       >
@@ -94,7 +94,7 @@ items:
         extra: "Archived 2009-09-17"
       - key: "Mention"
         value: "You Am I"
-  - name: "Christy Kilpatrick"
+  - name: "Christy Kilpatrick (solo)"
     properties:
       - key: "Mention"
         value: "The Daybridges"

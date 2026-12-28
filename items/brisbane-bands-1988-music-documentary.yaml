@@ -55,3 +55,8 @@ items:
         value: "Robert Forster"
       - key: "Category"
         value: "Documentary"
+  - name: "Grant McLennan"
+    properties:
+      - key: "Documentary"
+        value: "Brisbane Bands (1988 music documentary)"
+        extra: "https://www.youtube.com/watch?v=kAr-dxqHa2s"

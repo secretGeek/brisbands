@@ -1,7 +1,7 @@
 items:
   - name: "Cameron Elliott"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > The key to Cameron Elliott's originality lies in his somewhat unusual childhood. Having lived in England, America, Japan and Malaysia all before the age of 10, it is no surprise that the subject matter of Cameron's poetic lyrics is often observational and reflective. The constant pressure to adjust to his changing surroundings and the social nuances of these foreign countries forced him into the practice of constantly studying himself and others and maintaining an open mind.
       >
@@ -61,7 +61,7 @@ items:
         value: "Halfday"
       - key: "Mention"
         value: "Galleons Lap"
-  - name: "Suzanne Conroy"
+  - name: "Suzanne Conroy (solo)"
     properties:
       - key: "Mention"
         value: "Cameron Elliott"

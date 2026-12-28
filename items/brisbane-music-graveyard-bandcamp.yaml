@@ -17,7 +17,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "...So It Begins [EP]"
+  - name: "...So It Begins (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -29,7 +29,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "#1 [EP]"
+  - name: "#1 (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -41,7 +41,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "21 Dub Street [EP]"
+  - name: "21 Dub Street (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -57,7 +57,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "7th Cycle [EP]"
+  - name: "7th Cycle (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -65,7 +65,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "AA [Single]"
+  - name: "AA (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -101,7 +101,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Art Of Mind Control [EP]"
+  - name: "Art Of Mind Control (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -109,7 +109,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Awakenings [EP]"
+  - name: "Awakenings (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -117,11 +117,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Barrels Of Abyss [EP]"
+  - name: "Barrels Of Abyss (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Base To Rudie [EP]"
+  - name: "Base To Rudie (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -129,7 +129,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Beginnings [EP]"
+  - name: "Beginnings (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -137,11 +137,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Better Believe [EP]"
+  - name: "Better Believe (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Better Music Through Mathematics [EP]"
+  - name: "Better Music Through Mathematics (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -161,7 +161,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Bjelke-Petersen Youth [EP]"
+  - name: "Bjelke-Petersen Youth (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -181,11 +181,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Blue Horizon [EP]"
+  - name: "Blue Horizon (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Brainiac [EP]"
+  - name: "Brainiac (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -213,7 +213,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Brunswick Street 3.31am [Single]"
+  - name: "Brunswick Street 3.31am (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -225,7 +225,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Chance And Uncertainty [EP]"
+  - name: "Chance And Uncertainty (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -233,11 +233,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Chunky Doh / Anna [Single]"
+  - name: "Chunky Doh / Anna (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Cichlids [EP]"
+  - name: "Cichlids (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -257,19 +257,19 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Common Thing [EP]"
+  - name: "Common Thing (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Conception Of Deceit [EP]"
+  - name: "Conception Of Deceit (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Constellations / Fourth World War [Single]"
+  - name: "Constellations / Fourth World War (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Cool In America [EP]"
+  - name: "Cool In America (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -285,7 +285,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Cottage Cheese [EP]"
+  - name: "Cottage Cheese (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -317,11 +317,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Dogmachine [EP]"
+  - name: "Dogmachine (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Don't Go [EP]"
+  - name: "Don't Go (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -329,11 +329,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Drawing A Cat With The Aid Of Two Coins [EP]"
+  - name: "Drawing A Cat With The Aid Of Two Coins (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Drew Romance [EP]"
+  - name: "Drew Romance (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -341,7 +341,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Dynamic Dub [EP]"
+  - name: "Dynamic Dub (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -357,11 +357,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Elevator Music [EP]"
+  - name: "Elevator Music (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "End Of A Certain Tether [EP]"
+  - name: "End Of A Certain Tether (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -385,7 +385,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Exhibit B [EP]"
+  - name: "Exhibit B (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -405,11 +405,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Fairway To Seven [EP]"
+  - name: "Fairway To Seven (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Falling From A Cliff [EP]"
+  - name: "Falling From A Cliff (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -425,11 +425,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Felicia's Window [EP]"
+  - name: "Felicia's Window (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Felon [Single]"
+  - name: "Felon (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -449,7 +449,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Freud [Single]"
+  - name: "Freud (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -469,7 +469,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Good Night Good Bye [EP]"
+  - name: "Good Night Good Bye (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -489,15 +489,15 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "H*A*M*S [EP]"
+  - name: "H*A*M*S (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Happy Little Criminal [Single]"
+  - name: "Happy Little Criminal (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Harold And Maude [Single]"
+  - name: "Harold And Maude (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -505,7 +505,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Haze [EP]"
+  - name: "Haze (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -513,7 +513,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Heartsucker [EP]"
+  - name: "Heartsucker (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -521,15 +521,15 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "His 'n' Hers [EP]"
+  - name: "His 'n' Hers (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Hold On [EP]"
+  - name: "Hold On (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Hold The Meat!? [EP]"
+  - name: "Hold The Meat!? (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -537,11 +537,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Hope You'll Be There [Single]"
+  - name: "Hope You'll Be There (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Horizon [EP]"
+  - name: "Horizon (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -569,7 +569,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "I Was A Cartoon Pornstar [EP]"
+  - name: "I Was A Cartoon Pornstar (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -581,7 +581,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Inside Without [EP]"
+  - name: "Inside Without (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -589,11 +589,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Ironing Music [EP]"
+  - name: "Ironing Music (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Is It Strange / J'ai Toujours Faim [Single]"
+  - name: "Is It Strange / J'ai Toujours Faim (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -605,7 +605,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Jimmy Rogers [Single]"
+  - name: "Jimmy Rogers (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -641,7 +641,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Kindling [EP]"
+  - name: "Kindling (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -661,7 +661,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Listen Listen [Single]"
+  - name: "Listen Listen (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -669,7 +669,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Live at Roots, Rap, Reggae Festival [EP]"
+  - name: "Live at Roots, Rap, Reggae Festival (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -685,11 +685,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Live Remixes [EP]"
+  - name: "Live Remixes (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Love Songs For Robots [EP]"
+  - name: "Love Songs For Robots (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -697,7 +697,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Mad Dave [Single]"
+  - name: "Mad Dave (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -729,11 +729,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Melniks Are Uncool! [EP]"
+  - name: "Melniks Are Uncool! (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Melodophobia [EP]"
+  - name: "Melodophobia (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -741,11 +741,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Melodyssey [EP]"
+  - name: "Melodyssey (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Men and Women [EP]"
+  - name: "Men and Women (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -765,11 +765,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Miss Transit [EP]"
+  - name: "Miss Transit (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Monaco Street Crime Syndicate [EP]"
+  - name: "Monaco Street Crime Syndicate (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -797,7 +797,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Northern [EP]"
+  - name: "Northern (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -805,7 +805,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Ohh... The Humanity [EP]"
+  - name: "Ohh... The Humanity (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -829,7 +829,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Pauses & Progressions [EP]"
+  - name: "Pauses & Progressions (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -837,7 +837,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Petty Hate Scene [EP]"
+  - name: "Petty Hate Scene (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -845,14 +845,14 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Piece of Dirt [EP]"
+  - name: "Piece of Dirt (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Attachment-source-site"
         value: "Brisbane Music Graveyard (bandcamp)"
         extra: "youngtree_piece_of_dirt.avif"
-  - name: "Pig City [Single]"
+  - name: "Pig City (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -864,7 +864,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Pleasurable Decay [EP]"
+  - name: "Pleasurable Decay (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -880,7 +880,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Poncho [EP]"
+  - name: "Poncho (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -904,7 +904,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Prefix [EP]"
+  - name: "Prefix (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -912,7 +912,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Pussycat / Feelings Gone [Single]"
+  - name: "Pussycat / Feelings Gone (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -936,15 +936,15 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Refugee [EP]"
+  - name: "Refugee (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Repeat [EP]"
+  - name: "Repeat (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Rockin' In The Big Smoke [EP]"
+  - name: "Rockin' In The Big Smoke (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -956,7 +956,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Ruby Blue [EP]"
+  - name: "Ruby Blue (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -972,7 +972,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "See-saw [EP]"
+  - name: "See-saw (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -988,7 +988,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Shameless Pop Songs [EP]"
+  - name: "Shameless Pop Songs (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1020,19 +1020,19 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Solar Playground [EP]"
+  - name: "Solar Playground (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Sold [EP]"
+  - name: "Sold (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Sometimes I Feel / Circles [Single]"
+  - name: "Sometimes I Feel / Circles (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Spare Parts For Broken Hearts [EP]"
+  - name: "Spare Parts For Broken Hearts (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1040,7 +1040,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Spirit Level [EP]"
+  - name: "Spirit Level (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1052,7 +1052,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Stacked It On The Dancefloor [EP]"
+  - name: "Stacked It On The Dancefloor (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1060,7 +1060,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Stare Inside My Mind [EP]"
+  - name: "Stare Inside My Mind (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1068,15 +1068,15 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Subconscious Paths [EP]"
+  - name: "Subconscious Paths (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Submarine [EP]"
+  - name: "Submarine (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Summer Vacation [Single]"
+  - name: "Summer Vacation (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1104,7 +1104,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Teach Yourself To Think [EP]"
+  - name: "Teach Yourself To Think (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1132,7 +1132,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "The Catacomb Suits [EP]"
+  - name: "The Catacomb Suits (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1144,7 +1144,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "The Daze Of Epileptic Elegance [EP]"
+  - name: "The Daze Of Epileptic Elegance (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1156,7 +1156,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "The F.I.T.H. Syndrome [EP]"
+  - name: "The F.I.T.H. Syndrome (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1172,11 +1172,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "The Grand Royale [EP]"
+  - name: "The Grand Royale (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "The Great Christian Death Snow [EP]"
+  - name: "The Great Christian Death Snow (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1184,7 +1184,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "The House On Soul Hill [Single]"
+  - name: "The House On Soul Hill (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1192,7 +1192,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "The Lowdown / Scrimmage [Single]"
+  - name: "The Lowdown / Scrimmage (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1268,7 +1268,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "The Teapot Dome Scandal [EP]"
+  - name: "The Teapot Dome Scandal (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1284,11 +1284,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "The Vatican Method [EP]"
+  - name: "The Vatican Method (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Things [EP]"
+  - name: "Things (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1316,11 +1316,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Too Long [Single]"
+  - name: "Too Long (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Too Many Days [EP]"
+  - name: "Too Many Days (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1344,7 +1344,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Truth Serum [EP]"
+  - name: "Truth Serum (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1352,11 +1352,11 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Tweedle-E-Dee [Single]"
+  - name: "Tweedle-E-Dee (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "UFO Jesus Returns [EP]"
+  - name: "UFO Jesus Returns (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1368,15 +1368,15 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Veronica [Single]"
+  - name: "Veronica (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Very Cunningham [EP]"
+  - name: "Very Cunningham (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Vibe [EP]"
+  - name: "Vibe (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1392,7 +1392,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Voices [EP]"
+  - name: "Voices (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1408,7 +1408,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Volven [EP]"
+  - name: "Volven (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1428,7 +1428,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Who? [EP]"
+  - name: "Who? (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1444,7 +1444,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Wrestle, Wrestle [Single]"
+  - name: "Wrestle, Wrestle (Single)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1460,7 +1460,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Yuri [EP]"
+  - name: "Yuri (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
@@ -1468,7 +1468,7 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Zephyr Timbre [EP]"
+  - name: "Zephyr Timbre (EP)"
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"

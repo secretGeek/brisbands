@@ -2,6 +2,12 @@ items:
   - name: "Melodyssey"
     extra: "Alternative rock band formed in 2000. Their debut album, Distance & Regret, came out in 2003."
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=-x2MtjaP7Dw"
+        extra: "Distance and Regret (The Arena, Brisbane, November 2008)"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=RvMh7royEcw"
+        extra: "Selftitled (Full Album)"
       - key: "Attachment"
         value: "a0734611110_5.jpg"
       - key: "Attachment-source-url"
@@ -30,7 +36,7 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/melodyssey-ep"
-  - name: "Melodyssey [EP]"
+  - name: "Melodyssey (EP)"
     properties:
       - key: "Band"
         value: "Melodyssey"

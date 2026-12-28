@@ -3,7 +3,7 @@ items:
     extra: |-
       Rock band.
 
-      ## Biography
+      ## Biography (Brispop)
 
       > “Dramatic, sexy, blistering, handclap rock.” Hotpress Magazine
       >
@@ -17,7 +17,7 @@ items:
       >
       > Over the past six years, the Brisbane quartet has independently released three EPs (Brindle, Stories and Classification), and two singles (Catch/Candles and Fight You For It) through FunkFolk/MRA.
       >
-      > Each release has earned Brindle national airplay on the Triple J Network, ongoing support from community radio, and rave reviews from music press around the country. What’s more, the band has built a strong following up and down the east coast thanks to regular tours, consistent airplay and slots at major festivals including The Big Day Out and Brisbane’s Valley Fiesta.
+      > Each release has earned Brindle national airplay on the Triple J Network, ongoing support from community radio, and rave reviews from music press around the country. What’s more, the band has built a strong following up and down the east coast thanks to regular tours, consistent airplay and slots at major festivals including The [[Big Day Out]] and Brisbane’s Valley Fiesta.
       >
       > Now, after an extended break to write and record their debut album It Takes an Army, Brindle have emerged full of energy, and armed with their best material to date. It Takes an Army was produced at various studios (BlackBox, Airlock, Wavelength) by engineer on the rise, Emerson Bavinton, ([[Gorgeous]], Fagan, Gentle Ben and his Sensitive Side, [[Genshen]]).
       >
@@ -33,6 +33,9 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20080821024306id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=30)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=Y4GsqCnBGYM"
+        extra: "Undress Me Slowly"
       - key: "Category"
         value: "Band"
       - key: "Genre"
@@ -175,7 +178,7 @@ items:
     properties:
       - key: "Mention"
         value: "Brindle"
-  - name: "Scott Spark"
+  - name: "Scott Spark (solo)"
     properties:
       - key: "Mention"
         value: "Brindle"
@@ -183,7 +186,7 @@ items:
     properties:
       - key: "Mention"
         value: "Brindle"
-  - name: "Tyrone Wright"
+  - name: "Tyrone Wright (solo)"
     properties:
       - key: "Mention"
         value: "Brindle"

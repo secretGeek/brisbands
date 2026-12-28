@@ -1,6 +1,9 @@
 items:
   - name: "Cruciform"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=zPumqqDpbXU"
+        extra: "Paradox (Demo) (1995) (Full Album)"
       - key: "Category"
         value: "Band"
       - key: "Contributor"

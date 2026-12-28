@@ -1,7 +1,7 @@
 items:
   - name: "Kristy London & The Other Halves"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > If you’re reading this you’re probably wondering who Kristy London and The Other Halves are and why they think they can cut it in the music industry. You’re probably wanting answers to questions like…. what will make this band stand out form the next band and why should I even listen to their music. Yes…. maybe…whatever? Get on with it!!!!!!!
       >
@@ -23,6 +23,9 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20080820032817id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=743)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=7Qg1H7Jwti0"
+        extra: "You Said - Kristy London and The Other Halves"
       - key: "Category"
         value: "Band"
       - key: "Member"

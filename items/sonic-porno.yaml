@@ -1,7 +1,7 @@
 items:
   - name: "Sonic Porno"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > SONIC PORNO
       >
@@ -13,7 +13,7 @@ items:
       >
       > CAREER HIGHLIGHTS
       >
-      > -Opening Slot on Global Warming Tour -Headline shows at "The Zoo", "The Jubilee" and "Ric's", Fortitude Valley -Live perfomances on "Tattu TV" and "Alive in Brisbane" TV shows -Opening slot at "Wynnum Bay Wave Youth Festival" 2007 -House band "Bar Burlesque" 2006-2007 -Opening and support slots at PUNKFEST shows 2006-2007 -Support slot for The Black Market CD Launch -Opening slot for [[The Disables]] -Soundtrack on Australian Surf Movie Festival film Surf Video "Big Teahupoo" -Number #1 JJJ Unearthed Punk track in opening month of JJJ Unearthed -Number 2 album on 4ZzZ charts January 2007 -Reason Festival opening slot -Welkin Entertainment compilation release -Support slos for [[Mouthguard]], The Black Stars and Spank Sinatra
+      > -Opening Slot on Global Warming Tour -Headline shows at "The Zoo", "The Jubilee" and "Ric's", Fortitude Valley -Live perfomances on "Tattu TV" and "Alive in Brisbane" TV shows -Opening slot at "Wynnum Bay Wave Youth Festival" 2007 -House band "Bar Burlesque" 2006-2007 -Opening and support slots at PUNKFEST shows 2006-2007 -Support slot for The Black Market CD Launch -Opening slot for [[The Disables]] -Soundtrack on Australian Surf Movie Festival film Surf Video "Big Teahupoo" -Number #1 JJJ Unearthed Punk track in opening month of JJJ Unearthed -Number 2 album on [[4ZZZ|4ZzZ]] charts January 2007 -Reason Festival opening slot -Welkin Entertainment compilation release -Support slos for [[Mouthguard]], The Black Stars and Spank Sinatra
       >
       > MEDIA REVIEWS
       >
@@ -79,6 +79,21 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20090916223628id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=780)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=8y22P-slO6Q"
+        extra: "Tone Sonic (Sonic Porno) - \"Seven Days\""
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=mPKf3Ftv6vo"
+        extra: "Tone Sonic - (Sonic Porno) \"Asphyxiation Kink\""
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=nEPtnqn9ckg"
+        extra: "JDTJB Presents- Jager & Sex"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=1f4DB0uiytY"
+        extra: "Essence Festival 2011- SONIC PORNO- Charlie Sheen.wmv"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=UipywhquVjc"
+        extra: "Tone Sonic (Sonic Porno) ft Tom (Wolfpack) and Matt (Son of Set) - 'Jamaican'"
       - key: "Category"
         value: "Band"
       - key: "Member"

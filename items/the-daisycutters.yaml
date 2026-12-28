@@ -1,7 +1,7 @@
 items:
   - name: "The Daisycutters"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > The Daisycutters - a quartet responsible for some of the most 'hummable' tunes to come out of Queensland in the past decade - are pleased to present their third album Come Sweet Bullets.
       >
@@ -114,7 +114,7 @@ items:
     properties:
       - key: "Mention"
         value: "The Daisycutters"
-  - name: "Melanie George"
+  - name: "Melanie George (solo)"
     properties:
       - key: "Mention"
         value: "The Daisycutters"

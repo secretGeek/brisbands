@@ -71,11 +71,11 @@ items:
       - key: "Band"
         value: "Taxi"
         extra: "Big Top · scheduled 11:30 am"
-  - name: "Petty Hate Scene [EP]"
+  - name: "Petty Hate Scene (EP)"
     properties:
       - key: "Band"
         value: "Taxi"
-  - name: "Stacked It On The Dancefloor [EP]"
+  - name: "Stacked It On The Dancefloor (EP)"
     properties:
       - key: "Band"
         value: "Taxi"

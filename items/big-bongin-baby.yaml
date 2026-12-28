@@ -1,6 +1,9 @@
 items:
   - name: "Big Bongin' Baby"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=HTdr5xy6CV4"
+        extra: "Big Bongin Baby @ Babble On Nightclub 20.10.1994"
       - key: "Attachment"
         value: "big-bongin-baby-photo.jpg"
       - key: "Attachment-source-url"

@@ -1,7 +1,7 @@
 items:
   - name: "Punxie & The Poison Pens"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > Every now and then a band comes out of nowhere that makes people turn and look. This brand new Brisbane band is the one that has everyone talking - and they are about to land on the local live gig scene.
       >
@@ -25,6 +25,18 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20090919031917id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=865)
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=Lj41gIrJmIk"
+        extra: "Punxie & the Poison Pens 7th April 2007 live (full 17 minute set)"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=CpJsernKBU8"
+        extra: "I Think I'm A Werewolf"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=Szba79l0cZk"
+        extra: "The Lighter Song"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=hOmO_aPF_3w"
+        extra: "The Campbell Newman Song"
       - key: "Category"
         value: "Band"
       - key: "Member"

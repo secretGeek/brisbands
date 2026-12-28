@@ -1,6 +1,9 @@
 items:
   - name: "Lucy Beegle"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=SZbQqXHP4DQ"
+        extra: "Heidi the Goat Girl"
       - key: "Category"
         value: "Band"
       - key: "Source"

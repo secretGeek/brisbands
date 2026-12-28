@@ -1,7 +1,7 @@
 items:
   - name: "Palladium"
     extra: |-
-      ## Biography
+      ## Biography (Brispop)
 
       > This band broke up in October 2003
       >
@@ -141,11 +141,11 @@ items:
     properties:
       - key: "Mention"
         value: "Palladium"
-  - name: "Brant Ward"
+  - name: "Brant Ward (solo)"
     properties:
       - key: "Mention"
         value: "Palladium"
-  - name: "Chris Brady"
+  - name: "Chris Brady (solo)"
     properties:
       - key: "Mention"
         value: "Palladium"
