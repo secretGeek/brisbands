@@ -3,7 +3,7 @@ items:
     properties:
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Chris Buckridge"

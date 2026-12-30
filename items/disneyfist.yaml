@@ -3,7 +3,7 @@ items:
     properties:
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Sydney"
       - key: "Member"
         value: "Gynia Favot"

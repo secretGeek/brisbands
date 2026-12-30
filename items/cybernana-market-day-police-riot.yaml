@@ -477,9 +477,15 @@ items:
         value: "Blowhard"
       - key: "Mention"
         value: "Misery"
+      - key: "Mention"
+        value: "4ZZZ Market Day"
   - name: "4ZZZ Market Day (19 October 1996)"
     properties:
       - key: "See also"
+        value: "Cybernana Market Day Police Riot"
+  - name: "It's Raining Cops"
+    properties:
+      - key: "Topic"
         value: "Cybernana Market Day Police Riot"
   - name: "People Powered Radio: Fifty Years of Australian Community Radio Station 4ZZZ"
     properties:
@@ -488,6 +494,10 @@ items:
   - name: "Pig City: From the Saints to Savage Garden"
     properties:
       - key: "Related-event"
+        value: "Cybernana Market Day Police Riot"
+  - name: "Police Behaviour at a 4ZZZ Market Day Function: Report of an Investigation"
+    properties:
+      - key: "Topic"
         value: "Cybernana Market Day Police Riot"
   - name: "Whose riot? Collective memory of an iconic event in a local music scene"
     properties:

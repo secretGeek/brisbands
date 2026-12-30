@@ -11,7 +11,7 @@ items:
         extra: "Drop_the_Lime_press_pic.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "New York"
       - key: "Member"
         value: "Luca Venezia"

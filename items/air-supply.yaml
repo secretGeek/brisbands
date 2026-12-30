@@ -12,7 +12,7 @@ items:
         extra: "Air_Supply_2023.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Melbourne"
       - key: "Member"
         value: "Russell Hitchcock"

@@ -14,7 +14,7 @@ items:
         extra: "mbid-75e2b948-9d87-4a6c-b8b6-74058adedf7b-20806921715.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Genre"
         value: "Reggae"

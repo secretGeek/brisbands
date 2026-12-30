@@ -29,7 +29,7 @@ items:
         extra: "mbid-d8a08f0e-fe14-495e-90a3-95d0e948218d-7022999537.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Susie Patten"
@@ -95,6 +95,11 @@ items:
     properties:
       - key: "Band"
         value: "I Heart Hiroshima"
+  - name: "4ZZZ Presents Beyond The Banana Curtain"
+    properties:
+      - key: "Track-band"
+        value: "I Heart Hiroshima"
+        extra: "9"
   - name: "A Three Letter Word for Candy (I Heart Hiroshima EP)"
     properties:
       - key: "Band"

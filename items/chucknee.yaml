@@ -13,7 +13,7 @@ items:
         value: "Band"
       - key: "Source"
         value: "DF tree of Brisbane bands"
-      - key: "Based in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Phill Wilson"
@@ -52,6 +52,16 @@ items:
     properties:
       - key: "Band"
         value: "Chucknee"
+  - name: "Get Trucked"
+    properties:
+      - key: "Track-band"
+        value: "Chucknee"
+        extra: "3"
+  - name: "Gizzzmo 2"
+    properties:
+      - key: "Track-band"
+        value: "Chucknee"
+        extra: "5"
   - name: "in your car (Chucknee single)"
     properties:
       - key: "Band"

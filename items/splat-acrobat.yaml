@@ -15,7 +15,7 @@ items:
         extra: "a3129149431_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Anthony Ross"

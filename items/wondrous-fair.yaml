@@ -14,7 +14,7 @@ items:
         extra: "mbid-d558c1de-42ea-4100-92d0-0ee49c5cc04c-30615557703.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Michael Bouwman"
@@ -54,3 +54,8 @@ items:
     properties:
       - key: "Band"
         value: "Wondrous Fair"
+  - name: "State Of Emergence - A 4ZZZ Compilation"
+    properties:
+      - key: "Track-band"
+        value: "Wondrous Fair"
+        extra: "5"

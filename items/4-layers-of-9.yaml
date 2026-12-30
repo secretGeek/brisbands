@@ -5,7 +5,7 @@ items:
         value: "Band"
       - key: "Source"
         value: "DF tree of Brisbane bands"
-      - key: "Based in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Ross Manning"
@@ -18,3 +18,8 @@ items:
       - key: "Chart-Band"
         value: "4 Layers of 9"
         extra: "41"
+  - name: "Gizzzmo 2"
+    properties:
+      - key: "Track-band"
+        value: "4 Layers Of 9"
+        extra: "17"

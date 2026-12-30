@@ -11,7 +11,7 @@ items:
         extra: "a3005568878_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Mark Dadds"
@@ -35,6 +35,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/freud-single"
+  - name: "Brisbane Bands (1988 music documentary)"
+    properties:
+      - key: "Mention"
+        value: "The Sharks"
   - name: "Freud (Single)"
     properties:
       - key: "Band"

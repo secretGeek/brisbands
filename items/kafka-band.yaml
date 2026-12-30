@@ -23,7 +23,7 @@ items:
         extra: "drums (c.2008). Source: https://www.sonicbids.com/band/kafkafunk/"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Genre"
         value: "Funk"

@@ -3,7 +3,7 @@ items:
     properties:
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Sydney"
       - key: "Genre"
         value: "Noise rock"
@@ -35,3 +35,8 @@ items:
     properties:
       - key: "Band"
         value: "feedtime"
+  - name: "Cybernana Riot Day “Whose Riot? The People... Or The Police?”"
+    properties:
+      - key: "Track-band"
+        value: "feedtime"
+        extra: "4"

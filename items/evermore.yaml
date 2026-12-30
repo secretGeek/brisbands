@@ -21,7 +21,7 @@ items:
         extra: "Evermore_in_Freiburg_1010103.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Feilding"
       - key: "Genre"
         value: "Pop rock"

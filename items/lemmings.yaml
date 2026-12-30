@@ -15,7 +15,7 @@ items:
         extra: "a2828483175_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Ipswich"
       - key: "Member"
         value: "Mark Bowden"

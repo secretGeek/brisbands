@@ -11,7 +11,7 @@ items:
         extra: "a3277548761_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Sam Sturgess"

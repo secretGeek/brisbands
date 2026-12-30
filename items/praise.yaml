@@ -17,3 +17,6 @@ items:
         value: "1992"
       - key: "Topic"
         value: "Brisbane cultural history"
+      - key: "Prize Winner"
+        value: "The Australian/Vogel Literary Award"
+        extra: "1991"

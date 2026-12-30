@@ -36,5 +36,5 @@ items:
       - key: "Attachment-source"
         value: "Music is crap (website)"
         extra: "1998-05-03-melniks-chelsea-last-show-poster.jpg"
-      - key: "Mentions"
+      - key: "Mention"
         value: "Cuszine #2 (zine)"

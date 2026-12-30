@@ -126,3 +126,7 @@ items:
       - key: "Track-length"
         value: "03:58"
         extra: "12"
+  - name: "The Pineapples from the Dawn of Time"
+    properties:
+      - key: "Release"
+        value: "Shocker"

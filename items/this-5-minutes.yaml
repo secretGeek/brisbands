@@ -12,7 +12,7 @@ items:
         extra: "a0511375636_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Tony Moore"

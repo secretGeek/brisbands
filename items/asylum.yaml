@@ -12,7 +12,7 @@ items:
         extra: "a0532192680_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Gold Coast"
       - key: "Member"
         value: "Marc Welsh"

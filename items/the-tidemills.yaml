@@ -53,7 +53,7 @@ items:
         extra: "Archived 2009-09-25"
       - key: "Source"
         value: "DF tree of Brisbane bands"
-      - key: "Based in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Mention"
         value: "Canvas"

@@ -11,7 +11,7 @@ items:
         extra: "0032742743_23.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Wellington"
       - key: "Member"
         value: "Sarah Mary Chadwick"

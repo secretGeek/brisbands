@@ -29,7 +29,7 @@ items:
         value: "Livid"
   - name: "Indie Brisbane"
     properties:
-      - key: "Festival-Series"
+      - key: "Festival-series"
         value: "Livid"
   - name: "Livid (1990, Sydney)"
     properties:
@@ -121,5 +121,5 @@ items:
         value: "Livid"
   - name: "Sunday Stories: Livid Festival (Museum of Brisbane)"
     properties:
-      - key: "Festival-Series"
+      - key: "Festival-series"
         value: "Livid"

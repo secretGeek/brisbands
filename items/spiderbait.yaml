@@ -12,7 +12,7 @@ items:
         extra: "Spiderbait_2009.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Melbourne"
       - key: "Genre"
         value: "Alternative rock"
@@ -86,14 +86,19 @@ items:
     properties:
       - key: "Band"
         value: "Spiderbait"
+  - name: "4ZzZ's Hot 100"
+    properties:
+      - key: "Track-band"
+        value: "Spiderbait"
+        extra: "24"
   - name: "Alternative Nation (Brisbane, 1995)"
     properties:
-      - key: "band"
+      - key: "Band"
         value: "Spiderbait"
         extra: "Listed by Concert Archives. Performance unconfirmed."
   - name: "Alternative Nation (Melbourne, 1995)"
     properties:
-      - key: "band"
+      - key: "Band"
         value: "Spiderbait"
   - name: "Big Day Out (Adelaide, 1996)"
     properties:

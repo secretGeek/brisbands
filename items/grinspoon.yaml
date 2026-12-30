@@ -11,7 +11,7 @@ items:
         extra: "Grinspoon_Oct_2009A.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Lismore"
       - key: "Genre"
         value: "Alternative rock"

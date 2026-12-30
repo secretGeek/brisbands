@@ -17,6 +17,11 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/3450469"
+  - name: "4ZZZ Heapz Of Brisbane Punk Bands"
+    properties:
+      - key: "Track-band"
+        value: "Debaser"
+        extra: "11"
   - name: "4ZZZ Hot 100 1989"
     properties:
       - key: "Chart-Song"
@@ -36,3 +41,8 @@ items:
     properties:
       - key: "Band"
         value: "Debaser"
+  - name: "Lots Of Brisbane Punk Bands"
+    properties:
+      - key: "Track-band"
+        value: "Debaser"
+        extra: "17"

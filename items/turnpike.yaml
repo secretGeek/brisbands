@@ -115,6 +115,16 @@ items:
       - key: "Band"
         value: "Turnpike"
         extra: "Sunday 29 October"
+  - name: "4ZZZ Presents Beyond The Banana Curtain"
+    properties:
+      - key: "Track-band"
+        value: "Turnpike"
+        extra: "14"
+  - name: "4ZzZ's Hot 100"
+    properties:
+      - key: "Track-band"
+        value: "Turnpike"
+        extra: "13"
   - name: "Cherry Cherry and the Export Data"
     properties:
       - key: "Mention"

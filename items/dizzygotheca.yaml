@@ -35,7 +35,7 @@ items:
 
       [Biography from Brispop](https://web.archive.org/web/20090414100401id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=752)
     properties:
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Source"
         value: "Triple J Unearthed"

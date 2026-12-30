@@ -27,7 +27,7 @@ items:
         extra: "Tenzin_Choegyal.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Tenzin Choegyal"

@@ -12,7 +12,7 @@ items:
         extra: "a1562138564_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Shaun McGrath"

@@ -76,7 +76,7 @@ items:
         value: "https://thebmg.bandcamp.com/album/art-of-mind-control-ep"
       - key: "Source"
         value: "DF tree of Brisbane bands"
-      - key: "Based in"
+      - key: "Origin"
         value: "Brisbane"
   - name: "4ZZZ Market Day (18 February 1995)"
     properties:

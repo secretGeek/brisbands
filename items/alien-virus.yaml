@@ -1,6 +1,10 @@
 items:
   - name: "Alien Virus"
     properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Release"
+        value: "I Foreign I"
       - key: "YouTube-url"
         value: "https://www.youtube.com/watch?v=bzV1RxSu0g8"
         extra: "Alien Virus @ The Sacrificial Virgins Club (Roxy) in 1991"
@@ -27,9 +31,7 @@ items:
       - key: "Attachment-source"
         value: "Brisbane Music Graveyard (Bandcamp)"
         extra: "a2497425464_5.jpg"
-      - key: "Category"
-        value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Michael Brown"
@@ -107,6 +109,11 @@ items:
       - key: "Band"
         value: "Alien Virus"
         extra: "2.30 pm"
+  - name: "4ZzZ's Hot 100"
+    properties:
+      - key: "Track-band"
+        value: "Alien Virus"
+        extra: "17"
   - name: "I Foreign I"
     properties:
       - key: "Band"

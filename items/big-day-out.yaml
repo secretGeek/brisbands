@@ -521,30 +521,54 @@ items:
         value: "Big Day Out"
   - name: "Discrespective"
     properties:
-      - key: "Festival-Series"
+      - key: "Festival-series"
         value: "Big Day Out"
         extra: "10th anniversary compilation"
+  - name: "Intercooler"
+    properties:
+      - key: "Mention"
+        value: "Big Day Out"
   - name: "King Mungi"
     properties:
-      - key: "Festival-Series"
+      - key: "Festival-series"
         value: "Big Day Out"
         extra: "Biography mentions a 2003 performance; no city or date given"
   - name: "Mary Trembles"
     properties:
-      - key: "Festival-Series"
+      - key: "Festival-series"
         value: "Big Day Out"
         extra: "Biography mentions a 2007 performance; no city or date given"
   - name: "Peace, Love and Brown Rice: A Photographic History of the Big Day Out"
     properties:
       - key: "Festival-series"
         value: "Big Day Out"
+  - name: "Rhubarb"
+    properties:
+      - key: "Mention"
+        value: "Big Day Out"
+  - name: "Sekiden"
+    properties:
+      - key: "Mention"
+        value: "Big Day Out"
+  - name: "Shifter"
+    properties:
+      - key: "Mention"
+        value: "Big Day Out"
+  - name: "Shutterspeed"
+    properties:
+      - key: "Mention"
+        value: "Big Day Out"
   - name: "Skinpop"
     properties:
-      - key: "Festival-Series"
+      - key: "Festival-series"
         value: "Big Day Out"
         extra: "Biography mentions a 2000 performance; no city or date given"
+  - name: "The Boat People"
+    properties:
+      - key: "Mention"
+        value: "Big Day Out"
   - name: "The Butterfly Effect"
     properties:
-      - key: "Festival-Series"
+      - key: "Festival-series"
         value: "Big Day Out"
         extra: "Biography mentions a 2002 performance; no city or date given"

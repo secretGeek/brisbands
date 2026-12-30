@@ -15,7 +15,7 @@ items:
         extra: "Fred Band at Beetle Bar 15.11.15"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Fred Noonan"
@@ -53,3 +53,13 @@ items:
     properties:
       - key: "Member-of"
         value: "The Fred Band"
+  - name: "Get Trucked"
+    properties:
+      - key: "Track-band"
+        value: "The Fred Band"
+        extra: "30"
+  - name: "Lots Of Brisbane Punk Bands"
+    properties:
+      - key: "Track-band"
+        value: "The Fred Band"
+        extra: "23"

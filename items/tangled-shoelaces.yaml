@@ -27,7 +27,7 @@ items:
         extra: "a2522368188_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Stephen Mackerras"
@@ -47,6 +47,10 @@ items:
       - key: "Chart-Band"
         value: "Tangled Shoelaces"
         extra: "96"
+  - name: "Brisbane Bands (1988 music documentary)"
+    properties:
+      - key: "Mention"
+        value: "Tangled Shoelaces"
   - name: "Queensland in Quarantine"
     properties:
       - key: "Track-band"

@@ -11,7 +11,7 @@ items:
         extra: "Shihad_-_2016.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Wellington"
       - key: "Genre"
         value: "Alternative rock"

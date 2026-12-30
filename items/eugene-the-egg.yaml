@@ -12,7 +12,7 @@ items:
         extra: "a0304192239_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Eugene Shannon"

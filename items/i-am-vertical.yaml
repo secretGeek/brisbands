@@ -12,7 +12,7 @@ items:
         extra: "a3984383545_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Ray Moynihan"
@@ -50,3 +50,8 @@ items:
     properties:
       - key: "Band"
         value: "I Am Vertical"
+  - name: "State Of Emergence - A 4ZZZ Compilation"
+    properties:
+      - key: "Track-band"
+        value: "I Am Vertical"
+        extra: "14"

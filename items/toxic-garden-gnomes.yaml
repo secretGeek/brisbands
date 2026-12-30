@@ -27,7 +27,7 @@ items:
         extra: "a0389737600_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Mick Wade"

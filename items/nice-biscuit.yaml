@@ -23,7 +23,7 @@ items:
         extra: "0024050685_23.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Billie Star"

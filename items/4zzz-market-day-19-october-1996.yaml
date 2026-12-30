@@ -97,7 +97,13 @@ items:
     properties:
       - key: "Mention"
         value: "4ZZZ Market Day (19 October 1996)"
+  - name: "Police Behaviour at a 4ZZZ Market Day Function: Report of an Investigation"
+    properties:
+      - key: "Topic"
+        value: "4ZZZ Market Day (19 October 1996)"
   - name: "Whose riot? Collective memory of an iconic event in a local music scene"
     properties:
       - key: "Mention"
+        value: "4ZZZ Market Day (19 October 1996)"
+      - key: "Topic"
         value: "4ZZZ Market Day (19 October 1996)"

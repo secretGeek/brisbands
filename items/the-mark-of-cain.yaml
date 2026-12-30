@@ -11,7 +11,7 @@ items:
         extra: "Josie_Scott,_The_Mark_of_Cain,_1995.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Adelaide"
       - key: "Genre"
         value: "Alternative metal"

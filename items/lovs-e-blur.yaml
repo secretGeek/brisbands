@@ -14,7 +14,7 @@ items:
         extra: "a2522368188_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Tony Von Wieldt"
@@ -26,6 +26,11 @@ items:
         value: "Brispop"
       - key: "Source-url"
         value: "https://web.archive.org/web/20080803174729id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=845"
+  - name: "Behind The Banana Curtain 1975 - 2000"
+    properties:
+      - key: "Track-band"
+        value: "Lovs É Blur"
+        extra: "14"
   - name: "Queensland in Quarantine"
     properties:
       - key: "Track-band"

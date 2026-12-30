@@ -4,7 +4,7 @@ items:
       - key: "Category"
         value: "Band"
       - key: "Origin"
-        value: "Brisbane, Queensland, Australia"
+        value: "Brisbane"
       - key: "Years active"
         value: "1991–1998"
       - key: "Member"
@@ -31,8 +31,6 @@ items:
         value: "https://isisbrisbane.bandcamp.com"
       - key: "Source"
         value: "DF tree of Brisbane bands"
-      - key: "Based in"
-        value: "Brisbane"
       - key: "Member"
         value: "David Sills"
       - key: "Wikidata"
@@ -81,6 +79,11 @@ items:
     properties:
       - key: "Band"
         value: "Isis"
+  - name: "Behind The Banana Curtain 1975 - 2000"
+    properties:
+      - key: "Track-band"
+        value: "Isis"
+        extra: "31"
   - name: "Livid (1995)"
     properties:
       - key: "Band"

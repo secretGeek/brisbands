@@ -18,7 +18,7 @@ items:
         extra: "Stingy Cringer"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Sydney"
       - key: "Member"
         value: "James Douglas"

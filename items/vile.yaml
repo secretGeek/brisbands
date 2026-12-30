@@ -11,7 +11,7 @@ items:
         extra: "mbid-33e838f2-3bf2-45c3-9945-72aeffbd5d31-42233452763.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Source"
         value: "MusicBrainz"

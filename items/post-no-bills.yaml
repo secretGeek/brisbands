@@ -51,7 +51,7 @@ items:
         extra: "Post No Bills at The Outpost 1980's"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Ildiko Putnoki"
@@ -79,6 +79,11 @@ items:
         extra: "post_no_bills_clipping.jpg"
       - key: "Years active"
         value: "1985-1990"
+  - name: "Behind The Banana Curtain 1975 - 2000"
+    properties:
+      - key: "Track-band"
+        value: "Post No Bills"
+        extra: "18"
   - name: "Post No Bills (self-titled album)"
     properties:
       - key: "Band"
@@ -87,3 +92,8 @@ items:
     properties:
       - key: "Band"
         value: "Post No Bills"
+  - name: "State Of Emergence - A 4ZZZ Compilation"
+    properties:
+      - key: "Track-band"
+        value: "Post No Bills"
+        extra: "12"

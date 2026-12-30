@@ -1,0 +1,11 @@
+items:
+  - name: "Narrow Lands"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Release"
+        value: "Drunk In Brisbane"
+  - name: "Drunk In Brisbane"
+    properties:
+      - key: "Band"
+        value: "Narrow Lands"

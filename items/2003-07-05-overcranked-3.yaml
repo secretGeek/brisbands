@@ -14,7 +14,7 @@ items:
         value: "Overcranked 3"
       - key: "Status"
         value: "Cancelled"
-      - key: "Festival-Series"
+      - key: "Festival-series"
         value: "Overcranked"
       - key: "Band"
         value: "Giants of Science"

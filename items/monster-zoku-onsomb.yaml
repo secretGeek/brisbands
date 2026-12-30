@@ -27,7 +27,7 @@ items:
         extra: "mbid-2600f411-2410-452d-8f6d-428c1435be6d-12829850743.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Genre"
         value: "Electronic"
@@ -86,6 +86,11 @@ items:
     properties:
       - key: "Band"
         value: "Monster Zoku Onsomb!"
+  - name: "4ZZZ Presents Beyond The Banana Curtain"
+    properties:
+      - key: "Track-band"
+        value: "Monster Zoku Onsomb!"
+        extra: "19"
   - name: "Attack! (Monster Zoku Onsomb! album)"
     properties:
       - key: "Band"

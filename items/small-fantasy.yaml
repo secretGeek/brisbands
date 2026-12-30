@@ -65,3 +65,12 @@ items:
       - key: "Chart-Band"
         value: "Small Fantasy"
         extra: "5"
+  - name: "4ZzZ's Hot 100"
+    properties:
+      - key: "Track-band"
+        value: "Small Fantasy"
+        extra: "3"
+  - name: "Biro/Small Fantasy"
+    properties:
+      - key: "Release"
+        value: "Small Fantasy"

@@ -35,7 +35,7 @@ items:
         extra: "Source: https://superhotel.bandcamp.com/music"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Source"
         value: "MusicBrainz"

@@ -10,7 +10,7 @@ items:
         extra: "Million Destinations"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Genre"
         value: "Indie rock"
@@ -47,6 +47,11 @@ items:
       - key: "Band"
         value: "Pollen"
         extra: "Saturday 28 October"
+  - name: "Cybernana Riot Day “Whose Riot? The People... Or The Police?”"
+    properties:
+      - key: "Track-band"
+        value: "Pollen"
+        extra: "16"
   - name: "Livid (1998)"
     properties:
       - key: "Band"

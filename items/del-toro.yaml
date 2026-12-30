@@ -3,7 +3,7 @@ items:
     properties:
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Source"
         value: "MusicBrainz"
@@ -28,6 +28,11 @@ items:
     properties:
       - key: "Band"
         value: "Del Toro"
+  - name: "4ZZZ Presents Beyond The Banana Curtain"
+    properties:
+      - key: "Track-band"
+        value: "Del Toro"
+        extra: "23"
   - name: "Formicae (Del Toro EP)"
     properties:
       - key: "Band"

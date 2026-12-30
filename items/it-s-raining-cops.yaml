@@ -1,0 +1,17 @@
+items:
+  - name: "It's Raining Cops"
+    properties:
+      - key: "Category"
+        value: "Magazine-article"
+      - key: "Author"
+        value: "John Birmingham"
+      - key: "Publication-Date"
+        value: "March 1997"
+      - key: "Magazine"
+        value: "Rolling Stone (Australia)"
+      - key: "Issue"
+        value: "539"
+      - key: "Pages"
+        value: "38–40, 42"
+      - key: "Topic"
+        value: "Cybernana Market Day Police Riot"

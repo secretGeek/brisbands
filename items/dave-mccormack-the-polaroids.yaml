@@ -23,7 +23,7 @@ items:
         value: "https://musicbrainz.org/artist/327c4b24-b8f7-4243-bd13-fc23d3c15ca2"
       - key: "Source"
         value: "DF tree of Brisbane bands"
-      - key: "Based in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "David McCormack"

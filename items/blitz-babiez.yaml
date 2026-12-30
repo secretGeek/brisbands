@@ -18,7 +18,7 @@ items:
         extra: "feel this"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Sydney"
       - key: "Member"
         value: "Ziad Beydoun"
@@ -39,3 +39,8 @@ items:
       - key: "Band"
         value: "Blitz Babiez"
         extra: "scheduled 1:15 pm"
+  - name: "Cybernana Riot Day “Whose Riot? The People... Or The Police?”"
+    properties:
+      - key: "Track-band"
+        value: "Blitz Babiez"
+        extra: "1"

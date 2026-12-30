@@ -12,7 +12,7 @@ items:
         extra: "mbid-481ef2ec-54b0-4172-8ab9-3524212a3dca-46247344268.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Burleigh Heads"
       - key: "Genre"
         value: "Indie rock"
@@ -62,6 +62,11 @@ items:
     properties:
       - key: "Band"
         value: "Gaslight Radio"
+  - name: "4ZzZ's Hot 100"
+    properties:
+      - key: "Track-band"
+        value: "Gaslight Radio"
+        extra: "32"
   - name: "Chapter 6: The Hard-Luck Knights (Gaslight Radio EP)"
     properties:
       - key: "Band"

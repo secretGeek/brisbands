@@ -14,7 +14,7 @@ items:
         extra: "a0798740661_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Ryan Svarc"

@@ -23,3 +23,8 @@ items:
         extra: "12"
       - key: "Band"
         value: "One Big Union"
+  - name: "State Of Emergence - A 4ZZZ Compilation"
+    properties:
+      - key: "Track-band"
+        value: "One Big Union"
+        extra: "9"

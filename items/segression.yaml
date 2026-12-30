@@ -11,7 +11,7 @@ items:
         extra: "SegWiki.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Wollongong"
       - key: "Genre"
         value: "Groove metal"

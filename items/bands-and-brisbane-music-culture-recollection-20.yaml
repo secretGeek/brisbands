@@ -98,7 +98,7 @@ items:
 
       ## 4) LOCAL RADIO AM & FM:  
 
-      Bill Gates giving the Bee Gees their first spin...heard that story? True or false....who cares? Did 4BC play The Purple Hearts?...probably. Did 4IP play Chain's "Black & Blue"...yes! Does [[4ZZZ]] still play [[The Saints]] & Go-Betweens.........what do you think?!!!!
+      Bill Gates giving the Bee Gees their first spin...heard that story? True or false....who cares? Did 4BC play The Purple Hearts?...probably. Did 4IP play Chain's "Black & Blue"...yes! Does [[4ZZZ]] still play [[The Saints]] & [[The Go-Betweens|Go-Betweens]].........what do you think?!!!!
 
       Radio has always been there, sometimes a bit behind, but always there. Some of those late late night DJ's of the '60's & early '70's really did play some very hip sounds, & squeezed in local acts where possible, while the stations were always involved in promoting local shows for over 50 years. Even in 2000 radio still gets out there and supports local made good bands like [[Powderfinger]],[[Savage Garden]],[[Regurgitator]] etc (B105,FM104).
 
@@ -171,6 +171,9 @@ items:
 
       Thanks.....& turn the fucker up!!!
     properties:
+      - key: "Mention"
+        value: "Razar"
+        extra: "Steve Mee"
       - key: "Category"
         value: "Recollection"
       - key: "Source"
@@ -215,3 +218,9 @@ items:
         value: "Savage Garden"
       - key: "Mention"
         value: "Regurgitator"
+      - key: "Mention"
+        value: "4ZZZ"
+      - key: "Mention"
+        value: "Go-Betweens"
+      - key: "Mention"
+        value: "The Go-Betweens"

@@ -12,7 +12,7 @@ items:
         extra: "a1035563984_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Stacey Coleman"
@@ -55,6 +55,16 @@ items:
     properties:
       - key: "Band"
         value: "Wishing Chair"
+  - name: "Behind The Banana Curtain 1975 - 2000"
+    properties:
+      - key: "Track-band"
+        value: "Wishing Chair"
+        extra: "33"
+  - name: "Cybernana Riot Day “Whose Riot? The People... Or The Police?”"
+    properties:
+      - key: "Track-band"
+        value: "Wishing Chair"
+        extra: "10"
   - name: "Had Our Cake And Ate It Too (Wishing Chair EP)"
     properties:
       - key: "Band"

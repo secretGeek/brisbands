@@ -6,7 +6,7 @@ items:
         extra: "Disrupt Youth, Escape from Toytown, Scrumfeeder @ Disarmament Week gig 1997"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Maroochydore"
       - key: "Genre"
         value: "Hardcore punk"
@@ -18,6 +18,11 @@ items:
     properties:
       - key: "Band"
         value: "Disrupt Youth"
+  - name: "Cybernana Riot Day “Whose Riot? The People... Or The Police?”"
+    properties:
+      - key: "Track-band"
+        value: "Disrupt Youth"
+        extra: "8"
   - name: "Disrupt Youth (Disrupt Youth EP)"
     properties:
       - key: "Band"

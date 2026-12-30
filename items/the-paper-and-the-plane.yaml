@@ -6,7 +6,7 @@ items:
         extra: "All That I Had"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Remy Boccalatte"

@@ -11,7 +11,7 @@ items:
         extra: "Mudhoney_June_2007.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Seattle"
       - key: "Genre"
         value: "Grunge"

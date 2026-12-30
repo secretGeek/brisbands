@@ -23,7 +23,7 @@ items:
         extra: "a4017836995_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Genre"
         value: "Punk"

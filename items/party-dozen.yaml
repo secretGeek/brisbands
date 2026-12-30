@@ -11,7 +11,7 @@ items:
         extra: "Party_Dozen_op_het_Valkhof_Festival_2025.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Sydney"
       - key: "Genre"
         value: "Noise rock"

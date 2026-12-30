@@ -11,7 +11,7 @@ items:
         extra: "The_Fauves_at_Asian_Australian_Football_Championships.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Melbourne"
       - key: "Genre"
         value: "Rock"
@@ -56,6 +56,11 @@ items:
     properties:
       - key: "Band"
         value: "The Fauves"
+  - name: "4ZzZ's Hot 100"
+    properties:
+      - key: "Track-band"
+        value: "The Fauves"
+        extra: "34"
   - name: "Big Day Out (Melbourne, 1994)"
     properties:
       - key: "Band"
@@ -81,3 +86,8 @@ items:
       - key: "Band"
         value: "The Fauves"
         extra: "Stage 4, scheduled 5:45 pm"
+  - name: "Get Trucked"
+    properties:
+      - key: "Track-band"
+        value: "The Fauves"
+        extra: "27"

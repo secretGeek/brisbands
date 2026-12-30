@@ -21,6 +21,10 @@ items:
         value: "102.1"
       - key: "Merch-url"
         value: "https://4zzz.org.au/#merch"
+  - name: "4ZZZ Heapz Of Brisbane Punk Bands"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
   - name: "4ZZZ History: No Other Radio Like This"
     properties:
       - key: "Topic"
@@ -309,33 +313,109 @@ items:
     properties:
       - key: "Created by"
         value: "4ZZZ"
+  - name: "4ZZZ Presents Beyond The Banana Curtain"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
   - name: "4zzz recollection 2393"
     properties:
       - key: "Radio-station"
         value: "4zzz"
+  - name: "4ZzZ's Hot 100"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "4ZzZ's Hot 100 (Double CD)"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "Bands and Brisbane Music Culture recollection 20"
+    properties:
+      - key: "Mention"
+        value: "4ZZZ"
   - name: "Beerstock (2025)"
     properties:
       - key: "Mention"
+        value: "4ZZZ"
+  - name: "Behind The Banana Curtain 1975 - 2000"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "Bikini High Pool Party Massacre 3...Who Invited The Undead?"
+    properties:
+      - key: "Label"
         value: "4ZZZ"
   - name: "Brad Eastman’s 4ZZZ building mural (street photo)"
     properties:
       - key: "Venue"
         value: "4ZZZ"
+  - name: "Brisbane Bands (1988 music documentary)"
+    properties:
+      - key: "Mention"
+        value: "4ZZZ"
   - name: "Cybernana Market Day Police Riot"
     properties:
       - key: "Mention"
+        value: "4ZZZ"
+  - name: "Cybernana Riot Day “Whose Riot? The People... Or The Police?”"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "Cybernana Riot Day “Whose Riot? The People... Or The Police?” (Double CD)"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "Deviations Live"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "Drunk In Brisbane"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "Get Trucked"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "Gizmo: A 4ZZZ Electronic Compilation"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "Gizzzmo 2"
+    properties:
+      - key: "Label"
         value: "4ZZZ"
   - name: "Hard-Ons final tour at The Roxy (flyer)"
     properties:
       - key: "Promoter"
         value: "4ZZZ"
+  - name: "I Foreign I"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
   - name: "Indie Brisbane"
     properties:
       - key: "Organisation"
         value: "4ZZZ"
+  - name: "Lots Of Brisbane Punk Bands"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "Lots Of Brisbane Punk Bands (CD)"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "Misinterprotato"
+    properties:
+      - key: "Mention"
+        value: "4ZZZ"
   - name: "Not Telling in the 4ZZZ car park (gig photo)"
     properties:
       - key: "Venue"
+        value: "4ZZZ"
+  - name: "On The Quiet: Live"
+    properties:
+      - key: "Label"
         value: "4ZZZ"
   - name: "People Powered Radio: Fifty Years of Australian Community Radio Station 4ZZZ"
     properties:
@@ -343,13 +423,57 @@ items:
         value: "4ZZZ"
       - key: "Topic"
         value: "4ZZZ"
+  - name: "Pig City"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "Pig City (Single)"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
   - name: "Pig City: From the Saints to Savage Garden"
     properties:
       - key: "Topic"
         value: "4ZZZ"
+  - name: "Police Behaviour at a 4ZZZ Market Day Function: Report of an Investigation"
+    properties:
+      - key: "Topic"
+        value: "4ZZZ"
+  - name: "Portfolio"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "Queer Radio, 4ZZZ's LGBT Music Sampler 2002"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "Run It Up The Flagpole"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "Seaplane"
+    properties:
+      - key: "Mention"
+        value: "4ZZZ"
+  - name: "State Of Emergence - A 4ZZZ Compilation"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
   - name: "The Institutionalization of Community Radio as a Social Movement Organization: 4ZZZ as a Radical Case Study"
     properties:
       - key: "Topic"
+        value: "4ZZZ"
+  - name: "Torrential Brain"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "Vortex"
+    properties:
+      - key: "Label"
+        value: "4ZZZ"
+  - name: "Vortex (Release)"
+    properties:
+      - key: "Label"
         value: "4ZZZ"
   - name: "Whose riot? Collective memory of an iconic event in a local music scene"
     properties:

@@ -1,11 +1,28 @@
 items:
   - name: "The Disables"
     properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Discogs-ID"
+        value: "2542133"
+      - key: "Source-Site"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/artist/2542133"
+      - key: "Release"
+        value: "The Disables (EP)"
+      - key: "Release"
+        value: "The Lackey Country"
+      - key: "Release"
+        value: "Nuthin For No One"
       - key: "YouTube-url"
         value: "https://www.youtube.com/watch?v=XpdT6fsZloM"
         extra: "ASIO"
-      - key: "Category"
-        value: "Band"
+  - name: "4ZZZ Heapz Of Brisbane Punk Bands"
+    properties:
+      - key: "Track-band"
+        value: "The Disables"
+        extra: "10"
   - name: "4ZZZ Hot 100"
     properties:
       - key: "Poll-Winner"
@@ -44,6 +61,11 @@ items:
     properties:
       - key: "Band"
         value: "The Disables"
+  - name: "4ZZZ Presents Beyond The Banana Curtain"
+    properties:
+      - key: "Track-band"
+        value: "The Disables"
+        extra: "12"
   - name: "Livid (2002, Sydney)"
     properties:
       - key: "Band"

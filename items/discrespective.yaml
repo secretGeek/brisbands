@@ -4,7 +4,7 @@ items:
     properties:
       - key: "Category"
         value: "Release"
-      - key: "Festival-Series"
+      - key: "Festival-series"
         value: "Big Day Out"
         extra: "10th anniversary compilation"
       - key: "Year"

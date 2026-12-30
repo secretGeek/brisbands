@@ -11,7 +11,7 @@ items:
         extra: "a0829095074_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Conan Griffiths"

@@ -4,7 +4,7 @@ items:
     properties:
       - key: "Category"
         value: "Gig-photo"
-      - key: "Festival-Series"
+      - key: "Festival-series"
         value: "Livid"
       - key: "Festival"
         value: "Livid (1998)"

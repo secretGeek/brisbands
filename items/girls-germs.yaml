@@ -3,7 +3,7 @@ items:
     properties:
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Genre"
         value: "Punk"
@@ -88,6 +88,11 @@ items:
     properties:
       - key: "Band"
         value: "Girls Germs"
+  - name: "Lots Of Brisbane Punk Bands"
+    properties:
+      - key: "Track-band"
+        value: "Girls Germs"
+        extra: "21"
   - name: "No More Mr. Nice Girl (Girls Germs EP)"
     properties:
       - key: "Band"

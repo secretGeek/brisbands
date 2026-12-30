@@ -27,7 +27,7 @@ items:
         extra: "a4154330363_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Greg Atkinson"
@@ -90,6 +90,10 @@ items:
       - key: "Chart-Band"
         value: "Ups & Downs"
         extra: "68"
+  - name: "Brisbane Bands (1988 music documentary)"
+    properties:
+      - key: "Mention"
+        value: "Ups & Downs"
   - name: "Darling It's Wonderful"
     properties:
       - key: "Band"

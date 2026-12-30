@@ -15,7 +15,7 @@ items:
         extra: "a2974360726_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Heather Anderson"
@@ -79,6 +79,11 @@ items:
     properties:
       - key: "Band"
         value: "Acid World"
+  - name: "Behind The Banana Curtain 1975 - 2000"
+    properties:
+      - key: "Track-band"
+        value: "Acid World"
+        extra: "30"
   - name: "Fuck The White Race"
     properties:
       - key: "Track-band"

@@ -29,7 +29,7 @@ items:
         extra: "a3250637380_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Ben Green"

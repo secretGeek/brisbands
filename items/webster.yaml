@@ -83,6 +83,11 @@ items:
     properties:
       - key: "Band"
         value: "Webster"
+  - name: "Cybernana Riot Day “Whose Riot? The People... Or The Police?”"
+    properties:
+      - key: "Track-band"
+        value: "Webster"
+        extra: "14"
   - name: "Livid (1995)"
     properties:
       - key: "Band"

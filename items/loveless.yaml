@@ -70,7 +70,7 @@ items:
         extra: "Archived 2009-09-17"
       - key: "Source"
         value: "DF tree of Brisbane bands"
-      - key: "Based in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Mention"
         value: "Genshen"

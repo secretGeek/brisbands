@@ -77,7 +77,7 @@ items:
         extra: "cunningham-photo.jpg"
       - key: "Source"
         value: "DF tree of Brisbane bands"
-      - key: "Based in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Attachment"
         value: "cunningham.jpg"

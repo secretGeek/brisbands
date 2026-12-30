@@ -1,0 +1,15 @@
+items:
+  - name: "Cyclone Trio"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Release"
+        value: "Vortex"
+  - name: "Vortex"
+    properties:
+      - key: "Band"
+        value: "Cyclone Trio"
+  - name: "Vortex (Release)"
+    properties:
+      - key: "Band"
+        value: "Cyclone Trio"

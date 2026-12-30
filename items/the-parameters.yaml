@@ -2,6 +2,10 @@ items:
   - name: "The Parameters"
     extra: "Formed by Tony Kneipp to record \"Pig City\" before the 1983 Queensland election. The members never played together: each part was overdubbed at [[4ZZZ]]'s studios at the University of Queensland. The song was first played live at a concert in 2007."
     properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Release"
+        value: "Pig City"
       - key: "YouTube-url"
         value: "https://www.youtube.com/watch?v=JUJpDWLbFpc"
         extra: "Pig City"
@@ -16,9 +20,7 @@ items:
       - key: "Attachment-source"
         value: "Brisbane Music Graveyard (Bandcamp)"
         extra: "a0001603571_5.jpg"
-      - key: "Category"
-        value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Tony Kneipp"
@@ -84,6 +86,15 @@ items:
       - key: "Chart-Band"
         value: "The Parameters"
         extra: "83"
+  - name: "Behind The Banana Curtain 1975 - 2000"
+    properties:
+      - key: "Track-band"
+        value: "The Parameters"
+        extra: "16"
+  - name: "Pig City"
+    properties:
+      - key: "Band"
+        value: "The Parameters"
   - name: "Pig City (Single)"
     properties:
       - key: "Band"

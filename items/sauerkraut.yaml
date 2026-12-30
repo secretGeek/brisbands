@@ -12,7 +12,7 @@ items:
         extra: "a1635377957_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Evgeni Shishkin"

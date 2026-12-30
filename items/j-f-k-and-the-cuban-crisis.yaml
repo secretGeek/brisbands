@@ -10,7 +10,7 @@ items:
         extra: "The Texan Thing - JFK and the Cuban Crisis (1983)"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "John Kennedy"

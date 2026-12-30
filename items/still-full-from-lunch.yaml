@@ -12,7 +12,7 @@ items:
         extra: "flute. Source: https://www.cageriot.com/post/the-aus-list-1-with-brisbane-based-7-piece-still-full-from-lunch"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Source"
         value: "MusicBrainz"

@@ -27,7 +27,7 @@ items:
         extra: "a1756393862_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Cal Crilly"
@@ -96,10 +96,25 @@ items:
     properties:
       - key: "Band"
         value: "Escape From Toytown"
+  - name: "4ZzZ's Hot 100"
+    properties:
+      - key: "Track-band"
+        value: "Escape From Toytown"
+        extra: "1"
+  - name: "Behind The Banana Curtain 1975 - 2000"
+    properties:
+      - key: "Track-band"
+        value: "Escape From Toytown"
+        extra: "38"
   - name: "Escapegoat (Escape From Toytown album)"
     properties:
       - key: "Band"
         value: "Escape From Toytown"
+  - name: "Lots Of Brisbane Punk Bands"
+    properties:
+      - key: "Track-band"
+        value: "Escape From Toytown"
+        extra: "20"
   - name: "Pockets Of Resistance"
     properties:
       - key: "Band"

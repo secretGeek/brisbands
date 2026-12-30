@@ -19,7 +19,7 @@ items:
         value: "Vintage Australia"
       - key: "Isbn"
         value: "9780143779087"
-      - key: "Publication-date"
+      - key: "Publication-Date"
         value: "2022-08-16"
       - key: "Pages"
         value: "304"

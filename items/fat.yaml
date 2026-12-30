@@ -15,7 +15,7 @@ items:
         extra: "mbid-9ab8ddac-427e-411a-8b34-19868a49416e-44561718486.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Genre"
         value: "Punk"

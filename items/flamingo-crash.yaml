@@ -11,7 +11,7 @@ items:
         extra: "mbid-34a8c3be-3071-481c-9852-ad2dbef4aed9-1379356067.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Cate Porter"

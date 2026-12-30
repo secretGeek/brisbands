@@ -12,6 +12,8 @@ items:
       - key: "Member"
         value: "Mik Grieve"
         extra: "Drums"
+      - key: "Contributor"
+        value: "Lorne Gerlach"
   - name: "4ZZZ Hot 100 1997"
     properties:
       - key: "Chart-Band"

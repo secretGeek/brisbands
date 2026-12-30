@@ -12,7 +12,7 @@ items:
         extra: "a0224350281_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Ipswich"
       - key: "Member"
         value: "Ben Mellonie"

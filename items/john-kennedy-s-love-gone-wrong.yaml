@@ -19,7 +19,7 @@ items:
         extra: "Miracle in Marrickville - John Kennedy's Love Gone Wrong '84"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Sydney"
       - key: "Member"
         value: "John Kennedy"

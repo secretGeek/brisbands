@@ -21,7 +21,7 @@ items:
         extra: "vocals, guitars, keys, flute. Source: https://www.abc.net.au/triplejunearthed/artist/bertha-control"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Source"
         value: "Discogs"

@@ -132,3 +132,8 @@ items:
     properties:
       - key: "Band"
         value: "The Quickening"
+  - name: "4ZZZ Presents Beyond The Banana Curtain"
+    properties:
+      - key: "Track-band"
+        value: "The Quickening"
+        extra: "21"

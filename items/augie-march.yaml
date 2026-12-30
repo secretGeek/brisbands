@@ -1,0 +1,103 @@
+items:
+  - name: "Augie March"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Release"
+        value: "On The Quiet: Live"
+  - name: "4ZZZ Hot 100 2009"
+    properties:
+      - key: "Chart-Band"
+        value: "Augie March"
+        extra: "97"
+  - name: "Big Day Out (Adelaide, 2001)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+        extra: "scheduled 12:45 pm"
+  - name: "Big Day Out (Adelaide, 2003)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+        extra: "Essential Stage, scheduled 1:30 pm"
+  - name: "Big Day Out (Adelaide, 2008)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+  - name: "Big Day Out (Auckland, 2003)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+        extra: "Listed by Wikipedia for this city. Performance unconfirmed."
+  - name: "Big Day Out (Gold Coast, 2001)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+        extra: "Green Stage"
+  - name: "Big Day Out (Gold Coast, 2003)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+        extra: "Converse Essential Stage, scheduled 2:00 pm"
+  - name: "Big Day Out (Gold Coast, 2008)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+        extra: "Green Stage, scheduled 4:45 pm"
+  - name: "Big Day Out (Melbourne, 2000)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+        extra: "scheduled 1:00 pm"
+  - name: "Big Day Out (Melbourne, 2001)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+        extra: "Green Stage, scheduled 11:30 am"
+  - name: "Big Day Out (Melbourne, 2003)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+        extra: "Essential Stage, scheduled 1:00 pm"
+  - name: "Big Day Out (Melbourne, 2006)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+        extra: "Local Produce, scheduled 5:00 pm"
+  - name: "Big Day Out (Melbourne, 2008)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+  - name: "Big Day Out (Perth, 2003)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+        extra: "Essential Stage, scheduled 1:00 pm"
+  - name: "Big Day Out (Perth, 2008)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+  - name: "Big Day Out (Sydney, 2003)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+        extra: "Green Stage, scheduled 1:15 pm"
+  - name: "Big Day Out (Sydney, 2008)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+        extra: "Green Stage, scheduled 5:45 pm"
+  - name: "Livid (2000)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+        extra: "Zoo Stage · scheduled 2:40 pm"
+  - name: "Livid (2001)"
+    properties:
+      - key: "Band"
+        value: "Augie March"
+        extra: "Big Top · scheduled 3:55 pm"
+  - name: "On The Quiet: Live"
+    properties:
+      - key: "Band"
+        value: "Augie March"

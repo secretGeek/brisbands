@@ -11,7 +11,7 @@ items:
         extra: "0016039233_23.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Geelong"
       - key: "Genre"
         value: "Hard rock"

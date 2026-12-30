@@ -52,6 +52,11 @@ items:
     properties:
       - key: "Member"
         value: "David McCormack"
+  - name: "Dave McCormack's TRS-80"
+    properties:
+      - key: "Member"
+        value: "David McCormack"
+        extra: "vocals, guitar"
   - name: "David McCormack at Manning Bar, 2006-08-22 (flyer)"
     properties:
       - key: "Band"

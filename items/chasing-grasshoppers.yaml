@@ -74,3 +74,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Doch"
+  - name: "Doch"
+    properties:
+      - key: "Release"
+        value: "Chasing Grasshoppers"

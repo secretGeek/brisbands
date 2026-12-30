@@ -15,9 +15,9 @@ items:
         extra: "a3278002633_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Ipswich"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Shaun McGrath"
@@ -38,6 +38,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/too-long-single"
+  - name: "Brisbane Bands (1988 music documentary)"
+    properties:
+      - key: "Mention"
+        value: "Toy Watches"
   - name: "Brisbane Bands Of The Early 80s"
     properties:
       - key: "Track-band"

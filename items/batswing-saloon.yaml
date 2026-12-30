@@ -12,7 +12,7 @@ items:
         extra: "a0352095788_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Liza McDonald"
@@ -57,6 +57,11 @@ items:
       - key: "Chart-Band"
         value: "Batswing Saloon"
         extra: "69"
+  - name: "Behind The Banana Curtain 1975 - 2000"
+    properties:
+      - key: "Track-band"
+        value: "Batswing Saloon"
+        extra: "23"
   - name: "Harold And Maude (Single)"
     properties:
       - key: "Band"

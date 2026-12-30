@@ -24,7 +24,7 @@ items:
       - key: "Category"
         value: "Band"
       - key: "Origin"
-        value: "Brisbane, Queensland, Australia"
+        value: "Brisbane"
       - key: "Genre"
         value: "Psychedelic rock"
       - key: "Genre"
@@ -91,6 +91,11 @@ items:
       - key: "Band"
         value: "Purple Avengers"
         extra: "Sunday 29 October"
+  - name: "Behind The Banana Curtain 1975 - 2000"
+    properties:
+      - key: "Track-band"
+        value: "Purple Avengers"
+        extra: "24"
   - name: "The Unreleased Demos: 1989"
     properties:
       - key: "Band"

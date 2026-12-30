@@ -80,7 +80,7 @@ items:
         value: "https://www.bandmine.com/afrodizziact"
       - key: "Source"
         value: "DF tree of Brisbane bands"
-      - key: "Based in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Mention"
         value: "Toothfaeries"

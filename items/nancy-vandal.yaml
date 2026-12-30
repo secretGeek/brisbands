@@ -1,6 +1,10 @@
 items:
   - name: "Nancy Vandal"
     properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Release"
+        value: "Bikini High Pool Party Massacre 3...Who Invited The Undead?"
       - key: "Attachment"
         value: "0001660708_23.jpg"
       - key: "Attachment-url"
@@ -9,9 +13,7 @@ items:
       - key: "Attachment-source"
         value: "https://nancyvandal.bandcamp.com"
         extra: "0001660708_23.jpg"
-      - key: "Category"
-        value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Sydney"
       - key: "Genre"
         value: "Punk"
@@ -86,6 +88,15 @@ items:
       - key: "Band"
         value: "Nancy Vandal"
   - name: "4ZZZ Market Day (23 October 1999)"
+    properties:
+      - key: "Band"
+        value: "Nancy Vandal"
+  - name: "4ZzZ's Hot 100"
+    properties:
+      - key: "Track-band"
+        value: "Nancy Vandal"
+        extra: "21"
+  - name: "Bikini High Pool Party Massacre 3...Who Invited The Undead?"
     properties:
       - key: "Band"
         value: "Nancy Vandal"

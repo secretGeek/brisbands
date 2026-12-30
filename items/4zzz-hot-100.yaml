@@ -546,3 +546,7 @@ items:
     properties:
       - key: "Music-poll-series"
         value: "4ZZZ Hot 100"
+  - name: "Seaplane"
+    properties:
+      - key: "Mention"
+        value: "4ZZZ Hot 100"

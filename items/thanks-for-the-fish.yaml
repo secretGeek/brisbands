@@ -12,7 +12,7 @@ items:
         extra: "a1434183709_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Trish Roberts"
@@ -48,6 +48,10 @@ items:
       - key: "Chart-Band"
         value: "Thanks For The Fish"
         extra: "91"
+  - name: "Brisbane Bands (1988 music documentary)"
+    properties:
+      - key: "Mention"
+        value: "Thanks For The Fish"
   - name: "Demos & Rarities 1985-88"
     properties:
       - key: "Band"
@@ -60,3 +64,8 @@ items:
     properties:
       - key: "Band"
         value: "Thanks For The Fish"
+  - name: "State Of Emergence - A 4ZZZ Compilation"
+    properties:
+      - key: "Track-band"
+        value: "Thanks For The Fish"
+        extra: "8"

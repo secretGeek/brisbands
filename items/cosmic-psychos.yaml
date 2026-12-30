@@ -11,7 +11,7 @@ items:
         extra: "CosmicPsychos2007.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Melbourne"
       - key: "Member"
         value: "Ross Knight"
@@ -96,16 +96,16 @@ items:
         value: "Cosmic Psychos"
   - name: "Alternative Nation (Brisbane, 1995)"
     properties:
-      - key: "band"
+      - key: "Band"
         value: "Cosmic Psychos"
         extra: "Friday 14 April"
   - name: "Alternative Nation (Melbourne, 1995)"
     properties:
-      - key: "band"
+      - key: "Band"
         value: "Cosmic Psychos"
   - name: "Alternative Nation (Sydney, 1995)"
     properties:
-      - key: "band"
+      - key: "Band"
         value: "Cosmic Psychos"
         extra: "Listed by Concert Archives. Performance unconfirmed."
   - name: "Big Day Out (Adelaide, 1993)"

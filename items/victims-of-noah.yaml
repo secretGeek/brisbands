@@ -12,7 +12,7 @@ items:
         extra: "a2999285512_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Andy"
@@ -30,6 +30,11 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/patheticism"
+  - name: "4ZZZ Heapz Of Brisbane Punk Bands"
+    properties:
+      - key: "Track-band"
+        value: "Victims Of Noah"
+        extra: "2"
   - name: "4ZZZ Hot 100 1991"
     properties:
       - key: "Chart-Band"

@@ -81,7 +81,7 @@ items:
         value: "https://web.archive.org/web/20090917004138id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=415"
         extra: "Archived 2009-09-17"
       - key: "Origin"
-        value: "Brisbane, Queensland, Australia"
+        value: "Brisbane"
       - key: "Genre"
         value: "Alternative rock"
       - key: "Genre"
@@ -117,6 +117,10 @@ items:
       - key: "Attachment-license"
         value: "CC BY 2.0"
         extra: "26.jpg"
+  - name: "4ZZZ Heapz Of Brisbane Punk Bands"
+    properties:
+      - key: "Track"
+        value: "26"
   - name: "4ZZZ Hot 100 1976"
     properties:
       - key: "Chart"
@@ -301,7 +305,21 @@ items:
     properties:
       - key: "Chart"
         value: "26"
+  - name: "4ZzZ's Hot 100"
+    properties:
+      - key: "Track"
+        value: "26"
+        extra: "2:41"
   - name: "archival and live recordings (Not From There album)"
+    properties:
+      - key: "Track"
+        value: "26"
+  - name: "Behind The Banana Curtain 1975 - 2000"
+    properties:
+      - key: "Track"
+        value: "26"
+        extra: "3:35"
+  - name: "Bikini High Pool Party Massacre 3...Who Invited The Undead?"
     properties:
       - key: "Track"
         value: "26"
@@ -315,6 +333,10 @@ items:
       - key: "Track"
         value: "26"
         extra: "3:36"
+  - name: "Cybernana Riot Day “Whose Riot? The People... Or The Police?”"
+    properties:
+      - key: "Track"
+        value: "26"
   - name: "Demolition Volume 4 (Screamfeeder album)"
     properties:
       - key: "Track"
@@ -323,6 +345,16 @@ items:
     properties:
       - key: "Track"
         value: "26"
+  - name: "Get Trucked"
+    properties:
+      - key: "Track"
+        value: "26"
+        extra: "3:22"
+  - name: "Lots Of Brisbane Punk Bands"
+    properties:
+      - key: "Track"
+        value: "26"
+        extra: "1:59"
   - name: "Nothing Less Than Cheap Imitations: Live at The HiFi Melbourne Oct 2012 (Regurgitator album)"
     properties:
       - key: "Track"
@@ -332,6 +364,10 @@ items:
       - key: "Track"
         value: "26"
         extra: "2:53"
+  - name: "Queer Radio, 4ZZZ's LGBT Music Sampler 2002"
+    properties:
+      - key: "Track"
+        value: "26"
   - name: "Starstruck: Music for Films & Adverts (Ed Kuepper album)"
     properties:
       - key: "Track"

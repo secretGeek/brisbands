@@ -39,7 +39,7 @@ items:
         extra: "Archived 2008-08-29"
       - key: "Source"
         value: "DF tree of Brisbane bands"
-      - key: "Based in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Turbo Nicko"

@@ -21,7 +21,7 @@ items:
         extra: "former member. Source: https://ausmetalguide.com/Bulldozer"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Source"
         value: "Discogs"

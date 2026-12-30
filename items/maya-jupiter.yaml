@@ -11,7 +11,7 @@ items:
         extra: "MayaJupiter2010A.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "La Paz"
       - key: "Member"
         value: "Melissha Martinez"

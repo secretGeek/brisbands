@@ -12,7 +12,7 @@ items:
         extra: "a3779418537_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"

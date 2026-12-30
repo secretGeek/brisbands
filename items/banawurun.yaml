@@ -96,7 +96,7 @@ items:
         value: "https://web.archive.org/web/20090919033158id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=686"
         extra: "Archived 2009-09-19"
       - key: "Origin"
-        value: "Brisbane, Queensland, Australia"
+        value: "Brisbane"
       - key: "Years active"
         value: "2004-present"
       - key: "Member"

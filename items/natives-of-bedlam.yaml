@@ -14,7 +14,7 @@ items:
         extra: "a2834574079_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Brisbane"
       - key: "Member"
         value: "Evan Clarry"

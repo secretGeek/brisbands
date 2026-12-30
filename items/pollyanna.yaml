@@ -3,7 +3,7 @@ items:
     properties:
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Sydney"
       - key: "Genre"
         value: "Alternative rock"
@@ -90,6 +90,10 @@ items:
       - key: "Band"
         value: "Pollyanna"
         extra: "Stage 4, scheduled 3:00 pm"
+  - name: "DZ Deathrays"
+    properties:
+      - key: "Release"
+        value: "Pollyanna"
   - name: "Livid (1996)"
     properties:
       - key: "Band"

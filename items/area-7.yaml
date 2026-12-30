@@ -11,7 +11,7 @@ items:
         extra: "AREA-7.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Melbourne"
       - key: "Member"
         value: "John Stevens"

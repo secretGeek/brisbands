@@ -11,7 +11,7 @@ items:
         extra: "Gregatkinson.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Sydney"
       - key: "Member"
         value: "Greg Atkinson"
@@ -65,6 +65,11 @@ items:
     properties:
       - key: "Band"
         value: "Big Heavy Stuff"
+  - name: "4ZzZ's Hot 100"
+    properties:
+      - key: "Track-band"
+        value: "Big Heavy Stuff"
+        extra: "9"
   - name: "Big Day Out (Sydney, 1996)"
     properties:
       - key: "Band"

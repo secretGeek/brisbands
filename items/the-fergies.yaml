@@ -12,7 +12,7 @@ items:
       - key: "Category"
         value: "Band"
       - key: "Origin"
-        value: "Brisbane, Queensland, Australia"
+        value: "Brisbane"
       - key: "Genre"
         value: "Indie"
       - key: "Label"

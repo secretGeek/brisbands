@@ -29,7 +29,7 @@ items:
       - key: "URL"
         value: "http://www.skinpop.net"
         extra: "Historical link: Skinpop Site"
-      - key: "Festival-Series"
+      - key: "Festival-series"
         value: "Big Day Out"
         extra: "Biography mentions a 2000 performance; no city or date given"
       - key: "Brispop-artist-id"

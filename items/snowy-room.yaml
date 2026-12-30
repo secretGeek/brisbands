@@ -69,5 +69,7 @@ items:
         value: "album"
   - name: "Letraset"
     properties:
+      - key: "Release"
+        value: "Snowy Room"
       - key: "Album"
         value: "Snowy Room"

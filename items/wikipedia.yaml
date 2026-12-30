@@ -29,15 +29,15 @@ items:
         value: "Wikipedia"
   - name: "Alternative Nation (Brisbane, 1995)"
     properties:
-      - key: "source"
+      - key: "Source"
         value: "Wikipedia"
   - name: "Alternative Nation (Melbourne, 1995)"
     properties:
-      - key: "source"
+      - key: "Source"
         value: "Wikipedia"
   - name: "Alternative Nation (Sydney, 1995)"
     properties:
-      - key: "source"
+      - key: "Source"
         value: "Wikipedia"
   - name: "Angry Anderson"
     properties:
@@ -912,6 +912,10 @@ items:
       - key: "Source"
         value: "Wikipedia"
   - name: "Mana Nishiura"
+    properties:
+      - key: "Source"
+        value: "Wikipedia"
+  - name: "Mary Hansen"
     properties:
       - key: "Source"
         value: "Wikipedia"

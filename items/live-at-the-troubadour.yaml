@@ -44,3 +44,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Le Fricken Hecks"
+  - name: "Giants of Science"
+    properties:
+      - key: "Release"
+        value: "Live At The Troubadour"

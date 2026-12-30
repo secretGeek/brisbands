@@ -12,7 +12,7 @@ items:
         extra: "a3956114106_5.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Karlsruhe, Germany"
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"

@@ -169,3 +169,7 @@ items:
       - key: "Attachment-url"
         value: "https://www.abc.net.au/listen/doublej/music-reads/features/every-big-day-out-line-up/11539046"
         extra: "big-day-out-2002-artwork.jpg"
+  - name: "The Butterfly Effect"
+    properties:
+      - key: "Mention"
+        value: "Big Day Out (Gold Coast, 2002)"

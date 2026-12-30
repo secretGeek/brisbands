@@ -11,7 +11,7 @@ items:
         extra: "JasonWhalley.jpg"
       - key: "Category"
         value: "Band"
-      - key: "Based-in"
+      - key: "Origin"
         value: "Sydney"
       - key: "Member"
         value: "Jason Whalley"
@@ -101,6 +101,11 @@ items:
     properties:
       - key: "Band"
         value: "Frenzal Rhomb"
+  - name: "4ZzZ's Hot 100"
+    properties:
+      - key: "Track-band"
+        value: "Frenzal Rhomb"
+        extra: "19"
   - name: "Big Day Out (Adelaide, 1997)"
     properties:
       - key: "Band"
