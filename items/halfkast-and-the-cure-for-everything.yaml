@@ -1,0 +1,18 @@
+items:
+  - name: "Halfkast and the Cure for Everything"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Based-in"
+        value: "Brisbane"
+      - key: "Also-known-as"
+        value: "Halfkast"
+      - key: "Years-active"
+        value: "2005–2008"
+      - key: "Member"
+        value: "Mik Grieve"
+        extra: "drums"
+  - name: "Turn Up the Volume (Halfkast and the Cure for Everything EP)"
+    properties:
+      - key: "Band"
+        value: "Halfkast and the Cure for Everything"

@@ -1,0 +1,14 @@
+items:
+  - name: "Bird Flies High"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Georgie Lenehan"
+        extra: "Vocals, Keyboards"
+      - key: "Member"
+        value: "Simon Peacock"
+        extra: "\"Peaky\"; Baritone Saxophone,"
+      - key: "Member"
+        value: "Mik Grieve"
+        extra: "Percussion"

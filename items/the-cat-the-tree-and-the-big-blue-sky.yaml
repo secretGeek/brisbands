@@ -1,0 +1,26 @@
+items:
+  - name: "The Cat, the Tree and the Big Blue Sky"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Shaughn O'Donoghue"
+        extra: "Guitar, Lead Vocals"
+      - key: "Member"
+        value: "Cate Turner"
+        extra: "Flute, Backing vocals"
+      - key: "Member"
+        value: "Mik Grieve"
+        extra: "Drums"
+  - name: "4ZZZ Hot 100 1997"
+    properties:
+      - key: "Chart-Band"
+        value: "The Cat, the Tree and the Big Blue Sky"
+        extra: "66"
+      - key: "Chart-Band"
+        value: "The Cat, the Tree and the Big Blue Sky"
+        extra: "92"
+  - name: "4ZZZ Market Day (18 October 1997)"
+    properties:
+      - key: "Band"
+        value: "The Cat, The Tree and The Big Blue Sky"

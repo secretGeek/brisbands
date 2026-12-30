@@ -9,6 +9,10 @@ items:
         value: "Brisbane"
       - key: "Member"
         value: "Ross Manning"
+      - key: "Also known as"
+        value: "4LO9"
+      - key: "Website"
+        value: "https://rossmanning1.bandcamp.com/"
   - name: "4ZZZ Hot 100 2005"
     properties:
       - key: "Chart-Band"

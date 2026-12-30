@@ -225,6 +225,11 @@ button.copy-text:focus-visible { outline: 2px solid var(--accent); outline-offse
 .nav-random:disabled { opacity: 0.4; cursor: default; }
 .nav-random + .nav-link { margin-left: 0; }
 .nav-link + .nav-link { margin-left: 0; }
+.nav-icon-link { display: inline-flex; align-items: center; padding: 0.2rem; }
+/* The nav bar's search box (top right, before Help / Admin). */
+.nav-search { margin-left: 0; flex: 0 1 15rem; min-width: 7rem; }
+.nav-search input { width: 100%; box-sizing: border-box; padding: 0.3rem 0.6rem; font-size: 0.9rem; }
+.nav-search + .nav-link { margin-left: 0; }
 /* The Help link's "?" (and a help favorite's, on the home page). */
 .help-icon {
   display: inline-block;
@@ -378,7 +383,7 @@ code { font-size: 0.9em; padding: 0 0.2em; border: 1px solid var(--line); border
 
 /* ---------- theme toggle ---------- */
 .theme-toggle { margin-left: auto; display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
-.theme-toggle button { border: none; border-radius: 0; padding: 0.2rem 0.6rem; font-size: 0.8rem; background: transparent; color: var(--muted); }
+.theme-toggle button { display: inline-flex; align-items: center; border: none; border-radius: 0; padding: 0.3rem 0.45rem; font-size: 0.8rem; background: transparent; color: var(--muted); }
 .theme-toggle button + button { border-left: 1px solid var(--line); }
 .theme-toggle button.active { background: var(--accent); color: var(--bg); }
 
@@ -432,7 +437,12 @@ code { font-size: 0.9em; padding: 0 0.2em; border: 1px solid var(--line); border
 .markdown h2 { font-size: 1.2rem; }
 .markdown h3 { font-size: 1rem; }
 .markdown blockquote { margin: 0.5rem 0; padding-left: 0.8rem; border-left: 3px solid var(--line); color: var(--muted); }
-.markdown blockquote.comment { border-left-color: hsl(var(--comment-hue, 200) 55% 55%); background: hsl(var(--comment-hue, 200) 60% 50% / 0.09); padding: 0.3rem 0.8rem; border-radius: 0 6px 6px 0; }
+/* A comment is a chat bubble (a tail at the bottom left). boothlets tint and tilt each one (boothletAssets.ts: keep in step). */
+.markdown blockquote:is(.comment,:has(>.comment)) { position:relative; margin:.7rem 0 .9rem .9rem; padding:.45rem .9rem; color:var(--fg); --cf:color-mix(in srgb,hsl(var(--comment-hue,200) var(--comment-sat,60%) 50%) calc(var(--comment-alpha,.14)*100%),var(--bg)); --cb:color-mix(in srgb,hsl(var(--comment-hue,200) 45% 45%) 60%,var(--bg)); background:var(--cf); border:1px solid var(--cb); border-radius:16px 16px 16px 0; transform:rotate(var(--comment-tilt,0deg)); }
+.markdown blockquote:is(.comment,:has(>.comment))::before { content:""; position:absolute; left:-13px; bottom:-1px; width:13px; height:14px; background:var(--cb); clip-path:polygon(100% 0,100% 100%,0 100%) }
+.markdown blockquote:is(.comment,:has(>.comment))::after { content:""; position:absolute; left:-11px; bottom:0; width:12px; height:12px; background:var(--cf); clip-path:polygon(100% 0,100% 100%,0 100%) }
+.markdown blockquote:is(.comment,:has(>.comment))>:first-child { margin-top:0 }
+.markdown blockquote:is(.comment,:has(>.comment))>:last-child { margin-bottom:0 }
 /* A long quote is cut off with a fade and a Show more button (Blockquote in Markdown.tsx; the boothlet script does the same). */
 .bq-clamped{max-height:200px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 75%,transparent);mask-image:linear-gradient(#000 75%,transparent)}
 .bq-toggle{display:block;margin:0 0 .5rem;padding:.15rem .7rem;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--accent);font:inherit;font-size:.8rem;cursor:pointer}
@@ -1237,6 +1247,7 @@ button.swatch-button { background: none; border: none; padding: 0; cursor: point
 .yt-play-icon { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: rgba(0, 0, 0, 0.7); color: #fff; width: 3.5rem; height: 2.5rem; line-height: 2.5rem; text-align: center; border-radius: 0.6rem; }
 .yt-play:hover .yt-play-icon, .yt-play:focus-visible .yt-play-icon { background: #c00; }
 .yt-card figcaption { margin-top: 0.25rem; }
+.yt-caption { font-size: 0.9rem; }
 
 /* The key dropdowns in a visualization's title. */
 .key-selector { display: inline-flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; vertical-align: middle; font-size: 1rem; font-weight: 400; }

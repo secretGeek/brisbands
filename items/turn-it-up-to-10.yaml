@@ -1,11 +1,11 @@
 items:
   - name: "Turn It Up To 10"
     extra: |-
-      `ex_king_john`, the creator of this site, is a music enthusiast who makes and shares bootleg recordings of every gig he attends, using binaural [in ear] mics.
+      Brendan Eales (`ex_king_john`) the creator of the amazing site <https://turnitupto10.blogspot.com/> is a music enthusiast who makes and shares bootleg recordings of every gig he attends, using binaural (in ear) mics.
 
-      Many of the recordings were shared on "Megaupload" and are no longer available, though I believe ex_king_john still has them and is willing to share them.
+      Many of the recordings were shared on "Megaupload" and are no longer available, though I believe Brendan still has them and is willing to share them.
 
-      (I'd like to see them uploaded to archive.org, or released as albums at [[Brisbane Music Graveyard (Bandcamp)]])
+      (I'd love to see them uploaded as a collection to archive.org, or released as albums at [[Brisbane Music Graveyard (Bandcamp)]] ... or both!)
     properties:
       - key: "Category"
         value: "Source"
@@ -15,7 +15,9 @@ items:
         value: "http://turnitupto10parta.blogspot.com/"
         extra: "(an archive of earlier posts originally stored on Last.fm)"
       - key: "Author"
-        value: "ex_king_john"
+        value: "Brendan Eales"
+      - key: "Mention"
+        value: "Brisbane Music Graveyard (Bandcamp)"
   - name: "Arbuckle at The Hanger (2011-02-26)"
     properties:
       - key: "Source"

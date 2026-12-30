@@ -329,7 +329,7 @@ var d = Aa.exports, Za = { exports: {} }, it = {}, Ja = { exports: {} }, qa = {}
     if (p = !1, m(L), !v) if (n(u) !== null) v = !0, De(C);
     else {
       var D = n(a);
-      D !== null && ce(w, D.startTime - L);
+      D !== null && fe(w, D.startTime - L);
     }
   }
   function C(L, D) {
@@ -348,7 +348,7 @@ var d = Aa.exports, Za = { exports: {} }, it = {}, Ja = { exports: {} }, qa = {}
       if (g !== null) var Ae = !0;
       else {
         var he = n(a);
-        he !== null && ce(w, he.startTime - D), Ae = !1;
+        he !== null && fe(w, he.startTime - D), Ae = !1;
       }
       return Ae;
     } finally {
@@ -386,7 +386,7 @@ var d = Aa.exports, Za = { exports: {} }, it = {}, Ja = { exports: {} }, qa = {}
   function De(L) {
     z = L, _ || (_ = !0, ue());
   }
-  function ce(L, D) {
+  function fe(L, D) {
     P = x(function() {
       L(e.unstable_now());
     }, D);
@@ -456,7 +456,7 @@ var d = Aa.exports, Za = { exports: {} }, it = {}, Ja = { exports: {} }, qa = {}
       default:
         W = 5e3;
     }
-    return W = U + W, L = { id: h++, callback: D, priorityLevel: L, startTime: U, expirationTime: W, sortIndex: -1 }, U > H ? (L.sortIndex = U, t(a, L), n(u) === null && L === n(a) && (p ? (f(P), P = -1) : p = !0, ce(w, U - H))) : (L.sortIndex = W, t(u, L), v || k || (v = !0, De(C))), L;
+    return W = U + W, L = { id: h++, callback: D, priorityLevel: L, startTime: U, expirationTime: W, sortIndex: -1 }, U > H ? (L.sortIndex = U, t(a, L), n(u) === null && L === n(a) && (p ? (f(P), P = -1) : p = !0, fe(w, U - H))) : (L.sortIndex = W, t(u, L), v || k || (v = !0, De(C))), L;
   }, e.unstable_shouldYield = q, e.unstable_wrapCallback = function(L) {
     var D = y;
     return function() {
@@ -3984,7 +3984,7 @@ function Un(e, t) {
   if (n !== null) if (typeof n == "function") try {
     n(null);
   } catch (r) {
-    ae(e, t, r);
+    ce(e, t, r);
   }
   else n.current = null;
 }
@@ -3992,7 +3992,7 @@ function Vi(e, t, n) {
   try {
     n();
   } catch (r) {
-    ae(e, t, r);
+    ce(e, t, r);
   }
 }
 var ua = !1;
@@ -4057,7 +4057,7 @@ function Yh(e, t) {
           throw Error(M(163));
       }
     } catch (w) {
-      ae(t, t.return, w);
+      ce(t, t.return, w);
     }
     if (e = t.sibling, e !== null) {
       e.return = t.return, R = e;
@@ -4175,7 +4175,7 @@ function Ff(e, t, n) {
       if (!Re && (Un(n, t), r = n.stateNode, typeof r.componentWillUnmount == "function")) try {
         r.props = n.memoizedProps, r.state = n.memoizedState, r.componentWillUnmount();
       } catch (s) {
-        ae(n, t, s);
+        ce(n, t, s);
       }
       Gt(e, t, n);
       break;
@@ -4225,7 +4225,7 @@ function gt(e, t) {
       var u = o.alternate;
       u !== null && (u.return = null), o.return = null;
     } catch (a) {
-      ae(o, t, a);
+      ce(o, t, a);
     }
   }
   if (t.subtreeFlags & 12854) for (t = t.child; t !== null; ) Df(t, e), t = t.sibling;
@@ -4241,12 +4241,12 @@ function Df(e, t) {
         try {
           jr(3, e, e.return), ml(3, e);
         } catch (p) {
-          ae(e, e.return, p);
+          ce(e, e.return, p);
         }
         try {
           jr(5, e, e.return);
         } catch (p) {
-          ae(e, e.return, p);
+          ce(e, e.return, p);
         }
       }
       break;
@@ -4259,7 +4259,7 @@ function Df(e, t) {
         try {
           $r(o, "");
         } catch (p) {
-          ae(e, e.return, p);
+          ce(e, e.return, p);
         }
       }
       if (r & 4 && (o = e.stateNode, o != null)) {
@@ -4291,7 +4291,7 @@ function Df(e, t) {
           }
           o[Vr] = l;
         } catch (p) {
-          ae(e, e.return, p);
+          ce(e, e.return, p);
         }
       }
       break;
@@ -4302,7 +4302,7 @@ function Df(e, t) {
         try {
           o.nodeValue = l;
         } catch (p) {
-          ae(e, e.return, p);
+          ce(e, e.return, p);
         }
       }
       break;
@@ -4310,7 +4310,7 @@ function Df(e, t) {
       if (gt(t, e), Ct(e), r & 4 && n !== null && n.memoizedState.isDehydrated) try {
         Fr(t.containerInfo);
       } catch (p) {
-        ae(e, e.return, p);
+        ce(e, e.return, p);
       }
       break;
     case 4:
@@ -4338,7 +4338,7 @@ function Df(e, t) {
                   try {
                     t = r, v.props = t.memoizedProps, v.state = t.memoizedState, v.componentWillUnmount();
                   } catch (p) {
-                    ae(r, n, p);
+                    ce(r, n, p);
                   }
                 }
                 break;
@@ -4362,14 +4362,14 @@ function Df(e, t) {
               try {
                 o = g.stateNode, a ? (l = o.style, typeof l.setProperty == "function" ? l.setProperty("display", "none", "important") : l.display = "none") : (s = g.stateNode, u = g.memoizedProps.style, i = u != null && u.hasOwnProperty("display") ? u.display : null, s.style.display = ac("display", i));
               } catch (p) {
-                ae(e, e.return, p);
+                ce(e, e.return, p);
               }
             }
           } else if (g.tag === 6) {
             if (h === null) try {
               g.stateNode.nodeValue = a ? "" : g.memoizedProps;
             } catch (p) {
-              ae(e, e.return, p);
+              ce(e, e.return, p);
             }
           } else if ((g.tag !== 22 && g.tag !== 23 || g.memoizedState === null || g === e) && g.child !== null) {
             g.child.return = g, g = g.child;
@@ -4426,7 +4426,7 @@ function Ct(e) {
           throw Error(M(161));
       }
     } catch (u) {
-      ae(e, e.return, u);
+      ce(e, e.return, u);
     }
     e.flags &= -3;
   }
@@ -4534,7 +4534,7 @@ function fa(e) {
         }
         Re || t.flags & 512 && Hi(t);
       } catch (y) {
-        ae(t, t.return, y);
+        ce(t, t.return, y);
       }
     }
     if (t === e) {
@@ -4575,7 +4575,7 @@ function pa(e) {
           try {
             ml(4, t);
           } catch (u) {
-            ae(t, n, u);
+            ce(t, n, u);
           }
           break;
         case 1:
@@ -4585,14 +4585,14 @@ function pa(e) {
             try {
               r.componentDidMount();
             } catch (u) {
-              ae(t, o, u);
+              ce(t, o, u);
             }
           }
           var l = t.return;
           try {
             Hi(t);
           } catch (u) {
-            ae(t, l, u);
+            ce(t, l, u);
           }
           break;
         case 5:
@@ -4600,11 +4600,11 @@ function pa(e) {
           try {
             Hi(t);
           } catch (u) {
-            ae(t, i, u);
+            ce(t, i, u);
           }
       }
     } catch (u) {
-      ae(t, t.return, u);
+      ce(t, t.return, u);
     }
     if (t === e) {
       R = null;
@@ -5103,7 +5103,7 @@ function Kn() {
                   ml(9, s);
               }
             } catch (C) {
-              ae(s, s.return, C);
+              ce(s, s.return, C);
             }
             if (s === i) {
               R = null;
@@ -5133,7 +5133,7 @@ function Kn() {
 function ma(e, t, n) {
   t = er(n, t), t = Cf(e, t, 1), e = rn(e, t, 1), t = He(), e !== null && (Jr(e, 1, t), be(e, t));
 }
-function ae(e, t, n) {
+function ce(e, t, n) {
   if (e.tag === 3) ma(e, e, n);
   else for (; t !== null; ) {
     if (t.tag === 3) {
@@ -5779,6 +5779,7 @@ function hm(e) {
   if (t === "same-value") return { page: "sameValue", a: r, b: o };
   if (t === "orphans") return { page: "orphans" };
   if (t === "random-images") return { page: "randomImages" };
+  if (t === "search") return { page: "search", query: r };
   if (t === "conventions") return { page: "conventions" };
   if (t === "introductions") return { page: "introductions" };
   if (t === "check-conventions") return { page: "checkConventions" };
@@ -5794,19 +5795,19 @@ function hm(e) {
   }
   return t === "merge" ? r ? { page: "mergePair", primary: r, duplicate: o } : { page: "merge" } : t === "split" ? r ? { page: "split", name: r } : { page: "home" } : t === "keys" ? r ? { page: "keyPair", keep: r, old: o } : { page: "keys" } : { page: "home" };
 }
-const de = encodeURIComponent;
+const ae = encodeURIComponent;
 function ed(e) {
   const t = e.map((n) => n.trim()).filter(Boolean);
-  return t.length ? `/${t.map(de).join(",")}` : "";
+  return t.length ? `/${t.map(ae).join(",")}` : "";
 }
 function ka(e) {
   return e.split(`
-`).map((t) => t.trim()).filter(Boolean).map(de).join(",") || de(e);
+`).map((t) => t.trim()).filter(Boolean).map(ae).join(",") || ae(e);
 }
 function mm(e, t) {
   var l;
   const n = (l = t == null ? void 0 : t.layout) == null ? void 0 : l.trim(), r = (t == null ? void 0 : t.dimension) === "3d" || (t == null ? void 0 : t.dimension) === "2d" ? t.dimension : "";
-  return !n && !r ? ed(e) : `/${e.map((i) => i.trim()).filter(Boolean).map(de).join(",")}/${n ? de(n) : ""}${r ? `/${r}` : ""}`;
+  return !n && !r ? ed(e) : `/${e.map((i) => i.trim()).filter(Boolean).map(ae).join(",")}/${n ? ae(n) : ""}${r ? `/${r}` : ""}`;
 }
 const gm = {
   home: () => "#/",
@@ -5821,34 +5822,36 @@ const gm = {
   /** The log of previous imports. */
   importLog: () => "#/import/log",
   export: () => "#/export",
-  item: (e) => `#/item/${de(e)}`,
-  key: (e) => `#/key/${de(e)}`,
-  value: (e) => `#/value/${de(e)}`,
-  graph: (e, t, n = []) => `#/graph/${de(e)}/${ka(t)}${ed(n)}`,
-  network: (e, t, n = [], r) => `#/network/${de(e)}/${ka(t)}${mm(n, r)}`,
+  item: (e) => `#/item/${ae(e)}`,
+  key: (e) => `#/key/${ae(e)}`,
+  value: (e) => `#/value/${ae(e)}`,
+  graph: (e, t, n = []) => `#/graph/${ae(e)}/${ka(t)}${ed(n)}`,
+  network: (e, t, n = [], r) => `#/network/${ae(e)}/${ka(t)}${mm(n, r)}`,
   merge: () => "#/merge",
-  split: (e) => `#/split/${de(e)}`,
-  mergePair: (e, t = "") => `#/merge/${de(e)}/${de(t)}`,
+  split: (e) => `#/split/${ae(e)}`,
+  mergePair: (e, t = "") => `#/merge/${ae(e)}/${ae(t)}`,
   keys: () => "#/keys",
-  sameValue: (e = "", t = "") => e || t ? `#/same-value/${de(e)}/${de(t)}` : "#/same-value",
+  sameValue: (e = "", t = "") => e || t ? `#/same-value/${ae(e)}/${ae(t)}` : "#/same-value",
   orphans: () => "#/orphans",
   randomImages: () => "#/random-images",
+  /** The Search page, for `query` (blank = whatever was last searched for). */
+  search: (e = "") => e ? `#/search/${ae(e)}` : "#/search",
   conventions: () => "#/conventions",
   introductions: () => "#/introductions",
   checkConventions: () => "#/check-conventions",
   attachmentProblems: () => "#/attachment-problems",
   summary: () => "#/data-summary",
   /** The Data dictionary, at `table`'s section if given (not a plain #anchor: that would be a route). */
-  dictionary: (e = "", t = "") => e ? `#/data-dictionary/${de(e)}${t ? `/${de(t)}` : ""}` : "#/data-dictionary",
-  keyPair: (e, t = "") => `#/keys/${de(e)}/${de(t)}`,
+  dictionary: (e = "", t = "") => e ? `#/data-dictionary/${ae(e)}${t ? `/${ae(t)}` : ""}` : "#/data-dictionary",
+  keyPair: (e, t = "") => `#/keys/${ae(e)}/${ae(t)}`,
   /** The Help page, at `topic`'s section if given. */
-  help: (e = "") => e ? `#/help/${de(e)}` : "#/help",
+  help: (e = "") => e ? `#/help/${ae(e)}` : "#/help",
   databases: () => "#/databases",
   /** The full Acknowledgement of Country (linked from every page's footer). */
   acknowledgement: () => "#/acknowledgement",
   stylotron: () => "#/stylotron",
   /** One image's cut-outs (the Stylotron's Manage page). */
-  cutouts: (e) => `#/stylotron/cutouts/${de(e)}`
+  cutouts: (e) => `#/stylotron/cutouts/${ae(e)}`
 }, Zl = (e) => e ?? "#";
 function ym(e, t) {
   return {
@@ -6261,7 +6264,7 @@ function Wm({ item: e, keyName: t, categories: n = [] }) {
       O = !1;
     };
   }, [e, t, o]);
-  const ce = async (O) => {
+  const fe = async (O) => {
     if (c(void 0), De(void 0), O.expanded) {
       y((N) => {
         const I = new Set(N);
@@ -6405,7 +6408,7 @@ function Wm({ item: e, keyName: t, categories: n = [] }) {
             keyName: t,
             isRoot: O === D,
             loading: k.has(O.id),
-            onToggle: () => ce(O)
+            onToggle: () => fe(O)
           },
           O.id
         ))
@@ -6718,7 +6721,7 @@ function Eg({
 }) {
   const s = j.useRef(null), u = j.useRef(null), a = j.useRef(), h = j.useRef(/* @__PURE__ */ new Map()), [g, y] = j.useState(!1), [k, v] = j.useState(), [p, x] = j.useState(null), [f, c] = j.useState(null), [m, w] = j.useState(null), [C, _] = j.useState(null), [z, P] = j.useState(""), [B, $] = j.useState(!1), q = j.useRef(null), ze = j.useRef(), [ue, Et] = j.useState(mg), Qe = j.useRef(), De = j.useRef({ onToggle: l, busy: r });
   De.current = { onToggle: l, busy: r };
-  const ce = j.useMemo(() => eg(e, n), [e, n]), L = j.useMemo(() => f ? tg(f, ce.links) : null, [f, ce]), D = j.useMemo(() => ng(p, ce.links), [p, ce]), U = j.useMemo(() => new Set([f, C].filter((N) => !!N)), [f, C]), H = j.useRef({ hovered: p, neighbours: D, detail: U, hoverLink: m });
+  const fe = j.useMemo(() => eg(e, n), [e, n]), L = j.useMemo(() => f ? tg(f, fe.links) : null, [f, fe]), D = j.useMemo(() => ng(p, fe.links), [p, fe]), U = j.useMemo(() => new Set([f, C].filter((N) => !!N)), [f, C]), H = j.useRef({ hovered: p, neighbours: D, detail: U, hoverLink: m });
   H.current = { hovered: p, neighbours: D, detail: U, hoverLink: m };
   const W = (N) => {
     const I = a.current;
@@ -6769,12 +6772,12 @@ function Eg({
     if (!g || !N) return;
     const I = h.current, V = /* @__PURE__ */ new Map(), G = (Z) => {
       var zt;
-      for (const Se of ce.links) {
+      for (const Se of fe.links) {
         const ve = Se.source === Z ? Se.target : Se.target === Z ? Se.source : null;
         if (ve && ((zt = I.get(ve)) == null ? void 0 : zt.x) !== void 0) return I.get(ve);
       }
     };
-    for (const Z of ce.nodes) {
+    for (const Z of fe.nodes) {
       const zt = I.get(Z.id);
       if (zt)
         V.set(Z.id, Object.assign(zt, Z));
@@ -6784,9 +6787,9 @@ function Eg({
       }
     }
     h.current = V;
-    const me = ce.nodes.length > 1e3;
-    N.nodeResolution(me ? 6 : 12).nodeVal((Z) => Z.isStart ? 4 : Z.expandable ? 2 : 1).graphData({ nodes: [...V.values()], links: ce.links.map((Z) => ({ ...Z })) });
-  }, [g, ce]), j.useEffect(() => {
+    const me = fe.nodes.length > 1e3;
+    N.nodeResolution(me ? 6 : 12).nodeVal((Z) => Z.isStart ? 4 : Z.expandable ? 2 : 1).graphData({ nodes: [...V.values()], links: fe.links.map((Z) => ({ ...Z })) });
+  }, [g, fe]), j.useEffect(() => {
     const N = a.current;
     !g || !N || N.nodeColor((I) => {
       const V = I;
@@ -6795,7 +6798,7 @@ function Eg({
       const V = I, G = (Z) => typeof Z == "string" ? Z : Z.id;
       return bl(G(V.source), L, ue) || bl(G(V.target), L, ue) ? "rgba(140,140,140,0.08)" : V === m ? "#d99a00" : "#8a8a8a";
     }).linkWidth((I) => I === m ? 2 : 0.5);
-  }, [g, L, ue, ce, m]), j.useEffect(() => {
+  }, [g, L, ue, fe, m]), j.useEffect(() => {
     if (!f) return;
     const N = (I) => I.key === "Escape" && c(null);
     return window.addEventListener("keydown", N), () => window.removeEventListener("keydown", N);
@@ -6815,7 +6818,7 @@ function Eg({
       if (pn.className = "net3d-name", pn.textContent = (Ue == null ? void 0 : Ue.name) ?? ve, ht.append(pn), Lt && Ue && Ue.values.length > 0) {
         const { shown: Pt, more: Ye } = og(Ue.values), re = document.createElement("ul");
         re.className = "net3d-bullets";
-        for (const fe of Pt) re.append(Object.assign(document.createElement("li"), { textContent: fe }));
+        for (const de of Pt) re.append(Object.assign(document.createElement("li"), { textContent: de }));
         Ye > 0 && re.append(Object.assign(document.createElement("li"), { textContent: `+${Ye.toLocaleString()} more`, className: "muted" })), ht.append(re);
       }
       return ht.dataset.detail = Lt ? "true" : "false", ht;
@@ -6833,9 +6836,9 @@ function Eg({
           const { near: K, far: je } = ug(re.nearest, re.radius);
           ze.current.near = K, ze.current.far = je;
         }
-        const fe = new Map(Z.map((K) => [K.id, K]));
+        const de = new Map(Z.map((K) => [K.id, K]));
         for (const [K, je] of V)
-          (!fe.has(K) || je.dataset.detail === "true" !== fe.get(K).detail) && (je.remove(), V.delete(K));
+          (!de.has(K) || je.dataset.detail === "true" !== de.get(K).detail) && (je.remove(), V.delete(K));
         for (const K of Z)
           if (!V.has(K.id)) {
             const je = zt(K.id, K.detail);
@@ -6843,16 +6846,16 @@ function Eg({
           }
       }
       for (const re of Z) {
-        const fe = h.current.get(re.id), K = V.get(re.id);
-        if (!K || (fe == null ? void 0 : fe.x) === void 0) continue;
-        const je = N.graph2ScreenCoords(fe.x, fe.y ?? 0, fe.z ?? 0);
+        const de = h.current.get(re.id), K = V.get(re.id);
+        if (!K || (de == null ? void 0 : de.x) === void 0) continue;
+        const je = N.graph2ScreenCoords(de.x, de.y ?? 0, de.z ?? 0);
         K.style.transform = `translate(${Math.round(je.x)}px, ${Math.round(je.y)}px)`, K.style.opacity = String(Math.round(re.opacity * 100) / 100), K.style.zIndex = re.detail ? "2" : "1";
       }
       const Pt = q.current, Ye = ve.hoverLink;
       if (Pt) {
-        const re = Ye && h.current.get(typeof Ye.source == "string" ? Ye.source : Ye.source.id), fe = Ye && h.current.get(typeof Ye.target == "string" ? Ye.target : Ye.target.id);
-        if ((re == null ? void 0 : re.x) !== void 0 && (fe == null ? void 0 : fe.x) !== void 0) {
-          const K = N.graph2ScreenCoords(re.x, re.y ?? 0, re.z ?? 0), je = N.graph2ScreenCoords(fe.x, fe.y ?? 0, fe.z ?? 0);
+        const re = Ye && h.current.get(typeof Ye.source == "string" ? Ye.source : Ye.source.id), de = Ye && h.current.get(typeof Ye.target == "string" ? Ye.target : Ye.target.id);
+        if ((re == null ? void 0 : re.x) !== void 0 && (de == null ? void 0 : de.x) !== void 0) {
+          const K = N.graph2ScreenCoords(re.x, re.y ?? 0, re.z ?? 0), je = N.graph2ScreenCoords(de.x, de.y ?? 0, de.z ?? 0);
           Pt.hidden = !1, Pt.style.transform = `translate(${Math.round((K.x + je.x) / 2)}px, ${Math.round((K.y + je.y) / 2)}px) translate(-50%, -50%) rotate(${ag(K.x, K.y, je.x, je.y).toFixed(1)}deg)`;
         } else
           Pt.hidden = !0;
@@ -6936,7 +6939,7 @@ function Eg({
         ] })
       ] }) }),
       !g && !k && /* @__PURE__ */ d.jsx("p", { className: "net3d-loading muted", children: "Loading the 3D view…" }),
-      ce.legend.length > 0 && /* @__PURE__ */ d.jsx("ul", { className: "net3d-legend small", "aria-label": "Categories", children: ce.legend.map((N) => /* @__PURE__ */ d.jsxs("li", { children: [
+      fe.legend.length > 0 && /* @__PURE__ */ d.jsx("ul", { className: "net3d-legend small", "aria-label": "Categories", children: fe.legend.map((N) => /* @__PURE__ */ d.jsxs("li", { children: [
         /* @__PURE__ */ d.jsx("span", { className: "net3d-swatch", style: { background: N.colour } }),
         " ",
         N.label,
@@ -7479,7 +7482,7 @@ function Zg({
 }) {
   const l = n.join("\0"), i = j.useMemo(() => n, [l]), [s, u] = j.useState(), [a, h] = j.useState(/* @__PURE__ */ new Map()), [g, y] = j.useState(/* @__PURE__ */ new Map()), k = j.useRef(g);
   k.current = g;
-  const v = j.useRef(), [p, x] = j.useState(() => Ld(r) ? r : Kg()), [f, c] = j.useState(() => o ?? gg()), m = j.useMemo(() => vg(), []), w = m && f === "3d", [C, _] = j.useState([]), z = j.useRef(/* @__PURE__ */ new Set()), [P, B] = j.useState(), [$, q] = j.useState(), [ze, ue] = j.useState(), [Et, Qe] = j.useState(!1), { data: De } = eu(() => tt.isFavoriteGraph(), [e, t]), [ce, L] = j.useState(), [D, U] = j.useState(0);
+  const v = j.useRef(), [p, x] = j.useState(() => Ld(r) ? r : Kg()), [f, c] = j.useState(() => o ?? gg()), m = j.useMemo(() => vg(), []), w = m && f === "3d", [C, _] = j.useState([]), z = j.useRef(/* @__PURE__ */ new Set()), [P, B] = j.useState(), [$, q] = j.useState(), [ze, ue] = j.useState(), [Et, Qe] = j.useState(!1), { data: De } = eu(() => tt.isFavoriteGraph(), [e, t]), [fe, L] = j.useState(), [D, U] = j.useState(0);
   j.useEffect(() => L(void 0), [e, t]);
   const [H, W] = j.useState({ x: 0, y: 0, k: 1 }), Ae = j.useRef(H);
   Ae.current = H;
@@ -7592,7 +7595,7 @@ function Zg({
         ] }, F)) }),
         S
       ] }),
-      ce && /* @__PURE__ */ d.jsx("div", { className: "error", children: ce }),
+      fe && /* @__PURE__ */ d.jsx("div", { className: "error", children: fe }),
       /* @__PURE__ */ d.jsx(md, { item: (Se == null ? void 0 : Se.name) ?? e, keyName: t, version: D })
     ] });
   }, Lt = ve();
@@ -7693,7 +7696,7 @@ function Zg({
       const Le = Ae.current.k, Be = { x: E.origin.x + T / Le, y: E.origin.y + F / Le };
       h((Wt) => new Map(Wt).set(E.id, Be)), y((Wt) => new Map(Wt).set(E.id, Be));
     }
-  }, fe = (S) => {
+  }, de = (S) => {
     const E = Ke.current;
     !E || E.pointerId !== S.pointerId || (E.moved && (O.current = !0, setTimeout(() => {
       O.current = !1;
@@ -7810,8 +7813,8 @@ function Zg({
           "aria-label": `Network of “${$e(t)}” from ${to}`,
           onPointerDown: (S) => Ye(S, "pan"),
           onPointerMove: re,
-          onPointerUp: fe,
-          onPointerCancel: fe,
+          onPointerUp: de,
+          onPointerCancel: de,
           children: /* @__PURE__ */ d.jsxs("g", { className: "net-diagram", transform: `translate(${H.x},${H.y}) scale(${H.k})`, children: [
             Id.map((S) => /* @__PURE__ */ d.jsxs("g", { className: "net-group", children: [
               /* @__PURE__ */ d.jsx("title", { children: S.label ? `${S.label}: ${S.names.join(", ")}` : S.names.join(", ") }),

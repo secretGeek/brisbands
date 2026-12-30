@@ -1,5 +1,6 @@
 items:
   - name: "Rollo"
+    extra: "Rollo was the enigmatic, larger than life, irrepressible and legendary frontman of Blowhard."
     properties:
       - key: "Category"
         value: "Musician"
@@ -25,6 +26,10 @@ items:
   - name: "Bad Ronald"
     properties:
       - key: "Member"
+        value: "Rollo"
+  - name: "Beerstock (2025)"
+    properties:
+      - key: "Mention"
         value: "Rollo"
   - name: "Blowhard"
     properties:

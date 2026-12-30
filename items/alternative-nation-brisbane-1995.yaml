@@ -1,6 +1,6 @@
 items:
   - name: "Alternative Nation (Brisbane, 1995)"
-    extra: "![alternative-nation-1995-tour-press.png](attachment:alternative-nation-1995-tour-press.png)"
+    extra: "![alternative-nation-1995-tour-press.png](attachment:alternative-nation-1995-tour-press.png){.img}"
     properties:
       - key: "Category"
         value: "Festival"

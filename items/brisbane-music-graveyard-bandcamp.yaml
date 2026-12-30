@@ -1352,6 +1352,10 @@ items:
     properties:
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Turn It Up To 10"
+    properties:
+      - key: "Mention"
+        value: "Brisbane Music Graveyard (Bandcamp)"
   - name: "Tweedle-E-Dee (Single)"
     properties:
       - key: "Source"

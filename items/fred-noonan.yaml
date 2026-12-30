@@ -1,6 +1,27 @@
 items:
   - name: "Fred Noonan"
+    extra: |-
+      > As if you need any more reason to cart your ar$e along to [Beerstock (2025)|Beerstock '25]!! We're in possession of this tribute to our late founding drummer Fred (as HAND-DRAWN by Melbourne's own Fred Negro) and we're going to raffle it off at Beerstock. All proceeds go towards pressing costs for the Blowhard covers tribute album (for which we've already had a stack of rad bands express interest). 
+      >
+      > If you want to be in the running to win this piece of handcrafted Aussie punk history (and help immortalise Fred and Rollo's legacy) make sure you get your Beerstock ticket through the GCs at Punkfest Brisbane !!! See less
+      >
+      > — Shared on Facebook
+
+      ![fred-noonan-1328195055972402.jpg](attachment:fred-noonan-1328195055972402.jpg)
+
+      HAND-DRAWN by Melbourne's own Fred Negro
     properties:
+      - key: "Source"
+        value: "Facebook"
+      - key: "Attachment"
+        value: "fred-noonan-1328195055972402.jpg"
+        extra: "HAND-DRAWN by Melbourne's own Fred Negro"
+      - key: "Attachment-source-site"
+        value: "Facebook"
+        extra: "fred-noonan-1328195055972402.jpg"
+      - key: "Attachment-source-url"
+        value: "https://www.facebook.com/photo/?fbid=1328195055972402&set=a.459464316178818"
+        extra: "fred-noonan-1328195055972402.jpg"
       - key: "Category"
         value: "Musician"
       - key: "Died"

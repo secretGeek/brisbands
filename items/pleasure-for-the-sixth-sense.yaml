@@ -19,6 +19,10 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/b601ae68-f257-41b1-aad3-1058385a0136"
+      - key: "Member"
+        value: "Cate Turner"
+      - key: "Amrap-url"
+        value: "https://amrap.org.au/artist/shaughn-odonoghue"
   - name: "4ZZZ Market Day (29 April 1995)"
     properties:
       - key: "Band"

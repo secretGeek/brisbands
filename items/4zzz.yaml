@@ -313,6 +313,10 @@ items:
     properties:
       - key: "Radio-station"
         value: "4zzz"
+  - name: "Beerstock (2025)"
+    properties:
+      - key: "Mention"
+        value: "4ZZZ"
   - name: "Brad Eastman’s 4ZZZ building mural (street photo)"
     properties:
       - key: "Venue"
