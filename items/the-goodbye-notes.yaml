@@ -54,7 +54,7 @@ items:
         value: "Tender Document (2nd Edition)"
       - key: "Release"
         value: "Reasons to Stay"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

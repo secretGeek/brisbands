@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "extrafoxx-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://extrafoxx.bandcamp.com/"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://extrafoxx.bandcamp.com"
       - key: "Category"
         value: "Band"

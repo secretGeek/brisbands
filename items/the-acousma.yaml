@@ -41,7 +41,7 @@ items:
         value: "Demo (The Acousma)"
       - key: "Release"
         value: "Spin the Globe / Close Your Eyes"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

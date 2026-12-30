@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "you-am-i-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://au.rollingstone.com/music/music-features/you-am-i-the-lives-of-others-interview-25648/"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://au.rollingstone.com"
       - key: "Category"
         value: "Band"

@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a0499344360_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://ironon.bandcamp.com/album/everybody-calm-down-2"
         extra: "a0499344360_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://ironon.bandcamp.com"
         extra: "a0499344360_5.jpg"
       - key: "Category"

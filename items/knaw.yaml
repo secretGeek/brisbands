@@ -3,7 +3,7 @@ items:
     properties:
       - key: "Attachment"
         value: "knaw-photo.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://knaw.bandcamp.com"
       - key: "Member"
         value: "Ben Doran"

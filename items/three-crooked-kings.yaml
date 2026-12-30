@@ -1,6 +1,13 @@
 items:
   - name: "Three Crooked Kings"
-    extra: "Queensland police corruption history."
+    extra: |-
+      Queensland police corruption history.
+
+      ## Blurb (UQP)
+
+      > ... the shocking true story of Queensland and how a society was shaped by almost half a century of corruption.
+
+      [UQP](https://www.uqp.com.au/books/three-crooked-kings-updated-edition)
     properties:
       - key: "Category"
         value: "Book"

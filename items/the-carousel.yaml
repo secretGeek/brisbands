@@ -58,7 +58,7 @@ items:
         value: "If You've Been Waiting..."
       - key: "Release"
         value: "Quietly Building An Empire"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

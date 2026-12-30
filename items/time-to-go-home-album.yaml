@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a4043260955_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://special-branch.bandcamp.com/album/time-to-go-home"
         extra: "a4043260955_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://special-branch.bandcamp.com"
         extra: "a4043260955_5.jpg"
       - key: "Category"

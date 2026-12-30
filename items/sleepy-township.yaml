@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "sleepy-township-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://sleepytownship.bandcamp.com/community"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://sleepytownship.bandcamp.com"
       - key: "Category"
         value: "Band"

@@ -1,6 +1,13 @@
 items:
   - name: "Footprints"
-    extra: "[[Powderfinger]] biography."
+    extra: |-
+      [[Powderfinger]] biography.
+
+      ## Blurb (Hachette)
+
+      > Explore the friendships and frictions, the fun times, the hard times and all their rock and roll misadventures ...
+
+      [Hachette](https://www.hachette.co.nz/dino-scatena/powderfinger-footprints-the-inside-story-of-australias-best-loved-band)
     properties:
       - key: "Category"
         value: "Book"

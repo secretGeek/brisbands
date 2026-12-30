@@ -53,7 +53,7 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=409"
       - key: "Release"
         value: "The Sound of Rain"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

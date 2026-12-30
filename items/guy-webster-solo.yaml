@@ -35,7 +35,7 @@ items:
         extra: "Ric's Unplugged Gigs March, April 2002"
       - key: "Release"
         value: "Guy Webster (Guy Webster, Brispop release 254)"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

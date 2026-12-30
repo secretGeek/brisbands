@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "texas-tea-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://texastea.bandcamp.com/"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://texastea.bandcamp.com"
       - key: "Category"
         value: "Band"

@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a4200304860_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://notfromthere.bandcamp.com/album/valid-to-06-95"
         extra: "a4200304860_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://notfromthere.bandcamp.com"
         extra: "a4200304860_5.jpg"
       - key: "Category"

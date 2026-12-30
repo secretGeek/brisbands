@@ -39,7 +39,7 @@ items:
         value: "Dim Reflections"
       - key: "Release"
         value: "Headspace Demo"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

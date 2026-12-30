@@ -34,6 +34,6 @@ items:
         value: "https://www.last.fm/music/Little+Lovers/Look+out!+It%27s+The+Little+Lovers"
       - key: "Attachment"
         value: "lookout_ll_.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://littlelovers-stablelabel.bandcamp.com/album/look-out-its-the-little-lovers"
         extra: "lookout_ll_.jpg"

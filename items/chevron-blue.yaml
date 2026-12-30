@@ -40,7 +40,7 @@ items:
         value: "Chevron Demo"
       - key: "Release"
         value: "Fall / Mr Genius"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

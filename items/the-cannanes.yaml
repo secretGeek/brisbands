@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "the-cannanes-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://sydneymusic.net/reads/we-drove-up-the-street-handing-it-to-people-out-the-window-the-cannanes-on"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://sydneymusic.net"
       - key: "Category"
         value: "Band"

@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a0968956699_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://minimumchips.bandcamp.com/album/freckles"
         extra: "a0968956699_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://minimumchips.bandcamp.com"
         extra: "a0968956699_5.jpg"
       - key: "Category"

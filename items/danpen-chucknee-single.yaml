@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a3194790552_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://chucknee.bandcamp.com/album/danpen"
         extra: "a3194790552_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://chucknee.bandcamp.com"
         extra: "a3194790552_5.jpg"
       - key: "Category"

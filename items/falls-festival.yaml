@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "Falls_Festival_(45668082575).jpg"
-      - key: "Attachment-source-site"
-        value: "https://en.wikipedia.org"
+      - key: "Attachment-source"
+        value: "Wikipedia"
         extra: "Falls_Festival_(45668082575).jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://en.wikipedia.org/wiki/File:Falls_Festival_(45668082575).jpg"
         extra: "Falls_Festival_(45668082575).jpg"
       - key: "Category"

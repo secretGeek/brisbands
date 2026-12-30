@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a2980595453_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://panel.bandcamp.com/album/bad-vibrations"
         extra: "a2980595453_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://panel.bandcamp.com"
         extra: "a2980595453_5.jpg"
       - key: "Category"

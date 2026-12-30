@@ -1,6 +1,13 @@
 items:
   - name: "Peace, Love and Brown Rice: A Photographic History of the Big Day Out"
-    extra: "Photographic history of the touring festival."
+    extra: |-
+      Photographic history of the touring festival.
+
+      ## Blurb (Harry Hartog)
+
+      > Showcases not only the colossal nature of the event and the enormous names it attracts, but the backstage candid moments.
+
+      [Harry Hartog](https://www.harryhartog.com.au/products/peace-love-and-brown-rice-sophie-howarth-9780646454009)
     properties:
       - key: "Category"
         value: "Book"

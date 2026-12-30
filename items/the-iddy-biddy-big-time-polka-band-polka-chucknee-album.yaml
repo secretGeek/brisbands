@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a1508048902_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://chucknee.bandcamp.com/album/the-iddy-biddy-big-time-polka-band-polka"
         extra: "a1508048902_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://chucknee.bandcamp.com"
         extra: "a1508048902_5.jpg"
       - key: "Category"

@@ -113,5 +113,5 @@ items:
         value: "Livid-2002-10-19-Melbourne.jpg"
       - key: "Attachment-source"
         value: "Concert Archives"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://www.concertarchives.org/concerts/livid-festival"

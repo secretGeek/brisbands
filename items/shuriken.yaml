@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "shuriken-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://nekiruhs.bandcamp.com/community"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://nekiruhs.bandcamp.com"
       - key: "Category"
         value: "Band"

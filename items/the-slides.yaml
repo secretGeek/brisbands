@@ -61,7 +61,7 @@ items:
         value: "The View From Here"
       - key: "Release"
         value: "Sounds Like Cafe Vol 8"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

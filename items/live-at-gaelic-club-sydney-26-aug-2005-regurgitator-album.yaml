@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a2900099306_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://regurgitator.bandcamp.com/album/live-at-gaelic-club-sydney-26-aug-2005"
         extra: "a2900099306_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://regurgitator.bandcamp.com"
         extra: "a2900099306_5.jpg"
       - key: "Category"

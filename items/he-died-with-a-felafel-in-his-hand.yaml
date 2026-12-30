@@ -1,6 +1,13 @@
 items:
   - name: "He Died with a Felafel in His Hand"
-    extra: "Share-house culture."
+    extra: |-
+      Share-house culture.
+
+      ## Blurb (Readings)
+
+      > Dive into the hilarious, chaotic world of Australian share houses ...
+
+      [Readings](https://readings.com.au/product/9780648633136/he-died-with-a-felafel-in-his-hand--john-birmingham--2024--9780648633136)
     properties:
       - key: "Category"
         value: "Book"

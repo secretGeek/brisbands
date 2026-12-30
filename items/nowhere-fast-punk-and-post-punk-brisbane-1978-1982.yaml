@@ -1,6 +1,13 @@
 items:
   - name: "Nowhere Fast: Punk and Post-punk Brisbane 1978–1982"
-    extra: "Photographic history with essays."
+    extra: |-
+      Photographic history with essays.
+
+      ## Blurb (AndAlso Books)
+
+      > ... a dark, dazzling, wild night-time ride into the Brisbane underground of the late 70s.
+
+      [AndAlso Books](https://www.andalsobooks.com/shop/nowherefast)
     properties:
       - key: "Category"
         value: "Book"
@@ -40,14 +47,11 @@ items:
         value: "The Survivors"
       - key: "Band"
         value: "The Go-Betweens"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://images.squarespace-cdn.com/content/v1/5965867e725e25d0a67fba2e/1710825485784-ZAVANYX31XCQ4NEESK52/Nowhere%2BFast%2B-%2Bcover%2Bsmall.png"
         extra: "nowhere-fast.webp"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "AndAlso Books"
-        extra: "nowhere-fast.webp"
-      - key: "Attachment-source-page"
-        value: "https://www.andalsobooks.com/shop/nowherefast"
         extra: "nowhere-fast.webp"
       - key: "Attachment"
         value: "nowhere-fast.webp"

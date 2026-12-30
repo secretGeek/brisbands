@@ -4,10 +4,10 @@ items:
     properties:
       - key: "Attachment"
         value: "4zzz-1995-04-29-poster.jpg"
-      - key: "Attachment-source-site"
-        value: "https://radicaltimes.info"
+      - key: "Attachment-source"
+        value: "Radical Times"
         extra: "4zzz-1995-04-29-poster.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://radicaltimes.info/PDF/MarketDays.pdf#page=12"
         extra: "4zzz-1995-04-29-poster.jpg"
       - key: "Date"

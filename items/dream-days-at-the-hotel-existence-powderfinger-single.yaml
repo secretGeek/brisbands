@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a0359284219_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://powderfinger.bandcamp.com/album/dream-days-at-the-hotel-existence"
         extra: "a0359284219_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://powderfinger.bandcamp.com"
         extra: "a0359284219_5.jpg"
       - key: "Category"

@@ -81,7 +81,7 @@ items:
         value: "Lost in Space"
       - key: "Release"
         value: "Core Sample '03 (Rollerball)"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

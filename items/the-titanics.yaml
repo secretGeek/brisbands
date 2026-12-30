@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "the-titanics-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://15min.org/articles/2001/october/31/rock_1.html"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://15min.org"
       - key: "Category"
         value: "Band"

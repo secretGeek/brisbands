@@ -1,6 +1,13 @@
 items:
   - name: "Brisbane (book)"
-    extra: "History and personal reflections on Brisbane. A $properties.category by $properties.author, first published in $properties.\"first-published\"."
+    extra: |-
+      History and personal reflections on Brisbane. A $properties.category by $properties.author, first published in $properties."first-published".
+
+      ## Blurb (Booktopia)
+
+      > Taking readers on a unique personal journey, Matthew Condon unearths the city's history ...
+
+      [Booktopia](https://www.booktopia.com.au/brisbane-matthew-condon/book/9781742237190.html)
     properties:
       - key: "Category"
         value: "Book"

@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "mbid-a976d4a9-7ad8-4bd8-813e-1d06f7602fd9-1832563934.jpg"
-      - key: "Attachment-source-site"
-        value: "https://archive.org"
+      - key: "Attachment-source"
+        value: "MusicBrainz"
         extra: "mbid-a976d4a9-7ad8-4bd8-813e-1d06f7602fd9-1832563934.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://archive.org/download/mbid-a976d4a9-7ad8-4bd8-813e-1d06f7602fd9/"
         extra: "mbid-a976d4a9-7ad8-4bd8-813e-1d06f7602fd9-1832563934.jpg"
       - key: "Category"

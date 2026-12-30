@@ -41,7 +41,7 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=145"
       - key: "Release"
         value: "Mahala Demo"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

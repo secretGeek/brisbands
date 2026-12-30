@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "0032742743_23.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://batrider.bandcamp.com/"
         extra: "0032742743_23.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://batrider.bandcamp.com"
         extra: "0032742743_23.jpg"
       - key: "Category"

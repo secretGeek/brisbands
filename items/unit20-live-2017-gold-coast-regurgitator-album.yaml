@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a0837609684_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://regurgitator.bandcamp.com/album/unit20-live-2017-gold-coast"
         extra: "a0837609684_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://regurgitator.bandcamp.com"
         extra: "a0837609684_5.jpg"
       - key: "Category"

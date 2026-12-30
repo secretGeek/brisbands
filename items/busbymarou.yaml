@@ -17,7 +17,7 @@ items:
         value: "Band"
       - key: "Brispop-artist-id"
         value: "884"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

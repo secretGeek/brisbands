@@ -1,6 +1,13 @@
 items:
   - name: "People Powered Radio: Fifty Years of Australian Community Radio Station 4ZZZ"
-    extra: "History of Brisbane community radio station [[4ZZZ]]."
+    extra: |-
+      History of Brisbane community radio station [[4ZZZ]].
+
+      ## Blurb (SLQ Shop)
+
+      > ... captures the oral and archival histories of one of Australia's oldest and most unique community radio stations.
+
+      [SLQ Shop](https://shop.slq.qld.gov.au/products/9783032056887)
     properties:
       - key: "Category"
         value: "Book"

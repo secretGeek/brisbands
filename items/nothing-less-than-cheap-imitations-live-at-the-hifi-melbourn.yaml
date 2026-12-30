@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a2620673139_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://regurgitator.bandcamp.com/album/nothing-less-than-cheap-imitations-live-at-the-hifi-melbourne-oct-2012-2"
         extra: "a2620673139_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://regurgitator.bandcamp.com"
         extra: "a2620673139_5.jpg"
       - key: "Category"

@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "0016039233_23.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://warped.bandcamp.com/"
         extra: "0016039233_23.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://warped.bandcamp.com"
         extra: "0016039233_23.jpg"
       - key: "Category"

@@ -62,7 +62,7 @@ items:
         value: "The Strange Things (LP)"
       - key: "Release"
         value: "Follow The Sun"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

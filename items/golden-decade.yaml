@@ -69,6 +69,6 @@ items:
         value: "https://www.last.fm/music/Little+Lovers/Golden+Decade"
       - key: "Attachment"
         value: "golden_decade_ll.webp"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://www.last.fm/music/Little+Lovers/Golden+Decade"
         extra: "golden_decade_ll.webp"

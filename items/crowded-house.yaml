@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "crowded-house-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://www.abc.net.au/news/2024-06-05/new-albums-crowded-house-vince-staples-cosmos-midnight/103929538"
-      - key: "Attachment-source-site"
-        value: "https://www.abc.net.au"
+      - key: "Attachment-source"
+        value: "ABC"
       - key: "Category"
         value: "Band"
       - key: "Source"

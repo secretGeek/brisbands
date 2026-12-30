@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a3478980795_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://regurgitator.bandcamp.com/album/dirty-pop-bonusblaster"
         extra: "a3478980795_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://regurgitator.bandcamp.com"
         extra: "a3478980795_5.jpg"
       - key: "Category"

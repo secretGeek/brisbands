@@ -38,7 +38,7 @@ items:
         value: "Lullaby"
       - key: "Release"
         value: "Gift Horse (Gift Horse, Brispop release 316)"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

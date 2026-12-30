@@ -59,7 +59,7 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=807"
       - key: "Release"
         value: "The John Steel Singers (The John Steel Singers, Brispop release 702)"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

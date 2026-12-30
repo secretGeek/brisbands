@@ -1,6 +1,13 @@
 items:
   - name: "Her Fidelity"
-    extra: "Novel set in an independent Brisbane record shop."
+    extra: |-
+      Novel set in an independent Brisbane record shop.
+
+      ## Blurb (Penguin)
+
+      > A very funny confessional novel set in one of the only Australian independent record stores still functioning, if barely.
+
+      [Penguin](https://www.penguin.com.au/books/her-fidelity-9780143779087)
     properties:
       - key: "Category"
         value: "Book"

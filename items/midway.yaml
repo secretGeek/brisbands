@@ -45,7 +45,7 @@ items:
         extra: "Lancaster & Midway @ The Alley, 19 November 2001"
       - key: "Release"
         value: "Midway /////////"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

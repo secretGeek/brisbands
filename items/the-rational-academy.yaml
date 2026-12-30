@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "the-rational-academy-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://therationalacademy.bandcamp.com/"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://therationalacademy.bandcamp.com"
       - key: "Category"
         value: "Band"

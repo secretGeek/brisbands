@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "the-lemonheads-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://www.nme.com/news/music/lemonheads-new-album-varshonsii-yo-la-tengo-cover-2399764"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://www.nme.com"
       - key: "Category"
         value: "Band"

@@ -1,6 +1,13 @@
 items:
   - name: "Jacks and Jokers"
-    extra: "Queensland police corruption history."
+    extra: |-
+      Queensland police corruption history.
+
+      ## Blurb (UQP)
+
+      > ... charts the meteoric rise of police commissioner Terry Lewis ...
+
+      [UQP](https://www.uqp.com.au/books/jacks-and-jokers)
     properties:
       - key: "Category"
         value: "Book"

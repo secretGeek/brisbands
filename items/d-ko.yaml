@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "d-ko-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://www.abc.net.au/triplejunearthed/artist/d-ko"
-      - key: "Attachment-source-site"
-        value: "https://www.abc.net.au"
+      - key: "Attachment-source"
+        value: "ABC"
       - key: "Category"
         value: "Band"
       - key: "Source"

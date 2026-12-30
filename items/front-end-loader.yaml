@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "front-end-loader-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://www.greatsouthernnights.com.au/front-end-loader"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://www.greatsouthernnights.com.au"
       - key: "Category"
         value: "Band"

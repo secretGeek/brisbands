@@ -1,6 +1,13 @@
 items:
   - name: "Something to Believe In"
-    extra: "Music memoir."
+    extra: |-
+      Music memoir.
+
+      ## Blurb (UQP)
+
+      > For Andrew Stafford, music was a way up and a way out.
+
+      [UQP](https://www.uqp.com.au/books/something-to-believe-in)
     properties:
       - key: "Category"
         value: "Book"
@@ -12,12 +19,9 @@ items:
         value: "Brisbane cultural history"
       - key: "Attachment"
         value: "andrew-stafford.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://d3f44jafdqsrtg.cloudfront.net/authors/_1600x1600_crop_center-center_none/andrew-stafford-jpg-1560999490resized.jpg"
         extra: "andrew-stafford.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "UQP"
-        extra: "andrew-stafford.jpg"
-      - key: "Attachment-source-page"
-        value: "https://www.uqp.com.au/authors/andrew-stafford"
         extra: "andrew-stafford.jpg"

@@ -11,10 +11,16 @@ items:
         value: "Source"
   - name: "Air Supply"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Air_Supply_2023.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Alchemist"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Alchemist_live.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Algy Ward"
@@ -39,6 +45,9 @@ items:
         value: "Wikipedia"
   - name: "Area-7"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "AREA-7.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Ariel"
@@ -47,6 +56,9 @@ items:
         value: "Wikipedia"
   - name: "Big Day Out"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "2010_Big_Day_Out_in_Sydney.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Big Day Out (Adelaide, 1993)"
@@ -547,6 +559,9 @@ items:
         value: "Wikipedia"
   - name: "Big Heavy Stuff"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Gregatkinson.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Billy Thorpe"
@@ -567,6 +582,9 @@ items:
         value: "Wikipedia"
   - name: "Cash Savage & The Last Drinks"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Cash_Savage_and_the_Last_Drinks_OBSF_(1).jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Chris Bailey"
@@ -579,6 +597,9 @@ items:
         value: "Wikipedia"
   - name: "Cosmic Psychos"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "CosmicPsychos2007.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Curse ov Dialect"
@@ -595,16 +616,22 @@ items:
         value: "Wikipedia"
   - name: "Discrespective"
     properties:
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Wikipedia"
       - key: "Source"
         value: "Wikipedia"
   - name: "Evermore"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Evermore_in_Freiburg_1010103.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Falls Festival"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Falls_Festival_(45668082575).jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Falls Festival 1996"
@@ -717,14 +744,25 @@ items:
         value: "Wikipedia"
   - name: "Frenzal Rhomb"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "JasonWhalley.jpg"
       - key: "Source"
         value: "Wikipedia"
+  - name: "Gospel of the Horns"
+    properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Gospel_of_the_Horns,_Marcus_H.K._02.jpg"
   - name: "Grant McLennan"
     properties:
       - key: "Source"
         value: "Wikipedia"
   - name: "Grinspoon"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Grinspoon_Oct_2009A.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Gyan"
@@ -733,12 +771,25 @@ items:
         value: "Wikipedia"
   - name: "Hard‐Ons"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "The_Hard-Ons_(8386621730).jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Harvey James"
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Headkase"
+    properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "HEADKASE_PROMO_001.jpg"
+  - name: "Hunz"
+    properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Hunz_live.jpg"
   - name: "I Heart Hiroshima"
     properties:
       - key: "Source"
@@ -771,6 +822,15 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Kate Miller-Heidke Band"
+    properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+  - name: "Kitchen's Floor"
+    properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Matt_Kennedy_-_Kitchen's_Floor.jpg"
   - name: "Laura"
     properties:
       - key: "Source"
@@ -855,6 +915,11 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Mashd N Kutcher"
+    properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Mashd_N_Kutcher_@_NFL,_Melbourne_2026.png"
   - name: "Massappeal"
     properties:
       - key: "Source"
@@ -863,16 +928,27 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "Misery"
+    properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Mis_mftb.jpg"
   - name: "Mixed Relations"
     properties:
       - key: "Source"
         value: "Wikipedia"
   - name: "Mudhoney"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Mudhoney_June_2007.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Mutiny"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Mutiny-Aus_2011.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Nancy Vandal"
@@ -889,6 +965,9 @@ items:
         value: "Wikipedia"
   - name: "Party Dozen"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Party_Dozen_op_het_Valkhof_Festival_2025.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Peter Wells"
@@ -909,10 +988,26 @@ items:
         value: "Wikipedia"
   - name: "Rose Tattoo"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Rose_Tattoo_-_2022216180104_2022-08-04_Wacken_-_Sven_-_5DS_R_-_0363_-_5DSR7450.jpg"
       - key: "Source"
         value: "Wikipedia"
+  - name: "Sakkuth"
+    properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "MoisesSakkuth.jpg"
+  - name: "Savage Garden"
+    properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Darren_hayes1.jpg"
   - name: "Segression"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "SegWiki.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Shapeshifter"
@@ -921,10 +1016,16 @@ items:
         value: "Wikipedia"
   - name: "Shihad"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Shihad_-_2016.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Shonen Knife"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Shonen-knife-rote-sonne-munich-2025-02.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Smudge"
@@ -945,14 +1046,23 @@ items:
         value: "Wikipedia"
   - name: "Spencer P. Jones and the Last Gasp"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Spencer_Jones.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Spiderbait"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Spiderbait_2009.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Splendour in the Grass"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Editors_performing_at_2007_Splendor_in_the_Grass_Festival.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Stonehenge"
@@ -969,8 +1079,16 @@ items:
         value: "Wikipedia"
   - name: "Tenzin Choegyal (solo)"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Tenzin_Choegyal.jpg"
       - key: "Source"
         value: "Wikipedia"
+  - name: "The Cairos"
+    properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Alistar_and_Alfio_from_The_Cairos_cross_Abbey_Road_with_Jesse_Davidson_and_Dj_Sammy_T.jpg"
   - name: "The Candy Harlots"
     properties:
       - key: "Source"
@@ -989,8 +1107,16 @@ items:
         value: "Wikipedia"
   - name: "The Fauves"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "The_Fauves_at_Asian_Australian_Football_Championships.jpg"
       - key: "Source"
         value: "Wikipedia"
+  - name: "The Fergies"
+    properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "A_Fergies_in_Brisbane_Mall-5_(16860181760).jpg"
   - name: "The Glam Savages"
     properties:
       - key: "Source"
@@ -1001,6 +1127,9 @@ items:
         value: "Wikipedia"
   - name: "The Mark Of Cain"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Josie_Scott,_The_Mark_of_Cain,_1995.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "The Mavis’s"
@@ -1011,6 +1140,11 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "The Mungabeans"
+    properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Beans_'87_cropped.jpg"
   - name: "The Porkers"
     properties:
       - key: "Source"
@@ -1019,6 +1153,11 @@ items:
     properties:
       - key: "Source"
         value: "Wikipedia"
+  - name: "The Saints"
+    properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "The_Saints_(Australian_band).jpg"
   - name: "The Ten Tenors"
     properties:
       - key: "Source"
@@ -1029,6 +1168,9 @@ items:
         value: "Wikipedia"
   - name: "Tropical Fuck Storm"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Tropical-Fuck-Storm.jpg"
       - key: "Source"
         value: "Wikipedia"
   - name: "Ups & Downs"
@@ -1041,5 +1183,8 @@ items:
         value: "Wikipedia"
   - name: "Woodford Folk Festival"
     properties:
+      - key: "Attachment-source"
+        value: "Wikipedia"
+        extra: "Woodford_Folk_Festival_2023-2024_05.jpg"
       - key: "Source"
         value: "Wikipedia"

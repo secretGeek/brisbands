@@ -32,7 +32,7 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=835"
       - key: "Release"
         value: "Coming Out"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

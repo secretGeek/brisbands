@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a1226820868_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://cherrycherryandtheexportdata.bandcamp.com/album/forensic-genocidal-maniacs"
         extra: "a1226820868_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://cherrycherryandtheexportdata.bandcamp.com"
         extra: "a1226820868_5.jpg"
       - key: "Category"

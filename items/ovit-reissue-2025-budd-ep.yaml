@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a3198741104_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://buddjawa.bandcamp.com/album/ovit-reissue-2025"
         extra: "a3198741104_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://buddjawa.bandcamp.com"
         extra: "a3198741104_5.jpg"
       - key: "Bandcamp-url"

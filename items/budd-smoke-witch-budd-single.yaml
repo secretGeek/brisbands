@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a2055668132_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://buddjawa.bandcamp.com/album/budd-smoke-witch"
         extra: "a2055668132_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://buddjawa.bandcamp.com"
         extra: "a2055668132_5.jpg"
       - key: "Bandcamp-url"

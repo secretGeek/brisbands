@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a2153447550_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://screamfeeder.bandcamp.com/track/dont-get-me-started-remix"
         extra: "a2153447550_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://screamfeeder.bandcamp.com"
         extra: "a2153447550_5.jpg"
       - key: "Category"

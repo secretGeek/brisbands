@@ -4,10 +4,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a0785649514_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://misterrascal.bandcamp.com/album/clean-break"
         extra: "a0785649514_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://misterrascal.bandcamp.com"
         extra: "a0785649514_5.jpg"
       - key: "Category"

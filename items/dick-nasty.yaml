@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "dick-nasty-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://dicknasty.bandcamp.com/"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://dicknasty.bandcamp.com"
       - key: "Category"
         value: "Band"

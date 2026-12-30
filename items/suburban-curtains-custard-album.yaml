@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a0281110545_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://custar0.bandcamp.com/album/suburban-curtains"
         extra: "a0281110545_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://custar0.bandcamp.com"
         extra: "a0281110545_5.jpg"
       - key: "Category"

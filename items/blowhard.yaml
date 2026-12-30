@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "blowhard-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://scenestr.com.au/music/blowhard-pay-one-final-tribute-to-their-leader-rollo-with-a-massive-send-off-gig-20210224"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://scenestr.com.au"
       - key: "Category"
         value: "Band"

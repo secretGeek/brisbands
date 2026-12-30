@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a4085003862_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://custar0.bandcamp.com/track/molecules-colliding"
         extra: "a4085003862_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://custar0.bandcamp.com"
         extra: "a4085003862_5.jpg"
       - key: "Category"

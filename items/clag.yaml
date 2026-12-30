@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "clag-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://historyofaussiemusic.blogspot.com/2026/09/clag.html"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://historyofaussiemusic.blogspot.com"
       - key: "Category"
         value: "Band"

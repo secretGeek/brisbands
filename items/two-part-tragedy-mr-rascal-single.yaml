@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a0178145975_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://misterrascal.bandcamp.com/album/two-part-tragedy"
         extra: "a0178145975_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://misterrascal.bandcamp.com"
         extra: "a0178145975_5.jpg"
       - key: "Category"

@@ -3,7 +3,7 @@ items:
     properties:
       - key: "Attachment"
         value: "ninety-nine-photo.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://historyofaussiemusic.blogspot.com"
       - key: "Category"
         value: "Band"

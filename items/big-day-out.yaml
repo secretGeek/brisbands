@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "2010_Big_Day_Out_in_Sydney.jpg"
-      - key: "Attachment-source-site"
-        value: "https://en.wikipedia.org"
+      - key: "Attachment-source"
+        value: "Wikipedia"
         extra: "2010_Big_Day_Out_in_Sydney.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://en.wikipedia.org/wiki/File:2010_Big_Day_Out_in_Sydney.jpg"
         extra: "2010_Big_Day_Out_in_Sydney.jpg"
       - key: "Category"

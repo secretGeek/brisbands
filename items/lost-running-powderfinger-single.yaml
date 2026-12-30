@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a1789333353_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://powderfinger.bandcamp.com/track/lost-running"
         extra: "a1789333353_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://powderfinger.bandcamp.com"
         extra: "a1789333353_5.jpg"
       - key: "Category"

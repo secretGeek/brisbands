@@ -1,6 +1,13 @@
 items:
   - name: "Last Drinks"
-    extra: "Fiction about the aftermath of the Fitzgerald Inquiry."
+    extra: |-
+      Fiction about the aftermath of the Fitzgerald Inquiry.
+
+      ## Blurb (Readings)
+
+      > It's a decade since the infamous Inquiry into corruption tore the state of Queensland apart.
+
+      [Readings](https://www.readings.com.au/products/3376180/last-drinks)
     properties:
       - key: "Category"
         value: "Book"

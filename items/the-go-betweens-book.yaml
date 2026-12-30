@@ -1,10 +1,16 @@
 items:
   - name: "The Go-Betweens (book)"
+    extra: |-
+      ## Blurb (Verse Chorus Press)
+
+      > When Robert Forster and Grant McLennan formed the Go-Betweens in Brisbane in 1977, they were determined to be different.
+
+      [Verse Chorus Press](https://versechorus.com/go-betweens)
     properties:
-      - key: "Band"
-        value: "The Go-Betweens"
       - key: "Category"
         value: "Book"
+      - key: "Band"
+        value: "The Go-Betweens"
       - key: "Author"
         value: "David Nichols"
       - key: "First-published"

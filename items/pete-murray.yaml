@@ -126,7 +126,7 @@ items:
         value: "The Game"
       - key: "Release"
         value: "Feeler"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

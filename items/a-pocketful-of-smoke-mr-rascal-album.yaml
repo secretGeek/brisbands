@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a1662701865_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://misterrascal.bandcamp.com/album/a-pocketful-of-smoke"
         extra: "a1662701865_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://misterrascal.bandcamp.com"
         extra: "a1662701865_5.jpg"
       - key: "Category"

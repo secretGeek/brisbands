@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a0882859093_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://screamfeeder.bandcamp.com/album/tim-kellie-at-sunlit-sounds-2021"
         extra: "a0882859093_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://screamfeeder.bandcamp.com"
         extra: "a0882859093_5.jpg"
       - key: "Category"

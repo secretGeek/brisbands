@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "0001660708_23.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://nancyvandal.bandcamp.com/"
         extra: "0001660708_23.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://nancyvandal.bandcamp.com"
         extra: "0001660708_23.jpg"
       - key: "Category"

@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "the-madmen-photo.png"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://historyofaussiemusic.blogspot.com/2024/01/the-madmen.html"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://historyofaussiemusic.blogspot.com"
       - key: "Category"
         value: "Band"

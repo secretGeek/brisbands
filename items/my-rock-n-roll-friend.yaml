@@ -1,6 +1,13 @@
 items:
   - name: "My Rock ’n’ Roll Friend"
-    extra: "Memoir of friendship with Lindy Morrison and her musical career."
+    extra: |-
+      Memoir of friendship with Lindy Morrison and her musical career.
+
+      ## Blurb (Canongate)
+
+      > An exploration of female friendship and women in music ...
+
+      [Canongate](https://canongate.co.uk/books/3014-my-rock-n-roll-friend/)
     properties:
       - key: "Category"
         value: "Book"
@@ -32,5 +39,5 @@ items:
         value: "https://www.nme.com/features/music-interviews/tracey-thorn-on-new-book-my-rock-n-roll-friend-friendship-go-betweens-lindy-morrison-2910547"
       - key: "Attachment"
         value: "my-rock-n-roll-friend.webp"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://canongate.co.uk/books/3014-my-rock-n-roll-friend/"

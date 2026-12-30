@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a3266398654_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://notfromthere.bandcamp.com/album/latvian-lovers"
         extra: "a3266398654_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://notfromthere.bandcamp.com"
         extra: "a3266398654_5.jpg"
       - key: "Category"

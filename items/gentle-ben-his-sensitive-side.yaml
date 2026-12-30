@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "gentle-ben-his-sensitive-side-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://4zzzlivedelay.wordpress.com/2016/05/15/ep-162-gentle-ben-his-sensitive-side-mexico-city/"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://4zzzlivedelay.wordpress.com"
       - key: "Category"
         value: "Band"

@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a1899249792_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://notfromthere.bandcamp.com/album/archival-and-live-recordings"
         extra: "a1899249792_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://notfromthere.bandcamp.com"
         extra: "a1899249792_5.jpg"
       - key: "Category"

@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "decoder-ring-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://indiemusicfilter.com/they-blind-the-stars-and-the-wild-team-by-decoder-ring"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://indiemusicfilter.com"
       - key: "Category"
         value: "Band"

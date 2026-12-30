@@ -1,6 +1,13 @@
 items:
   - name: "Guitar & Vocals. Ed Kuepper & Chris Bailey: Lives of the Saints"
-    extra: "Forthcoming collection of journalism on [[The Saints]] and their principal songwriters."
+    extra: |-
+      Forthcoming collection of journalism on [[The Saints]] and their principal songwriters.
+
+      ## Blurb (The Visible Spectrum)
+
+      > ... it offers an insider's view into the music and lives of a pair of star-crossed collaborators ...
+
+      [The Visible Spectrum](https://www.the-visible-spectrum.com/gtrvcls)
     properties:
       - key: "Category"
         value: "Book"

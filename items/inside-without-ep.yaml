@@ -49,6 +49,6 @@ items:
         extra: "7"
       - key: "Attachment"
         value: "bmg-inside-without.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Bandcamp"
         extra: "bmg-inside-without.jpg"

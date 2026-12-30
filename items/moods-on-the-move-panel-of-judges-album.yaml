@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a1515410335_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://panel.bandcamp.com/album/moods-on-the-move"
         extra: "a1515410335_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://panel.bandcamp.com"
         extra: "a1515410335_5.jpg"
       - key: "Category"

@@ -7,10 +7,10 @@ items:
         value: "Custard"
       - key: "Attachment"
         value: "cuszine1.pdf"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Music is crap (website)"
         extra: "cuszine1.pdf"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://www.musiciscrap.com/davemccormack/cuszine.html"
   - name: "Cuszine #1 (zine)"
     properties:

@@ -1,6 +1,13 @@
 items:
   - name: "Praise"
-    extra: "Brisbane counterculture fiction."
+    extra: |-
+      Brisbane counterculture fiction.
+
+      ## Blurb (Readings)
+
+      > Praise is an utterly frank and darkly humorous novel about being young in the Australia of the 1990s.
+
+      [Readings](https://readings.com.au/products/3376177/praise)
     properties:
       - key: "Category"
         value: "Book"

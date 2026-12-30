@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a0808533630_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://sandpit.bandcamp.com/album/the-hunting-picture-v1"
         extra: "a0808533630_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://sandpit.bandcamp.com"
         extra: "a0808533630_5.jpg"
       - key: "Category"

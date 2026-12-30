@@ -137,7 +137,7 @@ items:
         value: "Festival"
       - key: "Attachment"
         value: "Livid-2003-10-18-Brisbane.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://www.thatfestivalsite.com/festival/Livid?location=RNA+Showgrounds%2C+Brisbane+QLD&year=2003"
       - key: "Attachment-source"
         value: "That Festival Site"

@@ -1,6 +1,13 @@
 items:
   - name: "Pig City: From the Saints to Savage Garden"
-    extra: "History of Brisbane music and its political context."
+    extra: |-
+      History of Brisbane music and its political context.
+
+      ## Blurb (UQP)
+
+      > But behind the music lay a ghost city of malice and corruption.
+
+      [UQP](https://www.uqp.com.au/books/pig-city-from-the-saints-to-savage-garden)
     properties:
       - key: "Category"
         value: "Book"
@@ -40,20 +47,14 @@ items:
         value: "UQP"
       - key: "Source-url"
         value: "https://www.uqp.com.au/books/pig-city-from-the-saints-to-savage-garden"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://d3f44jafdqsrtg.cloudfront.net/books/RGB_Pig-City-2024_9780702268793_Cover_FINAL_2024-07-02-050254_lbhm.jpg"
         extra: "pig-city-2024.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "UQP"
         extra: "andrew-stafford.jpg"
-      - key: "Attachment-source-page"
-        value: "https://www.uqp.com.au/books/pig-city-from-the-saints-to-savage-garden"
-        extra: "pig-city-2024.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://d3f44jafdqsrtg.cloudfront.net/authors/_1600x1600_crop_center-center_none/andrew-stafford-jpg-1560999490resized.jpg"
-        extra: "andrew-stafford.jpg"
-      - key: "Attachment-source-page"
-        value: "https://www.uqp.com.au/authors/andrew-stafford"
         extra: "andrew-stafford.jpg"
       - key: "Band"
         value: "The Riptides"

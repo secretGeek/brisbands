@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "something-for-kate-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://bluntmag.com.au/music/opening-up-with-something-for-kate/"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://bluntmag.com.au"
       - key: "Category"
         value: "Band"

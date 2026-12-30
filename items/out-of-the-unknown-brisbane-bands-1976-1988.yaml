@@ -1,6 +1,13 @@
 items:
   - name: "Out of the Unknown: Brisbane Bands 1976–1988"
-    extra: "Brisbane band directory and history."
+    extra: |-
+      Brisbane band directory and history.
+
+      ## Blurb (Wikipedia)
+
+      > The book features an A-Z band listing, discographies and interviews.
+
+      [Wikipedia](https://en.wikipedia.org/wiki/Out_of_the_Unknown:_Brisbane_Bands_1976%E2%80%931988)
     properties:
       - key: "Category"
         value: "Book"

@@ -1,6 +1,13 @@
 items:
   - name: "Brisbane Bands, 1957–1994"
-    extra: "Five-volume directory of Brisbane bands."
+    extra: |-
+      Five-volume directory of Brisbane bands.
+
+      ## Blurb (Oz Music Books)
+
+      > This is a listing of lineups & releases by Brisbane bands who performed during the early 1980s.
+
+      On the 1980–1984 volume, from [Oz Music Books](https://ozmusicbooks.com/product/brisbane-bands-1980-1984/)
     properties:
       - key: "Category"
         value: "Book"

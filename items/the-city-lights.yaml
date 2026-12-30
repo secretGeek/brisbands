@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "the-city-lights-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://thecitylightsaustralia.bandcamp.com/community"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://thecitylightsaustralia.bandcamp.com"
       - key: "Category"
         value: "Band"

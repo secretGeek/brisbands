@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a0174965094_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://sandpit.bandcamp.com/album/the-tyranny-of-creeps-guitar-tab-ebook"
         extra: "a0174965094_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://sandpit.bandcamp.com"
         extra: "a0174965094_5.jpg"
       - key: "Category"

@@ -1,6 +1,13 @@
 items:
   - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
-    extra: "History of independent electronic music in Brisbane, 1979-2014."
+    extra: |-
+      History of independent electronic music in Brisbane, 1979-2014.
+
+      ## Blurb (Transcom)
+
+      > The most definitive archive of a city's independent electronic music scene ever produced anywhere in the world.
+
+      [Transcom](https://transcom.bandcamp.com/merch/bne-the-definitive-archive-brisbane-independent-electronic-music-production-1979-2014)
     properties:
       - key: "Category"
         value: "Book"

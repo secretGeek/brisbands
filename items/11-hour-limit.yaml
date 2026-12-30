@@ -33,7 +33,7 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=330"
       - key: "Release"
         value: "11 Hour Limit (demo 2003)"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://web.archive.org/web/20090916204328id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=330"
         extra: "11hourlimit2004250.jpg"
       - key: "Source"

@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a0274164418_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://chucknee.bandcamp.com/album/ep-5"
         extra: "a0274164418_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://chucknee.bandcamp.com"
         extra: "a0274164418_5.jpg"
       - key: "Category"

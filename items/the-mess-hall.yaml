@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "the-mess-hall-photo.webp"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://themusic.com.au/artist/nsa4s7Cxtrc/the-mess-hall"
         extra: "the-mess-hall-photo.webp"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://themusic.com.au"
         extra: "the-mess-hall-photo.webp"
       - key: "Category"

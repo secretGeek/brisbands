@@ -1,6 +1,13 @@
 items:
   - name: "Bjelke Blues: Stories of Repression and Resistance in Joh Bjelke-Petersen’s Queensland 1968–1987"
-    extra: "Collected accounts of resistance and repression in Queensland."
+    extra: |-
+      Collected accounts of resistance and repression in Queensland.
+
+      ## Blurb (AndAlso Books)
+
+      > ... gives heart and soul to the remembrances of the men and women who were at the end of police batons.
+
+      Matthew Condon, [AndAlso Books](https://www.andalsobooks.com/shop/bjelke-blues)
     properties:
       - key: "Category"
         value: "Book"

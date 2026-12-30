@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "sidewinder-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://historyofaussiemusic.blogspot.com/2013/11/sidewinder.html"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://historyofaussiemusic.blogspot.com"
       - key: "Category"
         value: "Band"

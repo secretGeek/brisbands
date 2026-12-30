@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a3555211158_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://screamfeeder.bandcamp.com/track/thats-not-my-name"
         extra: "a3555211158_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://screamfeeder.bandcamp.com"
         extra: "a3555211158_5.jpg"
       - key: "Category"

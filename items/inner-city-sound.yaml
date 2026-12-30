@@ -1,6 +1,13 @@
 items:
   - name: "Inner City Sound"
-    extra: "Australian punk and post-punk history including Brisbane bands."
+    extra: |-
+      Australian punk and post-punk history including Brisbane bands.
+
+      ## Blurb (Google Books)
+
+      > Inner City Sound is the classic account of the explosive development of that scene.
+
+      [Google Books](https://books.google.com/books/about/Inner_City_Sound.html?id=wJz7j-DceNwC)
     properties:
       - key: "Category"
         value: "Book"

@@ -3,10 +3,10 @@ items:
     properties:
       - key: "Attachment"
         value: "a2882124160_5.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://notfromthere.bandcamp.com/album/frisco-disco"
         extra: "a2882124160_5.jpg"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://notfromthere.bandcamp.com"
         extra: "a2882124160_5.jpg"
       - key: "Category"

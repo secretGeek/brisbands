@@ -3,9 +3,9 @@ items:
     properties:
       - key: "Attachment"
         value: "toxic-lipstick-photo.jpg"
-      - key: "Attachment-source-url"
+      - key: "Attachment-url"
         value: "https://collapseboard.com/rip-toxic-lipstick/"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "https://collapseboard.com"
       - key: "Category"
         value: "Band"

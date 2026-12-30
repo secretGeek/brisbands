@@ -1,6 +1,13 @@
 items:
   - name: "Grant & I"
-    extra: "Memoir of [[The Go-Betweens]]."
+    extra: |-
+      Memoir of [[The Go-Betweens]].
+
+      ## Blurb (Penguin)
+
+      > At its heart is a privileged insight into a prolific artistic collaboration that lasted three decades.
+
+      [Penguin](https://www.penguin.com.au/books/grant-and-i-9780143786405)
     properties:
       - key: "Category"
         value: "Book"

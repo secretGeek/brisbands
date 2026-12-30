@@ -43,7 +43,7 @@ items:
         value: "Supermarket"
       - key: "Release"
         value: "Gene"
-      - key: "Attachment-source-site"
+      - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
         value: "Brispop"

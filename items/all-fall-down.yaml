@@ -1,6 +1,13 @@
 items:
   - name: "All Fall Down"
-    extra: "Queensland police corruption history."
+    extra: |-
+      Queensland police corruption history.
+
+      ## Blurb (UQP)
+
+      > The gripping finale to Matthew Condon's epic true-crime trilogy about crooked cops, bagmen and blackmail.
+
+      [UQP](https://www.uqp.com.au/books/all-fall-down)
     properties:
       - key: "Category"
         value: "Book"
