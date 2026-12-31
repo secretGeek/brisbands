@@ -57,6 +57,10 @@ items:
     properties:
       - key: "Band"
         value: "Lavish"
+  - name: "Around the Mud Flyers"
+    properties:
+      - key: "Band"
+        value: "Lavish"
   - name: "Livid (1998)"
     properties:
       - key: "Band"

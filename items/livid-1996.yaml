@@ -107,3 +107,7 @@ items:
         value: "https://web.archive.org/web/20150309083523/http://www.livid.com.au/posters.asp"
       - key: "Attachment-source"
         value: "Livid website"
+  - name: "Outa the Mud"
+    properties:
+      - key: "Mention"
+        value: "Livid (1996)"

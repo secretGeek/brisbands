@@ -1,0 +1,28 @@
+items:
+  - name: "Outa the Mud"
+    extra: "Outa the Mud played at [[Livid (1996)]] though they were billed as \"Out of the Mud\""
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Emma Dyson"
+        extra: "Vocals"
+      - key: "Member"
+        value: "Matthew Power"
+        extra: "Bass"
+      - key: "Preceded by"
+        value: "Around the Mud"
+      - key: "Also known as"
+        value: "Out 'a the Mud"
+      - key: "Also known as"
+        value: "Out of the mud"
+      - key: "Mention"
+        value: "Livid (1996)"
+  - name: "Around the Mud"
+    properties:
+      - key: "Next incarnation"
+        value: "Outa the Mud"
+  - name: "Around the Mud Flyers"
+    properties:
+      - key: "Band"
+        value: "Outa the Mud"

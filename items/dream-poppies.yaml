@@ -136,6 +136,10 @@ items:
       - key: "Band"
         value: "Dream Poppies"
         extra: "Sunday 29 October"
+  - name: "Around the Mud Flyers"
+    properties:
+      - key: "band"
+        value: "Dream Poppies"
   - name: "Don't Go (EP)"
     properties:
       - key: "Band"

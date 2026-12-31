@@ -1,0 +1,21 @@
+items:
+  - name: "Around the Mud"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Emma Dyson"
+        extra: "Vocals"
+      - key: "Member"
+        value: "Matthew Power"
+        extra: "Bass"
+      - key: "Next incarnation"
+        value: "Outa the Mud"
+  - name: "Around the Mud Flyers"
+    properties:
+      - key: "Band"
+        value: "Around the Mud"
+  - name: "Outa the Mud"
+    properties:
+      - key: "Preceded by"
+        value: "Around the Mud"

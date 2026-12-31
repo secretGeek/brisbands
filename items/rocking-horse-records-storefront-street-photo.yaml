@@ -17,6 +17,7 @@ items:
         value: "Rocking Horse Records"
       - key: "Attachment"
         value: "2011-06-03-rockhorse-a.jpg"
+        extra: "Rocking Horse Records 2011"
       - key: "Attachment-url"
         value: "https://www.flickr.com/photos/57099060@N02/5880200150/"
         extra: "2011-06-03-rockhorse-a.jpg"

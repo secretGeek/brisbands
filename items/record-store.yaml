@@ -1,0 +1,72 @@
+items:
+  - name: "Record Store"
+    extra: |-
+      Items we don't have yet include 
+
+      - [[Rocking Horse Records]] - [Warwick Vere](#/value/Warwick%20Vere) aka "Frank"
+      - [[Sonic Sherpa]]
+      - [[Kent Records]] - Clark, [Bruce Anthon](#/value/Bruce%20Anthon) and Neale
+      - [[The Record Exchange]]
+      - [[Skinnys]]
+      - [[Harlequin Records]]
+      - [[Toombul Music]]
+      - [[Kings]]
+      - [[Palings]]
+      - [[The Record Market]] - [Brian Hockey](#/value/Brian%20Hockey)
+      - [[DORA'S HOUSE OF WAX]] - [Warwick Vere](#/value/Warwick%20Vere)
+      - [[Picadilly Arcade Record Bar]]
+      - [[Wizards]]
+      - [[Brown Sugar]]
+      - [[Discreet]]
+      - [[Rotten Records]]
+      - [[The Discerning Ear]]
+      - [[The Country Music Shop]]
+
+      Though some of these are mentioned elsewhere, particularly in [Bruce Anthon](#/value/Bruce%20Anthon)'s amazing [[Bands and Brisbane Music Culture recollection 20]]
+    properties:
+      - key: "Category"
+        value: "Category"
+      - key: "Mention"
+        value: "Rocking Horse Records"
+      - key: "Mention"
+        value: "Sonic Sherpa"
+      - key: "Mention"
+        value: "Kent Records"
+      - key: "Mention"
+        value: "The Record Exchange"
+      - key: "Mention"
+        value: "Skinnys"
+      - key: "Mention"
+        value: "Harlequin Records"
+      - key: "Mention"
+        value: "Toombul Music"
+      - key: "Mention"
+        value: "Warwick Vere"
+      - key: "Mention"
+        value: "Kings"
+      - key: "Mention"
+        value: "Palings"
+      - key: "Mention"
+        value: "The Record Market"
+      - key: "Mention"
+        value: "Brian Hockey"
+      - key: "Mention"
+        value: "DORA'S HOUSE OF WAX"
+      - key: "Mention"
+        value: "Picadilly Arcade Record Bar"
+      - key: "Mention"
+        value: "Wizards"
+      - key: "Mention"
+        value: "Brown Sugar"
+      - key: "Mention"
+        value: "Discreet"
+      - key: "Mention"
+        value: "Rotten Records"
+      - key: "Mention"
+        value: "The Discerning Ear"
+      - key: "Mention"
+        value: "The Country Music Shop"
+      - key: "Mention"
+        value: "Bruce Anthon"
+      - key: "Mention"
+        value: "Bands and Brisbane Music Culture recollection 20"

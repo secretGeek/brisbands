@@ -309,6 +309,10 @@ items:
     properties:
       - key: "Band"
         value: "Powderfinger"
+  - name: "Around the Mud Flyers"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
   - name: "Bands and Brisbane Music Culture recollection 20"
     properties:
       - key: "Mention"

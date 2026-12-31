@@ -117,6 +117,10 @@ items:
     properties:
       - key: "Mention"
         value: "Tylea"
+  - name: "Around the Mud Flyers"
+    properties:
+      - key: "Band"
+        value: "Tylea"
   - name: "Gota Cola"
     properties:
       - key: "Mention"

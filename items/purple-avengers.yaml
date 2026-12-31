@@ -91,6 +91,10 @@ items:
       - key: "Band"
         value: "Purple Avengers"
         extra: "Sunday 29 October"
+  - name: "Around the Mud Flyers"
+    properties:
+      - key: "Band"
+        value: "Purple Avengers"
   - name: "Behind The Banana Curtain 1975 - 2000"
     properties:
       - key: "Track-band"

@@ -3,6 +3,9 @@ items:
     properties:
       - key: "Category"
         value: "Band"
+      - key: "Member"
+        value: "Ildiko Putnoki"
+        extra: "live"
       - key: "Origin"
         value: "Brisbane"
       - key: "Genre"

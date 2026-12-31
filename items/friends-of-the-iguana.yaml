@@ -16,6 +16,10 @@ items:
         value: "Brisbane"
       - key: "Member"
         value: "David Megarrity"
+  - name: "Around the Mud Flyers"
+    properties:
+      - key: "Band"
+        value: "Friends Of The Iguana"
   - name: "Collected Recordings 1994-1996"
     properties:
       - key: "Band"

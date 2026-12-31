@@ -1146,7 +1146,7 @@ items:
         extra: "a1207548185_5.jpg"
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Kafka (band)"
+  - name: "Kafka (album)"
     properties:
       - key: "Attachment-source"
         value: "Brisbane Music Graveyard (Bandcamp)"

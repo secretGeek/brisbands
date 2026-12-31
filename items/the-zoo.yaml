@@ -50,6 +50,10 @@ items:
     properties:
       - key: "Venue"
         value: "The Zoo"
+  - name: "Around the Mud Flyers"
+    properties:
+      - key: "Venue"
+        value: "The Zoo"
   - name: "Audience for The Go-Betweens at The Zoo (gig photo)"
     properties:
       - key: "Venue"

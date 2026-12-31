@@ -49,6 +49,10 @@ items:
     properties:
       - key: "Band"
         value: "Tangled"
+  - name: "Around the Mud Flyers"
+    properties:
+      - key: "Band"
+        value: "Tangled"
   - name: "See-saw (EP)"
     properties:
       - key: "Band"

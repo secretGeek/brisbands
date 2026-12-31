@@ -83,6 +83,10 @@ items:
     properties:
       - key: "Band"
         value: "Webster"
+  - name: "Around the Mud Flyers"
+    properties:
+      - key: "Band"
+        value: "Webster"
   - name: "Cybernana Riot Day “Whose Riot? The People... Or The Police?”"
     properties:
       - key: "Track-band"

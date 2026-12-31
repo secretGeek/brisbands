@@ -15,6 +15,10 @@ items:
     properties:
       - key: "Band"
         value: "Lewd"
+  - name: "Around the Mud Flyers"
+    properties:
+      - key: "Band"
+        value: "Lewd"
   - name: "Livid (1995)"
     properties:
       - key: "Band"

@@ -224,3 +224,7 @@ items:
         value: "Go-Betweens"
       - key: "Mention"
         value: "The Go-Betweens"
+  - name: "Record Store"
+    properties:
+      - key: "Mention"
+        value: "Bands and Brisbane Music Culture recollection 20"
