@@ -46,3 +46,8 @@ items:
       - key: "Track-band"
         value: "Debaser"
         extra: "17"
+  - name: "Not A Number"
+    properties:
+      - key: "Track-band"
+        value: "Debaser"
+        extra: "10"

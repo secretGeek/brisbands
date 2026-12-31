@@ -85,8 +85,6 @@ items:
       - key: "Origin"
         value: "Brisbane"
       - key: "Member"
-        value: "Lindsay"
-      - key: "Member"
         value: "Dave"
         extra: "(Anger in Motion)"
       - key: "Wikidata"

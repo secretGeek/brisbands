@@ -32,6 +32,17 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Origin"
         value: "Brisbane"
+      - key: "Also known as"
+        value: "Biro"
+      - key: "Also known as"
+        value: "Small Fantasy"
+      - key: "Also known as"
+        value: "The Magic Manatee Band"
+  - name: "4ZZZ Market Day (29 April 1995)"
+    properties:
+      - key: "Band"
+        value: "Biro/Small Fantasy"
+        extra: "Billed as Biro"
   - name: "Biro as the Magic Manatee Band (Biro album)"
     properties:
       - key: "Band"
@@ -54,7 +65,7 @@ items:
       - key: "Band"
         value: "Biro/Small Fantasy"
         extra: "Billed as Biro."
-  - name: "Small Fantasy"
+  - name: "Small Fantasy (EP)"
     properties:
       - key: "Band"
         value: "Biro/Small Fantasy"

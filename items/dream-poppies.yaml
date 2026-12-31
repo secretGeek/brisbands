@@ -72,6 +72,10 @@ items:
         value: "Marg"
       - key: "Member"
         value: "Tracy Kick"
+  - name: "1998-11-21 - Beerstock 5 - Railway Hotel"
+    properties:
+      - key: "Band"
+        value: "Dream Poppies"
   - name: "4ZZZ Hot 100 1991"
     properties:
       - key: "Chart-Band"

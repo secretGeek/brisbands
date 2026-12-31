@@ -70,6 +70,14 @@ items:
     properties:
       - key: "Band"
         value: "Chucknee"
+  - name: "Not A Number"
+    properties:
+      - key: "Track-band"
+        value: "Chucknee"
+        extra: "1"
+      - key: "Track-band"
+        value: "Chucknee"
+        extra: "15"
   - name: "piano/key/mechanism (Chucknee EP)"
     properties:
       - key: "Band"

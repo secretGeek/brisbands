@@ -1,6 +1,9 @@
 items:
   - name: "Scrumfeeder"
     properties:
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=ZKHRklzQ4ck"
+        extra: "SCRUMFEEDER live in 1997 (Brisbane PUNK rock)"
       - key: "Category"
         value: "Band"
       - key: "Discogs-ID"
@@ -98,8 +101,18 @@ items:
       - key: "Track-band"
         value: "Scrumfeeder"
         extra: "7"
+  - name: "Last Call For Unity"
+    properties:
+      - key: "Track-band"
+        value: "Scrumfeeder"
+        extra: "18"
   - name: "Lots Of Brisbane Punk Bands"
     properties:
       - key: "Track-band"
         value: "Scrumfeeder"
         extra: "27"
+  - name: "Not A Number"
+    properties:
+      - key: "Track-band"
+        value: "Scrumfeeder"
+        extra: "4"

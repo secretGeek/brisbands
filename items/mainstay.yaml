@@ -11,6 +11,10 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/2615996-Mainstay"
+  - name: "1998-11-21 - Beerstock 5 - Railway Hotel"
+    properties:
+      - key: "Band"
+        value: "Mainstay"
   - name: "4ZZZ Hot 100 1998"
     properties:
       - key: "Chart-Band"
@@ -25,6 +29,14 @@ items:
       - key: "Track-band"
         value: "Mainstay"
         extra: "29"
+  - name: "Not A Number"
+    properties:
+      - key: "Track-band"
+        value: "Mainstay"
+        extra: "9"
+      - key: "Track-band"
+        value: "Mainstay"
+        extra: "22"
   - name: "Quarter Mile Turnstile (Mainstay EP)"
     properties:
       - key: "Band"

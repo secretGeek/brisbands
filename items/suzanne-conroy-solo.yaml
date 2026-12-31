@@ -25,9 +25,9 @@ items:
       >
       > 2006 > Recorded first 7 track ep independently at Mikey Mooon studios, engineered by Mike Patterson (DOCH). > Performed at Ahimsa House, West End, Brisbane for a support of the screening of ‘Sunday too far away’. Special guest Jack Thompson, on harmonica.
       >
-      > 2005 > Performed at Brisbane venues, such as The Zoo, West End Festival, The Troubadour and The Alley. > Regular gig at West End Greek Club > Organised and performed at World Refugee Day concert, The Zoo with DOCH and Rod Qantock in July 2006. Over $1500 raised from door entry went to RAC Brisbane. Refugee Action Collective
+      > 2005 > Performed at Brisbane venues, such as [[The Zoo]], West End Festival, The Troubadour and The Alley. > Regular gig at West End Greek Club > Organised and performed at World Refugee Day concert, The Zoo with DOCH and Rod Qantock in July 2006. Over $1500 raised from door entry went to RAC Brisbane. Refugee Action Collective
       >
-      > 2004 > Residency at Tongue and Groove café, West End, Brisbane collaborating and performing with another Brisbane singer songwriter Naomi Erickson > Performed at West End Festival and Griffith Uni “Forkless Feast” > Organised a fundraiser concert for refugee support website BARC ( Brisbane Actionweb for refugee collaboration) at The Zoo nightclub, Fortitude Valley. Raised over $2,000 for B.A.R.C.
+      > 2004 > Residency at Tongue and Groove café, West End, Brisbane collaborating and performing with another Brisbane singer songwriter Naomi Erickson > Performed at West End Festival and Griffith Uni “Forkless Feast” > Organised a fundraiser concert for refugee support website BARC ( Brisbane Actionweb for refugee collaboration) at The Zoo nightclub, [[Fortitude Valley]]. Raised over $2,000 for B.A.R.C.
       >
       > Some of the Brisbane Artists Suzanne has shared the stage with: Jackie Marshall Kate Bradley Doch Yemanja Naomie Erickson [[Cameron Elliott]]
 
@@ -70,3 +70,7 @@ items:
         value: "Cameron Elliott"
       - key: "Band-type"
         value: "solo"
+      - key: "Mention"
+        value: "The Zoo"
+      - key: "Mention"
+        value: "Fortitude Valley"

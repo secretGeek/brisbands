@@ -75,6 +75,10 @@ items:
         extra: "(Insane Hombres)"
       - key: "Member"
         value: "Ben Jones"
+  - name: "1998-11-21 - Beerstock 5 - Railway Hotel"
+    properties:
+      - key: "Band"
+        value: "Mouthguard"
   - name: "4ZZZ Heapz Of Brisbane Punk Bands"
     properties:
       - key: "Track-band"

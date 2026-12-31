@@ -31,6 +31,10 @@ items:
         value: "Brisbane"
       - key: "Source"
         value: "DF tree of Brisbane bands"
+  - name: "1998-11-21 - Beerstock 5 - Railway Hotel"
+    properties:
+      - key: "Band"
+        value: "Knaw"
   - name: "4ZZZ Heapz Of Brisbane Punk Bands"
     properties:
       - key: "Track-band"

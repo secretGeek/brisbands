@@ -1,0 +1,22 @@
+items:
+  - name: "Bezza And The Bandits"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Origin"
+        value: "Brisbane"
+      - key: "Genre"
+        value: "Punk"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/artist/3450468-Bezza-And-The-Bandits"
+  - name: "1998-11-21 - Beerstock 5 - Railway Hotel"
+    properties:
+      - key: "Band"
+        value: "Bezza And The Bandits"
+  - name: "Lots Of Brisbane Punk Bands"
+    properties:
+      - key: "Track-band"
+        value: "Bezza And The Bandits"
+        extra: "12"

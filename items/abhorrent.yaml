@@ -1,0 +1,20 @@
+items:
+  - name: "Abhorrent"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Origin"
+        value: "Brisbane"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=XVKpvu9BBC4"
+        extra: "ABHORRENT LIVE 92 - Live at Metropolis Brisbane 14.8.1992"
+  - name: "4ZZZ Heapz Of Brisbane Punk Bands"
+    properties:
+      - key: "Track-band"
+        value: "Abhorrent"
+        extra: "30"
+  - name: "Get Trucked"
+    properties:
+      - key: "Track-band"
+        value: "Abhorrent"
+        extra: "26"

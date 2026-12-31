@@ -116,6 +116,10 @@ items:
     properties:
       - key: "Suburb"
         value: "Fortitude Valley"
+  - name: "Suzanne Conroy (solo)"
+    properties:
+      - key: "Mention"
+        value: "Fortitude Valley"
   - name: "The Arena frontage and sign (street photo)"
     properties:
       - key: "Suburb"

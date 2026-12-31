@@ -1,7 +1,43 @@
 items:
   - name: "Livid (1994)"
-    extra: "8 October 1994 · Davies Park, Brisbane"
+    extra: |-
+      8 October 1994 · Davies Park, Brisbane
+
+      ## Memories of the day
+
+      From "The music and mayhem of Livid 1994" by Steve Bell, [Double J, 20 June 2017](https://www.abc.net.au/listen/doublej/music-reads/features/the-music-and-mayhem-of-livid-1994/10267876).
+
+      > Most who were there during those heady halcyon days of the early-to-mid 90s are in pretty much unanimous agreement that the 1994 instalment was the hottest of the lot.
+
+      On watching [[Tumbleweed]] from the roof of the main tent:
+
+      > We'd been watching Tumbleweed from our vantage spot in the heavens, marvelling at how from directly above you could follow the ripple in the surging crowd as the sound travelled from the front of the tent to the rear
+
+      Brian "Smash" Chladil, site and production manager, over the PA:
+
+      > Hello, my name's Smash and I don't want to be a fascist, but if anyone goes near the tent-poles the band's going off
+      {.comment}
+
+      On the Livid crowd:
+
+      > It seemed one of the only places in early-90s Queensland where you could be yourself for a day without fear of reprisal
+
+      On Helmet's set:
+
+      > at the set's conclusion, I still had the beer can from the beginning clutched in my hand against my chest, now crushed beyond recognition into roughly the shape of an apple core.
+
+      Simon McKenzie, reviewing the day for Time Off, as quoted by Bell:
+
+      > the music is almost incidental to Livid as a day. It's Brisbane's chance to celebrate itself.
+      {.comment}
     properties:
+      - key: "Category"
+        value: "Festival"
+      - key: "Source"
+        value: "Double J"
+      - key: "Source-url"
+        value: "https://www.abc.net.au/listen/doublej/music-reads/features/the-music-and-mayhem-of-livid-1994/10267876"
+        extra: "Double J"
       - key: "Festival-series"
         value: "Livid"
       - key: "Year"
@@ -71,8 +107,8 @@ items:
       - key: "Band"
         value: "Underground Lovers"
       - key: "Band"
-        value: "C.O.W."
-        extra: "Wikipedia line-up only. Performance unconfirmed."
+        value: "COW"
+        extra: "Billed as C.O.W."
       - key: "Source"
         value: "setlist.fm"
       - key: "Source-url"
@@ -85,8 +121,6 @@ items:
         extra: "Accessed 2026-12-14"
       - key: "Attachment"
         value: "Livid-1994-10-08-Brisbane.jpg"
-      - key: "Category"
-        value: "Festival"
       - key: "Attachment-url"
         value: "https://web.archive.org/web/20150309083523/http://www.livid.com.au/posters.asp"
       - key: "Attachment-source"

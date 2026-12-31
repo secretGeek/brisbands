@@ -1,0 +1,21 @@
+items:
+  - name: "36 Grit"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Origin"
+        value: "Brisbane"
+      - key: "Genre"
+        value: "Punk"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=sFMRsyTUvfc"
+        extra: "36 Grit - Johnny Don't Surf"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/artist/3450447-36-Grit"
+  - name: "Lots Of Brisbane Punk Bands"
+    properties:
+      - key: "Track-band"
+        value: "36 Grit"
+        extra: "7"

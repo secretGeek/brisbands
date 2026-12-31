@@ -63,6 +63,11 @@ items:
     properties:
       - key: "Band"
         value: "COW"
+  - name: "Livid (1994)"
+    properties:
+      - key: "Band"
+        value: "COW"
+        extra: "Billed as C.O.W."
   - name: "The Carousel"
     properties:
       - key: "Mention"

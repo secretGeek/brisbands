@@ -90,6 +90,10 @@ items:
     properties:
       - key: "Venue"
         value: "The Zoo"
+  - name: "Suzanne Conroy (solo)"
+    properties:
+      - key: "Mention"
+        value: "The Zoo"
   - name: "The Go-Betweens onstage at The Zoo (gig photo)"
     properties:
       - key: "Venue"

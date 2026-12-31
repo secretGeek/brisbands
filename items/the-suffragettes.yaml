@@ -1,0 +1,27 @@
+items:
+  - name: "The Suffragettes"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Origin"
+        value: "Brisbane"
+      - key: "Genre"
+        value: "Punk"
+      - key: "Also known as"
+        value: "Suffragette"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/artist/3450449-Suffragette-2"
+  - name: "4ZZZ Hot 100 1998"
+    properties:
+      - key: "Chart-Band"
+        value: "The Suffragettes"
+        extra: "25"
+      - key: "Chart-Band"
+        value: "The Suffragettes"
+        extra: "37"
+  - name: "4ZZZ Market Day (17 October 1998)"
+    properties:
+      - key: "Band"
+        value: "The Suffragettes"

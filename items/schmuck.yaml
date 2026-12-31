@@ -1,0 +1,20 @@
+items:
+  - name: "Schmuck"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Origin"
+        value: "Brisbane"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=B3Kjp61XiMo"
+        extra: "SCHMUCK Live at 4zzz"
+  - name: "4ZZZ Heapz Of Brisbane Punk Bands"
+    properties:
+      - key: "Track-band"
+        value: "Schmuck"
+        extra: "7"
+  - name: "4ZZZ Market Day (28–29 October 1995)"
+    properties:
+      - key: "Band"
+        value: "Schmuck"
+        extra: "Saturday 28 October"

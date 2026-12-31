@@ -23,6 +23,10 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/5587194-Post-Life-Disorder"
+  - name: "1998-11-21 - Beerstock 5 - Railway Hotel"
+    properties:
+      - key: "Band"
+        value: "Post Life Disorder"
   - name: "4ZZZ Market Day (17 October 1998)"
     properties:
       - key: "Band"

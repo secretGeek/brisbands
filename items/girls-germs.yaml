@@ -97,6 +97,14 @@ items:
     properties:
       - key: "Band"
         value: "Girls Germs"
+  - name: "Not A Number"
+    properties:
+      - key: "Track-band"
+        value: "Girls Germs"
+        extra: "12"
+      - key: "Track-band"
+        value: "Girls Germs"
+        extra: "24"
   - name: "Slow Burning Fuse (Girls Germs EP)"
     properties:
       - key: "Band"
