@@ -60,9 +60,14 @@ export const categoryOfProps = (props) => {
 export function keyChoices(vocab, category) {
   if (!hasVocab(vocab)) return null;
   const cat = vocabCategory(vocab, category);
-  if (cat) return { keys: cat.keys, free: false };
+  if (cat) return { keys: sortedKeys(cat.keys), free: false };
   if (!lower(category)) return { keys: [], free: false, pending: true };
-  return { keys: vocab.other || [], free: true };
+  return { keys: sortedKeys(vocab.other || []), free: true };
+}
+
+/** Keys in alphabetical order, ignoring case (a copy; the vocabulary's own order is most-used first). */
+function sortedKeys(keys) {
+  return [...keys].sort((a, b) => a.localeCompare(b, undefined, { sensitivity: "base" }));
 }
 
 export function isWebUrl(url) {
@@ -306,9 +311,9 @@ function h(tag, attrs, ...kids) {
   return el;
 }
 
-const EMAIL_HINT = "Optional. Only so the editor can ask you a question or let you know what happened. It is never published.";
-const SEND_NOTICE = "When you press Send, your suggestion (with your email address, if you give one) is stored privately with Google until the editor collects it. It is not shown on the site.";
-const NOTICE = "Nothing changes on the site itself. A person checks every suggestion, and it may appear in a later version of the site.";
+const EMAIL_HINT = "Optional. So the editor can ask you a question or let you know what happened. It is never published.";
+const SEND_NOTICE = "When you press Send, your suggestion (with your email address, if you give one) is stored until the editor collects it. It is not shown on the site.";
+const NOTICE = "A person checks every suggestion, and it may appear in a later version of the site.";
 const AGREE = "I understand that every suggestion is considered with care, but there's no guarantee it will be used, and it may be changed at the editor's discretion.";
 
 /**
@@ -590,9 +595,8 @@ export async function mount(root, env) {
     h(
       "section",
       { class: "sg-section" },
-      h("h2", {}, "About you"),
       field("sg-source", "How do you know?", you.source, (v) => (you.source = v), { rows: 3, max: LIMITS.note, required: mode !== "message", hint: mode === "message" ? "Only needed when you are suggesting changes." : "For example: “I was there”, “it's on the album sleeve”, or a web address." }),
-      field("sg-credit-name", "How would you like to be credited? Name", you.creditName, (v) => (you.creditName = v), { max: LIMITS.person, autocomplete: "name", hint: "Optional. If your suggestion is used, this is shown on the site." }),
+      field("sg-credit-name", "How would you like to be credited? Name", you.creditName, (v) => (you.creditName = v), { max: LIMITS.person, autocomplete: "name", hint: "Optional. If your suggestion is used, this may be shown on the site." }),
       field("sg-credit-url", "Your web address", you.creditUrl, (v) => (you.creditUrl = v), { max: LIMITS.url, type: "url", inputmode: "url", placeholder: "https://", hint: "Optional. Shown on the site as a link from your name." }),
       field("sg-email", "Email", you.email, (v) => (you.email = v), { max: LIMITS.person, type: "email", autocomplete: "email", hint: EMAIL_HINT }),
       env.sendUrl ? h("div", { class: "sg-trap", "aria-hidden": "true" }, h("label", { for: "sg-website" }, "Leave this empty"), h("input", { id: "sg-website", name: "website", type: "text", tabindex: "-1", autocomplete: "off" })) : null,
@@ -684,7 +688,6 @@ export async function mount(root, env) {
     root.textContent = "";
     const title = mode === "edit" ? `Suggest a change to “${draft.item.name}”` : mode === "new" ? "Suggest a new article" : "Something else to tell us?";
     const form = h("form", { class: "sg-form", novalidate: true, onsubmit: finish });
-    form.append(h("p", { class: "sg-notice" }, NOTICE));
     if (sending) form.append(h("p", { class: "sg-notice" }, SEND_NOTICE));
     if (mode === "message") {
       form.append(

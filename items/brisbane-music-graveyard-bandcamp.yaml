@@ -535,6 +535,13 @@ items:
     properties:
       - key: "Attachment-source"
         value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Cunningham Live @ Ric's 2/5/02 (Cunningham album)"
+    properties:
+      - key: "Attachment-source"
+        value: "Brisbane Music Graveyard (Bandcamp)"
+        extra: "a0996462768_5.jpg"
+      - key: "Source"
+        value: "Brisbane Music Graveyard (Bandcamp)"
   - name: "Darling It's Wonderful"
     properties:
       - key: "Attachment-source"
@@ -1214,13 +1221,6 @@ items:
       - key: "Attachment-source"
         value: "Brisbane Music Graveyard (Bandcamp)"
         extra: "a0479307558_5.jpg"
-      - key: "Source"
-        value: "Brisbane Music Graveyard (Bandcamp)"
-  - name: "Live At Ric's"
-    properties:
-      - key: "Attachment-source"
-        value: "Brisbane Music Graveyard (Bandcamp)"
-        extra: "a0996462768_5.jpg"
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
   - name: "Live at Roots, Rap, Reggae Festival (EP)"

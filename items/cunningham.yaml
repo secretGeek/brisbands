@@ -48,8 +48,6 @@ items:
         value: "his/hers (Cunningham EP)"
       - key: "Release"
         value: "Laugh at the World"
-      - key: "Release"
-        value: "Cunningham Live @ Ric's 2/5/02 (Cunningham album)"
       - key: "Attachment-url"
         value: "https://web.archive.org/web/20090919030556id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=24"
         extra: "cunningham.jpg"
@@ -89,7 +87,7 @@ items:
       - key: "Mention"
         value: "Hugbubble"
       - key: "Release"
-        value: "Live At Ric's"
+        value: "Cunningham Live @ Ric's 2/5/02 (Cunningham album)"
   - name: "4ZZZ Market Day (17 October 1998)"
     properties:
       - key: "Band"
@@ -115,10 +113,6 @@ items:
       - key: "Band"
         value: "Cunningham"
   - name: "his/hers (Cunningham EP)"
-    properties:
-      - key: "Band"
-        value: "Cunningham"
-  - name: "Live At Ric's"
     properties:
       - key: "Band"
         value: "Cunningham"

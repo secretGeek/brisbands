@@ -1,5 +1,5 @@
 (function(){
-var COUNT=3502;
+var COUNT=3501;
 var script=document.currentScript;
 if(!script)return;
 var root=new URL("../",script.src);
@@ -58,13 +58,14 @@ document.body.appendChild(box);document.addEventListener("keydown",key,true);sho
 all.forEach(function(e,n){e.addEventListener("click",function(ev){if(ev.metaKey||ev.ctrlKey||ev.shiftKey)return;ev.preventDefault();open(n);});});
 })();
 document.querySelectorAll(".markdown blockquote").forEach(function(q){var t=q.textContent||"",h=2166136261;for(var i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619);}var u=h>>>0;q.style.setProperty("--comment-hue",String(u%360));if(!q.matches(".comment,:has(>.comment)"))return;q.style.setProperty("--comment-tilt",((((u>>>9)%321)-160)/100)+"deg");q.style.setProperty("--comment-sat",(45+(u>>>15)%35)+"%");q.style.setProperty("--comment-alpha",(0.12+((u>>>21)%11)/100).toFixed(2));});
-document.querySelectorAll(".markdown blockquote").forEach(function(q){
+var bqs=[];document.querySelectorAll(".markdown blockquote").forEach(function(q){
 if(q.parentNode.closest&&q.parentNode.closest("blockquote"))return;
-var b=null;function check(){var tall=q.scrollHeight>220;
-if(tall&&!b){b=document.createElement("button");b.type="button";b.className="bq-toggle";b.textContent="Show more";b.setAttribute("aria-expanded","false");
+bqs.push({q:q,b:null});});
+function clampQuotes(){var tall=bqs.filter(function(e){return !e.b&&e.q.scrollHeight>220;});
+tall.forEach(function(e){var q=e.q,b=e.b=document.createElement("button");b.type="button";b.className="bq-toggle";b.textContent="Show more";b.setAttribute("aria-expanded","false");
 q.classList.add("bq-clamped");q.parentNode.insertBefore(b,q.nextSibling);
-b.addEventListener("click",function(){var open=q.classList.toggle("bq-clamped")===false;b.textContent=open?"Show less":"Show more";b.setAttribute("aria-expanded",open?"true":"false");});}}
-check();window.addEventListener("load",check);});
+b.addEventListener("click",function(){var open=q.classList.toggle("bq-clamped")===false;b.textContent=open?"Show less":"Show more";b.setAttribute("aria-expanded",open?"true":"false");});});}
+clampQuotes();window.addEventListener("load",clampQuotes);
 document.querySelectorAll("button.yt-play[data-yt]").forEach(function(b){b.addEventListener("click",function(){
 var f=document.createElement("iframe");f.src=b.getAttribute("data-yt");f.title="YouTube video";
 f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";
