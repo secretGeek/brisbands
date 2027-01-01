@@ -63,6 +63,11 @@ items:
       - key: "Apple-Music-url"
         value: "https://music.apple.com/us/artist/1533425234"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/d9377410-255f-40ba-90b8-9cbba6261f4a (matched: Australian; shared member danny plant)"
+  - name: "Acquiring Satellites (Numbers Radio album)"
+    properties:
+      - key: "Track-name"
+        value: "Automatic"
+        extra: "1"
   - name: "Polaroid"
     properties:
       - key: "Track-name"

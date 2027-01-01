@@ -58,3 +58,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/6375858-System-13-The-Mothership-Has-Landed"
+  - name: "System 13"
+    properties:
+      - key: "Release"
+        value: "The Mothership Has Landed... (System 13 album)"

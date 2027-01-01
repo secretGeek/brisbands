@@ -74,6 +74,10 @@ items:
     properties:
       - key: "Band"
         value: "Grassroots Street Orchestra"
+  - name: "Grassroots Street Orchestra (band)"
+    properties:
+      - key: "Release"
+        value: "Grassroots Street Orchestra"
   - name: "Live at Roots, Rap, Reggae Festival (EP)"
     properties:
       - key: "Band"

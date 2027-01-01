@@ -41,6 +41,10 @@ items:
         value: "https://thebmg.bandcamp.com/album/bjelke-petersen-youth-ep"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/bjelke-petersen-youth-headless-horsemen-split"
+      - key: "Release"
+        value: "Bjelke-Petersen Youth (EP)"
+      - key: "Release"
+        value: "Bjelke-Petersen Youth / Headless Horsemen [Split]"
   - name: "Bjelke-Petersen Youth (EP)"
     properties:
       - key: "Band"

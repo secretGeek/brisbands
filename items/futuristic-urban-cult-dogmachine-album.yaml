@@ -109,3 +109,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/429975-Dogmachine-Futuristic-Urban-Cult"
+  - name: "Dogmachine"
+    properties:
+      - key: "Release"
+        value: "Futuristic Urban Cult (Dogmachine album)"

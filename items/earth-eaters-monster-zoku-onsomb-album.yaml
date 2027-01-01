@@ -115,3 +115,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/6e577ab2-a9c0-3fd1-941f-e30e4f81b5cf"
+  - name: "Monster Zoku Onsomb!"
+    properties:
+      - key: "Release"
+        value: "Earth Eaters (Monster Zoku Onsomb! album)"

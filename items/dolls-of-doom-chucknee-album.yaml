@@ -98,3 +98,7 @@ items:
       - key: "Track-name"
         value: "suite she kanh - III"
         extra: "14"
+  - name: "Chucknee"
+    properties:
+      - key: "Release"
+        value: "dolls of doom (Chucknee album)"

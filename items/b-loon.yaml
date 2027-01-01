@@ -11,6 +11,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/6a5f46d3-8384-4e1a-8292-82d971360e21"
+      - key: "Release"
+        value: "Autumn Range (B'loon album)"
   - name: "4ZZZ Market Day (23 March 1996)"
     properties:
       - key: "Band"

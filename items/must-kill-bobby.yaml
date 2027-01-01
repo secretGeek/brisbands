@@ -23,6 +23,8 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/3450462-Must-Kill-Bobby"
+      - key: "Release"
+        value: "Must Kill Bobby (Must Kill Bobby cassette)"
   - name: "Last Call For Unity"
     properties:
       - key: "Track-band"

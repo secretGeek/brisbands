@@ -47,3 +47,7 @@ items:
         value: "Brispop"
       - key: "Source-url"
         value: "https://web.archive.org/web/20090916232420id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=689"
+  - name: "Pseudo Llama"
+    properties:
+      - key: "Release"
+        value: "Softly Spoken Lies (Pseudo Llama EP)"

@@ -42,3 +42,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Presidents Eleven"
+  - name: "Presidents 11"
+    properties:
+      - key: "Release"
+        value: "'81 Demos"

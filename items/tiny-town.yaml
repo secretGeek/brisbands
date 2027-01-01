@@ -30,6 +30,8 @@ items:
         value: "History of Aussie Music"
       - key: "Source-url"
         value: "https://historyofaussiemusic.blogspot.com/2019/04/tiny-town.html"
+      - key: "Release"
+        value: "Queensland in Quarantine"
   - name: "Queensland in Quarantine"
     properties:
       - key: "Track-band"

@@ -62,6 +62,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/sold-ep"
+      - key: "Release"
+        value: "Brisbane Bands Of The Early 80s"
+      - key: "Release"
+        value: "Sold (EP)"
   - name: "4ZZZ Hot 100 1985"
     properties:
       - key: "Chart-Band"

@@ -46,3 +46,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "The Melniks"
+  - name: "The Melniks"
+    properties:
+      - key: "Release"
+        value: "Chunky Doh / Anna (Single)"

@@ -58,3 +58,7 @@ items:
       - key: "Track-name"
         value: "five minute ride thru hell"
         extra: "6"
+  - name: "Chucknee"
+    properties:
+      - key: "Release"
+        value: "live at the tivoli (Chucknee EP)"

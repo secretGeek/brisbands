@@ -128,3 +128,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/794fd89f-af60-4d62-9f46-29735b296735"
+  - name: "Psychotic Lemmings"
+    properties:
+      - key: "Release"
+        value: "A Minor Psychosis (Psychotic Lemmings EP)"

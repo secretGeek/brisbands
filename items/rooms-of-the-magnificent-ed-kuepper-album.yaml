@@ -85,3 +85,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/95263b9d-33af-48f0-bc99-47dd701034d6"
+  - name: "Ed Kuepper (solo)"
+    properties:
+      - key: "Release"
+        value: "Rooms of the Magnificent (Ed Kuepper album)"

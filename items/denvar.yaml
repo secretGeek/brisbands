@@ -151,11 +151,11 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=49"
         extra: "Pete Murray, Denvar, Palladium @ The Healer"
       - key: "Release"
-        value: "Denvar (Denvar, Brispop release 64)"
+        value: "Denvar"
       - key: "Release"
         value: "Core Sample 98 (Denvar)"
       - key: "Release"
-        value: "Work Sleep Die"
+        value: "Work Sleep Die (Denvar EP)"
       - key: "Attachment"
         value: "denvar2004250.jpg"
       - key: "Attachment-url"
@@ -217,8 +217,17 @@ items:
     properties:
       - key: "Band"
         value: "Denvar"
+  - name: "Core Sample 98"
+    properties:
+      - key: "Track-band"
+        value: "Denvar"
+        extra: "1"
   - name: "Livid (2000)"
     properties:
       - key: "Band"
         value: "Denvar"
         extra: "Zoo Stage · scheduled 11:45 am"
+  - name: "Work Sleep Die (Denvar EP)"
+    properties:
+      - key: "Band"
+        value: "Denvar"

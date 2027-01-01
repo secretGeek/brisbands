@@ -33,3 +33,7 @@ items:
       - key: "Track-name"
         value: "D.I./Eclipse (Dub)"
         extra: "3"
+  - name: "Sandpit"
+    properties:
+      - key: "Release"
+        value: "Greater Expectations (Sandpit EP)"

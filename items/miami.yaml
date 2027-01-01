@@ -22,6 +22,10 @@ items:
         value: "Paul Medew"
       - key: "Member"
         value: "Nick Naughton"
+      - key: "Release"
+        value: "Costume of Sand"
+      - key: "Release"
+        value: "Feel the Seed of Miami"
   - name: "2003-04-05 - King Mungi - Shark Bar"
     properties:
       - key: "Location"

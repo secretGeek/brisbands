@@ -61,3 +61,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/386f7248-4db4-4293-95f8-26d445f048f8"
+  - name: "Japunga"
+    properties:
+      - key: "Release"
+        value: "Light at Days End (Japunga album)"

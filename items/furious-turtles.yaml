@@ -44,6 +44,12 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/2638003"
+      - key: "Release"
+        value: "Antiturtalitarianism (Furious Turtles EP)"
+      - key: "Release"
+        value: "Endangered Species (Furious Turtles EP)"
+      - key: "Release"
+        value: "Queensland in Quarantine"
   - name: "4ZZZ Hot 100 1983"
     properties:
       - key: "Chart-Band"

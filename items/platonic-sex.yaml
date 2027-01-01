@@ -44,6 +44,10 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/19328f19-6aea-4a54-8f40-06cff9bddf9d"
+      - key: "Release"
+        value: "Face To The Flywire (Platonic Sex EP)"
+      - key: "Release"
+        value: "Grip (Platonic Sex EP)"
   - name: "4ZZZ Hot 100 2022"
     properties:
       - key: "Chart-Band"

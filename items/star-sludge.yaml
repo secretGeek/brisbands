@@ -79,6 +79,8 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923082729id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=741"
         extra: "Archived 2009-09-23"
+      - key: "Release"
+        value: "Star Sludge (self-titled album)"
   - name: "4ZZZ Hot 100 2007"
     properties:
       - key: "Chart-Band"

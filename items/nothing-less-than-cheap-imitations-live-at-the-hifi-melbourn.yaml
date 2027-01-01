@@ -161,3 +161,7 @@ items:
       - key: "Track-name"
         value: "Girl U Want (Live Oct 2012)"
         extra: "27"
+  - name: "Regurgitator"
+    properties:
+      - key: "Release"
+        value: "Nothing Less Than Cheap Imitations: Live at The HiFi Melbourne Oct 2012 (Regurgitator album)"

@@ -30,6 +30,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/worms-of-the-earth-the-surrogate-split"
+      - key: "Release"
+        value: "Worms of the Earth / The Surrogate [Split]"
   - name: "Worms of the Earth / The Surrogate [Split]"
     properties:
       - key: "Band"

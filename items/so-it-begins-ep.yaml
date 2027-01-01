@@ -44,3 +44,7 @@ items:
         extra: "4"
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Apex Null"
+    properties:
+      - key: "Release"
+        value: "...So It Begins (EP)"

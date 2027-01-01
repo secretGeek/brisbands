@@ -29,6 +29,10 @@ items:
         value: "https://thebmg.bandcamp.com/album/inside-without-ep"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/endlost"
+      - key: "Release"
+        value: "Endlost"
+      - key: "Release"
+        value: "Inside Without (EP)"
   - name: "Endlost"
     properties:
       - key: "Band"

@@ -101,8 +101,8 @@ items:
         value: "https://au.rollingstone.com"
       - key: "Source"
         value: "DF tree of Brisbane bands"
-      - key: "Member"
-        value: "Jody"
+      - key: "Release"
+        value: "Discrespective"
   - name: "4ZzZ's Hot 100"
     properties:
       - key: "Track-band"

@@ -11,7 +11,9 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/3450455-Leash-4"
-  - name: "Like It Or Not (Leash cassette)"
+      - key: "Release"
+        value: "Like It Or Not"
+  - name: "Like It Or Not"
     properties:
       - key: "Band"
         value: "Leash"

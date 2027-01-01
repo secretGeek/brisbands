@@ -73,3 +73,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/7f9b7e45-b5a3-493c-92b8-0f3ab5da464e"
+  - name: "Velociraptor"
+    properties:
+      - key: "Release"
+        value: "The World Warriors (Velociraptor album)"

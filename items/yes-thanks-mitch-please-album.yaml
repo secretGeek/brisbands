@@ -51,3 +51,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/1d7d0e2f-7044-4d5f-b355-a1918dc41e8e"
+  - name: "Mitch, Please"
+    properties:
+      - key: "Release"
+        value: "Yes, Thanks (Mitch, Please album)"

@@ -76,3 +76,7 @@ items:
       - key: "Track-name"
         value: "Silence Amongst the Revolutionaries"
         extra: "10"
+  - name: "Not From There"
+    properties:
+      - key: "Release"
+        value: "Latvian Lovers (Not From There album)"

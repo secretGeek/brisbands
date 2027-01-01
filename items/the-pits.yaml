@@ -47,6 +47,10 @@ items:
         value: "https://thebmg.bandcamp.com/album/pits-for-premiers"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/brisbane-bands-of-the-early-80s"
+      - key: "Release"
+        value: "Brisbane Bands Of The Early 80s"
+      - key: "Release"
+        value: "Pits For Premiers"
   - name: "Brisbane Bands Of The Early 80s"
     properties:
       - key: "Track-band"

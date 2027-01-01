@@ -60,3 +60,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Dr. Octopus"
+  - name: "Dr Octopus"
+    properties:
+      - key: "Release"
+        value: "Monaco Street Crime Syndicate (EP)"

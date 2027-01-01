@@ -76,3 +76,11 @@ items:
     properties:
       - key: "Mention"
         value: "Propane"
+  - name: "Toupee Records Histology"
+    properties:
+      - key: "Track-band"
+        value: "Propane"
+        extra: "1-10"
+      - key: "Track-band"
+        value: "Propane"
+        extra: "2-8"

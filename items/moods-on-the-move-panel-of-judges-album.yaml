@@ -86,3 +86,7 @@ items:
       - key: "Track-name"
         value: "take the long way"
         extra: "12"
+  - name: "Panel of Judges"
+    properties:
+      - key: "Release"
+        value: "moods on the move (Panel of Judges album)"

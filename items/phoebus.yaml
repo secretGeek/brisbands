@@ -41,6 +41,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-best-of"
+      - key: "Release"
+        value: "The Best Of..."
   - name: "The Best Of..."
     properties:
       - key: "Band"

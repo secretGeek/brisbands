@@ -37,3 +37,7 @@ items:
       - key: "Attachment-url"
         value: "https://littlelovers-stablelabel.bandcamp.com/album/look-out-its-the-little-lovers"
         extra: "lookout_ll_.jpg"
+  - name: "Little Lovers"
+    properties:
+      - key: "Release"
+        value: "Look out! It's The Little Lovers"

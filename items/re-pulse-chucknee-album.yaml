@@ -88,3 +88,7 @@ items:
       - key: "Track-name"
         value: "post'hum(or)ous"
         extra: "12"
+  - name: "Chucknee"
+    properties:
+      - key: "Release"
+        value: "(re)pulse (Chucknee album)"

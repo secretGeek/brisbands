@@ -29,6 +29,8 @@ items:
         value: "Wikipedia"
       - key: "Source-url"
         value: "https://en.wikipedia.org/wiki/Spiderbait"
+      - key: "Release"
+        value: "Discrespective"
   - name: "4ZZZ Hot 100 1994"
     properties:
       - key: "Chart-Band"

@@ -37,3 +37,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/2091474e-2391-4414-b519-4b97bde41e8f"
+  - name: "Recipe 4 Disaster"
+    properties:
+      - key: "Release"
+        value: "Swing (Recipe 4 Disaster single)"

@@ -43,3 +43,7 @@ items:
       - key: "Track-name"
         value: "rice pounding music"
         extra: "3"
+  - name: "Chucknee"
+    properties:
+      - key: "Release"
+        value: "piano/key/mechanism (Chucknee EP)"

@@ -67,3 +67,7 @@ items:
         extra: "BMG listed date"
       - key: "Recording-studio"
         value: "Suite Sixteen - The White House, Brisbane"
+  - name: "Presidents 11"
+    properties:
+      - key: "Release"
+        value: "Hold On (EP)"

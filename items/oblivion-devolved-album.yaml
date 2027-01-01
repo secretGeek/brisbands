@@ -91,3 +91,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/2be3f4eb-2eaa-423c-af4b-fa85c04bd74e"
+  - name: "Devolved"
+    properties:
+      - key: "Release"
+        value: "Oblivion (Devolved album)"

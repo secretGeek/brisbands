@@ -45,3 +45,7 @@ items:
       - key: "Track-name"
         value: "Marly's Couch"
         extra: "5"
+  - name: "Ruby Blue"
+    properties:
+      - key: "Release"
+        value: "Ruby Blue (EP)"

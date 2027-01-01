@@ -103,3 +103,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/bdab70a3-5d46-44fb-af63-e72e09b17496"
+  - name: "I Heart Hiroshima"
+    properties:
+      - key: "Release"
+        value: "The Rip (I Heart Hiroshima album)"

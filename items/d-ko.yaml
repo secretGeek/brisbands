@@ -32,13 +32,13 @@ items:
       - key: "Member"
         value: "Simon Dennes"
       - key: "Release"
-        value: "1000 Sunrises"
+        value: "1000 Sunrises (D-KO EP)"
       - key: "Release"
-        value: "The Rule Of Thirds"
+        value: "The Rule Of Thirds (D-KO album)"
       - key: "Release"
-        value: "Golden Eyes · Walk On (Limited Edition Single)"
+        value: "Golden Eyes · Walk On (D-KO single)"
       - key: "Release"
-        value: "Tribal Gathering"
+        value: "Tribal Gathering (D-KO single)"
       - key: "Attachment"
         value: "d-ko-photo.jpg"
       - key: "Attachment-url"
@@ -49,6 +49,10 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Origin"
         value: "Brisbane"
+  - name: "1000 Sunrises (D-KO EP)"
+    properties:
+      - key: "Band"
+        value: "D-KO"
   - name: "2003-06-28 - Rapid Festival"
     properties:
       - key: "Band"
@@ -74,3 +78,15 @@ items:
     properties:
       - key: "Band"
         value: "D-Ko"
+  - name: "Golden Eyes · Walk On (D-KO single)"
+    properties:
+      - key: "Band"
+        value: "D-KO"
+  - name: "The Rule Of Thirds (D-KO album)"
+    properties:
+      - key: "Band"
+        value: "D-KO"
+  - name: "Tribal Gathering (D-KO single)"
+    properties:
+      - key: "Band"
+        value: "D-KO"

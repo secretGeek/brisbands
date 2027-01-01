@@ -55,6 +55,12 @@ items:
         value: "https://thebmg.bandcamp.com/album/common-thing-ep"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/felon-single"
+      - key: "Release"
+        value: "Common Thing (EP)"
+      - key: "Release"
+        value: "Felon (Single)"
+      - key: "Release"
+        value: "Pussycat / Feelings Gone (Single)"
   - name: "Common Thing (EP)"
     properties:
       - key: "Band"

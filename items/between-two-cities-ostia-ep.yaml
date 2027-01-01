@@ -41,3 +41,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/07118a38-3cab-4108-8751-6ccd738d0875"
+  - name: "Ostia"
+    properties:
+      - key: "Release"
+        value: "Between Two Cities (Ostia EP)"

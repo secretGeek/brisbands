@@ -81,3 +81,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/25197579-598f-4543-8c0a-74ea22f93086"
+  - name: "Biro/Small Fantasy"
+    properties:
+      - key: "Release"
+        value: "Biro as the Magic Manatee Band (Biro album)"

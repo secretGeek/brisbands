@@ -13,6 +13,10 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/1affb553-9a26-412e-939e-e50edf7dc92d"
+      - key: "Release"
+        value: "Architechtronic (Low Key Operations album)"
+      - key: "Release"
+        value: "Concrete (Low Key Operations album)"
   - name: "4ZZZ Market Day (17 October 1998)"
     properties:
       - key: "Band"

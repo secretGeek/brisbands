@@ -11,6 +11,8 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/2615996-Mainstay"
+      - key: "Release"
+        value: "Quarter Mile Turnstile (Mainstay EP)"
   - name: "1998-11-21 - Beerstock 5 - Railway Hotel"
     properties:
       - key: "Band"

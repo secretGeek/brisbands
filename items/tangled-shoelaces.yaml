@@ -42,6 +42,8 @@ items:
         value: "Chapter Music"
       - key: "Source-url"
         value: "https://chaptermusic.com/artists/tangled-shoelaces"
+      - key: "Release"
+        value: "Queensland in Quarantine"
   - name: "4ZZZ Hot 100 1984"
     properties:
       - key: "Chart-Band"

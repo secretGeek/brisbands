@@ -106,3 +106,7 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/1-1981-1991"
+  - name: "Seven Ballerinas"
+    properties:
+      - key: "Release"
+        value: "#1: 1981 - 1991"

@@ -58,7 +58,7 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=13"
         extra: "Polyvinyl - 3 Minutes and a Cigarette Later"
       - key: "Release"
-        value: "3 Minutes and a Cigarette Later"
+        value: "3 Minutes and a Cigarette Later (Polyvinyl EP)"
       - key: "Attachment"
         value: "polyvinylsept03.jpg"
       - key: "Attachment-url"
@@ -83,6 +83,10 @@ items:
         value: "Brisbane"
       - key: "Member"
         value: "Robin Waters"
+  - name: "3 Minutes and a Cigarette Later (Polyvinyl EP)"
+    properties:
+      - key: "Band"
+        value: "Polyvinyl"
   - name: "4ZZZ Market Day (7 October 2000)"
     properties:
       - key: "Band"

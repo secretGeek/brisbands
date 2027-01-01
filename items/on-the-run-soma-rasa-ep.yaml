@@ -47,3 +47,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/4aa82d3d-0662-48c0-bda7-d23da4936290"
+  - name: "Soma Rasa"
+    properties:
+      - key: "Release"
+        value: "On The Run (Soma Rasa EP)"

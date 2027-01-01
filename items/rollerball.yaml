@@ -107,6 +107,11 @@ items:
       - key: "Band"
         value: "Rollerball"
         extra: "Java Java Stage"
+  - name: "Core Sample '03"
+    properties:
+      - key: "Track-band"
+        value: "Rollerball"
+        extra: "8"
   - name: "Dangerbird"
     properties:
       - key: "Mention"

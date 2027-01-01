@@ -33,6 +33,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/brisbane-bands-of-the-early-80s"
+      - key: "Release"
+        value: "Queensland in Quarantine"
   - name: "Brisbane Bands Of The Early 80s"
     properties:
       - key: "Track-band"
@@ -62,3 +64,8 @@ items:
       - key: "Track-name"
         value: "Colours"
         extra: "1"
+  - name: "You're A Shadow (Hungry Kids of Hungary album)"
+    properties:
+      - key: "Track-name"
+        value: "Colours"
+        extra: "6"

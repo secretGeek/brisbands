@@ -93,3 +93,8 @@ items:
       - key: "Track-name"
         value: "Drive"
         extra: "18"
+  - name: "Like Nirvana (Cub Sport album)"
+    properties:
+      - key: "Track-name"
+        value: "Drive"
+        extra: "5"

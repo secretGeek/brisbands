@@ -56,3 +56,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Ups And Downs"
+  - name: "Ups & Downs"
+    properties:
+      - key: "Release"
+        value: "Darling It's Wonderful"

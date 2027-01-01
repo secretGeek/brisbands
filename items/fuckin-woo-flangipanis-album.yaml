@@ -111,3 +111,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/0bfff703-91a7-4a18-bbb8-a0877a61a0de"
+  - name: "Flangipanis"
+    properties:
+      - key: "Release"
+        value: "Fuckin' Woo (Flangipanis album)"

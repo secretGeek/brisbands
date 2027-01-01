@@ -87,3 +87,7 @@ items:
       - key: "Chart-Song"
         value: "The Opener"
         extra: "17"
+  - name: "Miguel"
+    properties:
+      - key: "Release"
+        value: "The Opener"

@@ -36,12 +36,18 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/13250200-Crush76-The-Sun-King"
+      - key: "Band"
+        value: "Sean Sennett (solo)"
   - name: "(She Said Pop) (Crush76 album)"
     properties:
       - key: "Track-name"
         value: "The Sun King"
         extra: "2"
   - name: "Sean Sennett (solo)"
+    properties:
+      - key: "Release"
+        value: "The Sun King"
+  - name: "Sean Sennett & Crush 76"
     properties:
       - key: "Release"
         value: "The Sun King"

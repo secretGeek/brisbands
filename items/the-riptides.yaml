@@ -37,19 +37,19 @@ items:
         value: "Scott Matheson"
         extra: "rhythm guitar, backing vocals (1977-Early 1981)"
       - key: "Release"
-        value: "Sunset Strip (The Riptides)"
+        value: "Sunset Strip (The Riptides EP)"
       - key: "Release"
-        value: "Tomorrows Tears"
+        value: "Tomorrows Tears (The Riptides single)"
       - key: "Release"
-        value: "Riptides (LP)"
+        value: "Riptides (The Riptides album)"
       - key: "Release"
-        value: "Resurface"
+        value: "Resurface (The Riptides album)"
       - key: "Release"
-        value: "Wave Rock"
+        value: "Wave Rock (The Riptides album)"
       - key: "Release"
-        value: "Here Comes The Sun"
+        value: "Here Comes The Sun (The Riptides single)"
       - key: "Release"
-        value: "Tombs Of Gold"
+        value: "Tombs Of Gold (The Riptides album)"
       - key: "Myspace-url"
         value: "http://www.myspace.com/theoriginalriptides"
       - key: "Website"
@@ -173,6 +173,10 @@ items:
     properties:
       - key: "Mention"
         value: "The Riptides"
+  - name: "Here Comes The Sun (The Riptides single)"
+    properties:
+      - key: "Band"
+        value: "The Riptides"
   - name: "Indie Brisbane"
     properties:
       - key: "Band"
@@ -193,11 +197,35 @@ items:
     properties:
       - key: "Band"
         value: "The Riptides"
+  - name: "Resurface (The Riptides album)"
+    properties:
+      - key: "Band"
+        value: "The Riptides"
+  - name: "Riptides (The Riptides album)"
+    properties:
+      - key: "Band"
+        value: "The Riptides"
   - name: "Riptides recollection 31"
     properties:
       - key: "Mention"
         value: "The Riptides"
+  - name: "Sunset Strip (The Riptides EP)"
+    properties:
+      - key: "Band"
+        value: "The Riptides"
   - name: "The Riptides at the Griffith University Refectory (gig photo)"
+    properties:
+      - key: "Band"
+        value: "The Riptides"
+  - name: "Tombs Of Gold (The Riptides album)"
+    properties:
+      - key: "Band"
+        value: "The Riptides"
+  - name: "Tomorrows Tears (The Riptides single)"
+    properties:
+      - key: "Band"
+        value: "The Riptides"
+  - name: "Wave Rock (The Riptides album)"
     properties:
       - key: "Band"
         value: "The Riptides"

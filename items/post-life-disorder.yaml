@@ -23,6 +23,10 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/5587194-Post-Life-Disorder"
+      - key: "Release"
+        value: "Post-Life Disorder (Post Life Disorder album)"
+      - key: "Release"
+        value: "Self-Operate Lobotomy (Post Life Disorder EP)"
   - name: "1998-11-21 - Beerstock 5 - Railway Hotel"
     properties:
       - key: "Band"

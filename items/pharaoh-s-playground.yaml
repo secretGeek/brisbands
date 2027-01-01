@@ -27,6 +27,12 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/6525703-Pharaohs-Playground-Three-Days-In-The-Belly-Of-A-Whale"
+      - key: "Release"
+        value: "Forked Tongue (Pharaoh's Playground EP)"
+      - key: "Release"
+        value: "Latitude (Pharaoh's Playground album)"
+      - key: "Release"
+        value: "Three Days In The Belly Of A Whale (Pharaoh's Playground album)"
   - name: "Forked Tongue (Pharaoh's Playground EP)"
     properties:
       - key: "Band"

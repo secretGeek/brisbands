@@ -43,3 +43,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/15bf242c-76cc-47f2-87b3-b502dfe135ff"
+  - name: "Kooii"
+    properties:
+      - key: "Release"
+        value: "Call Out (Kooii EP)"

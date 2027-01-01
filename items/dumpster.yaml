@@ -76,7 +76,20 @@ items:
     properties:
       - key: "Mention"
         value: "Dumpster"
+  - name: "Core Sample 98"
+    properties:
+      - key: "Track-band"
+        value: "Dumpster"
+        extra: "8"
   - name: "Telegram Sam"
     properties:
       - key: "Mention"
         value: "Dumpster"
+  - name: "Toupee Records Histology"
+    properties:
+      - key: "Track-band"
+        value: "Dumpster"
+        extra: "1-8"
+      - key: "Track-band"
+        value: "Dumpster"
+        extra: "2-6"

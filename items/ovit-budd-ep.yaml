@@ -46,3 +46,7 @@ items:
       - key: "Track-name"
         value: "Kneecap"
         extra: "4"
+  - name: "Budd"
+    properties:
+      - key: "Release"
+        value: "ovit (Budd EP)"

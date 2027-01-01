@@ -33,6 +33,10 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/1203992-Butcher-Birds"
+      - key: "Release"
+        value: "Eat Their Young (Butcher Birds EP)"
+      - key: "Release"
+        value: "Set My Bones (Butcher Birds album)"
   - name: "4ZZZ Hot 100 2006"
     properties:
       - key: "Chart-Band"

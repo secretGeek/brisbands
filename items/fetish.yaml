@@ -15,6 +15,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/98adbfa4-016b-44eb-be01-2f30db3649f0"
+      - key: "Release"
+        value: "Cut And Paste (Fetish EP)"
   - name: "4ZZZ Hot 100 1997"
     properties:
       - key: "Chart-Song"

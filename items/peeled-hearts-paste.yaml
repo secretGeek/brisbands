@@ -11,6 +11,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/6101c3c5-814f-4481-8cc5-b5f9489a9f91"
+      - key: "Release"
+        value: "Plover Brand (Peeled Hearts Paste album)"
   - name: "4ZZZ Market Day (23 October 1999)"
     properties:
       - key: "Band"

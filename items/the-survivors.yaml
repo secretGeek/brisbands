@@ -21,9 +21,9 @@ items:
         value: "Greg Williamson"
         extra: "guitar, vocals"
       - key: "Release"
-        value: "Baby Come Back"
+        value: "Baby Come Back (The Survivors single)"
       - key: "Release"
-        value: "Worse Than Perfect"
+        value: "Worse Than Perfect (The Survivors album)"
       - key: "Wikipedia-url"
         value: "http://en.wikipedia.org/wiki/The_Survivors_%28Australian_band%29"
       - key: "Website"
@@ -50,11 +50,19 @@ items:
       - key: "Source-revision-url"
         value: "https://en.wikipedia.org/w/index.php?title=The_Survivors_(Australian_band)&oldid=1367208292"
         extra: "Wikipedia revision used"
+  - name: "Baby Come Back (The Survivors single)"
+    properties:
+      - key: "Band"
+        value: "The Survivors"
   - name: "Nowhere Fast: Punk and Post-punk Brisbane 1978–1982"
     properties:
       - key: "Band"
         value: "The Survivors"
   - name: "The Survivors recollection 58"
+    properties:
+      - key: "Band"
+        value: "The Survivors"
+  - name: "Worse Than Perfect (The Survivors album)"
     properties:
       - key: "Band"
         value: "The Survivors"

@@ -90,3 +90,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Four Horse Town"
+  - name: "4 Horse Town"
+    properties:
+      - key: "Release"
+        value: "A Horse By Any Other Name"

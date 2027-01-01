@@ -92,6 +92,11 @@ items:
     properties:
       - key: "Band"
         value: "LoveJoy"
+  - name: "Old School Is The New School (Intercooler album)"
+    properties:
+      - key: "Track-name"
+        value: "Lovejoy"
+        extra: "5"
   - name: "The 9th Wave"
     properties:
       - key: "Mention"

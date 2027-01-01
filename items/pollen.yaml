@@ -28,6 +28,8 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/4580447-Pollen-16"
+      - key: "Release"
+        value: "The Glorious Couch Life"
   - name: "4ZZZ Hot 100 1996"
     properties:
       - key: "Chart-Band"

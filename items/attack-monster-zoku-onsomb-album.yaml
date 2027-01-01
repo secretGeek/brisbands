@@ -87,3 +87,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/2600f411-2410-452d-8f6d-428c1435be6d"
+  - name: "Monster Zoku Onsomb!"
+    properties:
+      - key: "Release"
+        value: "Attack! (Monster Zoku Onsomb! album)"

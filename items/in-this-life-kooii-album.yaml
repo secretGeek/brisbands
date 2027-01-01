@@ -87,3 +87,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/7a7f0b0f-87da-4dd9-b599-745f9012ce4e"
+  - name: "Kooii"
+    properties:
+      - key: "Release"
+        value: "in this life (Kooii album)"

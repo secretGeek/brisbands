@@ -28,6 +28,10 @@ items:
         value: "Brispop"
       - key: "Source-url"
         value: "https://web.archive.org/web/20090916204328id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=330"
+      - key: "Release"
+        value: "Reworked Remixed Revibed (Shin Ki Row EP)"
+      - key: "Release"
+        value: "Shin Ki Row (Shin Ki Row album)"
   - name: "Livid (1999)"
     properties:
       - key: "Band"

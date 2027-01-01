@@ -82,3 +82,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Who's Gerald?"
+  - name: "Who's Gerald?"
+    properties:
+      - key: "Release"
+        value: "Wrestle, Wrestle (Single)"

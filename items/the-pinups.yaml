@@ -30,6 +30,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/brisbane-bands-of-the-early-80s"
+      - key: "Release"
+        value: "Brisbane Bands Of The Early 80s"
   - name: "Brisbane Bands Of The Early 80s"
     properties:
       - key: "Track-band"

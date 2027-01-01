@@ -31,6 +31,10 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/9cc17f14-f95e-4ab9-a364-ab74e96643e4"
+      - key: "Release"
+        value: "Stone Broke (Brothers Stoney album)"
+      - key: "Release"
+        value: "Tappin Buttons Brothers Stoney Instrumentals 1998-2003 (Brothers Stoney album)"
   - name: "4ZZZ Market Day (26 October 2002)"
     properties:
       - key: "Band"

@@ -73,7 +73,13 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/cde87577-f1ff-4946-b012-c17a993cce02"
+      - key: "Band"
+        value: "Brother Man Dude"
   - name: "Brother Man Dude"
+    properties:
+      - key: "Release"
+        value: "Blow Yer Load (Dream Wake Dream)"
+  - name: "Dream Wake Dream"
     properties:
       - key: "Release"
         value: "Blow Yer Load (Dream Wake Dream)"

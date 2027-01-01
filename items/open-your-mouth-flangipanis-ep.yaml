@@ -49,3 +49,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/1122bc62-2146-4ca4-b3b7-082c443c76db"
+  - name: "Flangipanis"
+    properties:
+      - key: "Release"
+        value: "Open Your Mouth (Flangipanis EP)"

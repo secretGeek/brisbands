@@ -9,3 +9,8 @@ items:
         value: "Brisbane"
       - key: "Member"
         value: "Christian Jones"
+  - name: "Long March Through The Jazz Age (The Saints album)"
+    properties:
+      - key: "Track-name"
+        value: "Gasoline"
+        extra: "5"

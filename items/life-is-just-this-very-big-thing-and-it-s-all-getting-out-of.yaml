@@ -55,3 +55,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/0616df50-cc92-49d3-babf-cf2f6e5b8d19"
+  - name: "The Gilberts"
+    properties:
+      - key: "Release"
+        value: "Life Is Just This Very Big Thing and It's All Getting Out of Control (The Gilberts EP)"

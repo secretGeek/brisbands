@@ -89,3 +89,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/dc77c1a1-f8cb-4921-8d6d-0e3a4f142b48"
+  - name: "I Heart Hiroshima"
+    properties:
+      - key: "Release"
+        value: "Tuff Teef (I Heart Hiroshima album)"

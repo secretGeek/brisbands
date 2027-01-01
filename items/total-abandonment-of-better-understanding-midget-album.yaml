@@ -80,3 +80,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/61e17a76-1bad-4361-b42c-49f687a4eb7a"
+  - name: "Midget"
+    properties:
+      - key: "Release"
+        value: "Total Abandonment of Better Understanding (Midget album)"

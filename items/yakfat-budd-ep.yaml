@@ -56,3 +56,7 @@ items:
       - key: "Track-name"
         value: "cheesecake"
         extra: "6"
+  - name: "Budd"
+    properties:
+      - key: "Release"
+        value: "yakfat (Budd EP)"

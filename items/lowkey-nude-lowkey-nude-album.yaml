@@ -73,3 +73,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/1617e8b4-2d30-4dd3-a023-80093ea2ba9a"
+  - name: "lowkey+nude"
+    properties:
+      - key: "Release"
+        value: "lowkey+nude (lowkey+nude album)"

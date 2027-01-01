@@ -14,6 +14,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/b810b3f1-6afe-48ec-8293-578c7eff8d65"
+      - key: "Release"
+        value: "Blow Yer Load (Dream Wake Dream)"
   - name: "Blow Yer Load (Dream Wake Dream)"
     properties:
       - key: "Band"

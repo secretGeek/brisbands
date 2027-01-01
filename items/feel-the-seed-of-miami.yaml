@@ -80,3 +80,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Miami"
+  - name: "Miami"
+    properties:
+      - key: "Release"
+        value: "Feel the Seed of Miami"

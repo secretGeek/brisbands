@@ -65,3 +65,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/3c2dc3a9-d38c-4778-b0d4-5ca764a39d87"
+  - name: "Odd Harmonic"
+    properties:
+      - key: "Release"
+        value: "Coincidentalism (Odd Harmonic album)"

@@ -91,3 +91,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/7cd5502f-ab8f-4bed-aa2d-ca008ad99ea3"
+  - name: "Excruciate"
+    properties:
+      - key: "Release"
+        value: "Depths of Impurity (Excruciate album)"

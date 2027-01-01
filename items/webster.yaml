@@ -44,15 +44,15 @@ items:
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=48"
       - key: "Release"
-        value: "Webster (Webster, Brispop release 48)"
+        value: "Webster (Webster album)"
       - key: "Release"
-        value: "Nugget"
+        value: "Nugget (Webster EP)"
       - key: "Release"
-        value: "Walk It Like Ya Talk It"
+        value: "Walk It Like Ya Talk It (Webster EP)"
       - key: "Release"
-        value: "Off The Record"
+        value: "Off The Record (Webster EP)"
       - key: "Release"
-        value: "What Makes You Rock"
+        value: "What Makes You Rock (Webster single)"
       - key: "Attachment"
         value: "webster.jpg"
       - key: "Attachment-url"
@@ -101,7 +101,27 @@ items:
     properties:
       - key: "Band"
         value: "Webster"
+  - name: "Nugget (Webster EP)"
+    properties:
+      - key: "Band"
+        value: "Webster"
+  - name: "Off The Record (Webster EP)"
+    properties:
+      - key: "Band"
+        value: "Webster"
   - name: "Toast"
     properties:
       - key: "Mention"
+        value: "Webster"
+  - name: "Walk It Like Ya Talk It (Webster EP)"
+    properties:
+      - key: "Band"
+        value: "Webster"
+  - name: "Webster (Webster album)"
+    properties:
+      - key: "Band"
+        value: "Webster"
+  - name: "What Makes You Rock (Webster single)"
+    properties:
+      - key: "Band"
         value: "Webster"

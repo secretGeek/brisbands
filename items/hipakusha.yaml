@@ -55,6 +55,10 @@ items:
         value: "https://thebmg.bandcamp.com/album/the-lowdown-scrimmage-single"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-grand-royale-ep"
+      - key: "Release"
+        value: "The Grand Royale (EP)"
+      - key: "Release"
+        value: "The Lowdown / Scrimmage (Single)"
   - name: "The Grand Royale (EP)"
     properties:
       - key: "Band"

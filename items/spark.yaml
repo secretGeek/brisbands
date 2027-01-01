@@ -109,3 +109,27 @@ items:
       - key: "Chart-Song"
         value: "Spark"
         extra: "4"
+  - name: "Chalk"
+    properties:
+      - key: "Release"
+        value: "Spark"
+  - name: "Crop Circles"
+    properties:
+      - key: "Release"
+        value: "Spark"
+  - name: "Dream Poppies"
+    properties:
+      - key: "Release"
+        value: "Spark"
+  - name: "Natives of Bedlam"
+    properties:
+      - key: "Release"
+        value: "Spark"
+  - name: "Pale"
+    properties:
+      - key: "Release"
+        value: "Spark"
+  - name: "Splat Acrobat"
+    properties:
+      - key: "Release"
+        value: "Spark"

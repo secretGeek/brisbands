@@ -30,6 +30,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/cool-in-america-ep"
+      - key: "Release"
+        value: "Brisneyland"
+      - key: "Release"
+        value: "Cool In America (EP)"
   - name: "Brisneyland"
     properties:
       - key: "Band"

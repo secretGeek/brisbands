@@ -33,3 +33,7 @@ items:
       - key: "Track-name"
         value: "Molecules Colliding"
         extra: "1"
+  - name: "Custard"
+    properties:
+      - key: "Release"
+        value: "Molecules Colliding (Custard single)"

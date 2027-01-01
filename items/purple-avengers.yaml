@@ -49,6 +49,8 @@ items:
       - key: "Source-revision-url"
         value: "https://en.wikipedia.org/w/index.php?title=Purple_Avengers&oldid=1370075190"
         extra: "Wikipedia revision used"
+      - key: "Release"
+        value: "The Unreleased Demos: 1989"
   - name: "4ZZZ Hot 100 1989"
     properties:
       - key: "Chart-Band"

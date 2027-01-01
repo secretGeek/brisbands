@@ -78,3 +78,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Eugene and The Egg"
+  - name: "Eugene & The Egg"
+    properties:
+      - key: "Release"
+        value: "Out Of The Bedroom"

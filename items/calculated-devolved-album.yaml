@@ -89,3 +89,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/719bcc02-c16c-40aa-b686-2f5f457d85b2"
+  - name: "Devolved"
+    properties:
+      - key: "Release"
+        value: "Calculated (Devolved album)"

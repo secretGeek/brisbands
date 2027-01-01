@@ -46,6 +46,8 @@ items:
         value: "Wikipedia"
       - key: "Source-url"
         value: "https://en.wikipedia.org/wiki/Frenzal_Rhomb"
+      - key: "Release"
+        value: "Discrespective"
   - name: "4ZZZ Hot 100 1996"
     properties:
       - key: "Chart-Band"

@@ -39,6 +39,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/piece-of-dirt-ep"
+      - key: "Release"
+        value: "Piece of Dirt (EP)"
   - name: "Piece of Dirt (EP)"
     properties:
       - key: "Band"

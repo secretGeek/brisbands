@@ -33,6 +33,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/sojourn"
+      - key: "Release"
+        value: "Sojourn"
   - name: "Sojourn"
     properties:
       - key: "Band"

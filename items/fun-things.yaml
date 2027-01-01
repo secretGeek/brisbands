@@ -32,9 +32,9 @@ items:
         value: "John Hartley"
         extra: "bass, Vocals"
       - key: "Release"
-        value: "Fun Things (EP)"
+        value: "Fun Things (Fun Things EP)"
       - key: "Release"
-        value: "Lipstick b/w Savage!"
+        value: "Lipstick b/w Savage! (Fun Things single)"
       - key: "Myspace-url"
         value: "http://www.myspace.com/thefunthings"
       - key: "Website"
@@ -60,3 +60,11 @@ items:
       - key: "Track-band"
         value: "Fun Things"
         extra: "7"
+  - name: "Fun Things (Fun Things EP)"
+    properties:
+      - key: "Band"
+        value: "Fun Things"
+  - name: "Lipstick b/w Savage! (Fun Things single)"
+    properties:
+      - key: "Band"
+        value: "Fun Things"

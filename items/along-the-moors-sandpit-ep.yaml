@@ -38,3 +38,7 @@ items:
       - key: "Track-name"
         value: "Mr. Diamond"
         extra: "4"
+  - name: "Sandpit"
+    properties:
+      - key: "Release"
+        value: "Along The Moors (Sandpit EP)"

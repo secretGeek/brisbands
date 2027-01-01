@@ -42,6 +42,12 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/manic-celeste"
+      - key: "Release"
+        value: "Manic Celeste"
+      - key: "Release"
+        value: "Semper in Sound"
+      - key: "Release"
+        value: "Tulipan (Tulipan EP)"
   - name: "4ZZZ Hot 100 1997"
     properties:
       - key: "Chart-Band"

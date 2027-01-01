@@ -63,3 +63,8 @@ items:
         value: "Jilted"
       - key: "Mention"
         value: "The Boat People"
+  - name: "Insidious (Misery EP)"
+    properties:
+      - key: "Track-name"
+        value: "Seeds of Doubt"
+        extra: "1"

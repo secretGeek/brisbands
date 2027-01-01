@@ -7,6 +7,10 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/5502a430-0e5a-41a8-b84c-b534645a9a86"
+      - key: "Release"
+        value: "Dub Curry (Humans Minus Government single)"
+      - key: "Release"
+        value: "Revolution (Humans Minus Government album)"
   - name: "4ZZZ Market Day (21 October 2006)"
     properties:
       - key: "Band"

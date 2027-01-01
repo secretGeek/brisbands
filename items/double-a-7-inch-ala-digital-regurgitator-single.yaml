@@ -36,3 +36,7 @@ items:
       - key: "Track-name"
         value: "Light Me on Fire"
         extra: "2"
+  - name: "Regurgitator"
+    properties:
+      - key: "Release"
+        value: "DOUBLE A 7 INCH ala digital (Regurgitator single)"

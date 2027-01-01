@@ -77,3 +77,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/bce5c4b1-0938-45e6-90b2-c73ed82d189f"
+  - name: "The Hekawis"
+    properties:
+      - key: "Release"
+        value: "Intellectuals (The Hekawis album)"

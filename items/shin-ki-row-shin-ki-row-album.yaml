@@ -80,3 +80,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/cecd00e6-4fc4-4536-a87e-0fc7d07c962c"
+  - name: "Shin Ki Row"
+    properties:
+      - key: "Release"
+        value: "Shin Ki Row (Shin Ki Row album)"

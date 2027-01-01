@@ -58,3 +58,7 @@ items:
       - key: "Track-name"
         value: "he died as he lived"
         extra: "6"
+  - name: "Chucknee"
+    properties:
+      - key: "Release"
+        value: "disks are inserted into the drive thus: (Chucknee EP)"

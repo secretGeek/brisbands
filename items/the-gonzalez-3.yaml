@@ -32,6 +32,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/cottage-cheese-ep"
+      - key: "Release"
+        value: "Cottage Cheese (EP)"
   - name: "Cottage Cheese (EP)"
     properties:
       - key: "Band"

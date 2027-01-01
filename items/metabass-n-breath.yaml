@@ -10,8 +10,6 @@ items:
       - key: "Category"
         value: "Band"
       - key: "Member"
-        value: "Baba"
-      - key: "Member"
         value: "Baba Israel"
       - key: "Member"
         value: "Adam Burrell"

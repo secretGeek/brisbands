@@ -5,10 +5,12 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
 a{color:var(--accent)}
+a.mutual{font-weight:700;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--accent) 40%,transparent);text-underline-offset:.18em}
 .bl-header{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1rem;padding:.6rem 1.2rem;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
 .bl-brand{font-weight:700;font-size:1.2rem;text-decoration:none;color:var(--fg);display:inline-flex;align-items:center;gap:.5rem}
 .bl-brand-icon{width:28px;height:28px;border-radius:4px;flex:none}
 .bl-random{text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:.2rem .6rem;background:var(--panel);color:var(--fg);font-size:.9rem}
+.bl-edit{float:right;margin:0 0 .5rem .8rem}.bl-edit a,.bl-suggest{text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:.2rem .7rem;background:var(--panel);color:var(--fg);font-size:.9rem;display:inline-block}
 .bl-search{position:relative;margin-left:auto;flex:0 1 20rem}
 .bl-search input{width:100%;padding:.35rem .6rem;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg);font:inherit}
 .bl-results{position:absolute;left:0;right:0;top:100%;margin-top:.25rem;background:var(--panel);border:1px solid var(--line);border-radius:6px;max-height:70vh;overflow:auto;box-shadow:0 6px 20px rgba(0,0,0,.15)}

@@ -87,3 +87,15 @@ items:
         value: "George"
       - key: "Band-type"
         value: "solo"
+  - name: "Mrs John Henry"
+    properties:
+      - key: "Band"
+        value: "Sean Sennett (solo)"
+  - name: "The Sun King"
+    properties:
+      - key: "Band"
+        value: "Sean Sennett (solo)"
+  - name: "This Boy's Life"
+    properties:
+      - key: "Band"
+        value: "Sean Sennett (solo)"

@@ -50,6 +50,10 @@ items:
         value: "https://thebmg.bandcamp.com/album/red-letter"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/solar-playground-ep"
+      - key: "Release"
+        value: "Red Letter"
+      - key: "Release"
+        value: "Solar Playground (EP)"
   - name: "Red Letter"
     properties:
       - key: "Band"

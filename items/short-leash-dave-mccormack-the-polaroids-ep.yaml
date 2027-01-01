@@ -61,3 +61,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/215ec71f-2f2e-48be-b143-a88a5c4f9eca"
+  - name: "Dave McCormack & The Polaroids"
+    properties:
+      - key: "Release"
+        value: "Short Leash (Dave McCormack & The Polaroids EP)"

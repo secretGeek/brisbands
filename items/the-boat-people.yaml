@@ -78,15 +78,15 @@ items:
       - key: "Release"
         value: "Squeaky Clean EP"
       - key: "Release"
-        value: "Three Pieces For Small Ensemble"
+        value: "Three Pieces For Small Ensemble (The Boat People EP)"
       - key: "Release"
-        value: "Tell Someone Who Cares"
+        value: "Tell Someone Who Cares (The Boat People EP)"
       - key: "Release"
-        value: "YesYesYesYesYes"
+        value: "YesYesYesYesYes (The Boat People album)"
       - key: "Release"
-        value: "Chandeliers"
+        value: "Chandeliers (The Boat People album)"
       - key: "Release"
-        value: "Dear Darkly"
+        value: "Dear Darkly (The Boat People album)"
       - key: "Release"
         value: "Clean"
       - key: "Wikipedia-url"
@@ -215,6 +215,10 @@ items:
     properties:
       - key: "Mention"
         value: "The Boat People"
+  - name: "Chandeliers (The Boat People album)"
+    properties:
+      - key: "Band"
+        value: "The Boat People"
   - name: "Chris Brady (solo)"
     properties:
       - key: "Mention"
@@ -222,6 +226,10 @@ items:
   - name: "Chris Pickering (solo)"
     properties:
       - key: "Mention"
+        value: "The Boat People"
+  - name: "Dear Darkly (The Boat People album)"
+    properties:
+      - key: "Band"
         value: "The Boat People"
   - name: "Fi Claus"
     properties:
@@ -243,6 +251,18 @@ items:
     properties:
       - key: "Mention"
         value: "The Boat People"
+  - name: "Squeaky Clean (The Boat People EP)"
+    properties:
+      - key: "Band"
+        value: "The Boat People"
+  - name: "Tell Someone Who Cares (The Boat People EP)"
+    properties:
+      - key: "Band"
+        value: "The Boat People"
+  - name: "The Boat People (The Boat People EP)"
+    properties:
+      - key: "Band"
+        value: "The Boat People"
   - name: "The Boat People at The Valley Fiesta (2008-09-13)"
     properties:
       - key: "Band"
@@ -250,4 +270,12 @@ items:
   - name: "The Rocketsmiths"
     properties:
       - key: "Mention"
+        value: "The Boat People"
+  - name: "Three Pieces For Small Ensemble (The Boat People EP)"
+    properties:
+      - key: "Band"
+        value: "The Boat People"
+  - name: "YesYesYesYesYes (The Boat People album)"
+    properties:
+      - key: "Band"
         value: "The Boat People"

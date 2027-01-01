@@ -78,3 +78,7 @@ items:
       - key: "Track-name"
         value: "hajimemashite"
         extra: "10"
+  - name: "Chucknee"
+    properties:
+      - key: "Release"
+        value: "ashiato (Chucknee album)"

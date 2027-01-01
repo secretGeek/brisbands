@@ -107,3 +107,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/c9d37fc6-f243-4f39-b500-289688d19dbd"
+  - name: "Dave McCormack & The Polaroids"
+    properties:
+      - key: "Release"
+        value: "David McCormack and the Polaroids (live at the Hopetoun Hotel, 29/04/2002) (Dave McCormack & The Polaroids album)"

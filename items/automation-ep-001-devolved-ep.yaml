@@ -47,3 +47,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/4c663a81-90b0-4c3c-9987-ab4a76cb14eb"
+  - name: "Devolved"
+    properties:
+      - key: "Release"
+        value: "Automation EP 001 (Devolved EP)"

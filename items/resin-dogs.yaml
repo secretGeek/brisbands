@@ -36,29 +36,29 @@ items:
       - key: "Member"
         value: "Tony McCall"
       - key: "Release"
-        value: "From The Volkanic Lab"
+        value: "From The Volkanic Lab (Resin Dogs album)"
       - key: "Release"
-        value: "Grinnin' (We Got Wot U Need)"
+        value: "Grinnin' (We Got Wot U Need) (Resin Dogs EP)"
       - key: "Release"
-        value: "Grand Theft Audio"
+        value: "Grand Theft Audio (Resin Dogs album)"
       - key: "Release"
-        value: "Daily Trouble"
+        value: "Daily Trouble (Resin Dogs single)"
       - key: "Release"
-        value: "Live Like Dogs"
+        value: "Live Like Dogs (Resin Dogs album)"
       - key: "Release"
-        value: "Hi Fidelity Dirt"
+        value: "Hi Fidelity Dirt (Resin Dogs album)"
       - key: "Release"
-        value: "Gunshot Dub Dancers Version EP"
+        value: "Gunshot Dub Dancers Version (Resin Dogs EP)"
       - key: "Release"
-        value: "Definition"
+        value: "Definition (Resin Dogs EP)"
       - key: "Release"
         value: "More"
       - key: "Release"
-        value: "Peace And Love"
+        value: "Peace And Love (Resin Dogs EP)"
       - key: "Release"
         value: "More Or Less"
       - key: "Release"
-        value: "The Beats From Down Under EP"
+        value: "The Beats From Down Under (Resin Dogs EP)"
       - key: "Website"
         value: "http://www.resindogs.com.au/"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/7d15f2eb-c0c1-4198-b59b-940f13c38abd (matched: Brisbane/Queensland area; shared member dave atkins, dj katch)"
@@ -237,6 +237,19 @@ items:
     properties:
       - key: "Mention"
         value: "Resin Dogs"
+  - name: "Core Sample 98"
+    properties:
+      - key: "Track-band"
+        value: "Resin Dogs"
+        extra: "5"
+  - name: "Daily Trouble (Resin Dogs single)"
+    properties:
+      - key: "Band"
+        value: "Resin Dogs"
+  - name: "Definition (Resin Dogs EP)"
+    properties:
+      - key: "Band"
+        value: "Resin Dogs"
   - name: "Falls Festival 2000"
     properties:
       - key: "Played"
@@ -247,6 +260,10 @@ items:
       - key: "Played"
         value: "Resin Dogs"
         extra: "Source: https://en.wikipedia.org/wiki/Falls_Festival"
+  - name: "From The Volkanic Lab (Resin Dogs album)"
+    properties:
+      - key: "Band"
+        value: "Resin Dogs"
   - name: "Glockenspiel"
     properties:
       - key: "Mention"
@@ -254,6 +271,26 @@ items:
   - name: "Gota Cola"
     properties:
       - key: "Mention"
+        value: "Resin Dogs"
+  - name: "Grand Theft Audio (Resin Dogs album)"
+    properties:
+      - key: "Band"
+        value: "Resin Dogs"
+  - name: "Grinnin' (We Got Wot U Need) (Resin Dogs EP)"
+    properties:
+      - key: "Band"
+        value: "Resin Dogs"
+  - name: "Gunshot Dub Dancers Version (Resin Dogs EP)"
+    properties:
+      - key: "Band"
+        value: "Resin Dogs"
+  - name: "Hi Fidelity Dirt (Resin Dogs album)"
+    properties:
+      - key: "Band"
+        value: "Resin Dogs"
+  - name: "Live Like Dogs (Resin Dogs album)"
+    properties:
+      - key: "Band"
         value: "Resin Dogs"
   - name: "Livid (1997)"
     properties:
@@ -290,6 +327,18 @@ items:
     properties:
       - key: "Mention"
         value: "Resin Dogs"
+  - name: "More (Resin Dogs album)"
+    properties:
+      - key: "Band"
+        value: "Resin Dogs"
+  - name: "More Or Less (Resin Dogs album)"
+    properties:
+      - key: "Band"
+        value: "Resin Dogs"
+  - name: "Peace And Love (Resin Dogs EP)"
+    properties:
+      - key: "Band"
+        value: "Resin Dogs"
   - name: "Pty Ltd"
     properties:
       - key: "Mention"
@@ -303,6 +352,10 @@ items:
       - key: "Band"
         value: "Resin Dogs"
         extra: "1998 festival lineup, mentioned in caption; not pictured"
+  - name: "The Beats From Down Under (Resin Dogs EP)"
+    properties:
+      - key: "Band"
+        value: "Resin Dogs"
   - name: "The Informants"
     properties:
       - key: "Mention"

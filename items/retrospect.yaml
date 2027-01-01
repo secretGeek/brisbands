@@ -71,6 +71,11 @@ items:
         value: "Regurgitator"
       - key: "Mention"
         value: "Resin Dogs"
+  - name: "Core Sample '03"
+    properties:
+      - key: "Track-band"
+        value: "Retrospect"
+        extra: "16"
   - name: "Reveler"
     properties:
       - key: "Mention"

@@ -82,6 +82,12 @@ items:
         value: "https://thebmg.bandcamp.com/album/dynamic-dub-ep"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/base-to-rudie-ep"
+      - key: "Release"
+        value: "Babylon Hot"
+      - key: "Release"
+        value: "Base To Rudie (EP)"
+      - key: "Release"
+        value: "Dynamic Dub (EP)"
   - name: "Babylon Hot"
     properties:
       - key: "Band"

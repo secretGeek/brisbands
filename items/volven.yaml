@@ -18,6 +18,13 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/volven-ep"
+      - key: "Release"
+        value: "Volven (EP)"
+  - name: "Core Sample 98"
+    properties:
+      - key: "Track-band"
+        value: "Volven"
+        extra: "7"
   - name: "Volven (EP)"
     properties:
       - key: "Band"

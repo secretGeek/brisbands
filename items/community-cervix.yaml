@@ -28,6 +28,8 @@ items:
         value: "Andy Chopper"
       - key: "Member"
         value: "Kev Lemming"
+      - key: "Release"
+        value: "Ordinary Community"
   - name: "4ZZZ Hot 100 1998"
     properties:
       - key: "Chart-Band"

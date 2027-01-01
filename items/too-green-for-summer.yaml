@@ -85,3 +85,7 @@ items:
       - key: "Chart-Band"
         value: "Too Green For Summer"
         extra: "50"
+  - name: "Too Green For Summer (band)"
+    properties:
+      - key: "Release"
+        value: "Too Green For Summer"

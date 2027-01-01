@@ -18,6 +18,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/24a65e9d-12ed-4133-a2cb-c8fb0eea1e90"
+      - key: "Release"
+        value: "Semper in Sound"
   - name: "Semper in Sound"
     properties:
       - key: "Band"

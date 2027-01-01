@@ -21,6 +21,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/monaco-street-crime-syndicate-ep"
+      - key: "Release"
+        value: "Monaco Street Crime Syndicate (EP)"
   - name: "2003-06-28 - Rapid Festival"
     properties:
       - key: "Band"

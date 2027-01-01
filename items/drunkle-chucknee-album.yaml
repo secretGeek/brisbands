@@ -63,3 +63,7 @@ items:
       - key: "Track-name"
         value: "don't tell me what to do, I'm still admin bitch (slightly irritating return)"
         extra: "7"
+  - name: "Chucknee"
+    properties:
+      - key: "Release"
+        value: "drunkle (Chucknee album)"

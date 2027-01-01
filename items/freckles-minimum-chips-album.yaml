@@ -66,3 +66,7 @@ items:
       - key: "Track-name"
         value: "Two Tone"
         extra: "8"
+  - name: "Minimum Chips"
+    properties:
+      - key: "Release"
+        value: "Freckles (Minimum Chips album)"

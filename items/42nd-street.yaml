@@ -33,6 +33,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/work-it-out-afraid-of-the-dark"
+      - key: "Release"
+        value: "Work It Out / Afraid of the Dark"
   - name: "Work It Out / Afraid of the Dark"
     properties:
       - key: "Band"

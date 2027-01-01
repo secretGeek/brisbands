@@ -106,3 +106,12 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/music"
+  - name: "Hill Street Views (Shutterspeed album)"
+    properties:
+      - key: "Track-name"
+        value: "Polaroid"
+        extra: "5"
+  - name: "Lavish"
+    properties:
+      - key: "Release"
+        value: "Polaroid"

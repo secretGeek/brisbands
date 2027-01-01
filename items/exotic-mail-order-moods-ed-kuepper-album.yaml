@@ -103,3 +103,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/fb21e2d4-39a5-4fc5-b1ad-3243973cb88b"
+  - name: "Ed Kuepper (solo)"
+    properties:
+      - key: "Release"
+        value: "Exotic Mail Order Moods (Ed Kuepper album)"

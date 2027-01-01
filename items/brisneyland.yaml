@@ -100,3 +100,15 @@ items:
         extra: "8"
       - key: "Release-type"
         value: "Compilation"
+  - name: "Elephant Mojo"
+    properties:
+      - key: "Release"
+        value: "Brisneyland"
+  - name: "Neighbourhood Groove Collective"
+    properties:
+      - key: "Release"
+        value: "Brisneyland"
+  - name: "Six in a Box"
+    properties:
+      - key: "Release"
+        value: "Brisneyland"

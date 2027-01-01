@@ -16,6 +16,8 @@ items:
         value: "Brisbane"
       - key: "Member"
         value: "David Megarrity"
+      - key: "Release"
+        value: "Collected Recordings 1994-1996"
   - name: "Around the Mud Flyers"
     properties:
       - key: "Band"

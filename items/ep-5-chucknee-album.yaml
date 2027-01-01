@@ -63,3 +63,7 @@ items:
       - key: "Track-name"
         value: "four piano"
         extra: "7"
+  - name: "Chucknee"
+    properties:
+      - key: "Release"
+        value: "ep 5 (Chucknee album)"

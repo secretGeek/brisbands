@@ -39,3 +39,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/2e7dfaee-c044-4015-84b2-f432825cb9d1"
+  - name: "Platonic Sex"
+    properties:
+      - key: "Release"
+        value: "Face To The Flywire (Platonic Sex EP)"

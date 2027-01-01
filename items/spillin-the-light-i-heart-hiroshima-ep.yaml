@@ -45,3 +45,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/529d08c3-7c76-484c-98a9-752892bd6dc8"
+  - name: "I Heart Hiroshima"
+    properties:
+      - key: "Release"
+        value: "Spillin' the Light (I Heart Hiroshima EP)"

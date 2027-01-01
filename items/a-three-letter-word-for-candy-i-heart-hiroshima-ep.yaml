@@ -55,3 +55,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/d8a08f0e-fe14-495e-90a3-95d0e948218d"
+  - name: "I Heart Hiroshima"
+    properties:
+      - key: "Release"
+        value: "A Three Letter Word for Candy (I Heart Hiroshima EP)"

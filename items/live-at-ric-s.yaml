@@ -134,3 +134,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Cunningham"
+  - name: "Cunningham"
+    properties:
+      - key: "Release"
+        value: "Live At Ric's"

@@ -27,3 +27,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/39e21c80-2700-4481-be7c-eb64cbd4730f"
+  - name: "Velociraptor"
+    properties:
+      - key: "Release"
+        value: "In the Springtime (Velociraptor single)"

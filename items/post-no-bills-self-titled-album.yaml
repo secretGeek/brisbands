@@ -76,3 +76,7 @@ items:
       - key: "Chart-Band"
         value: "Post No Bills (self-titled album)"
         extra: "15"
+  - name: "Post No Bills"
+    properties:
+      - key: "Release"
+        value: "Post No Bills (self-titled album)"

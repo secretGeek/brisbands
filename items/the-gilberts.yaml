@@ -17,6 +17,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/140e89d7-bf6b-430b-ad9a-a5f4e031853d"
+      - key: "Release"
+        value: "Life Is Just This Very Big Thing and It's All Getting Out of Control (The Gilberts EP)"
   - name: "4ZZZ Hot 100 1993"
     properties:
       - key: "Chart-Band"

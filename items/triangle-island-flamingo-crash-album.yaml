@@ -83,3 +83,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/34a8c3be-3071-481c-9852-ad2dbef4aed9"
+  - name: "Flamingo Crash"
+    properties:
+      - key: "Release"
+        value: "Triangle Island (Flamingo Crash album)"

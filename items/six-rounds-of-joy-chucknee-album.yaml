@@ -68,3 +68,7 @@ items:
       - key: "Track-name"
         value: "little darling"
         extra: "8"
+  - name: "Chucknee"
+    properties:
+      - key: "Release"
+        value: "six rounds of joy (Chucknee album)"

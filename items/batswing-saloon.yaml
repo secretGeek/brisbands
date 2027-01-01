@@ -39,6 +39,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/harold-and-maude-single"
+      - key: "Release"
+        value: "Harold And Maude (Single)"
   - name: "4ZZZ Hot 100 1988"
     properties:
       - key: "Chart-Band"

@@ -73,3 +73,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/532e3c26-fbc3-4f3c-b860-538f85e0c49b"
+  - name: "Elevation"
+    properties:
+      - key: "Release"
+        value: "Whoever Wants to Be Born Must Destroy a World (Elevation album)"

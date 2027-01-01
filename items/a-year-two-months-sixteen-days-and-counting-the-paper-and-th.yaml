@@ -41,3 +41,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/3b8de909-159a-43f8-b05a-3e1a819c7fa5"
+  - name: "The Paper and the Plane"
+    properties:
+      - key: "Release"
+        value: "a year, two months, sixteen days and counting (The Paper and the Plane EP)"

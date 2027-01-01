@@ -43,6 +43,10 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/c812bcc2-0d35-4696-93fd-78db5c84cb45"
+      - key: "Release"
+        value: "The Bin Collection (Mitch, Please EP)"
+      - key: "Release"
+        value: "Yes, Thanks (Mitch, Please album)"
   - name: "4ZZZ Hot 100"
     properties:
       - key: "Poll-Winner"

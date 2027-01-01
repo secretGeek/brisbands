@@ -110,6 +110,11 @@ items:
         value: "Powderfinger"
       - key: "Mention"
         value: "You Am I"
+  - name: "Core Sample 98"
+    properties:
+      - key: "Track-band"
+        value: "The Daisycutters"
+        extra: "11"
   - name: "Function"
     properties:
       - key: "Mention"

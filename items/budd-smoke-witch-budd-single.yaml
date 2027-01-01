@@ -36,3 +36,7 @@ items:
       - key: "Track-name"
         value: "Smoke Witch - \"Big Muff\""
         extra: "2"
+  - name: "Budd"
+    properties:
+      - key: "Release"
+        value: "Budd // Smoke Witch (Budd single)"

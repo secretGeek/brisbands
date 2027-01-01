@@ -94,6 +94,11 @@ items:
     properties:
       - key: "Release"
         value: "Pollyanna"
+  - name: "DZ Deathrays / Dune Rats (Dune Rats single)"
+    properties:
+      - key: "Track-name"
+        value: "Pollyanna"
+        extra: "2"
   - name: "Livid (1996)"
     properties:
       - key: "Band"

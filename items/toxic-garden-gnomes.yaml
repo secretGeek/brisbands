@@ -46,6 +46,8 @@ items:
         value: "Weekend Notes"
       - key: "Source-url"
         value: "https://www.weekendnotes.com/the-gathering-festival-feat-the-toxic-garden-gnomes/"
+      - key: "Release"
+        value: "Burning the Story Bridge"
   - name: "4ZZZ Hot 100 2022"
     properties:
       - key: "Chart-Band"

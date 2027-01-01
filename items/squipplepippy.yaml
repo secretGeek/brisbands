@@ -86,3 +86,8 @@ items:
     properties:
       - key: "Mention"
         value: "Squipplepippy"
+  - name: "Toupee Records Histology"
+    properties:
+      - key: "Track-band"
+        value: "Squipplepippy"
+        extra: "1-11"

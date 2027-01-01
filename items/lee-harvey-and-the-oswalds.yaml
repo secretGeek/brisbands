@@ -9,6 +9,8 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/531630"
+      - key: "Release"
+        value: "Feed Your Head (Lee Harvey and the Oswalds album)"
   - name: "4ZZZ Market Day (18 October 1997)"
     properties:
       - key: "Band"

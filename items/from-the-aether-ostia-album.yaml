@@ -59,3 +59,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/8cd3442a-9cb0-4898-a0ab-a479414f51d9"
+  - name: "Ostia"
+    properties:
+      - key: "Release"
+        value: "From the Aether (Ostia album)"

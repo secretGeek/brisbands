@@ -90,3 +90,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Blind Lemon"
+  - name: "Blind Lemon (band)"
+    properties:
+      - key: "Release"
+        value: "Bit O' Juice"

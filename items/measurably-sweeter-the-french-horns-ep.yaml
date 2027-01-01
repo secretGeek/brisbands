@@ -91,3 +91,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/965cfc43-6012-4769-b149-40b345dd200b"
+  - name: "The French Horns"
+    properties:
+      - key: "Release"
+        value: "Measurably Sweeter (The French Horns EP)"

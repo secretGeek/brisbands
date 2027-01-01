@@ -88,6 +88,10 @@ items:
     properties:
       - key: "Band"
         value: "Blind Lemon"
+  - name: "Blind Lemon (band)"
+    properties:
+      - key: "Release"
+        value: "Blind Lemon"
   - name: "Drinkers' Lament"
     properties:
       - key: "Band"

@@ -59,6 +59,18 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/2715219"
+      - key: "Release"
+        value: "Computer Future (Velociraptor album)"
+      - key: "Release"
+        value: "Drain Girl / I Could Make You Love Me (Vegas Kings single)"
+      - key: "Release"
+        value: "In the Springtime (Velociraptor single)"
+      - key: "Release"
+        value: "The World Warriors (Velociraptor album)"
+      - key: "Release"
+        value: "Velociraptor (Velociraptor album)"
+      - key: "Release"
+        value: "Velociraptor (Velociraptor EP)"
   - name: "4ZZZ Hot 100"
     properties:
       - key: "Poll-Winner"
@@ -110,6 +122,13 @@ items:
     properties:
       - key: "Band"
         value: "Velociraptor"
+  - name: "Drain Girl / I Could Make You Love Me (Vegas Kings single)"
+    properties:
+      - key: "Band"
+        value: "Velociraptor"
+      - key: "Track-band"
+        value: "Velociraptor"
+        extra: "1"
   - name: "In the Springtime (Velociraptor single)"
     properties:
       - key: "Band"

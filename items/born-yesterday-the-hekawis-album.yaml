@@ -87,3 +87,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/a6bd5131-3561-400c-abfe-a5e16331ebb2"
+  - name: "The Hekawis"
+    properties:
+      - key: "Release"
+        value: "Born Yesterday (The Hekawis album)"

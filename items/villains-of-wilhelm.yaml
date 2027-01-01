@@ -33,6 +33,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/submarine-ep"
+      - key: "Release"
+        value: "Submarine (EP)"
   - name: "4ZZZ Hot 100 2010"
     properties:
       - key: "Chart-Band"

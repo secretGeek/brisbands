@@ -99,3 +99,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/32c5ec47-faf8-4a3a-a143-e96f0a193deb"
+  - name: "Low Key Operations"
+    properties:
+      - key: "Release"
+        value: "Concrete (Low Key Operations album)"

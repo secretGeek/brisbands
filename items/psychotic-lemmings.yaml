@@ -10,6 +10,10 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/3450458"
+      - key: "Release"
+        value: "A Minor Psychosis (Psychotic Lemmings EP)"
+      - key: "Release"
+        value: "Fruity (Psychotic Lemmings album)"
   - name: "4ZZZ Hot 100 1997"
     properties:
       - key: "Chart-Band"

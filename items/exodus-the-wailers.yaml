@@ -39,6 +39,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/traffic-jam"
+      - key: "Release"
+        value: "Traffic Jam"
   - name: "Traffic Jam"
     properties:
       - key: "Band"

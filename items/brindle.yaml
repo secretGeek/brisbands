@@ -42,11 +42,11 @@ items:
       - key: "Source-url"
         value: "https://www.discogs.com/artist/15141358"
       - key: "Release"
-        value: "Brindle (EP)"
+        value: "Brindle (Brindle EP)"
       - key: "Release"
-        value: "Fight You For It"
+        value: "Fight You For It (Brindle single)"
       - key: "Release"
-        value: "It Takes An Army"
+        value: "It Takes An Army (Brindle album)"
       - key: "YouTube-url"
         value: "https://www.youtube.com/watch?v=Y4GsqCnBGYM"
         extra: "Undress Me Slowly"
@@ -126,7 +126,7 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=46"
         extra: "Pop Factory, Transcontinental Hotel, 18 April 2001"
       - key: "Release"
-        value: "Stories"
+        value: "Stories (Brindle single)"
       - key: "Release"
         value: "Catch / Candles"
       - key: "Release"
@@ -178,9 +178,26 @@ items:
     properties:
       - key: "Band"
         value: "Brindle"
+  - name: "Brindle (Brindle EP)"
+    properties:
+      - key: "Band"
+        value: "Brindle"
   - name: "Chevron Blue"
     properties:
       - key: "Mention"
+        value: "Brindle"
+  - name: "Core Sample '03"
+    properties:
+      - key: "Track-band"
+        value: "Brindle"
+        extra: "12"
+  - name: "Fight You For It (Brindle single)"
+    properties:
+      - key: "Band"
+        value: "Brindle"
+  - name: "It Takes An Army (Brindle album)"
+    properties:
+      - key: "Band"
         value: "Brindle"
   - name: "Kate Bradley & The Last Desire"
     properties:
@@ -189,6 +206,10 @@ items:
   - name: "Scott Spark (solo)"
     properties:
       - key: "Mention"
+        value: "Brindle"
+  - name: "Stories (Brindle single)"
+    properties:
+      - key: "Band"
         value: "Brindle"
   - name: "The PeachFish"
     properties:

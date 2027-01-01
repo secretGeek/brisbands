@@ -65,3 +65,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/69a9a9fc-5278-4dd3-a6c0-3952490d73f0"
+  - name: "lowkey+nude"
+    properties:
+      - key: "Release"
+        value: "Empiricism 7̶ (lowkey+nude album)"

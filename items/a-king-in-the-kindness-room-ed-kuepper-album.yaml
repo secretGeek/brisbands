@@ -73,3 +73,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/dae9b51f-d640-43e8-9553-55650796a5ac"
+  - name: "Ed Kuepper (solo)"
+    properties:
+      - key: "Release"
+        value: "A King in the Kindness Room (Ed Kuepper album)"

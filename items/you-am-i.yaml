@@ -177,6 +177,8 @@ items:
       - key: "Archive-url"
         value: "https://web.archive.org/web/20140629142241/http://www.youamiband.net/"
         extra: "Snapshot 2014-06-29 of http://youamiband.net/ (site now: answers 403); Source: Wayback Machine"
+      - key: "Release"
+        value: "Discrespective"
   - name: "4ZZZ Hot 100 1993"
     properties:
       - key: "Chart-Band"

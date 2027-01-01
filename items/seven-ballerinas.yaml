@@ -50,6 +50,10 @@ items:
         value: "https://thebmg.bandcamp.com/album/sometimes-i-feel-circles-single"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/1-1981-1991"
+      - key: "Release"
+        value: "#1: 1981 - 1991"
+      - key: "Release"
+        value: "Sometimes I Feel / Circles (Single)"
   - name: "#1: 1981 - 1991"
     properties:
       - key: "Band"

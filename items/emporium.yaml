@@ -30,6 +30,10 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/7361396-Emporium-Emporium"
+      - key: "Release"
+        value: "Emporium (Emporium album)"
+      - key: "Release"
+        value: "Semper in Sound"
   - name: "4ZZZ Market Day (18 February 1995)"
     properties:
       - key: "Band"

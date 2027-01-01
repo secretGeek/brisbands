@@ -19,6 +19,8 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/3450450-Rufus-Baton"
+      - key: "Release"
+        value: "Free To A Good Home (Rufus Baton album)"
   - name: "1998-11-21 - Beerstock 5 - Railway Hotel"
     properties:
       - key: "Band"

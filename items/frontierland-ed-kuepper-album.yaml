@@ -79,3 +79,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/7930e2a6-5ceb-4e1f-a76f-bb2224b8de1b"
+  - name: "Ed Kuepper (solo)"
+    properties:
+      - key: "Release"
+        value: "Frontierland (Ed Kuepper album)"

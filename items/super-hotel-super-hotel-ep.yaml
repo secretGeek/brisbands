@@ -51,3 +51,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/9c7b8724-25b9-479c-be08-9bc4ac9ecc61"
+  - name: "Super Hotel"
+    properties:
+      - key: "Release"
+        value: "Super Hotel (Super Hotel EP)"

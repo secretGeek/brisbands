@@ -41,6 +41,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/pig-city-single"
+      - key: "Release"
+        value: "Pig City (Single)"
   - name: "4ZZZ Hot 100 1983"
     properties:
       - key: "Chart-Band"

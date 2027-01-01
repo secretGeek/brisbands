@@ -77,3 +77,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/ccc9ced1-8e46-4007-a32f-fd843d553ea0"
+  - name: "Nice Biscuit"
+    properties:
+      - key: "Release"
+        value: "SOS (Nice Biscuit album)"

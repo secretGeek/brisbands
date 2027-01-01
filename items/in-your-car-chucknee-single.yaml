@@ -33,3 +33,7 @@ items:
       - key: "Track-name"
         value: "in your car"
         extra: "1"
+  - name: "Chucknee"
+    properties:
+      - key: "Release"
+        value: "in your car (Chucknee single)"

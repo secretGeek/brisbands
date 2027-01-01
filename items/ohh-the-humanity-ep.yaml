@@ -58,3 +58,7 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/music"
+  - name: "Victims of Noah"
+    properties:
+      - key: "Release"
+        value: "Ohh... The Humanity (EP)"

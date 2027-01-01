@@ -45,6 +45,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/eternal-urban-megacide"
+      - key: "Release"
+        value: "Eternal Urban Megacide"
   - name: "Big Day Out (Gold Coast, 2007)"
     properties:
       - key: "Band"

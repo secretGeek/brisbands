@@ -45,3 +45,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/e5a51abc-9e8f-441a-a16c-d33eb7d17fc3"
+  - name: "Nice Biscuit"
+    properties:
+      - key: "Release"
+        value: "Passing Over (Nice Biscuit EP)"

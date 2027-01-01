@@ -30,6 +30,10 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/2053627-Acid-World"
+      - key: "Release"
+        value: "24,000 Years (Acid World cassette)"
+      - key: "Release"
+        value: "The Children Of The Privileged West"
   - name: "24,000 Years (Acid World cassette)"
     properties:
       - key: "Band"

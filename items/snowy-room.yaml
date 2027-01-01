@@ -67,6 +67,8 @@ items:
         value: "Release"
       - key: "Format"
         value: "album"
+      - key: "Band"
+        value: "Letraset"
   - name: "Letraset"
     properties:
       - key: "Release"

@@ -34,6 +34,8 @@ items:
         value: "Brisbane"
       - key: "Member"
         value: "Scott Melville"
+      - key: "Release"
+        value: "Burning the Story Bridge"
   - name: "Bad Ronald recollection 40"
     properties:
       - key: "Band"

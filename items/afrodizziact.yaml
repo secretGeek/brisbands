@@ -54,7 +54,7 @@ items:
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=332"
       - key: "Release"
-        value: "Audio Cookie"
+        value: "Audio Cookie (AfroDizziAct album)"
       - key: "Attachment"
         value: "afro150x250.jpg"
       - key: "Attachment-url"
@@ -92,3 +92,7 @@ items:
         value: "The Visitors"
       - key: "Mention"
         value: "Powderfinger"
+  - name: "Audio Cookie (AfroDizziAct album)"
+    properties:
+      - key: "Band"
+        value: "AfroDizziAct"

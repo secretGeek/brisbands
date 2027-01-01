@@ -11,6 +11,8 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/10929929-Lewd-5"
+      - key: "Release"
+        value: "Machine (Lewd EP)"
   - name: "4ZZZ Market Day (29 April 1995)"
     properties:
       - key: "Band"

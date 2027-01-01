@@ -76,3 +76,7 @@ items:
       - key: "Track-name"
         value: "dream satisfaction"
         extra: "10"
+  - name: "Panel of Judges"
+    properties:
+      - key: "Release"
+        value: "bad vibrations (Panel of Judges album)"

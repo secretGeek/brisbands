@@ -33,6 +33,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/yuri-ep"
+      - key: "Release"
+        value: "Yuri (EP)"
   - name: "Yuri (EP)"
     properties:
       - key: "Band"

@@ -42,6 +42,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/pauses-progressions-ep"
+      - key: "Release"
+        value: "Pauses & Progressions (EP)"
   - name: "Pauses & Progressions (EP)"
     properties:
       - key: "Band"

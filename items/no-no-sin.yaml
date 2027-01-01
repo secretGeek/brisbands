@@ -30,6 +30,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/music-from-the-state-of-corruption"
+      - key: "Release"
+        value: "Music From the State of Corruption"
   - name: "Music From the State of Corruption"
     properties:
       - key: "Track-band"

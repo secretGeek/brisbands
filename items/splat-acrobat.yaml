@@ -36,6 +36,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/ilk-demo"
+      - key: "Release"
+        value: "Ilk [Demo]"
+      - key: "Release"
+        value: "Spark"
   - name: "4ZZZ Hot 100 1992"
     properties:
       - key: "Chart-Band"

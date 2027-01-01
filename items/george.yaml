@@ -61,13 +61,13 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=134"
         extra: "Livid 2001 - Darren Hanlon, George, Evan Dando"
       - key: "Release"
-        value: "george EP"
+        value: "george (George EP)"
       - key: "Release"
-        value: "You Can Take What’s Mine EP"
+        value: "You Can Take What's Mine (George EP)"
       - key: "Release"
-        value: "Bastard Son/Holiday EP"
+        value: "Bastard Son/Holiday (George EP)"
       - key: "Release"
-        value: "Polyserena"
+        value: "Polyserena (George album)"
       - key: "Attachment"
         value: "georgeoct01-150x250.jpg"
       - key: "Attachment-url"
@@ -166,6 +166,10 @@ items:
     properties:
       - key: "Mention"
         value: "George"
+  - name: "Bastard Son/Holiday (George EP)"
+    properties:
+      - key: "Band"
+        value: "George"
   - name: "Brianna Carpenter (solo)"
     properties:
       - key: "Mention"
@@ -191,6 +195,10 @@ items:
   - name: "Function"
     properties:
       - key: "Mention"
+        value: "George"
+  - name: "george (George EP)"
+    properties:
+      - key: "Band"
         value: "George"
   - name: "George recollection 82"
     properties:
@@ -228,6 +236,10 @@ items:
     properties:
       - key: "Mention"
         value: "George"
+  - name: "Polyserena (George album)"
+    properties:
+      - key: "Band"
+        value: "George"
   - name: "Sean Sennett (solo)"
     properties:
       - key: "Mention"
@@ -243,4 +255,8 @@ items:
   - name: "Transport"
     properties:
       - key: "Mention"
+        value: "George"
+  - name: "You Can Take What's Mine (George EP)"
+    properties:
+      - key: "Band"
         value: "George"

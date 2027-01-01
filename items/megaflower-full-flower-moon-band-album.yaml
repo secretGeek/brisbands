@@ -89,3 +89,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/76321c02-2e7c-4255-a784-5c95abd761d4"
+  - name: "Full Flower Moon Band"
+    properties:
+      - key: "Release"
+        value: "Megaflower (Full Flower Moon Band album)"

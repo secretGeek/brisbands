@@ -44,6 +44,12 @@ items:
         value: "https://thebmg.bandcamp.com/album/grassroots-street-orchestra"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/live-at-roots-rap-reggae-festival-ep"
+      - key: "Release"
+        value: "Constellations / Fourth World War (Single)"
+      - key: "Release"
+        value: "Grassroots Street Orchestra"
+      - key: "Release"
+        value: "Live at Roots, Rap, Reggae Festival (EP)"
   - name: "Constellations / Fourth World War (Single)"
     properties:
       - key: "Band"

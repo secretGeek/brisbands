@@ -93,3 +93,7 @@ items:
         value: "star_sludge_a943942715_1x1_700.avif"
       - key: "Attachment-url"
         value: "https://thebmg.bandcamp.com/album/star-sludge"
+  - name: "Star Sludge"
+    properties:
+      - key: "Release"
+        value: "Star Sludge (self-titled album)"

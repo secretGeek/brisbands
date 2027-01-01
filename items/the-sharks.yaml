@@ -35,6 +35,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/freud-single"
+      - key: "Release"
+        value: "Freud (Single)"
   - name: "Brisbane Bands (1988 music documentary)"
     properties:
       - key: "Mention"

@@ -54,11 +54,11 @@ items:
         value: "Sean Hartman"
         extra: "Bass"
       - key: "Release"
-        value: "Gas Food Lodging"
+        value: "Gas Food Lodging (Drag EP)"
       - key: "Release"
-        value: "The Way Out"
+        value: "The Way Out (Drag album)"
       - key: "Release"
-        value: "You & I"
+        value: "You & I (Drag single)"
       - key: "YouTube-url"
         value: "https://www.youtube.com/watch?v=SphhhFF0nqA"
         extra: "Drag You and I"
@@ -147,6 +147,10 @@ items:
       - key: "Band"
         value: "Drag"
         extra: "Local Produce, scheduled 12:00 pm"
+  - name: "Gas Food Lodging (Drag EP)"
+    properties:
+      - key: "Band"
+        value: "Drag"
   - name: "Livid (1999)"
     properties:
       - key: "Band"
@@ -159,4 +163,12 @@ items:
   - name: "The Informants"
     properties:
       - key: "Mention"
+        value: "Drag"
+  - name: "The Way Out (Drag album)"
+    properties:
+      - key: "Band"
+        value: "Drag"
+  - name: "You & I (Drag single)"
+    properties:
+      - key: "Band"
         value: "Drag"

@@ -62,6 +62,10 @@ items:
         value: "https://thebmg.bandcamp.com/album/take-me-home"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-opener"
+      - key: "Release"
+        value: "Take Me Home"
+      - key: "Release"
+        value: "The Opener"
   - name: "Take Me Home"
     properties:
       - key: "Band"

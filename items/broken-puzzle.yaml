@@ -32,6 +32,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/end-of-a-certain-tether-ep"
+      - key: "Release"
+        value: "End Of A Certain Tether (EP)"
   - name: "End Of A Certain Tether (EP)"
     properties:
       - key: "Band"

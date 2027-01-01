@@ -20,9 +20,9 @@ items:
       - key: "Release"
         value: "Titania"
       - key: "Release"
-        value: "Saturn"
+        value: "Saturn (Taiyo album)"
       - key: "Release"
-        value: "Music Depository"
+        value: "Music Depository (Taiyo album)"
       - key: "Source"
         value: "DF tree of Brisbane bands"
       - key: "Origin"
@@ -45,6 +45,14 @@ items:
         value: "Taiyo"
         extra: "139"
   - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
+    properties:
+      - key: "Band"
+        value: "Taiyo"
+  - name: "Music Depository (Taiyo album)"
+    properties:
+      - key: "Band"
+        value: "Taiyo"
+  - name: "Saturn (Taiyo album)"
     properties:
       - key: "Band"
         value: "Taiyo"

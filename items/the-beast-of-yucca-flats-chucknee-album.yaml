@@ -73,3 +73,7 @@ items:
       - key: "Track-name"
         value: "epilogue/endtitle"
         extra: "9"
+  - name: "Chucknee"
+    properties:
+      - key: "Release"
+        value: "the beast of yucca flats (Chucknee album)"

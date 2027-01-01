@@ -9,6 +9,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/301ab281-0b47-4bfc-873c-316ed79faa5d"
+      - key: "Release"
+        value: "Coincidentalism (Odd Harmonic album)"
   - name: "4ZZZ Market Day (17 December 2005)"
     properties:
       - key: "Band"

@@ -18,6 +18,10 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/320fa057-b068-41fa-8150-aa69596744fc"
+      - key: "Release"
+        value: "Known Unknowns (The Coalition Crew album)"
+      - key: "Release"
+        value: "The Coalition Crew (The Coalition Crew album)"
   - name: "4ZZZ Hot 100 2009"
     properties:
       - key: "Chart-Band"

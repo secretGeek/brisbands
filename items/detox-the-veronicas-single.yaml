@@ -1,0 +1,23 @@
+items:
+  - name: "Detox (The Veronicas single)"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Band"
+        value: "The Veronicas"
+      - key: "Year"
+        value: "2023"
+      - key: "Track"
+        value: "1"
+        extra: "3:00"
+      - key: "Track-name"
+        value: "Detox"
+        extra: "1"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/release/6f8970a1-fe4f-4bc7-98df-8920aa03811a"
+  - name: "The Veronicas"
+    properties:
+      - key: "Release"
+        value: "Detox (The Veronicas single)"

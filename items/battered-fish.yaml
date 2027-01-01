@@ -22,6 +22,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/4fa99e61-7c82-4573-8cb8-c611b0d05390"
+      - key: "Release"
+        value: "Semper in Sound"
   - name: "Semper in Sound"
     properties:
       - key: "Band"
@@ -29,3 +31,8 @@ items:
       - key: "Track-band"
         value: "Battered Fish"
         extra: "13"
+  - name: "Toupee Records Histology"
+    properties:
+      - key: "Track-band"
+        value: "Battered Fish"
+        extra: "2-3"

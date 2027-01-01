@@ -48,6 +48,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/voices-ep"
+      - key: "Release"
+        value: "Voices (EP)"
   - name: "4ZZZ Market Day (7 October 2000)"
     properties:
       - key: "Band"

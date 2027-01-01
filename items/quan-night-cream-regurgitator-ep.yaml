@@ -56,3 +56,7 @@ items:
       - key: "Track-name"
         value: "Caught Up"
         extra: "6"
+  - name: "Regurgitator"
+    properties:
+      - key: "Release"
+        value: "QUAN - Night Cream (Regurgitator EP)"

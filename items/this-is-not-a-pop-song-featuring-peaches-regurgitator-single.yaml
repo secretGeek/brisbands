@@ -31,3 +31,7 @@ items:
       - key: "Track-name"
         value: "THIS IS NOT A POP SONG (featuring Peaches)"
         extra: "1"
+  - name: "Regurgitator"
+    properties:
+      - key: "Release"
+        value: "THIS IS NOT A POP SONG (featuring Peaches) (Regurgitator single)"

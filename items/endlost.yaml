@@ -78,3 +78,7 @@ items:
         value: "BMG artwork is a placeholder; original cover unavailable."
       - key: "Format"
         value: "album"
+  - name: "[more]"
+    properties:
+      - key: "Release"
+        value: "Endlost"

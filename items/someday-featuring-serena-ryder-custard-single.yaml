@@ -33,3 +33,7 @@ items:
       - key: "Track-name"
         value: "Someday (featuring Serena Ryder)"
         extra: "1"
+  - name: "Custard"
+    properties:
+      - key: "Release"
+        value: "Someday (featuring Serena Ryder) (Custard single)"

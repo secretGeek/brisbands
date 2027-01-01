@@ -45,3 +45,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/92ccba81-0e7a-4eeb-9e33-c0affba3279c"
+  - name: "i nation"
+    properties:
+      - key: "Release"
+        value: "Splendid Isolate (i nation EP)"

@@ -78,3 +78,7 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/music"
+  - name: "42nd Street"
+    properties:
+      - key: "Release"
+        value: "Work It Out / Afraid of the Dark"

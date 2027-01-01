@@ -31,3 +31,7 @@ items:
       - key: "Track-name"
         value: "Lost & Running"
         extra: "1"
+  - name: "Powderfinger"
+    properties:
+      - key: "Release"
+        value: "Dream Days at the Hotel Existence (Powderfinger single)"

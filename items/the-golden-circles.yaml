@@ -24,7 +24,7 @@ items:
       - key: "Member"
         value: "Beck Jurss"
       - key: "Release"
-        value: "Playground"
+        value: "Playground (The Golden Circles album)"
       - key: "Website"
         value: "http://members.optusnet.com.au/~rodebsi/"
       - key: "Source"
@@ -36,6 +36,10 @@ items:
       - key: "Member"
         value: "Leon Dufficy"
   - name: "4ZZZ Market Day (17 December 2005)"
+    properties:
+      - key: "Band"
+        value: "The Golden Circles"
+  - name: "Playground (The Golden Circles album)"
     properties:
       - key: "Band"
         value: "The Golden Circles"

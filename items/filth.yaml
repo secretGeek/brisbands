@@ -111,3 +111,7 @@ items:
       - key: "Track-band"
         value: "Filth"
         extra: "13"
+  - name: "The Sheikhs"
+    properties:
+      - key: "Release"
+        value: "Filth"

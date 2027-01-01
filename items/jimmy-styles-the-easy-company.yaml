@@ -70,6 +70,8 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923074148id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=894"
         extra: "Archived 2009-09-23"
+      - key: "Release"
+        value: "Brunswick Street 3.31am (Single)"
   - name: "Brunswick Street 3.31am (Single)"
     properties:
       - key: "Band"

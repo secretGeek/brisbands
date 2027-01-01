@@ -75,3 +75,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/7e3053a8-e834-4d33-979f-e0e32dd6bd6a"
+  - name: "Full Flower Moon Band"
+    properties:
+      - key: "Release"
+        value: "Diesel Forever (Full Flower Moon Band album)"

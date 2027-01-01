@@ -93,3 +93,7 @@ items:
       - key: "Chart-Band"
         value: "Kingtide"
         extra: "45"
+  - name: "Kingtide (band)"
+    properties:
+      - key: "Release"
+        value: "Kingtide"

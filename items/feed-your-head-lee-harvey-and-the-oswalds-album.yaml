@@ -58,3 +58,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/2153a4d9-a4c0-4966-b19b-881a00a82655"
+  - name: "Lee Harvey and the Oswalds"
+    properties:
+      - key: "Release"
+        value: "Feed Your Head (Lee Harvey and the Oswalds album)"

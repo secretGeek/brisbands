@@ -36,3 +36,7 @@ items:
         value: "https://thebmg.bandcamp.com/album/is-this-love-bury-me"
       - key: "Release-date"
         value: "1990-12-01"
+  - name: "Mad Parade"
+    properties:
+      - key: "Release"
+        value: "Is This Love / Bury Me"

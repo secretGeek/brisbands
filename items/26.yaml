@@ -26,9 +26,6 @@ items:
         value: "Ross Duckworth"
         extra: "bass, vocals"
       - key: "Member"
-        value: "Andrew Fellows"
-        extra: "Keyboards"
-      - key: "Member"
         value: "Nick O'Donnell"
         extra: "Keyboards"
       - key: "Member"
@@ -56,7 +53,7 @@ items:
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=415"
       - key: "Release"
-        value: "The King Must Die"
+        value: "The King Must Die (26 album)"
       - key: "Attachment"
         value: "26 Publicity Shot A.jpg"
       - key: "Attachment-url"
@@ -117,6 +114,11 @@ items:
       - key: "Attachment-license"
         value: "CC BY 2.0"
         extra: "26.jpg"
+  - name: "20 Years Of Absolute Power (Gospel of the Horns album)"
+    properties:
+      - key: "Track"
+        value: "26"
+        extra: "2:24"
   - name: "4ZZZ Heapz Of Brisbane Punk Bands"
     properties:
       - key: "Track"
@@ -372,6 +374,11 @@ items:
     properties:
       - key: "Track"
         value: "26"
+  - name: "Schmelnicks (The Melniks album)"
+    properties:
+      - key: "Track"
+        value: "26"
+        extra: "2:49"
   - name: "Starstruck: Music for Films & Adverts (Ed Kuepper album)"
     properties:
       - key: "Track"
@@ -384,4 +391,12 @@ items:
   - name: "The Daisycutters"
     properties:
       - key: "Brispop-artist-id"
+        value: "26"
+  - name: "The King Must Die (26 album)"
+    properties:
+      - key: "Band"
+        value: "26"
+  - name: "The Saddest (Extrafoxx album)"
+    properties:
+      - key: "Track"
         value: "26"

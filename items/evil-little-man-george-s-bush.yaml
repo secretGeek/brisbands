@@ -11,3 +11,7 @@ items:
         value: "Brispop"
       - key: "Source-url"
         value: "https://web.archive.org/web/20080719182415id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=569"
+  - name: "George's Bush"
+    properties:
+      - key: "Release"
+        value: "Evil Little Man (George's Bush)"

@@ -35,6 +35,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-catacomb-suits-ep"
+      - key: "Release"
+        value: "The Catacomb Suits (EP)"
   - name: "The Catacomb Suits (EP)"
     properties:
       - key: "Band"

@@ -27,6 +27,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/kindling-ep"
+      - key: "Release"
+        value: "Kindling (EP)"
   - name: "Kindling (EP)"
     properties:
       - key: "Band"

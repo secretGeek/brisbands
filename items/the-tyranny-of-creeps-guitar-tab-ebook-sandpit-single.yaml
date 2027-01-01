@@ -31,3 +31,7 @@ items:
       - key: "Track-name"
         value: "Tab Books Intro by Brendan"
         extra: "1"
+  - name: "Sandpit"
+    properties:
+      - key: "Release"
+        value: "'The Tyranny Of Creeps' Guitar Tab eBook (Sandpit single)"

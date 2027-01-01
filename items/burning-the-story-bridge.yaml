@@ -202,3 +202,27 @@ items:
         value: "Emily Records"
       - key: "Release-type"
         value: "Compilation"
+  - name: "Bad Ronald"
+    properties:
+      - key: "Release"
+        value: "Burning the Story Bridge"
+  - name: "Blowhard"
+    properties:
+      - key: "Release"
+        value: "Burning the Story Bridge"
+  - name: "Dreamkillers"
+    properties:
+      - key: "Release"
+        value: "Burning the Story Bridge"
+  - name: "Fat"
+    properties:
+      - key: "Release"
+        value: "Burning the Story Bridge"
+  - name: "Powderfinger"
+    properties:
+      - key: "Release"
+        value: "Burning the Story Bridge"
+  - name: "Toxic Garden Gnomes"
+    properties:
+      - key: "Release"
+        value: "Burning the Story Bridge"

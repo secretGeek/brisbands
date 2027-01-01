@@ -36,6 +36,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/collapse-into-autumn"
+      - key: "Release"
+        value: "Collapse Into Autumn"
   - name: "4ZZZ Hot 100 1984"
     properties:
       - key: "Chart-Band"

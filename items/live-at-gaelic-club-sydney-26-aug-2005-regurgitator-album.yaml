@@ -126,3 +126,7 @@ items:
       - key: "Track-name"
         value: "Kong Foo Sing (live 26/08/05)"
         extra: "20"
+  - name: "Regurgitator"
+    properties:
+      - key: "Release"
+        value: "Live at GAELIC CLUB, Sydney 26 Aug 2005 (Regurgitator album)"

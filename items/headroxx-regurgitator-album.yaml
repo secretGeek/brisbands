@@ -86,3 +86,7 @@ items:
       - key: "Track-name"
         value: "The Spirit of Ian Curtis"
         extra: "12"
+  - name: "Regurgitator"
+    properties:
+      - key: "Release"
+        value: "HEADROXX (Regurgitator album)"

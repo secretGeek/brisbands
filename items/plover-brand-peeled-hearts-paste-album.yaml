@@ -77,3 +77,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/01e917b3-47cb-453d-b709-2a9ebe89700b"
+  - name: "Peeled Hearts Paste"
+    properties:
+      - key: "Release"
+        value: "Plover Brand (Peeled Hearts Paste album)"

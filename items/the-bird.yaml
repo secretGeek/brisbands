@@ -19,6 +19,11 @@ items:
     properties:
       - key: "Band"
         value: "The Bird"
+  - name: "Easy As She Comes (St Jude EP)"
+    properties:
+      - key: "Track-name"
+        value: "The Bird"
+        extra: "4"
   - name: "Livid (2000)"
     properties:
       - key: "Band"

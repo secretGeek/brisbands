@@ -24,9 +24,9 @@ items:
       - key: "Member"
         value: "Ross MacLennan"
       - key: "Release"
-        value: "Far Out Corporation (LP)"
+        value: "Far Out Corporation (Far Out Corporation album)"
       - key: "Release"
-        value: "Don't Blame The Beam"
+        value: "Don't Blame The Beam (Far Out Corporation single)"
       - key: "Origin"
         value: "Brisbane"
       - key: "Genre"
@@ -49,6 +49,14 @@ items:
         value: "https://historyofaussiemusic.blogspot.com"
       - key: "Source"
         value: "DF tree of Brisbane bands"
+  - name: "Don't Blame The Beam (Far Out Corporation single)"
+    properties:
+      - key: "Band"
+        value: "Far Out Corporation"
+  - name: "Far Out Corporation (Far Out Corporation album)"
+    properties:
+      - key: "Band"
+        value: "Far Out Corporation"
   - name: "Grant McLennan"
     properties:
       - key: "Member-of"

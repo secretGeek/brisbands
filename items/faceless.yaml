@@ -32,6 +32,10 @@ items:
         value: "https://thebmg.bandcamp.com/album/stare-inside-my-mind-ep"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-f-i-t-h-syndrome-ep"
+      - key: "Release"
+        value: "Stare Inside My Mind (EP)"
+      - key: "Release"
+        value: "The F.I.T.H. Syndrome (EP)"
   - name: "Stare Inside My Mind (EP)"
     properties:
       - key: "Band"

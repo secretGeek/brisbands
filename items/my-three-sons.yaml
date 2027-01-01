@@ -47,6 +47,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/wages-of-sin"
+      - key: "Release"
+        value: "Wages Of Sin"
   - name: "4ZZZ Hot 100 1983"
     properties:
       - key: "Chart-Band"

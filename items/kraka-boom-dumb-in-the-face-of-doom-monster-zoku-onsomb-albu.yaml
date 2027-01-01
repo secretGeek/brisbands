@@ -135,3 +135,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/5300f745-9b3e-45ab-b3f2-853664974e43"
+  - name: "Monster Zoku Onsomb!"
+    properties:
+      - key: "Release"
+        value: "KRAKA BOOM! .. Dumb In The Face Of Doom. (Monster Zoku Onsomb! album)"

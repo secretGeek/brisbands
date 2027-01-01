@@ -27,6 +27,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/ironing-music-ep"
+      - key: "Release"
+        value: "Ironing Music (EP)"
   - name: "4ZZZ Hot 100 1984"
     properties:
       - key: "Chart-Band"

@@ -32,6 +32,8 @@ items:
         value: "Christian"
       - key: "Member"
         value: "Sess"
+      - key: "Release"
+        value: "A Horse By Any Other Name"
   - name: "A Horse By Any Other Name"
     properties:
       - key: "Band"

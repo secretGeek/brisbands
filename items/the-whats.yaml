@@ -44,9 +44,9 @@ items:
         value: "Tim Steward"
         extra: "Guitar, Vocals"
       - key: "Release"
-        value: "All Mouth No Trousers"
+        value: "All Mouth No Trousers (The Whats album)"
       - key: "Release"
-        value: "A Bit Of Everything With The Whats"
+        value: "A Bit Of Everything With The Whats (The Whats EP)"
       - key: "YouTube-url"
         value: "https://www.youtube.com/watch?v=f6k06oRXfDw"
         extra: "OH"
@@ -112,3 +112,11 @@ items:
         extra: "Snapshot 2016-01-09 of http://www.thewhats.com/ (site now: answers 403); Source: Wayback Machine"
       - key: "Mention"
         value: "Screamfeeder"
+  - name: "A Bit Of Everything With The Whats (The Whats EP)"
+    properties:
+      - key: "Band"
+        value: "The Whats"
+  - name: "All Mouth No Trousers (The Whats album)"
+    properties:
+      - key: "Band"
+        value: "The Whats"

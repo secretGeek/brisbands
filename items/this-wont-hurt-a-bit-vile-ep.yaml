@@ -57,3 +57,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/33e838f2-3bf2-45c3-9945-72aeffbd5d31"
+  - name: "Vile"
+    properties:
+      - key: "Release"
+        value: "... This Wont Hurt A Bit... (Vile EP)"

@@ -78,3 +78,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/62fdd484-c7e9-403c-871e-f208ceda4cd0"
+  - name: "Dave McCormack & The Polaroids"
+    properties:
+      - key: "Release"
+        value: "Save Dave: Live at the Hopetoun Hotel Sydney June 2003 (Dave McCormack & The Polaroids album)"

@@ -103,3 +103,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/3f68574c-3a9e-41d6-a41f-3f118a16bd6f"
+  - name: "Flangipanis"
+    properties:
+      - key: "Release"
+        value: "Gouge Out Your Eyes (Flangipanis album)"

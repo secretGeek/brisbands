@@ -49,6 +49,12 @@ items:
         value: "https://thebmg.bandcamp.com/album/petty-hate-scene-ep"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/taxi-live"
+      - key: "Release"
+        value: "Petty Hate Scene (EP)"
+      - key: "Release"
+        value: "Stacked It On The Dancefloor (EP)"
+      - key: "Release"
+        value: "Taxi Live!"
   - name: "4ZZZ Hot 100 1997"
     properties:
       - key: "Chart-Band"

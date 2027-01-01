@@ -136,3 +136,7 @@ items:
       - key: "Track-name"
         value: "22. Kong Foo Sing (Live - UNIT20)"
         extra: "22"
+  - name: "Regurgitator"
+    properties:
+      - key: "Release"
+        value: "UNIT20 (Live 2017 Gold Coast) (Regurgitator album)"

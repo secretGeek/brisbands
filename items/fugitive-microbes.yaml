@@ -39,6 +39,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/mad-dave-single"
+      - key: "Release"
+        value: "Mad Dave (Single)"
   - name: "Mad Dave (Single)"
     properties:
       - key: "Band"

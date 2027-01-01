@@ -65,3 +65,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/1e73802b-01a0-4ceb-acea-aa7e342bcaca"
+  - name: "Cursed Earth"
+    properties:
+      - key: "Release"
+        value: "Cursed Earth (Cursed Earth album)"

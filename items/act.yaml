@@ -42,6 +42,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/how-to-confuse-the-media"
+      - key: "Release"
+        value: "How To Confuse The Media"
   - name: "4ZZZ Hot 100 1987"
     properties:
       - key: "Chart-Band"

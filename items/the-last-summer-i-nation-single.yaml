@@ -25,3 +25,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/4ff2bfb7-5e6e-46fe-8aec-fbcc3d7998fe"
+  - name: "i nation"
+    properties:
+      - key: "Release"
+        value: "The Last Summer (i nation single)"

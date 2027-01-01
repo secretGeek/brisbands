@@ -59,3 +59,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/8166388-Pharaohs-Playground-Latitude"
+  - name: "Pharaoh's Playground"
+    properties:
+      - key: "Release"
+        value: "Latitude (Pharaoh's Playground album)"

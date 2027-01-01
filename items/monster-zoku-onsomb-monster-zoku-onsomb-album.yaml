@@ -59,3 +59,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/224fadfa-c51e-4fa2-9126-6127e207c8a5"
+  - name: "Monster Zoku Onsomb!"
+    properties:
+      - key: "Release"
+        value: "Monster Zoku Onsomb! (Monster Zoku Onsomb! album)"

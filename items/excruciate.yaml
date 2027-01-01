@@ -36,6 +36,12 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/09acb088-c220-486b-9419-f148b1f5e688"
+      - key: "Release"
+        value: "Bound and Gagged (Excruciate album)"
+      - key: "Release"
+        value: "Chambers of the Defleshed (Excruciate EP)"
+      - key: "Release"
+        value: "Depths of Impurity (Excruciate album)"
   - name: "4ZZZ Market Day (21 October 2006)"
     properties:
       - key: "Band"

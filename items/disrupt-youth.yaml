@@ -14,6 +14,12 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/1228186"
+      - key: "Release"
+        value: "Disrupt Youth (Disrupt Youth EP)"
+      - key: "Release"
+        value: "Lookin' for Answers (Disrupt Youth album)"
+      - key: "Release"
+        value: "Will Not Be Served (Disrupt Youth EP)"
   - name: "4ZZZ Market Day (19 October 1996)"
     properties:
       - key: "Band"

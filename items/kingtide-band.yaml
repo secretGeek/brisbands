@@ -18,6 +18,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/kingtide"
+      - key: "Release"
+        value: "Kingtide"
   - name: "Kingtide"
     properties:
       - key: "Band"

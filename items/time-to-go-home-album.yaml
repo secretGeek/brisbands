@@ -89,3 +89,7 @@ items:
         extra: "12"
       - key: "Release-date"
         value: "2005-09-27"
+  - name: "Special Branch"
+    properties:
+      - key: "Release"
+        value: "time to go home (album)"

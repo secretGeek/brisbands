@@ -39,3 +39,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/37879b23-b793-4ed3-b5c4-7391d86758c2"
+  - name: "Del Toro"
+    properties:
+      - key: "Release"
+        value: "Formicae (Del Toro EP)"

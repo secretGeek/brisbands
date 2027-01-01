@@ -37,3 +37,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/4f848ee0-62d5-4d8d-8cd4-af39d30b0a04"
+  - name: "Fat"
+    properties:
+      - key: "Release"
+        value: "Somethings That Never Come (Fat EP)"

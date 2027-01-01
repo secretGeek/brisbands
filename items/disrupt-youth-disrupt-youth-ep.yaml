@@ -37,3 +37,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/f6fabedf-6082-4d68-8908-91cfbcbf9ad8"
+  - name: "Disrupt Youth"
+    properties:
+      - key: "Release"
+        value: "Disrupt Youth (Disrupt Youth EP)"

@@ -86,3 +86,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Charles Foster Kane"
+  - name: "Charles Foster Kane"
+    properties:
+      - key: "Release"
+        value: "Monuments"

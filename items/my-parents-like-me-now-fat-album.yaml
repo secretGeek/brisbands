@@ -99,3 +99,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/99d2484c-ec8f-41fb-858a-b14bf7492664"
+  - name: "Fat"
+    properties:
+      - key: "Release"
+        value: "My Parents Like Me Now (Fat album)"

@@ -121,3 +121,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/5a92856d-fe59-43e0-a4d4-f240154fa1ae"
+  - name: "The Coalition Crew"
+    properties:
+      - key: "Release"
+        value: "Known Unknowns (The Coalition Crew album)"

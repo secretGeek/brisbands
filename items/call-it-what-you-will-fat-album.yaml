@@ -57,3 +57,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/fe567cd9-6e2e-47d8-80d5-f3c7e5d95510"
+  - name: "Fat"
+    properties:
+      - key: "Release"
+        value: "Call It What You Will (Fat album)"

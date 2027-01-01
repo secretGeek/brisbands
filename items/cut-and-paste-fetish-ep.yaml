@@ -42,3 +42,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/10911597-Fetish-Cut-And-Paste"
+  - name: "Fetish"
+    properties:
+      - key: "Release"
+        value: "Cut And Paste (Fetish EP)"

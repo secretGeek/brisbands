@@ -25,3 +25,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/125a0b40-9125-43d6-8584-ca620354dd21"
+  - name: "Midget"
+    properties:
+      - key: "Release"
+        value: "Juice (Midget single)"

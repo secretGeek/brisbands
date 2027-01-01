@@ -56,6 +56,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/music"
+  - name: "Fear of Falling"
+    properties:
+      - key: "Release"
+        value: "Manic"
   - name: "Welcome to Wonderland"
     properties:
       - key: "Track-name"

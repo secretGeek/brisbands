@@ -141,3 +141,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/f8a5db1a-560b-43ab-ad24-b9643488f5a4"
+  - name: "Fat"
+    properties:
+      - key: "Release"
+        value: "HMAS Australia (Fat album)"

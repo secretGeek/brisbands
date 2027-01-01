@@ -173,3 +173,35 @@ items:
         value: "1989-08-01"
       - key: "Release-type"
         value: "Compilation"
+  - name: "Eugene & The Egg"
+    properties:
+      - key: "Release"
+        value: "Music From the State of Corruption"
+  - name: "K Agents"
+    properties:
+      - key: "Release"
+        value: "Music From the State of Corruption"
+  - name: "No No Sin"
+    properties:
+      - key: "Release"
+        value: "Music From the State of Corruption"
+  - name: "One Big Union"
+    properties:
+      - key: "Release"
+        value: "Music From the State of Corruption"
+  - name: "Other Voices"
+    properties:
+      - key: "Release"
+        value: "Music From the State of Corruption"
+  - name: "Peso Kim"
+    properties:
+      - key: "Release"
+        value: "Music From the State of Corruption"
+  - name: "Tony Pupkin-Not Pumpkin!"
+    properties:
+      - key: "Release"
+        value: "Music From the State of Corruption"
+  - name: "Trash & Treasure"
+    properties:
+      - key: "Release"
+        value: "Music From the State of Corruption"

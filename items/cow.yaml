@@ -38,6 +38,12 @@ items:
         value: "Maureen Hansen"
       - key: "Also known as"
         value: "Country or Western"
+      - key: "Release"
+        value: "Beard (Cow album)"
+      - key: "Release"
+        value: "COW (self-titled album)"
+      - key: "Release"
+        value: "The Chicken Dance (Cow single)"
   - name: "4ZZZ Market Day (28–29 October 1995)"
     properties:
       - key: "Band"

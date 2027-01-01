@@ -55,3 +55,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/65831cb3-998d-47bb-9dc6-c741f265bb79"
+  - name: "Still Full From Lunch"
+    properties:
+      - key: "Release"
+        value: "Hills Hoist (Still Full From Lunch EP)"

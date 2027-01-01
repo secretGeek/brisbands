@@ -137,3 +137,7 @@ items:
       - key: "Track-band"
         value: "The Quickening"
         extra: "21"
+  - name: "The Quickening (band)"
+    properties:
+      - key: "Release"
+        value: "The Quickening"

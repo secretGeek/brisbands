@@ -43,11 +43,11 @@ items:
         value: "Simon Pearlman"
         extra: "Drums"
       - key: "Release"
-        value: "Love Is On The Radio"
+        value: "Love Is On The Radio (Genshen single)"
       - key: "Release"
-        value: "Someplace Else"
+        value: "Someplace Else (Genshen EP)"
       - key: "Release"
-        value: "Shoot Everyone"
+        value: "Shoot Everyone (Genshen single)"
       - key: "Formed"
         value: "2000"
         extra: "Per biography text"
@@ -96,7 +96,7 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=35"
         extra: "Genshen - Love Is On The Radio"
       - key: "Release"
-        value: "Happy In The Shadows"
+        value: "Happy In The Shadows (Genshen album)"
       - key: "Release"
         value: "The Cam-Corder Recordings"
       - key: "Release"
@@ -149,6 +149,14 @@ items:
     properties:
       - key: "Mention"
         value: "Genshen"
+  - name: "Happy In The Shadows (Genshen album)"
+    properties:
+      - key: "Band"
+        value: "Genshen"
+  - name: "Love Is On The Radio (Genshen single)"
+    properties:
+      - key: "Band"
+        value: "Genshen"
   - name: "Loveless"
     properties:
       - key: "Mention"
@@ -164,4 +172,12 @@ items:
   - name: "semicolon"
     properties:
       - key: "Mention"
+        value: "Genshen"
+  - name: "Shoot Everyone (Genshen single)"
+    properties:
+      - key: "Band"
+        value: "Genshen"
+  - name: "Someplace Else (Genshen EP)"
+    properties:
+      - key: "Band"
         value: "Genshen"

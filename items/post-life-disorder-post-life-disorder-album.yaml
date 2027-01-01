@@ -77,3 +77,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/9879186-Post-Life-Disorder-Post-Life-Disorder"
+  - name: "Post Life Disorder"
+    properties:
+      - key: "Release"
+        value: "Post-Life Disorder (Post Life Disorder album)"

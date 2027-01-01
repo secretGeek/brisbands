@@ -29,11 +29,11 @@ items:
       - key: "Member"
         value: "Nicola Phoenix"
       - key: "Release"
-        value: "Epic Travels"
+        value: "Epic Travels (Ponyloaf EP)"
       - key: "Release"
-        value: "O Complex"
+        value: "O Complex (Ponyloaf album)"
       - key: "Release"
-        value: "Grey Area"
+        value: "Grey Area (Ponyloaf album)"
       - key: "Myspace-url"
         value: "http://au.myspace.com/ponyloaf"
       - key: "Facebook-url"
@@ -54,8 +54,6 @@ items:
         value: "Brisbane"
       - key: "Member"
         value: "Daniel Templemen"
-      - key: "Member"
-        value: "Nicola Pheonix"
       - key: "Wikidata"
         value: "Q104216761"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/eba98b6c-deb8-4f48-8813-b9740fc1cc0d (matched: Brisbane/Queensland area)"
@@ -93,6 +91,18 @@ items:
   - name: "Dizzygotheca"
     properties:
       - key: "Mention"
+        value: "Ponyloaf"
+  - name: "Epic Travels (Ponyloaf EP)"
+    properties:
+      - key: "Band"
+        value: "Ponyloaf"
+  - name: "Grey Area (Ponyloaf album)"
+    properties:
+      - key: "Band"
+        value: "Ponyloaf"
+  - name: "O Complex (Ponyloaf album)"
+    properties:
+      - key: "Band"
         value: "Ponyloaf"
   - name: "Roshambo at The Rev on Easter Saturday (flyer)"
     properties:

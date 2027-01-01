@@ -72,3 +72,7 @@ items:
         value: "Bandcamp"
       - key: "Source-url"
         value: "https://consumevalve.bandcamp.com/album/dave-mccormack-s-trs-80-no-context-for-old-men"
+  - name: "Dave McCormack's TRS-80"
+    properties:
+      - key: "Release"
+        value: "No Context for Old Men"

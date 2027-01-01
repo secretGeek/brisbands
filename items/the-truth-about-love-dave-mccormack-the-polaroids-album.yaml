@@ -109,3 +109,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/31136876-644b-4a2a-b1fa-2ee5009553ce"
+  - name: "Dave McCormack & The Polaroids"
+    properties:
+      - key: "Release"
+        value: "The Truth About Love (Dave McCormack & The Polaroids album)"

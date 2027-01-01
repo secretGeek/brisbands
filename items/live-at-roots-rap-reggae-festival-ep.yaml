@@ -54,3 +54,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Grassroots Street Orchestra"
+  - name: "Grassroots Street Orchestra (band)"
+    properties:
+      - key: "Release"
+        value: "Live at Roots, Rap, Reggae Festival (EP)"

@@ -231,3 +231,7 @@ items:
       - key: "Track-name"
         value: "You're Going to Lose That Girl - The Troubadour, September 2004"
         extra: "41"
+  - name: "Screamfeeder"
+    properties:
+      - key: "Release"
+        value: "Swots (Screamfeeder album)"

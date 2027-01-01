@@ -25,6 +25,12 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/3450466-Girls-Germs"
+      - key: "Release"
+        value: "Leaving Brisvegas (Girls Germs EP)"
+      - key: "Release"
+        value: "No More Mr. Nice Girl (Girls Germs EP)"
+      - key: "Release"
+        value: "Slow Burning Fuse (Girls Germs EP)"
   - name: "2003-04-26 - King Mungi - Cleveland Community Hall"
     properties:
       - key: "Band"

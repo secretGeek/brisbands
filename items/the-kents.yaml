@@ -36,6 +36,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/hope-youll-be-there-single"
+      - key: "Release"
+        value: "Hope You'll Be There (Single)"
   - name: "Hope You'll Be There (Single)"
     properties:
       - key: "Band"

@@ -45,3 +45,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/2ec9fa7c-ebb0-4dfb-8945-7326a9ea72b4"
+  - name: "Fat"
+    properties:
+      - key: "Release"
+        value: "Good Side of Town (Fat EP)"

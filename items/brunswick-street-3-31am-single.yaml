@@ -46,3 +46,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Jimmy Styles & The Easy Company"
+  - name: "Jimmy Styles & The Easy Company"
+    properties:
+      - key: "Release"
+        value: "Brunswick Street 3.31am (Single)"

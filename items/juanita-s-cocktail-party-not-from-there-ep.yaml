@@ -41,3 +41,7 @@ items:
       - key: "Track-name"
         value: "Las Vegas 2000"
         extra: "3"
+  - name: "Not From There"
+    properties:
+      - key: "Release"
+        value: "Juanita's Cocktail Party (Not From There EP)"

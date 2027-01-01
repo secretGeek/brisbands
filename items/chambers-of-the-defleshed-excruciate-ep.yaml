@@ -43,3 +43,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/fd2842f1-c288-40ca-a452-0a2d69338e78"
+  - name: "Excruciate"
+    properties:
+      - key: "Release"
+        value: "Chambers of the Defleshed (Excruciate EP)"

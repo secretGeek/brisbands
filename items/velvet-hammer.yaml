@@ -21,6 +21,10 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/2972869-Velvet-Hammer-3"
+      - key: "Release"
+        value: "Baby Is A Psycho"
+      - key: "Release"
+        value: "Sir (Velvet Hammer album)"
   - name: "4ZZZ Hot 100 1992"
     properties:
       - key: "Chart-Band"

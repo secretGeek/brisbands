@@ -22,15 +22,13 @@ items:
       - key: "Member"
         value: "Michelle Bowden"
       - key: "Member"
-        value: "Cedric Ingra"
-      - key: "Member"
         value: "Jeremy Finlayson"
       - key: "Member"
         value: "Andrew Davidson"
       - key: "Release"
-        value: "Chill Out America"
+        value: "Chill Out America (Chopper Division single)"
       - key: "Release"
-        value: "Token Totem"
+        value: "Token Totem (Chopper Division EP)"
       - key: "YouTube-url"
         value: "https://www.youtube.com/watch?v=dr5Xz9GL_HI"
         extra: "Chopper Division 1992"
@@ -41,7 +39,7 @@ items:
       - key: "Member"
         value: "Cedric Ingray"
       - key: "Member"
-        value: "Brad"
+        value: "Bradley Tronc"
   - name: "4ZZZ Hot 100"
     properties:
       - key: "Poll-Winner"
@@ -104,11 +102,19 @@ items:
     properties:
       - key: "Band"
         value: "Chopper Division"
+  - name: "Chill Out America (Chopper Division single)"
+    properties:
+      - key: "Band"
+        value: "Chopper Division"
   - name: "Chopper Division at The Zoo (2010-06-19)"
     properties:
       - key: "Band"
         value: "Chopper Division"
   - name: "Livid (1993)"
+    properties:
+      - key: "Band"
+        value: "Chopper Division"
+  - name: "Token Totem (Chopper Division EP)"
     properties:
       - key: "Band"
         value: "Chopper Division"

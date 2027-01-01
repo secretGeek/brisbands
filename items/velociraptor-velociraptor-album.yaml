@@ -81,3 +81,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/8cce3e06-72cd-46cc-b32a-43e0492bb6ae"
+  - name: "Velociraptor"
+    properties:
+      - key: "Release"
+        value: "Velociraptor (Velociraptor album)"

@@ -35,3 +35,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/881f83ab-74e1-46a7-81d1-7d964d444531"
+  - name: "I Heart Hiroshima"
+    properties:
+      - key: "Release"
+        value: "Shakeytown (I Heart Hiroshima single)"

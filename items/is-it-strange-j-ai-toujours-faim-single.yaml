@@ -36,3 +36,7 @@ items:
         value: "Single"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/music"
+  - name: "Thanks For The Fish"
+    properties:
+      - key: "Release"
+        value: "Is It Strange / J'ai Toujours Faim (Single)"

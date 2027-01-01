@@ -53,6 +53,11 @@ items:
       - key: "Band"
         value: "Warped"
         extra: "Essential Stage, scheduled 5:45 pm"
+  - name: "Easing Out Of Control (DZ Deathrays album)"
+    properties:
+      - key: "Track-name"
+        value: "Warped"
+        extra: "10"
   - name: "Post-Life Disorder (Post Life Disorder album)"
     properties:
       - key: "Track-name"

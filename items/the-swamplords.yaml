@@ -25,6 +25,12 @@ items:
         value: "https://thebmg.bandcamp.com/album/barrels-of-abyss-ep"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/breads-factory"
+      - key: "Release"
+        value: "Barrels Of Abyss (EP)"
+      - key: "Release"
+        value: "Breads Factory"
+      - key: "Release"
+        value: "Mermaids of Tahiti"
   - name: "4ZZZ Hot 100 2010"
     properties:
       - key: "Chart-Band"

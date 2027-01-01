@@ -42,6 +42,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/rough-as-lizzards-gizzards"
+      - key: "Release"
+        value: "Rough As Lizzards Gizzards"
   - name: "Earwigs recollection 4"
     properties:
       - key: "Band"

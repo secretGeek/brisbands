@@ -30,6 +30,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/disgust-intrigue-nux-vomica"
+      - key: "Release"
+        value: "Disgust / Intrigue + Nux Vomica"
   - name: "Disgust / Intrigue + Nux Vomica"
     properties:
       - key: "Band"

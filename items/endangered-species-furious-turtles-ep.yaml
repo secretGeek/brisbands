@@ -33,3 +33,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/222b9fb0-21d0-4f16-b593-5a2ad19d7da3"
+  - name: "Furious Turtles"
+    properties:
+      - key: "Release"
+        value: "Endangered Species (Furious Turtles EP)"

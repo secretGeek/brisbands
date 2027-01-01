@@ -49,6 +49,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-trouble-ep"
+      - key: "Release"
+        value: "The Trouble EP"
   - name: "4ZZZ Market Day (17 December 2005)"
     properties:
       - key: "Band"

@@ -69,3 +69,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/808fe43b-332f-4025-9827-349391bf5b51"
+  - name: "Nice Biscuit"
+    properties:
+      - key: "Release"
+        value: "Digital Mountain (Nice Biscuit album)"

@@ -41,6 +41,8 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/12326877-Upsyndrome-Upsyndrome"
+      - key: "Release"
+        value: "Anti-Rascists Make Better Lovers (Up Syndrome cassette)"
   - name: "Anti-Rascists Make Better Lovers (Up Syndrome cassette)"
     properties:
       - key: "Band"

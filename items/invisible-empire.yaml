@@ -27,6 +27,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/86c979d1-2ae6-472a-a24e-b5cdb00850bc"
+      - key: "Release"
+        value: "Blondes Chew More Gum (Invisible Empire album)"
   - name: "4ZZZ Market Day (19 October 1996)"
     properties:
       - key: "Band"

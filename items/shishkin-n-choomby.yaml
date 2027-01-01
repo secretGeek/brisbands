@@ -24,6 +24,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/subconscious-paths-ep"
+      - key: "Release"
+        value: "Subconscious Paths (EP)"
   - name: "Subconscious Paths (EP)"
     properties:
       - key: "Band"

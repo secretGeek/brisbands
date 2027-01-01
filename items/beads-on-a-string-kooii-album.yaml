@@ -91,3 +91,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/75e2b948-9d87-4a6c-b8b6-74058adedf7b"
+  - name: "Kooii"
+    properties:
+      - key: "Release"
+        value: "Beads on a String (Kooii album)"

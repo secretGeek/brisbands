@@ -86,3 +86,7 @@ items:
       - key: "Track-name"
         value: "happens a lot"
         extra: "12"
+  - name: "Panel of Judges"
+    properties:
+      - key: "Release"
+        value: "no scandal - no future - in heaven (Panel of Judges album)"

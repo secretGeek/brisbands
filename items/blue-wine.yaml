@@ -41,11 +41,11 @@ items:
         value: "Kahl Monticone"
         extra: "Guitar, Vocals"
       - key: "Release"
-        value: "The Drunken Boat EP"
+        value: "The Drunken Boat (Blue Wine EP)"
       - key: "Release"
-        value: "Harp On"
+        value: "Harp On (Blue Wine album)"
       - key: "Release"
-        value: "Tokyo Sushi Suicide"
+        value: "Tokyo Sushi Suicide (Blue Wine EP)"
       - key: "Member"
         value: "Michael Brackenridge"
         extra: "Drums"
@@ -93,6 +93,18 @@ items:
         value: "Blue Wine"
         extra: "87"
   - name: "4ZZZ Market Day (23 October 1999)"
+    properties:
+      - key: "Band"
+        value: "Blue Wine"
+  - name: "Harp On (Blue Wine album)"
+    properties:
+      - key: "Band"
+        value: "Blue Wine"
+  - name: "The Drunken Boat (Blue Wine EP)"
+    properties:
+      - key: "Band"
+        value: "Blue Wine"
+  - name: "Tokyo Sushi Suicide (Blue Wine EP)"
     properties:
       - key: "Band"
         value: "Blue Wine"

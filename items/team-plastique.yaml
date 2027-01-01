@@ -26,9 +26,9 @@ items:
       - key: "Member"
         value: "Melanie Fulton"
       - key: "Release"
-        value: "Suck"
+        value: "Suck (Team Plastique EP)"
       - key: "Release"
-        value: "T.I.T.S. - This Is The Shit"
+        value: "T.I.T.S. - This Is The Shit (Team Plastique album)"
       - key: "Website"
         value: "http://www.team-plastique.com"
       - key: "SoundCloud-url"
@@ -106,3 +106,11 @@ items:
       - key: "Track-band"
         value: "Team Plastique"
         extra: "13"
+  - name: "Suck (Team Plastique EP)"
+    properties:
+      - key: "Band"
+        value: "Team Plastique"
+  - name: "T.I.T.S. - This Is The Shit (Team Plastique album)"
+    properties:
+      - key: "Band"
+        value: "Team Plastique"

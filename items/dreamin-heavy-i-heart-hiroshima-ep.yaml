@@ -51,3 +51,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/5500acfc-08d7-4ae9-baa0-fd0c6f4005e2"
+  - name: "I Heart Hiroshima"
+    properties:
+      - key: "Release"
+        value: "Dreamin' Heavy (I Heart Hiroshima EP)"

@@ -95,6 +95,10 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090925154437id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=424"
         extra: "Archived 2009-09-25"
+  - name: "Blow Yer Load (Dream Wake Dream)"
+    properties:
+      - key: "Band"
+        value: "Brother Man Dude"
   - name: "Dream Wake Dream"
     properties:
       - key: "Member"

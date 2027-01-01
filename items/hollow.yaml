@@ -44,6 +44,12 @@ items:
         value: "https://thebmg.bandcamp.com/album/exhibit-b-ep"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-hollowing-demos"
+      - key: "Release"
+        value: "AA (Single)"
+      - key: "Release"
+        value: "Exhibit B (EP)"
+      - key: "Release"
+        value: "The Hollowing [+ Demos]"
   - name: "2003-07-05 - Overcranked 3"
     properties:
       - key: "Band"

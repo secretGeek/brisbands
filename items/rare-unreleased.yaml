@@ -80,3 +80,7 @@ items:
       - key: "Attachment-url"
         value: "https://thebmg.bandcamp.com/album/rare-unreleased"
         extra: "post_no_bills_rare_unrelased.avif"
+  - name: "Post No Bills"
+    properties:
+      - key: "Release"
+        value: "Rare / Unreleased"

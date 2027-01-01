@@ -35,3 +35,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/df30f50a-7fc4-4987-ac19-20e22fe39150"
+  - name: "Tulipan"
+    properties:
+      - key: "Release"
+        value: "Tulipan (Tulipan EP)"

@@ -52,3 +52,7 @@ items:
       - key: "Attachment-url"
         value: "https://thebmg.bandcamp.com/album/piece-of-dirt-ep"
         extra: "youngtree_piece_of_dirt.avif"
+  - name: "Youngtree"
+    properties:
+      - key: "Release"
+        value: "Piece of Dirt (EP)"

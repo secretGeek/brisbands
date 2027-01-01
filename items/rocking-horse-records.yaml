@@ -1,0 +1,40 @@
+items:
+  - name: "Rocking Horse Records"
+    properties:
+      - key: "Category"
+        value: "Record-shop"
+      - key: "Website"
+        value: "https://www.rockinghorse.net"
+      - key: "Founder"
+        value: "Warwick Vere"
+      - key: "Founded"
+        value: "1975"
+      - key: "Previous Address"
+        value: "Rowes-Arcade"
+      - key: "Previous Address"
+        value: "Adelaide Street"
+      - key: "Address"
+        value: "Albert Street"
+      - key: "Attachment"
+        value: "rocking_horse_records_logo.jpg"
+  - name: "Inside Rocking Horse Records (shop photo)"
+    properties:
+      - key: "Record-store"
+        value: "Rocking Horse Records"
+  - name: "Record Store"
+    properties:
+      - key: "Mention"
+        value: "Rocking Horse Records"
+  - name: "Rocking Horse Records (The Analogue Project)"
+    properties:
+      - key: "Mention"
+        value: "Rocking Horse Records"
+        extra: "since 1975"
+  - name: "Rocking Horse Records storefront (street photo)"
+    properties:
+      - key: "Record-store"
+        value: "Rocking Horse Records"
+  - name: "Rocking Horse Records: The 1989 Police Raid & Obscenity Trial"
+    properties:
+      - key: "Record-shop"
+        value: "Rocking Horse Records"

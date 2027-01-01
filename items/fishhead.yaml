@@ -9,6 +9,8 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/279646-Fishhead-2"
+      - key: "Release"
+        value: "FiShHeaD (Fishhead album)"
   - name: "4ZZZ Hot 100 2004"
     properties:
       - key: "Chart-Band"

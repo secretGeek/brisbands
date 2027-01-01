@@ -61,3 +61,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/df30c262-f637-4864-920a-e327d1c08d37"
+  - name: "Midget"
+    properties:
+      - key: "Release"
+        value: "Vagus Wandering (Midget EP)"

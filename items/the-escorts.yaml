@@ -32,6 +32,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-house-on-soul-hill-single"
+      - key: "Release"
+        value: "The House On Soul Hill (Single)"
   - name: "The House On Soul Hill (Single)"
     properties:
       - key: "Band"

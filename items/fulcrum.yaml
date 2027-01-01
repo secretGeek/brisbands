@@ -30,6 +30,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/miss-transit-ep"
+      - key: "Release"
+        value: "Miss Transit (EP)"
   - name: "Miss Transit (EP)"
     properties:
       - key: "Band"

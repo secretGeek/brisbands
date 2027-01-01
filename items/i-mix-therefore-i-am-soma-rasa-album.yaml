@@ -115,3 +115,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/93b3058e-c83d-44f9-ba12-a6cc5f7ab576"
+  - name: "Soma Rasa"
+    properties:
+      - key: "Release"
+        value: "I Mix Therefore I Am (Soma Rasa album)"

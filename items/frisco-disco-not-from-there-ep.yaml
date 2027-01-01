@@ -51,3 +51,7 @@ items:
       - key: "Track-name"
         value: "Breakfast with Valentine [I/O Dining on the Glitch Mix]"
         extra: "5"
+  - name: "Not From There"
+    properties:
+      - key: "Release"
+        value: "Frisco Disco (Not From There EP)"

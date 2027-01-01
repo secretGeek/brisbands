@@ -49,6 +49,10 @@ items:
         value: "https://thebmg.bandcamp.com/album/polaroid"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/accelerator"
+      - key: "Release"
+        value: "Accelerator"
+      - key: "Release"
+        value: "Polaroid"
   - name: "4ZZZ Market Day (29 April 1995)"
     properties:
       - key: "Band"

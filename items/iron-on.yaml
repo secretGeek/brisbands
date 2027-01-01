@@ -84,8 +84,6 @@ items:
         value: "https://ironon.bandcamp.com/community"
       - key: "Source"
         value: "DF tree of Brisbane bands"
-      - key: "Contributor"
-        value: "Nicola Pheonix"
       - key: "Member"
         value: "Helen Tuton"
       - key: "Wikidata"
@@ -193,6 +191,10 @@ items:
       - key: "Band"
         value: "Iron On"
   - name: "The Understudy (Iron On EP)"
+    properties:
+      - key: "Band"
+        value: "Iron On"
+  - name: "The Verse (Iron On EP)"
     properties:
       - key: "Band"
         value: "Iron On"

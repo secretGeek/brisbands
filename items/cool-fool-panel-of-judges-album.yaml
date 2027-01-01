@@ -76,3 +76,7 @@ items:
       - key: "Track-name"
         value: "Trouble in paradise"
         extra: "10"
+  - name: "Panel of Judges"
+    properties:
+      - key: "Release"
+        value: "cool fool (Panel of Judges album)"

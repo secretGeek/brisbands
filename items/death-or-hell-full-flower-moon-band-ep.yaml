@@ -45,3 +45,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/4a647745-6b32-4f9a-abd0-cdca9e71b936"
+  - name: "Full Flower Moon Band"
+    properties:
+      - key: "Release"
+        value: "Death Or Hell (Full Flower Moon Band EP)"

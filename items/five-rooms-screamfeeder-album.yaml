@@ -86,3 +86,7 @@ items:
       - key: "Track-name"
         value: "Try to Find Us"
         extra: "12"
+  - name: "Screamfeeder"
+    properties:
+      - key: "Release"
+        value: "Five Rooms (Screamfeeder album)"

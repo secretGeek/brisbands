@@ -18,6 +18,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/chance-and-uncertainty-ep"
+      - key: "Release"
+        value: "Chance And Uncertainty (EP)"
   - name: "Chance And Uncertainty (EP)"
     properties:
       - key: "Band"

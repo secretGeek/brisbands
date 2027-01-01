@@ -95,3 +95,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/2a36ae0b-5161-4f52-9633-126eaf9b95f5"
+  - name: "Dave McCormack & The Polaroids"
+    properties:
+      - key: "Release"
+        value: "A Complete History of Popular Music (Dave McCormack & The Polaroids album)"

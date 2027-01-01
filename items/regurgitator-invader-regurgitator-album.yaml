@@ -96,3 +96,7 @@ items:
       - key: "Track-name"
         value: "Tsunami"
         extra: "14"
+  - name: "Regurgitator"
+    properties:
+      - key: "Release"
+        value: "Regurgitator - INVADER (Regurgitator album)"

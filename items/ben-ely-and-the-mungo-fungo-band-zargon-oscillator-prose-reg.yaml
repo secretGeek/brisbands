@@ -76,3 +76,7 @@ items:
       - key: "Track-name"
         value: "Bye Bye"
         extra: "10"
+  - name: "Regurgitator"
+    properties:
+      - key: "Release"
+        value: "BEN ELY AND THE MUNGO FUNGO BAND - \"Zargon Oscillator Prose”` (Regurgitator album)"

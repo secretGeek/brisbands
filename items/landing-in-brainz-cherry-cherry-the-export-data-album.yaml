@@ -66,3 +66,7 @@ items:
       - key: "Track-name"
         value: "cherrychuksuhk"
         extra: "8"
+  - name: "Cherry Cherry & the Export Data"
+    properties:
+      - key: "Release"
+        value: "Landing In Brainz (Cherry Cherry & the Export Data album)"

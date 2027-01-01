@@ -151,3 +151,7 @@ items:
       - key: "Track-name"
         value: "Hi Cs (Demo)"
         extra: "25"
+  - name: "Screamfeeder"
+    properties:
+      - key: "Release"
+        value: "Demolition Volume 1 (Screamfeeder album)"

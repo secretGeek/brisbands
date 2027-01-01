@@ -146,6 +146,11 @@ items:
     properties:
       - key: "Band"
         value: "Women in Docs"
+  - name: "Core Sample '03"
+    properties:
+      - key: "Track-band"
+        value: "Women In Docs"
+        extra: "11"
   - name: "Kate Bradley & The Last Desire"
     properties:
       - key: "Mention"

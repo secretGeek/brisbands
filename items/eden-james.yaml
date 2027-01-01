@@ -70,3 +70,8 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090925151647id_/http://www.brispop.com/index.cfm?action=dsp_discography&artistID=287"
         extra: "Archived 2009-09-25"
+  - name: "Core Sample '03"
+    properties:
+      - key: "Track-band"
+        value: "Eden James"
+        extra: "6"

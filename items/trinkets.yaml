@@ -32,8 +32,6 @@ items:
       - key: "Type"
         value: "Group"
       - key: "Member"
-        value: "Jo Lack"
-      - key: "Member"
         value: "Ben Tolliday"
       - key: "Member"
         value: "Thomas Madden"
@@ -61,7 +59,7 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=137"
         extra: "Trinkets, Brothers Stoney, Native Ryme Syndicate, Gota Cola @ The Zoo October 19 2001"
       - key: "Release"
-        value: "The Old Museum"
+        value: "The Old Museum (Trinkets album)"
       - key: "Release"
         value: "Resonate 2001 Compilation CD (Trinkets)"
       - key: "Attachment"
@@ -117,4 +115,8 @@ items:
   - name: "Rival Flight"
     properties:
       - key: "Mention"
+        value: "Trinkets"
+  - name: "The Old Museum (Trinkets album)"
+    properties:
+      - key: "Band"
         value: "Trinkets"

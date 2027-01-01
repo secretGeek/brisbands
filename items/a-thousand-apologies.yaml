@@ -61,3 +61,5 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090921101513id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=393"
         extra: "Archived 2009-09-21"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=1gziZ9QkmJQ"

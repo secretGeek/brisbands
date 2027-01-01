@@ -11,3 +11,8 @@ items:
         value: "James Capt"
       - key: "Member"
         value: "Keiran Waters"
+  - name: "Core Sample 98"
+    properties:
+      - key: "Track-band"
+        value: "Sagabarbies"
+        extra: "15"

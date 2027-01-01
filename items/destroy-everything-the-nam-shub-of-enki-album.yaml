@@ -125,3 +125,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/d03e8140-ee4f-4d69-ba23-d149ff3d97db"
+  - name: "The Nam-Shub of Enki"
+    properties:
+      - key: "Release"
+        value: "Destroy Everything (The Nam-Shub of Enki album)"

@@ -1,0 +1,23 @@
+items:
+  - name: "My Kinda Scene (Powderfinger single)"
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Band"
+        value: "Powderfinger"
+      - key: "Year"
+        value: "2000"
+      - key: "Track"
+        value: "1"
+        extra: "4:44"
+      - key: "Track-name"
+        value: "My Kinda Scene"
+        extra: "1"
+      - key: "Source"
+        value: "MusicBrainz"
+      - key: "Source-url"
+        value: "https://musicbrainz.org/release/6949aad6-bc63-4ee3-b2e7-b25866318d48"
+  - name: "Powderfinger"
+    properties:
+      - key: "Release"
+        value: "My Kinda Scene (Powderfinger single)"

@@ -33,6 +33,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-basement-studio-session"
+      - key: "Release"
+        value: "The Basement Studio Session"
   - name: "The Basement Studio Session"
     properties:
       - key: "Band"

@@ -73,3 +73,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/b31dfd82-0531-443a-a03a-2ffab290683b"
+  - name: "The Hekawis"
+    properties:
+      - key: "Release"
+        value: "The Hekawis (The Hekawis album)"

@@ -41,6 +41,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-sound-of-bedlam"
+      - key: "Release"
+        value: "Spark"
+      - key: "Release"
+        value: "The Sound Of Bedlam"
   - name: "4ZZZ Market Day (29 October 1994)"
     properties:
       - key: "Band"

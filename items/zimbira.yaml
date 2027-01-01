@@ -42,6 +42,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/are-we-there-yet"
+      - key: "Release"
+        value: "Are We There Yet?"
+      - key: "Release"
+        value: "¿Cuánto Vale?"
   - name: "¿Cuánto Vale?"
     properties:
       - key: "Band"

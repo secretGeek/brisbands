@@ -193,3 +193,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/dda203f3-2b75-45a6-a886-489e3ae87323"
+  - name: "Ed Kuepper (solo)"
+    properties:
+      - key: "Release"
+        value: "Starstruck: Music for Films & Adverts (Ed Kuepper album)"

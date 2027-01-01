@@ -51,3 +51,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/3b3802b3-c068-4764-84b0-9715608620a8"
+  - name: "Fat"
+    properties:
+      - key: "Release"
+        value: "Off the Cuff (Fat EP)"

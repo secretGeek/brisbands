@@ -33,6 +33,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/so-it-begins-ep"
+      - key: "Release"
+        value: "...So It Begins (EP)"
   - name: "...So It Begins (EP)"
     properties:
       - key: "Band"

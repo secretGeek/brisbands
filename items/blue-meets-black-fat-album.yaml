@@ -93,3 +93,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/9ab8ddac-427e-411a-8b34-19868a49416e"
+  - name: "Fat"
+    properties:
+      - key: "Release"
+        value: "Blue Meets Black (Fat album)"

@@ -33,6 +33,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/ali-baba"
+      - key: "Release"
+        value: "Ali Baba"
   - name: "Ali Baba"
     properties:
       - key: "Band"

@@ -7,6 +7,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/77a84868-7055-4bc7-a356-893abf1c45f3"
+      - key: "Release"
+        value: "Whoever Wants to Be Born Must Destroy a World (Elevation album)"
   - name: "4ZZZ Market Day (19 October 1996)"
     properties:
       - key: "Band"

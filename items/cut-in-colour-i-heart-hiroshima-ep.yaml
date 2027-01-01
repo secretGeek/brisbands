@@ -49,3 +49,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/90deefae-1e9e-49c5-b606-0ce2cac6a47d"
+  - name: "I Heart Hiroshima"
+    properties:
+      - key: "Release"
+        value: "Cut In Colour (I Heart Hiroshima EP)"

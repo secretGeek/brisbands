@@ -45,11 +45,11 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=48"
         extra: "Pop Factory, Transcontinental Hotel, 25 April 2001"
       - key: "Release"
-        value: "Travelling Indoors"
+        value: "Travelling Indoors (Pale album)"
       - key: "Release"
-        value: "Submerged (cassette)"
+        value: "Submerged (Pale EP)"
       - key: "Release"
-        value: "Fade Buzz (EP)"
+        value: "Fade Buzz (Pale EP)"
       - key: "Release"
         value: "Felicia's Window (EP)"
       - key: "Release"
@@ -78,6 +78,8 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Origin"
         value: "Brisbane"
+      - key: "Release"
+        value: "Spark"
   - name: "4ZZZ Market Day (18 February 1995)"
     properties:
       - key: "Band"
@@ -96,6 +98,10 @@ items:
       - key: "Band"
         value: "Pale"
         extra: "Listed by Wikipedia for this city. Performance unconfirmed."
+  - name: "Fade Buzz (Pale EP)"
+    properties:
+      - key: "Band"
+        value: "Pale"
   - name: "Felicia's Window (EP)"
     properties:
       - key: "Band"
@@ -109,6 +115,22 @@ items:
       - key: "Mention"
         value: "Pale"
   - name: "Spark"
+    properties:
+      - key: "Band"
+        value: "Pale"
+  - name: "Submerged (Pale EP)"
+    properties:
+      - key: "Band"
+        value: "Pale"
+  - name: "Toupee Records Histology"
+    properties:
+      - key: "Track-band"
+        value: "Pale"
+        extra: "1-9"
+      - key: "Track-band"
+        value: "Pale"
+        extra: "2-7"
+  - name: "Travelling Indoors (Pale album)"
     properties:
       - key: "Band"
         value: "Pale"

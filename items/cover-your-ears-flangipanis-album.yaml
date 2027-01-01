@@ -73,3 +73,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/259c3bdf-63e4-4314-9987-2ce716a12c4c"
+  - name: "Flangipanis"
+    properties:
+      - key: "Release"
+        value: "Cover Your Ears (Flangipanis album)"

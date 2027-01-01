@@ -38,6 +38,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/refugee-ep"
+      - key: "Release"
+        value: "Refugee (EP)"
   - name: "Refugee (EP)"
     properties:
       - key: "Band"

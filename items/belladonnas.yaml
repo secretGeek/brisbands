@@ -39,6 +39,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/cichlids-ep"
+      - key: "Release"
+        value: "Cichlids (EP)"
   - name: "4ZZZ Market Day (18 February 1995)"
     properties:
       - key: "Band"

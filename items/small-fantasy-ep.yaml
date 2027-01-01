@@ -62,3 +62,7 @@ items:
         extra: "6"
       - key: "Source"
         value: "Brisbane Music Graveyard (Bandcamp)"
+  - name: "Biro/Small Fantasy"
+    properties:
+      - key: "Release"
+        value: "Small Fantasy (EP)"

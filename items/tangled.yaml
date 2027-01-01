@@ -36,6 +36,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/see-saw-ep"
+      - key: "Release"
+        value: "See-saw (EP)"
   - name: "4ZZZ Hot 100 1999"
     properties:
       - key: "Chart-Band"
@@ -53,6 +55,11 @@ items:
     properties:
       - key: "Band"
         value: "Tangled"
+  - name: "Core Sample 98"
+    properties:
+      - key: "Track-band"
+        value: "Tangled"
+        extra: "9"
   - name: "See-saw (EP)"
     properties:
       - key: "Band"

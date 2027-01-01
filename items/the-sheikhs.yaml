@@ -29,6 +29,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/filth"
+      - key: "Release"
+        value: "Filth"
   - name: "Filth"
     properties:
       - key: "Band"

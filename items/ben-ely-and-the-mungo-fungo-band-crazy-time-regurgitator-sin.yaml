@@ -31,3 +31,7 @@ items:
       - key: "Track-name"
         value: "BEN ELY AND THE MUNGO FUNGO BAND - Crazy Time"
         extra: "1"
+  - name: "Regurgitator"
+    properties:
+      - key: "Release"
+        value: "BEN ELY AND THE MUNGO FUNGO BAND - Crazy Time (Regurgitator single)"

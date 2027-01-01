@@ -41,6 +41,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/5a95f522-eeda-4c33-a293-f77a28073aba"
+      - key: "Release"
+        value: "Super Hotel (Super Hotel EP)"
   - name: "4ZZZ Hot 100 2025"
     properties:
       - key: "Chart-Band"

@@ -56,3 +56,11 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/music"
+  - name: "Bjelke-Petersen Youth"
+    properties:
+      - key: "Release"
+        value: "Bjelke-Petersen Youth / Headless Horsemen [Split]"
+  - name: "Headless Horsemen"
+    properties:
+      - key: "Release"
+        value: "Bjelke-Petersen Youth / Headless Horsemen [Split]"

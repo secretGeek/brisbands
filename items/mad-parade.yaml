@@ -39,6 +39,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/is-this-love-bury-me"
+      - key: "Release"
+        value: "Is This Love / Bury Me"
+      - key: "Release"
+        value: "Mañana"
   - name: "4ZZZ Market Day (23 March 1991)"
     properties:
       - key: "Band"

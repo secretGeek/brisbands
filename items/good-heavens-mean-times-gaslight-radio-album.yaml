@@ -79,3 +79,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/b8ead695-8952-48f9-b14e-5922a75ff94a"
+  - name: "Gaslight Radio"
+    properties:
+      - key: "Release"
+        value: "Good Heavens Mean Times (Gaslight Radio album)"

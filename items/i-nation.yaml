@@ -9,6 +9,12 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/7310ff9f-193d-4441-a620-1c1effde5dea"
+      - key: "Release"
+        value: "Sounds From the Sea (i nation album)"
+      - key: "Release"
+        value: "Splendid Isolate (i nation EP)"
+      - key: "Release"
+        value: "The Last Summer (i nation single)"
   - name: "4ZZZ Market Day (23 October 1999)"
     properties:
       - key: "Band"

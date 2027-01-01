@@ -38,3 +38,7 @@ items:
         value: "Single"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/music"
+  - name: "The Girlies"
+    properties:
+      - key: "Release"
+        value: "Pussycat / Feelings Gone (Single)"

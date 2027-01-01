@@ -52,3 +52,7 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/music"
+  - name: "Freaky Lou"
+    properties:
+      - key: "Release"
+        value: "Refugee (EP)"

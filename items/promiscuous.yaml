@@ -30,6 +30,10 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Origin"
         value: "Brisbane"
+      - key: "Release"
+        value: "Symbiosis"
+      - key: "Release"
+        value: "¿Cuánto Vale?"
   - name: "¿Cuánto Vale?"
     properties:
       - key: "Band"

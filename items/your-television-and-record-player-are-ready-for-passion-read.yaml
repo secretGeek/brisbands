@@ -39,3 +39,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/9272eed3-53ea-4647-9c49-1a10d0d7a454"
+  - name: "Flamingo Crash"
+    properties:
+      - key: "Release"
+        value: "Your Television and Record Player Are Ready for Passion, Ready for Love (Flamingo Crash EP)"

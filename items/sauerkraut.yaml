@@ -30,6 +30,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/sauerkraut-live"
+      - key: "Release"
+        value: "SauerKraut [Live]"
   - name: "SauerKraut [Live]"
     properties:
       - key: "Band"

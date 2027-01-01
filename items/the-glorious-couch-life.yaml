@@ -90,3 +90,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/8075222-Pollen-The-Glorious-Couch-Life"
+  - name: "Pollen"
+    properties:
+      - key: "Release"
+        value: "The Glorious Couch Life"

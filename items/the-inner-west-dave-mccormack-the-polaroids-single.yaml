@@ -58,3 +58,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/02522275-2bd0-4da9-88cc-29c65624e7e3"
+  - name: "Dave McCormack & The Polaroids"
+    properties:
+      - key: "Release"
+        value: "The Inner West (Dave McCormack & The Polaroids single)"

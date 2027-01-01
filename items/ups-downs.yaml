@@ -55,6 +55,10 @@ items:
         value: "Wikipedia"
       - key: "Source-url"
         value: "https://en.wikipedia.org/wiki/Ups_and_Downs_(band)"
+      - key: "Release"
+        value: "Darling It's Wonderful"
+      - key: "Release"
+        value: "Queensland in Quarantine"
   - name: "4ZZZ Hot 100 1986"
     properties:
       - key: "Chart-Band"

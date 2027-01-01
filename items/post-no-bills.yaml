@@ -79,6 +79,10 @@ items:
         extra: "post_no_bills_clipping.jpg"
       - key: "Years active"
         value: "1985-1990"
+      - key: "Release"
+        value: "Post No Bills (self-titled album)"
+      - key: "Release"
+        value: "Rare / Unreleased"
   - name: "Behind The Banana Curtain 1975 - 2000"
     properties:
       - key: "Track-band"

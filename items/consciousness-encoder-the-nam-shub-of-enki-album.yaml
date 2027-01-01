@@ -77,3 +77,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/b391bf27-19b4-491e-b44a-ed4fb27fa5a0"
+  - name: "The Nam-Shub of Enki"
+    properties:
+      - key: "Release"
+        value: "Consciousness Encoder (The Nam-Shub of Enki album)"

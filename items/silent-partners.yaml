@@ -18,6 +18,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-marriage-of-porcelain-and-nightmares"
+      - key: "Release"
+        value: "Caroma"
+      - key: "Release"
+        value: "The Marriage Of Porcelain And Nightmares"
   - name: "Caroma"
     properties:
       - key: "Band"

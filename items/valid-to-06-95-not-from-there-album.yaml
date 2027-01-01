@@ -61,3 +61,7 @@ items:
       - key: "Track-name"
         value: "Can you tell me"
         extra: "7"
+  - name: "Not From There"
+    properties:
+      - key: "Release"
+        value: "Valid to 06/95 (Not From There album)"

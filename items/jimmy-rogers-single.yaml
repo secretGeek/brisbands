@@ -40,3 +40,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Fur"
+  - name: "Fur"
+    properties:
+      - key: "Release"
+        value: "Jimmy Rogers (Single)"

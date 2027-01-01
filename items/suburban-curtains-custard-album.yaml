@@ -133,3 +133,7 @@ items:
       - key: "Track-name"
         value: "The Leisurely Everly"
         extra: "21"
+  - name: "Custard"
+    properties:
+      - key: "Release"
+        value: "Suburban Curtains (Custard album)"

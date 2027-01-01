@@ -37,3 +37,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/14a45f1e-1e4b-4722-a8ee-877bc9e3b98a"
+  - name: "Monster Zoku Onsomb!"
+    properties:
+      - key: "Release"
+        value: "Untitled (Monster Zoku Onsomb! EP)"

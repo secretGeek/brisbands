@@ -72,3 +72,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/784e887c-46f0-477f-b2e7-69682c337ebf"
+  - name: "Psychotic Lemmings"
+    properties:
+      - key: "Release"
+        value: "Fruity (Psychotic Lemmings album)"

@@ -9,6 +9,8 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/15596604-RF-Brahm"
+      - key: "Release"
+        value: "The Concubine (Rf Brahm EP)"
   - name: "4ZZZ Hot 100 1993"
     properties:
       - key: "Chart-Band"

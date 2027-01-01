@@ -75,3 +75,7 @@ items:
       - key: "Track-name"
         value: "Kitten Kaboodle"
         extra: "11"
+  - name: "The Melniks"
+    properties:
+      - key: "Release"
+        value: "Schmelniks"

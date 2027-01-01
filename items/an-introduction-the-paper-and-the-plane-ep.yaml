@@ -39,3 +39,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/449f91a0-14cd-473b-9ca7-92def15dc24b"
+  - name: "The Paper and the Plane"
+    properties:
+      - key: "Release"
+        value: "An Introduction (The Paper and the Plane EP)"

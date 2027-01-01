@@ -72,3 +72,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/3839990-Butcher-Birds-Set-My-Bones"
+  - name: "Butcher Birds"
+    properties:
+      - key: "Release"
+        value: "Set My Bones (Butcher Birds album)"

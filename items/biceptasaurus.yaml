@@ -26,6 +26,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/costas-cake-house-biceptasaurus-split"
+      - key: "Release"
+        value: "Costa's Cake House / Biceptasaurus [Split]"
   - name: "Costa's Cake House / Biceptasaurus [Split]"
     properties:
       - key: "Band"

@@ -64,3 +64,7 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/music"
+  - name: "The Skeletones"
+    properties:
+      - key: "Release"
+        value: "Dead At Amyl's Nightspace"

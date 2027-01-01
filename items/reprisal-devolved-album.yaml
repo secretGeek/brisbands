@@ -89,3 +89,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/e7ec167a-f759-44cd-94b2-bdc738ab0b59"
+  - name: "Devolved"
+    properties:
+      - key: "Release"
+        value: "Reprisal (Devolved album)"

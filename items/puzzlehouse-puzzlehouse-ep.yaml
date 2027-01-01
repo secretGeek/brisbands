@@ -39,3 +39,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/9778485-Puzzlehouse-Puzzlehouse"
+  - name: "Puzzlehouse"
+    properties:
+      - key: "Release"
+        value: "Puzzlehouse (Puzzlehouse EP)"

@@ -27,3 +27,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/9a04e301-90fe-4a5a-8132-8f32c7609a78"
+  - name: "Soma Rasa"
+    properties:
+      - key: "Release"
+        value: "Future of Der Funk (Soma Rasa single)"

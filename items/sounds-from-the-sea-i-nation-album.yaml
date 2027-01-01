@@ -69,3 +69,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/0def546b-1a54-4582-8053-218734ff878c"
+  - name: "i nation"
+    properties:
+      - key: "Release"
+        value: "Sounds From the Sea (i nation album)"

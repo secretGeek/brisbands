@@ -82,3 +82,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/6011279-The-Fred-Band-CRAP"
+  - name: "The Fred Band"
+    properties:
+      - key: "Release"
+        value: "C.R.A.P. (The Fred Band album)"

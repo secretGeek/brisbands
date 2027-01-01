@@ -59,3 +59,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/15973703-Mainstay-Quarter-Mile-Turnstile"
+  - name: "Mainstay"
+    properties:
+      - key: "Release"
+        value: "Quarter Mile Turnstile (Mainstay EP)"

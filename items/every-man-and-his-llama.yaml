@@ -36,6 +36,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/bigger-than-frogs"
+      - key: "Release"
+        value: "Bigger Than Frogs"
+      - key: "Release"
+        value: "Reality Mayhem"
   - name: "Bigger Than Frogs"
     properties:
       - key: "Band"

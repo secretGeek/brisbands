@@ -28,6 +28,8 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/12180573-Spacejunk-Star-U-R"
+      - key: "Release"
+        value: "Star U R (Spacejunk EP)"
   - name: "4ZZZ Hot 100 2000"
     properties:
       - key: "Chart-Band"

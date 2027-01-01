@@ -1,6 +1,6 @@
 items:
   - name: "David McCormack"
-    extra: "> Bandit's voice, singer in CuStard, Roidz and TRS80. Music, videos and more."
+    extra: "> Bandit's voice, singer in Custard, Roidz and TRS80. Music, videos and more."
     properties:
       - key: "Bandcamp-url"
         value: "https://davidmccormack.bandcamp.com"

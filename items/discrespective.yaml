@@ -557,3 +557,35 @@ items:
         value: "https://www.discogs.com/release/973204"
       - key: "Release-type"
         value: "Compilation"
+  - name: "Frenzal Rhomb"
+    properties:
+      - key: "Release"
+        value: "Discrespective"
+  - name: "Grinspoon"
+    properties:
+      - key: "Release"
+        value: "Discrespective"
+  - name: "Powderfinger"
+    properties:
+      - key: "Release"
+        value: "Discrespective"
+  - name: "Regurgitator"
+    properties:
+      - key: "Release"
+        value: "Discrespective"
+  - name: "Shihad"
+    properties:
+      - key: "Release"
+        value: "Discrespective"
+  - name: "Spiderbait"
+    properties:
+      - key: "Release"
+        value: "Discrespective"
+  - name: "The Clouds"
+    properties:
+      - key: "Release"
+        value: "Discrespective"
+  - name: "You Am I"
+    properties:
+      - key: "Release"
+        value: "Discrespective"

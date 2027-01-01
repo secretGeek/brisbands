@@ -71,3 +71,7 @@ items:
       - key: "Track-name"
         value: "Tyranny Of Creeps Rehearsal Tape"
         extra: "9"
+  - name: "Sandpit"
+    properties:
+      - key: "Release"
+        value: "The Tyranny Of Creeps (Sandpit album)"

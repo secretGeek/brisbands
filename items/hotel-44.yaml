@@ -30,6 +30,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/7th-cycle-ep"
+      - key: "Release"
+        value: "7th Cycle (EP)"
   - name: "7th Cycle (EP)"
     properties:
       - key: "Band"

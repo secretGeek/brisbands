@@ -57,3 +57,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/a7a41d96-3da9-4ecb-abd5-a04ae4642db3"
+  - name: "Platonic Sex"
+    properties:
+      - key: "Release"
+        value: "Grip (Platonic Sex EP)"

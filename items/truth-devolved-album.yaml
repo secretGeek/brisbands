@@ -29,3 +29,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/f4bb4634-0a33-4a6c-8b33-2763f86dd549"
+  - name: "Devolved"
+    properties:
+      - key: "Release"
+        value: "Truth (Devolved album)"

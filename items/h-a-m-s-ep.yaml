@@ -48,3 +48,7 @@ items:
         value: "Cunningham"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/h-a-m-s-ep"
+  - name: "Cunningham"
+    properties:
+      - key: "Release"
+        value: "H*A*M*S (EP)"

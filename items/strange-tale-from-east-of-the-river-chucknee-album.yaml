@@ -88,3 +88,7 @@ items:
       - key: "Track-name"
         value: "the old village"
         extra: "12"
+  - name: "Chucknee"
+    properties:
+      - key: "Release"
+        value: "strange tale from east of the river (Chucknee album)"

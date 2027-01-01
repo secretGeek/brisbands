@@ -79,3 +79,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/8712a1b4-2616-4390-a911-2a2017a05fd9"
+  - name: "Devolved"
+    properties:
+      - key: "Release"
+        value: "Technologies (Devolved album)"

@@ -42,3 +42,7 @@ items:
         value: "Single"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/music"
+  - name: "The Kents"
+    properties:
+      - key: "Release"
+        value: "Hope You'll Be There (Single)"

@@ -53,3 +53,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/533402-Soma-Rasa-Soma-Rasa"
+  - name: "Soma Rasa"
+    properties:
+      - key: "Release"
+        value: "Soma Rasa (Soma Rasa EP)"

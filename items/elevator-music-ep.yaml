@@ -62,3 +62,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "The Teapot Dome Scandal"
+  - name: "The Teapot Dome Scandal"
+    properties:
+      - key: "Release"
+        value: "Elevator Music (EP)"

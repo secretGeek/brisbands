@@ -109,3 +109,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/9778bdff-b85a-4f56-a9d1-9dfcd43d330f"
+  - name: "Velociraptor"
+    properties:
+      - key: "Release"
+        value: "Computer Future (Velociraptor album)"

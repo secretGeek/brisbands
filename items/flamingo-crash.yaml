@@ -33,6 +33,12 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/ca12d0e3-c1f7-41fb-9237-c555e1aae6cd"
+      - key: "Release"
+        value: "Animal / Animal Economy (Flamingo Crash EP)"
+      - key: "Release"
+        value: "Triangle Island (Flamingo Crash album)"
+      - key: "Release"
+        value: "Your Television and Record Player Are Ready for Passion, Ready for Love (Flamingo Crash EP)"
   - name: "4ZZZ Hot 100 2008"
     properties:
       - key: "Chart-Band"

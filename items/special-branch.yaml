@@ -36,6 +36,8 @@ items:
         value: "Screamfeeder"
       - key: "Mention"
         value: "The Grates"
+      - key: "Release"
+        value: "time to go home (album)"
   - name: "time to go home (album)"
     properties:
       - key: "Band"

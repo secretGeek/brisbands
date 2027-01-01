@@ -72,3 +72,7 @@ items:
       - key: "Attachment-url"
         value: "https://www.last.fm/music/Little+Lovers/Golden+Decade"
         extra: "golden_decade_ll.webp"
+  - name: "Little Lovers"
+    properties:
+      - key: "Release"
+        value: "Golden Decade"

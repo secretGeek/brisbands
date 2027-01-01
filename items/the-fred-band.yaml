@@ -23,6 +23,8 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/1993876"
+      - key: "Release"
+        value: "C.R.A.P. (The Fred Band album)"
   - name: "4ZZZ Hot 100 1992"
     properties:
       - key: "Chart-Band"

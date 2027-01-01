@@ -49,3 +49,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/c6f64fdc-a0a2-4bac-bb22-e6173beba13c"
+  - name: "I Heart Hiroshima"
+    properties:
+      - key: "Release"
+        value: "Punks (I Heart Hiroshima EP)"

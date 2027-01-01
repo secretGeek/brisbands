@@ -24,6 +24,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/live-remixes-ep"
+      - key: "Release"
+        value: "Live Remixes (EP)"
   - name: "Live Remixes (EP)"
     properties:
       - key: "Band"

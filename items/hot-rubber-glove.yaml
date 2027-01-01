@@ -60,6 +60,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/inna-rubba-dub-manor"
+      - key: "Release"
+        value: "Inna Rubba Dub Manor"
+      - key: "Release"
+        value: "¿Cuánto Vale?"
   - name: "¿Cuánto Vale?"
     properties:
       - key: "Band"

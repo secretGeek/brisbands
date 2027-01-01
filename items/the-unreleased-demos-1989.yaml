@@ -38,3 +38,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Purple Avengers"
+  - name: "Purple Avengers"
+    properties:
+      - key: "Release"
+        value: "The Unreleased Demos: 1989"

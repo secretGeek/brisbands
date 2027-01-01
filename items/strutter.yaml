@@ -22,7 +22,7 @@ items:
       - key: "Member"
         value: "Dick Richards"
       - key: "Release"
-        value: "Motherfuckers From The Bowels Of Hell"
+        value: "Motherfuckers From The Bowels Of Hell (Strutter album)"
       - key: "Source"
         value: "DF tree of Brisbane bands"
       - key: "Origin"
@@ -44,3 +44,12 @@ items:
     properties:
       - key: "Mention"
         value: "Strutter"
+  - name: "Motherfuckers From The Bowels Of Hell (Strutter album)"
+    properties:
+      - key: "Band"
+        value: "Strutter"
+  - name: "Swallow The Leader (Scrumfeeder single)"
+    properties:
+      - key: "Track-name"
+        value: "Strutter"
+        extra: "3"

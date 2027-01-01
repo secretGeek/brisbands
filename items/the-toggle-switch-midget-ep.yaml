@@ -47,3 +47,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/1002d6cc-55aa-45be-956d-a9c759b49517"
+  - name: "Midget"
+    properties:
+      - key: "Release"
+        value: "The Toggle Switch (Midget EP)"

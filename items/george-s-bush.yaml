@@ -20,6 +20,8 @@ items:
         value: "https://web.archive.org/web/20071029201336id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=426"
       - key: "Source-url"
         value: "https://web.archive.org/web/20080719182415id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=569"
+      - key: "Release"
+        value: "Evil Little Man (George's Bush)"
   - name: "Evil Little Man (George's Bush)"
     properties:
       - key: "Band"

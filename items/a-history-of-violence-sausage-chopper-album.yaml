@@ -97,3 +97,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/6302858-Sausage-Chopper-A-History-Of-Violence"
+  - name: "Sausage Chopper"
+    properties:
+      - key: "Release"
+        value: "A History Of Violence (Sausage Chopper album)"

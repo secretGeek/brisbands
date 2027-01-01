@@ -60,3 +60,12 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/music"
+  - name: "Mad Parade"
+    properties:
+      - key: "Release"
+        value: "Mañana"
+  - name: "Tu-Plang... (Regurgitator album)"
+    properties:
+      - key: "Track-name"
+        value: "Mañana"
+        extra: "9"

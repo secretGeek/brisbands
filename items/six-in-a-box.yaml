@@ -63,6 +63,8 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090917005428id_/http://www.brispop.com/index.cfm?action=dsp_bio&artistID=356"
         extra: "Archived 2009-09-17"
+      - key: "Release"
+        value: "Brisneyland"
   - name: "2003-06-28 - Rapid Festival"
     properties:
       - key: "Band"

@@ -33,7 +33,7 @@ items:
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=320"
       - key: "Release"
-        value: "Elevator Music"
+        value: "Elevator Music (EP)"
       - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"
@@ -47,6 +47,12 @@ items:
       - key: "Source-url"
         value: "https://web.archive.org/web/20090923083629id_/http://www.brispop.com/index.cfm?action=dsp_artistgigs&artistID=320"
         extra: "Archived 2009-09-23"
+      - key: "Release"
+        value: "Happy Little Criminal (Single)"
+      - key: "Release"
+        value: "The Teapot Dome Scandal (EP)"
+      - key: "Release"
+        value: "You Ruined My Revolution"
   - name: "Elevator Music (EP)"
     properties:
       - key: "Band"
@@ -59,6 +65,11 @@ items:
     properties:
       - key: "Band"
         value: "The Teapot Dome Scandal"
+  - name: "Toupee Records Histology"
+    properties:
+      - key: "Track-band"
+        value: "The Teapot Dome Scandal"
+        extra: "1-12"
   - name: "You Ruined My Revolution"
     properties:
       - key: "Band"

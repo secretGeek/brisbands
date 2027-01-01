@@ -85,3 +85,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/77d1a631-4e88-46c9-b080-bcceeeb2ec3f"
+  - name: "Ed Kuepper (solo)"
+    properties:
+      - key: "Release"
+        value: "Cloudland (Ed Kuepper album)"

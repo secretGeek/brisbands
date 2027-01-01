@@ -121,3 +121,7 @@ items:
       - key: "Track-name"
         value: "Fantasyland"
         extra: "19"
+  - name: "Regurgitator"
+    properties:
+      - key: "Release"
+        value: "Dirty Pop Fantasy (Regurgitator album)"

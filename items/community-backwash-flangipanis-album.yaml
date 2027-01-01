@@ -63,3 +63,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/4885ee36-c7cc-4b67-9a38-134c4599a85a"
+  - name: "Flangipanis"
+    properties:
+      - key: "Release"
+        value: "Community Backwash (Flangipanis album)"

@@ -88,3 +88,7 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/music"
+  - name: "Natives of Bedlam"
+    properties:
+      - key: "Release"
+        value: "The Sound Of Bedlam"

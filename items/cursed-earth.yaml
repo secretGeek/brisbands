@@ -9,6 +9,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/8e083ba6-cb65-4642-a696-16857b38e2f4"
+      - key: "Release"
+        value: "Cursed Earth (Cursed Earth album)"
   - name: "4ZZZ Market Day (18 October 1997)"
     properties:
       - key: "Band"

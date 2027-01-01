@@ -97,3 +97,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/1c0bc1a4-1199-43de-900d-0c4bf8b60ee1"
+  - name: "Ed Kuepper (solo)"
+    properties:
+      - key: "Release"
+        value: "Character Assassination (Ed Kuepper album)"

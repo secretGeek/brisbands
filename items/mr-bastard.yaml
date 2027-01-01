@@ -44,6 +44,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/weel-you-wank-me"
+      - key: "Release"
+        value: "Weel You Wank Me?"
   - name: "4ZZZ Hot 100 1996"
     properties:
       - key: "Chart-Band"

@@ -30,3 +30,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/2239349-Razar-Stamp-Out-Disco-Task-Force-Undercover-Cops"
+  - name: "Razar"
+    properties:
+      - key: "Release"
+        value: "Stamp Out Disco (Razar single)"

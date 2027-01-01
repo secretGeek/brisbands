@@ -9,6 +9,10 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/0200010e-a9e3-4384-9ea5-0e1652a98cbc"
+      - key: "Release"
+        value: "Formicae (Del Toro EP)"
+      - key: "Release"
+        value: "Hydra (Del Toro album)"
   - name: "4ZZZ Hot 100 2006"
     properties:
       - key: "Chart-Band"

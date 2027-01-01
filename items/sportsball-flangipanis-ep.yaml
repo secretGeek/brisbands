@@ -43,3 +43,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/9cff3daf-fa9d-48f4-92f8-31e0d86365b2"
+  - name: "Flangipanis"
+    properties:
+      - key: "Release"
+        value: "Sportsball (Flangipanis EP)"

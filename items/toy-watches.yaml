@@ -38,6 +38,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/too-long-single"
+      - key: "Release"
+        value: "Brisbane Bands Of The Early 80s"
+      - key: "Release"
+        value: "Too Long (Single)"
   - name: "Brisbane Bands (1988 music documentary)"
     properties:
       - key: "Mention"

@@ -81,6 +81,8 @@ items:
         value: "Tylea"
       - key: "Mention"
         value: "Powderfinger"
+      - key: "Release"
+        value: "Falling From A Cliff (EP)"
   - name: "Falling From A Cliff (EP)"
     properties:
       - key: "Band"

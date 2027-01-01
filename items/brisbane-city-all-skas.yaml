@@ -54,6 +54,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/collected-works"
+      - key: "Release"
+        value: "Collected Works"
   - name: "4ZZZ Hot 100 2003"
     properties:
       - key: "Chart-Band"

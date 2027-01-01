@@ -151,3 +151,7 @@ items:
       - key: "Track-name"
         value: "A Thousand Cuts"
         extra: "25"
+  - name: "Screamfeeder"
+    properties:
+      - key: "Release"
+        value: "Demolition Volume 2 (Screamfeeder album)"

@@ -31,3 +31,7 @@ items:
       - key: "Track-name"
         value: "PEST"
         extra: "1"
+  - name: "Regurgitator"
+    properties:
+      - key: "Release"
+        value: "PEST (Regurgitator single)"

@@ -9,6 +9,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/c4379aa8-edc5-4884-bce2-7d7e5c0213fe"
+      - key: "Release"
+        value: "Swing (Recipe 4 Disaster single)"
   - name: "4ZZZ Market Day (17 October 1998)"
     properties:
       - key: "Band"

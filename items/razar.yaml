@@ -39,6 +39,10 @@ items:
         value: "Scenestr"
       - key: "Source-url"
         value: "https://scenestr.com.au/music/razar-reunite-for-the-first-time-in-29-years-20181002"
+      - key: "Release"
+        value: "Money (Razar EP)"
+      - key: "Release"
+        value: "Stamp Out Disco (Razar single)"
   - name: "4ZZZ Hot 100 1980"
     properties:
       - key: "Chart-Band"

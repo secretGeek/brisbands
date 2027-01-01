@@ -40,3 +40,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/5895744-Bantha-Fodder-AAIEEEEEEEEEEE"
+  - name: "Blood Idols/Bantha Fodder"
+    properties:
+      - key: "Release"
+        value: "AAIEEEEEEEEEEE (Bantha Fodder EP)"

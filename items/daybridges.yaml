@@ -14,7 +14,7 @@ items:
       - key: "Member"
         value: "Pete Cullen"
       - key: "Release"
-        value: "I Want You (Daybridges)"
+        value: "I Want You (Daybridges EP)"
       - key: "Source"
         value: "DF tree of Brisbane bands"
       - key: "Origin"
@@ -27,3 +27,7 @@ items:
         value: "Mick Luciow"
       - key: "Member"
         value: "Silas Palmer"
+  - name: "I Want You (Daybridges EP)"
+    properties:
+      - key: "Band"
+        value: "Daybridges"

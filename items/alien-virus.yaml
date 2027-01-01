@@ -58,6 +58,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/i-foreign-i"
+      - key: "Release"
+        value: "Planet Ford (Alien Virus cassette)"
   - name: "4ZZZ Hot 100 1991"
     properties:
       - key: "Chart-Band"

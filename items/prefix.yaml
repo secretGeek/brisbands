@@ -29,6 +29,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/prefix-ep"
+      - key: "Release"
+        value: "Prefix (EP)"
   - name: "Prefix (EP)"
     properties:
       - key: "Band"

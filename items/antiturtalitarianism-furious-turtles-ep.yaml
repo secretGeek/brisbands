@@ -43,3 +43,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/7ed31502-975d-464a-9938-e6d2764b8be3"
+  - name: "Furious Turtles"
+    properties:
+      - key: "Release"
+        value: "Antiturtalitarianism (Furious Turtles EP)"

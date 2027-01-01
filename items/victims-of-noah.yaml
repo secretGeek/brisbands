@@ -30,6 +30,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/patheticism"
+      - key: "Release"
+        value: "Ohh... The Humanity (EP)"
+      - key: "Release"
+        value: "Patheticism"
   - name: "4ZZZ Heapz Of Brisbane Punk Bands"
     properties:
       - key: "Track-band"

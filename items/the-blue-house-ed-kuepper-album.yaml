@@ -127,3 +127,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/acf28339-f824-4f72-9fa5-085e996f6706"
+  - name: "Ed Kuepper (solo)"
+    properties:
+      - key: "Release"
+        value: "The Blue House (Ed Kuepper album)"

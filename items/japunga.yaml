@@ -29,6 +29,12 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/beginnings-ep"
+      - key: "Release"
+        value: "Beginnings (EP)"
+      - key: "Release"
+        value: "Light at Days End (Japunga album)"
+      - key: "Release"
+        value: "Souls Conflicting (Japunga album)"
   - name: "4ZZZ Market Day (26 October 2002)"
     properties:
       - key: "Band"

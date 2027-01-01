@@ -73,3 +73,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/13196f79-5bc9-416d-a3ac-ac6fd4f20700"
+  - name: "Ed Kuepper (solo)"
+    properties:
+      - key: "Release"
+        value: "Black Ticket Day (Ed Kuepper album)"

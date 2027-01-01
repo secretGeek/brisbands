@@ -45,7 +45,7 @@ items:
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=310"
       - key: "Release"
-        value: "Horizon"
+        value: "Horizon (EP)"
       - key: "Attachment"
         value: "ochre150x250.jpg"
       - key: "Attachment-url"
@@ -68,6 +68,8 @@ items:
         value: "You Am I"
       - key: "Mention"
         value: "The Butterfly Effect"
+      - key: "Release"
+        value: "Awakenings (EP)"
   - name: "2003-07-05 - Overcranked 3"
     properties:
       - key: "Band"

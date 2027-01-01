@@ -93,3 +93,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/09c41747-de88-4fde-8349-b69b6d054d8f"
+  - name: "Flangipanis"
+    properties:
+      - key: "Release"
+        value: "Always the Bridesmaid (Flangipanis album)"

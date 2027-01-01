@@ -140,3 +140,35 @@ items:
         extra: "12"
       - key: "Release-type"
         value: "Compilation"
+  - name: "21 Dub Street"
+    properties:
+      - key: "Release"
+        value: "¿Cuánto Vale?"
+  - name: "Gorgonzola"
+    properties:
+      - key: "Release"
+        value: "¿Cuánto Vale?"
+  - name: "Hot Rubber Glove"
+    properties:
+      - key: "Release"
+        value: "¿Cuánto Vale?"
+  - name: "Kafka"
+    properties:
+      - key: "Release"
+        value: "¿Cuánto Vale?"
+  - name: "Kooii"
+    properties:
+      - key: "Release"
+        value: "¿Cuánto Vale?"
+  - name: "Plastic Wooden Fruit"
+    properties:
+      - key: "Release"
+        value: "¿Cuánto Vale?"
+  - name: "Promiscuous"
+    properties:
+      - key: "Release"
+        value: "¿Cuánto Vale?"
+  - name: "Zimbira"
+    properties:
+      - key: "Release"
+        value: "¿Cuánto Vale?"

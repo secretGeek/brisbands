@@ -59,3 +59,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/5181482-Tonjip-All-That-Glitters"
+  - name: "Tonjip"
+    properties:
+      - key: "Release"
+        value: "All That Glitters... (Tonjip EP)"

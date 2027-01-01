@@ -165,3 +165,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/d558c1de-42ea-4100-92d0-0ee49c5cc04c"
+  - name: "Wondrous Fair"
+    properties:
+      - key: "Release"
+        value: "Cosmological Clock (Wondrous Fair album)"

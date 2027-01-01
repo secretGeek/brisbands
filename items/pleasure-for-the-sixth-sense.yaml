@@ -23,6 +23,8 @@ items:
         value: "Cate Turner"
       - key: "Amrap-url"
         value: "https://amrap.org.au/artist/shaughn-odonoghue"
+      - key: "Release"
+        value: "Semper in Sound"
   - name: "4ZZZ Market Day (29 April 1995)"
     properties:
       - key: "Band"

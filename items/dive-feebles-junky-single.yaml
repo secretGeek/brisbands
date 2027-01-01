@@ -30,3 +30,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/13670453-Feebles-Junky-Dive"
+  - name: "Feebles Junky"
+    properties:
+      - key: "Release"
+        value: "Dive (Feebles Junky single)"

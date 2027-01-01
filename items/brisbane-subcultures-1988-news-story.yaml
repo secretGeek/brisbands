@@ -1,0 +1,16 @@
+items:
+  - name: "Brisbane Subcultures (1988 news story)"
+    extra: "A Ten News story on Brisbane subcultures, from 1988."
+    properties:
+      - key: "Category"
+        value: "Documentary"
+      - key: "Year"
+        value: "1988"
+      - key: "YouTube-url"
+        value: "https://www.youtube.com/watch?v=U_EsIgXfRwo"
+        extra: "Brisbane Subcultures"
+      - key: "Source"
+        value: "Ten News"
+      - key: "Posted-by"
+        value: "Chris Dixon"
+        extra: "as Christopherdixon on YouTube, from a VHS tape"

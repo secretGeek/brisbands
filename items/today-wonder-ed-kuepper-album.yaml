@@ -77,3 +77,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/6cd9dc08-da76-3a96-a9c7-4a73e40f26a0"
+  - name: "Ed Kuepper (solo)"
+    properties:
+      - key: "Release"
+        value: "Today Wonder (Ed Kuepper album)"

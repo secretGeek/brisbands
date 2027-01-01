@@ -27,6 +27,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-quickening"
+      - key: "Release"
+        value: "The Quickening"
   - name: "The Quickening"
     properties:
       - key: "Band"

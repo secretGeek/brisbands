@@ -33,6 +33,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/kafka"
+      - key: "Release"
+        value: "Kafka (album)"
+      - key: "Release"
+        value: "¿Cuánto Vale?"
   - name: "¿Cuánto Vale?"
     properties:
       - key: "Band"

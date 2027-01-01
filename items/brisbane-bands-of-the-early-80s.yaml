@@ -279,3 +279,27 @@ items:
         value: "2006-07-30"
       - key: "Release-type"
         value: "Compilation"
+  - name: "Lemmings"
+    properties:
+      - key: "Release"
+        value: "Brisbane Bands Of The Early 80s"
+  - name: "The Pinups"
+    properties:
+      - key: "Release"
+        value: "Brisbane Bands Of The Early 80s"
+  - name: "The Pits"
+    properties:
+      - key: "Release"
+        value: "Brisbane Bands Of The Early 80s"
+  - name: "The Skeletones"
+    properties:
+      - key: "Release"
+        value: "Brisbane Bands Of The Early 80s"
+  - name: "Toy Watches"
+    properties:
+      - key: "Release"
+        value: "Brisbane Bands Of The Early 80s"
+  - name: "Vicious Kites"
+    properties:
+      - key: "Release"
+        value: "Brisbane Bands Of The Early 80s"

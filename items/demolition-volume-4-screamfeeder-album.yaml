@@ -176,3 +176,7 @@ items:
       - key: "Track-name"
         value: "Mum, I Just Need to Be Honest with You Now"
         extra: "30"
+  - name: "Screamfeeder"
+    properties:
+      - key: "Release"
+        value: "Demolition Volume 4 (Screamfeeder album)"

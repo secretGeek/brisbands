@@ -51,3 +51,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/6d11b66e-f986-4a2a-b0c3-2c691f95a199"
+  - name: "Nice Biscuit"
+    properties:
+      - key: "Release"
+        value: "Create Simulate (Nice Biscuit EP)"

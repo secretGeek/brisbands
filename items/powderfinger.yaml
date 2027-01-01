@@ -59,58 +59,56 @@ items:
         value: "Jon Coghill"
       - key: "Member"
         value: "Ian Haug"
-      - key: "Member"
-        value: "Stephen Bishop"
       - key: "Release"
         value: "Powderfinger (EP)"
       - key: "Release"
-        value: "Transfusion"
+        value: "Transfusion (Powderfinger EP)"
       - key: "Release"
-        value: "Parables for Wooden Ears"
+        value: "Parables for Wooden Ears (Powderfinger album)"
       - key: "Release"
         value: "Mr. Kneebone"
       - key: "Release"
-        value: "Save Your Skin"
+        value: "Save Your Skin (Powderfinger single)"
       - key: "Release"
-        value: "Double Allergic"
+        value: "Double Allergic (Powderfinger album)"
       - key: "Release"
-        value: "Living Type"
+        value: "Living Type (Powderfinger single)"
       - key: "Release"
-        value: "Pick You Up"
+        value: "Pick You Up (Powderfinger single)"
       - key: "Release"
-        value: "Take Me In"
+        value: "Take Me In (Powderfinger single)"
       - key: "Release"
-        value: "Internationalist"
+        value: "Internationalist (Powderfinger album)"
       - key: "Release"
-        value: "Don't Wanna Be Left Out / Good-Day Ray"
+        value: "Don't Wanna Be Left Out / Good-Day Ray (Powderfinger single)"
       - key: "Release"
-        value: "Passenger"
+        value: "Passenger (Powderfinger single)"
       - key: "Release"
         value: "These Days"
       - key: "Release"
-        value: "The Triple M Acoustic Sessions"
+        value: "The Triple M Acoustic Sessions (Powderfinger EP)"
       - key: "Release"
-        value: "Odyssey Number Five"
+        value: "Odyssey Number Five (Powderfinger album)"
       - key: "Release"
-        value: "My Happiness"
+        value: "My Happiness (Powderfinger single)"
       - key: "Release"
-        value: "My Kinda Scene"
+        value: "My Kinda Scene (Powderfinger single)"
       - key: "Release"
         value: "Waiting For The Sun"
       - key: "Release"
-        value: "Vulture Street"
+        value: "Vulture Street (Powderfinger album)"
       - key: "Release"
         value: "These Days (Powderfinger Live In Concert)"
       - key: "Release"
-        value: "Dream Days At The Hotel Existence"
+        value: "Dream Days At The Hotel Existence (Powderfinger album)"
       - key: "Release"
-        value: "Nobody Sees"
+        value: "Nobody Sees (Powderfinger single)"
       - key: "Release"
-        value: "iTunes Live From Sydney"
+        value: "iTunes Live From Sydney (Powderfinger EP)"
       - key: "Release"
         value: "Who Really Cares (Featuring The Sound Of Insanity)"
       - key: "Release"
-        value: "Golden Rule"
+        value: "Golden Rule (Powderfinger album)"
       - key: "Release"
         value: "Sunsets Farewell Tour (Live At Rod Laver Arena Melbourne Saturday September 11 2010)"
       - key: "Release"
@@ -134,11 +132,11 @@ items:
       - key: "Release"
         value: "Sunsets Farewell Tour (Live At Riverstage Brisbane Wednesday November 10 2010)"
       - key: "Release"
-        value: "Unreleased 1998 – 2010"
+        value: "Unreleased 1998 – 2010 (Powderfinger album)"
       - key: "Release"
-        value: "One Night Lonely"
+        value: "One Night Lonely (Powderfinger album)"
       - key: "Release"
-        value: "Day By Day"
+        value: "Day By Day (Powderfinger single)"
       - key: "Website"
         value: "http://www.powderfinger.com/"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/e9ce3f55-b35c-4f8d-8304-be24f381587e (matched: Brisbane/Queensland area; shared member bernard fanning, darren middleton, ian haug, john collins, jon coghill)"
@@ -268,6 +266,14 @@ items:
       - key: "SoundCloud-url"
         value: "https://soundcloud.com/powderfingermusic"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/e9ce3f55-b35c-4f8d-8304-be24f381587e (matched: Brisbane/Queensland area; shared member bernard fanning, darren middleton, ian haug, john collins, jon coghill)"
+      - key: "Release"
+        value: "Burning the Story Bridge"
+      - key: "Release"
+        value: "Discrespective"
+      - key: "Release"
+        value: "Dream Days at the Hotel Existence (Powderfinger single)"
+      - key: "Release"
+        value: "Lost & Running (Powderfinger single)"
   - name: "4ZZZ Hot 100 1996"
     properties:
       - key: "Chart-Band"
@@ -510,6 +516,10 @@ items:
       - key: "Track-band"
         value: "Powderfinger"
         extra: "2"
+  - name: "Day By Day (Powderfinger single)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
   - name: "Discrespective"
     properties:
       - key: "Track-band"
@@ -518,13 +528,25 @@ items:
       - key: "Band"
         value: "Powderfinger"
         extra: "Disc 2, track 1"
+  - name: "Don't Wanna Be Left Out / Good-Day Ray (Powderfinger single)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
   - name: "doogle"
     properties:
       - key: "Mention"
         value: "Powderfinger"
+  - name: "Double Allergic (Powderfinger album)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
   - name: "Drag"
     properties:
       - key: "Mention"
+        value: "Powderfinger"
+  - name: "Dream Days At The Hotel Existence (Powderfinger album)"
+    properties:
+      - key: "Band"
         value: "Powderfinger"
   - name: "Dream Days at the Hotel Existence (Powderfinger single)"
     properties:
@@ -539,6 +561,10 @@ items:
     properties:
       - key: "Mention"
         value: "Powderfinger"
+  - name: "Golden Rule (Powderfinger album)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
   - name: "Gota Cola"
     properties:
       - key: "Mention"
@@ -548,6 +574,14 @@ items:
       - key: "Mention"
         value: "Powderfinger"
   - name: "Indie Brisbane"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "Internationalist (Powderfinger album)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "iTunes Live From Sydney (Powderfinger EP)"
     properties:
       - key: "Band"
         value: "Powderfinger"
@@ -594,6 +628,10 @@ items:
       - key: "Band"
         value: "Powderfinger"
         extra: "Stage 1 · scheduled 8:45 pm"
+  - name: "Living Type (Powderfinger single)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
   - name: "Lost & Running (Powderfinger single)"
     properties:
       - key: "Band"
@@ -610,6 +648,42 @@ items:
     properties:
       - key: "Mention"
         value: "Powderfinger"
+  - name: "Mr. Kneebone (Powderfinger EP)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "My Happiness (Powderfinger single)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "My Kinda Scene (Powderfinger single)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "Nobody Sees (Powderfinger single)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "Odyssey Number Five (Powderfinger album)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "One Night Lonely (Powderfinger album)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "Parables for Wooden Ears (Powderfinger album)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "Passenger (Powderfinger single)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "Pick You Up (Powderfinger single)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
   - name: "Pig City: From the Saints to Savage Garden"
     properties:
       - key: "Band"
@@ -618,6 +692,10 @@ items:
     properties:
       - key: "Mention"
         value: "Powderfinger"
+  - name: "Powderfinger (Powderfinger EP)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
   - name: "Purple Hearts recollection 22"
     properties:
       - key: "Mention"
@@ -625,6 +703,10 @@ items:
   - name: "Retrospect"
     properties:
       - key: "Mention"
+        value: "Powderfinger"
+  - name: "Save Your Skin (Powderfinger single)"
+    properties:
+      - key: "Band"
         value: "Powderfinger"
   - name: "Six Ft Hick recollection 2406"
     properties:
@@ -637,6 +719,42 @@ items:
   - name: "Starling"
     properties:
       - key: "Mention"
+        value: "Powderfinger"
+  - name: "Sunsets Farewell Tour (Live At Gardens Amphitheatre, Darwin Sept. 26 2010) (Powderfinger album)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "Sunsets Farewell Tour (Live At Riverstage Brisbane Friday November 12 2010) (Powderfinger album)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "Sunsets Farewell Tour (Live At Rod Laver Arena Melbourne Saturday September 11 2010) (Powderfinger album)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "Sunsets Farewell Tour (Live At Sidney Myer Music Bowl Melbourne Friday October 29 2010) (Powderfinger album)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "Sunsets Farewell Tour (Live At Sydney Entertainment Centre, Sydney Saturday September 18 2010) (Powderfinger album)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "Sunsets Farewell Tour (Live At The Showgrounds Bendigo Friday October 15 2010) (Powderfinger album)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "Sunsets Farewell Tour (Live At University Of Canberra Canberra Tuesday October 12 2010) (Powderfinger album)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "Sunsets Farewell Tour (Live At University Of Southern Qld Toowoomba Saturday October 9 2010) (Powderfinger album)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "Take Me In (Powderfinger single)"
+    properties:
+      - key: "Band"
         value: "Powderfinger"
   - name: "The 9th Wave"
     properties:
@@ -654,6 +772,18 @@ items:
     properties:
       - key: "Mention"
         value: "Powderfinger"
+  - name: "The Triple M Acoustic Sessions (Powderfinger EP)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "These Days (Powderfinger Live In Concert) (Powderfinger album)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "Transfusion (Powderfinger EP)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
   - name: "Tylea"
     properties:
       - key: "Mention"
@@ -661,4 +791,12 @@ items:
   - name: "u-then 8"
     properties:
       - key: "Mention"
+        value: "Powderfinger"
+  - name: "Unreleased 1998 – 2010 (Powderfinger album)"
+    properties:
+      - key: "Band"
+        value: "Powderfinger"
+  - name: "Vulture Street (Powderfinger album)"
+    properties:
+      - key: "Band"
         value: "Powderfinger"

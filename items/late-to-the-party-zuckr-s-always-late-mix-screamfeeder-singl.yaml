@@ -31,3 +31,7 @@ items:
       - key: "Track-name"
         value: "Late to the Party (zuckr's always late mix)"
         extra: "1"
+  - name: "Screamfeeder"
+    properties:
+      - key: "Release"
+        value: "Late to the Party (zuckr's always late mix) (Screamfeeder single)"

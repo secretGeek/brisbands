@@ -33,8 +33,6 @@ items:
         value: "Louis Whelan"
         extra: "piano accordion"
       - key: "Member"
-        value: "Matthew Hsu"
-      - key: "Member"
         value: "Matt Hsu"
         extra: "trumpet/clarinet/trombone"
       - key: "Release"

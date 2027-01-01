@@ -339,3 +339,47 @@ items:
         value: "Suzette"
       - key: "Release-type"
         value: "Compilation"
+  - name: "Colours"
+    properties:
+      - key: "Release"
+        value: "Queensland in Quarantine"
+  - name: "Eugene & The Egg"
+    properties:
+      - key: "Release"
+        value: "Queensland in Quarantine"
+  - name: "Furious Turtles"
+    properties:
+      - key: "Release"
+        value: "Queensland in Quarantine"
+  - name: "Gatekeepers"
+    properties:
+      - key: "Release"
+        value: "Queensland in Quarantine"
+  - name: "Lovs é Blur"
+    properties:
+      - key: "Release"
+        value: "Queensland in Quarantine"
+  - name: "Pork"
+    properties:
+      - key: "Release"
+        value: "Queensland in Quarantine"
+  - name: "Presidents 11"
+    properties:
+      - key: "Release"
+        value: "Queensland in Quarantine"
+  - name: "Tangled Shoelaces"
+    properties:
+      - key: "Release"
+        value: "Queensland in Quarantine"
+  - name: "This 5 Minutes"
+    properties:
+      - key: "Release"
+        value: "Queensland in Quarantine"
+  - name: "Tiny Town"
+    properties:
+      - key: "Release"
+        value: "Queensland in Quarantine"
+  - name: "Ups & Downs"
+    properties:
+      - key: "Release"
+        value: "Queensland in Quarantine"

@@ -31,3 +31,7 @@ items:
       - key: "Track-name"
         value: "That's Not My Name"
         extra: "1"
+  - name: "Screamfeeder"
+    properties:
+      - key: "Release"
+        value: "That's Not My Name (Screamfeeder single)"

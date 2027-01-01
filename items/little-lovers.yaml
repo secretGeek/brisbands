@@ -21,6 +21,10 @@ items:
       - key: "Attachment-url"
         value: "https://littlelovers-stablelabel.bandcamp.com/"
         extra: "little-lovers-0016980140_10.jpg"
+      - key: "Release"
+        value: "Golden Decade"
+      - key: "Release"
+        value: "Look out! It's The Little Lovers"
   - name: "Golden Decade"
     properties:
       - key: "Band"

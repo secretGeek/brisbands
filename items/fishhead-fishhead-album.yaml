@@ -182,3 +182,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/35087537-FiShHeaD-FiShHeaD"
+  - name: "Fishhead"
+    properties:
+      - key: "Release"
+        value: "FiShHeaD (Fishhead album)"

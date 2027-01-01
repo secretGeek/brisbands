@@ -35,3 +35,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/153bd003-3dfa-4cac-983d-96f74dd4aa22"
+  - name: "Flamingo Crash"
+    properties:
+      - key: "Release"
+        value: "Animal / Animal Economy (Flamingo Crash EP)"

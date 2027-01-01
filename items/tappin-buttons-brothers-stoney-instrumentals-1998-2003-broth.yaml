@@ -175,3 +175,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/05a9120c-d892-4eba-98b1-0c11366a63fb"
+  - name: "Brothers Stoney"
+    properties:
+      - key: "Release"
+        value: "Tappin Buttons Brothers Stoney Instrumentals 1998-2003 (Brothers Stoney album)"

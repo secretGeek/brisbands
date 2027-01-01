@@ -94,6 +94,14 @@ items:
     properties:
       - key: "Mention"
         value: "Leo Nine"
+  - name: "Toupee Records Histology"
+    properties:
+      - key: "Track-band"
+        value: "Leo Nine"
+        extra: "1-2"
+      - key: "Track-band"
+        value: "Leo Nine"
+        extra: "2-5"
   - name: "u-then 8"
     properties:
       - key: "Mention"

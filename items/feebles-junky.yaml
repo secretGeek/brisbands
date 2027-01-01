@@ -41,6 +41,10 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/13670453-Feebles-Junky-Dive"
+      - key: "Release"
+        value: "Dive (Feebles Junky single)"
+      - key: "Release"
+        value: "Panticlrevgator (Feebles Junky EP)"
   - name: "Dive (Feebles Junky single)"
     properties:
       - key: "Band"

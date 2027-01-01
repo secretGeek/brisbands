@@ -44,6 +44,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/mass-cuts"
+      - key: "Release"
+        value: "Mass Cuts"
   - name: "4ZZZ Hot 100 2005"
     properties:
       - key: "Chart-Band"

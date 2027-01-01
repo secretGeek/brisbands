@@ -44,6 +44,8 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Le Fricken Hecks"
+      - key: "Band"
+        value: "Giants of Science"
   - name: "Giants of Science"
     properties:
       - key: "Release"

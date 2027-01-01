@@ -37,3 +37,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/04c02579-6f20-4dcc-89fd-5ab074f61211"
+  - name: "Humans Minus Government"
+    properties:
+      - key: "Release"
+        value: "Dub Curry (Humans Minus Government single)"

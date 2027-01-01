@@ -71,3 +71,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/fe08a286-6075-4d7b-bf44-62ba095bdd0a"
+  - name: "Japunga"
+    properties:
+      - key: "Release"
+        value: "Souls Conflicting (Japunga album)"

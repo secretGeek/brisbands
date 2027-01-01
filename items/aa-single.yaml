@@ -32,3 +32,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Hollow"
+  - name: "Hollow"
+    properties:
+      - key: "Release"
+        value: "AA (Single)"

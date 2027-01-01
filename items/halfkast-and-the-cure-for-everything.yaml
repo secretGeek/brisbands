@@ -12,6 +12,8 @@ items:
       - key: "Member"
         value: "Mik Grieve"
         extra: "drums"
+      - key: "Release"
+        value: "Turn Up the Volume (Halfkast and the Cure for Everything EP)"
   - name: "Turn Up the Volume (Halfkast and the Cure for Everything EP)"
     properties:
       - key: "Band"

@@ -52,3 +52,7 @@ items:
       - key: "Attachment-source"
         value: "Bandcamp"
         extra: "bmg-inside-without.jpg"
+  - name: "[more]"
+    properties:
+      - key: "Release"
+        value: "Inside Without (EP)"

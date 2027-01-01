@@ -53,6 +53,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/the-daze-of-epileptic-elegance-ep"
+      - key: "Release"
+        value: "The Daze Of Epileptic Elegance (EP)"
   - name: "The Daze Of Epileptic Elegance (EP)"
     properties:
       - key: "Band"

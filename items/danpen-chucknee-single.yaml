@@ -38,3 +38,7 @@ items:
       - key: "Track-name"
         value: "go to hell, you bastards!"
         extra: "2"
+  - name: "Chucknee"
+    properties:
+      - key: "Release"
+        value: "danpen (Chucknee single)"

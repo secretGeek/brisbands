@@ -20,11 +20,11 @@ items:
       - key: "Member"
         value: "Ryan Poppi"
       - key: "Release"
-        value: "Dawn Of The Devereaux"
+        value: "Dawn Of The Devereaux (The Devereaux album)"
       - key: "Release"
         value: "Slackersmack Demo"
       - key: "Release"
-        value: "Kill It"
+        value: "Kill It (The Devereaux album)"
       - key: "Release"
         value: "Slackersmack"
       - key: "Source"
@@ -33,3 +33,19 @@ items:
         value: "Brisbane"
       - key: "Member"
         value: "Angela McLintock"
+  - name: "Dawn Of The Devereaux (The Devereaux album)"
+    properties:
+      - key: "Band"
+        value: "The Devereaux"
+  - name: "Kill It (The Devereaux album)"
+    properties:
+      - key: "Band"
+        value: "The Devereaux"
+  - name: "Slackersmack (The Devereaux single)"
+    properties:
+      - key: "Band"
+        value: "The Devereaux"
+  - name: "Slackersmack Demo (The Devereaux EP)"
+    properties:
+      - key: "Band"
+        value: "The Devereaux"

@@ -43,6 +43,10 @@ items:
       - key: "Attachment-url"
         value: "https://www.discogs.com/release/13883196-COW-Do-The-Chicken-Dance-"
         extra: "cow-do-the-chicken-dance-R-13883196-1638189321-5889.jpg"
+  - name: "Cow"
+    properties:
+      - key: "Release"
+        value: "The Chicken Dance (Cow single)"
   - name: "Cow at Ric's, 2006-03-26 (flyer)"
     properties:
       - key: "See also"

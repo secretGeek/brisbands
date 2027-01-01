@@ -86,3 +86,7 @@ items:
       - key: "Track-name"
         value: "Hong Kong"
         extra: "12"
+  - name: "Minimum Chips"
+    properties:
+      - key: "Release"
+        value: "Kitchen Tea Thankyou (Minimum Chips album)"

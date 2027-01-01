@@ -41,24 +41,20 @@ items:
         value: "Caleb James"
         extra: "Bass, Vocals"
       - key: "Member"
-        value: "Dave Drinkall"
-      - key: "Member"
-        value: "Stephen Drinkall"
-      - key: "Member"
         value: "Ian Buchanan"
         extra: "Drums"
       - key: "Release"
         value: "Kamikaze (Rhubarb)"
       - key: "Release"
-        value: "Nice Girls"
+        value: "Nice Girls (Rhubarb EP)"
       - key: "Release"
-        value: "Pennywise"
+        value: "Pennywise (Rhubarb single)"
       - key: "Release"
         value: "Slow Motion"
       - key: "Release"
-        value: "New York"
+        value: "New York (Rhubarb single)"
       - key: "Release"
-        value: "Light on Your Shoulder"
+        value: "Light on Your Shoulder (Rhubarb single)"
       - key: "Website"
         value: "https://rhubarbmusic.com/"
       - key: "Member"
@@ -145,13 +141,41 @@ items:
     properties:
       - key: "Mention"
         value: "Rhubarb"
+  - name: "Kamikaze (Rhubarb album)"
+    properties:
+      - key: "Band"
+        value: "Rhubarb"
+  - name: "Light on Your Shoulder (Rhubarb single)"
+    properties:
+      - key: "Band"
+        value: "Rhubarb"
   - name: "MoonJuice"
     properties:
       - key: "Mention"
         value: "Rhubarb"
+  - name: "New York (Rhubarb single)"
+    properties:
+      - key: "Band"
+        value: "Rhubarb"
+  - name: "Nice Girls (Rhubarb EP)"
+    properties:
+      - key: "Band"
+        value: "Rhubarb"
+  - name: "Pennywise (Rhubarb single)"
+    properties:
+      - key: "Band"
+        value: "Rhubarb"
   - name: "Retrospect"
     properties:
       - key: "Mention"
+        value: "Rhubarb"
+  - name: "Slow Motion (Rhubarb album)"
+    properties:
+      - key: "Band"
+        value: "Rhubarb"
+  - name: "Slow Motion (Rhubarb single)"
+    properties:
+      - key: "Band"
         value: "Rhubarb"
   - name: "Telegram Sam"
     properties:
@@ -165,6 +189,14 @@ items:
     properties:
       - key: "Mention"
         value: "Rhubarb"
+  - name: "Toupee Records Histology"
+    properties:
+      - key: "Track-band"
+        value: "Rhubarb"
+        extra: "1-3"
+      - key: "Track-band"
+        value: "Rhubarb"
+        extra: "2-4"
   - name: "u-then 8"
     properties:
       - key: "Mention"

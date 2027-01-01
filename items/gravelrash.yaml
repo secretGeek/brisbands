@@ -26,6 +26,10 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/artist/3237135-Gravelrash"
+      - key: "Release"
+        value: "Blood Blister (Gravelrash album)"
+      - key: "Release"
+        value: "Wedlock (Gravelrash EP)"
   - name: "4ZZZ Hot 100 1992"
     properties:
       - key: "Chart-Band"

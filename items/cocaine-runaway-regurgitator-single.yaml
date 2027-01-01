@@ -31,3 +31,7 @@ items:
       - key: "Track-name"
         value: "Cocaine Runaway"
         extra: "1"
+  - name: "Regurgitator"
+    properties:
+      - key: "Release"
+        value: "COCAINE RUNAWAY (Regurgitator single)"

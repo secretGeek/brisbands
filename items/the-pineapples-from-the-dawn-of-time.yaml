@@ -32,7 +32,7 @@ items:
       - key: "Member"
         value: "Donat Tahiraj"
       - key: "Release"
-        value: "Too Much Acid / Saha"
+        value: "Too Much Acid / Saha (The Pineapples from the Dawn of Time single)"
       - key: "Release"
         value: "Shocker"
       - key: "Attachment"
@@ -121,3 +121,7 @@ items:
     properties:
       - key: "Band"
         value: "The Pineapples From The Dawn Of Time"
+  - name: "Too Much Acid / Saha (The Pineapples from the Dawn of Time single)"
+    properties:
+      - key: "Band"
+        value: "The Pineapples from the Dawn of Time"

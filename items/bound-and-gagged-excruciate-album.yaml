@@ -73,3 +73,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/cdc9f88c-f866-4d8f-a1e7-a40fe6193bd4"
+  - name: "Excruciate"
+    properties:
+      - key: "Release"
+        value: "Bound and Gagged (Excruciate album)"

@@ -50,3 +50,7 @@ items:
       - key: "Track-name"
         value: "Young Love"
         extra: "6"
+  - name: "Brisbane City All Skas"
+    properties:
+      - key: "Release"
+        value: "Collected Works"

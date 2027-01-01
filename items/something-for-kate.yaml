@@ -121,8 +121,6 @@ items:
         value: "https://bluntmag.com.au"
       - key: "Source"
         value: "DF tree of Brisbane bands"
-      - key: "Member"
-        value: "Stephanie"
       - key: "Wikidata"
         value: "Q3489831"
         extra: "Source: MusicBrainz https://musicbrainz.org/artist/f5b6d250-2cf6-44d3-b6ff-b91c0215b583 (matched: Australian)"

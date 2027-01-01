@@ -65,3 +65,7 @@ items:
         value: "https://buddjawa.bandcamp.com"
       - key: "Source-url"
         value: "https://buddjawa.bandcamp.com/album/fuzzgutzn"
+  - name: "Budd"
+    properties:
+      - key: "Release"
+        value: "Fuzzgutzn (Budd EP)"

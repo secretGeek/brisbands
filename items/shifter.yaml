@@ -39,14 +39,12 @@ items:
         value: "Michael Nason"
         extra: "Guitar, Vocals"
       - key: "Member"
-        value: "Dan Alder"
-      - key: "Member"
         value: "Peter Robertson"
         extra: "Backing Vocals, Drums"
       - key: "Release"
         value: "Always (Shifter)"
       - key: "Release"
-        value: "Waking Up Late"
+        value: "Waking Up Late (Shifter album)"
       - key: "Release"
         value: "Butter"
       - key: "Website"
@@ -133,15 +131,28 @@ items:
         value: "Brisbane"
       - key: "Mention"
         value: "Big Day Out"
+  - name: "Always (Shifter EP)"
+    properties:
+      - key: "Band"
+        value: "Shifter"
   - name: "Big Day Out (Gold Coast, 2006)"
     properties:
       - key: "Band"
         value: "Shifter"
         extra: "Local Stage, scheduled 2:00 pm"
+  - name: "Butter (Shifter EP)"
+    properties:
+      - key: "Band"
+        value: "Shifter"
   - name: "Chris Brady (solo)"
     properties:
       - key: "Mention"
         value: "Shifter"
+  - name: "Core Sample '03"
+    properties:
+      - key: "Track-band"
+        value: "Shifter"
+        extra: "3"
   - name: "Hunnicut"
     properties:
       - key: "Mention"
@@ -161,4 +172,8 @@ items:
   - name: "The Slides"
     properties:
       - key: "Mention"
+        value: "Shifter"
+  - name: "Waking Up Late (Shifter album)"
+    properties:
+      - key: "Band"
         value: "Shifter"

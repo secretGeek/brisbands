@@ -61,11 +61,11 @@ items:
       - key: "Release"
         value: "Old School Is The New School"
       - key: "Release"
-        value: "Dance Of A Thousand Promises"
+        value: "Dance Of A Thousand Promises (Intercooler EP)"
       - key: "Release"
-        value: "Forever Or Whatever"
+        value: "Forever Or Whatever (Intercooler album)"
       - key: "Release"
-        value: "Time To Let Go"
+        value: "Time To Let Go (Intercooler album)"
       - key: "Wikipedia-url"
         value: "http://en.wikipedia.org/wiki/Intercooler_(band)"
       - key: "Management"
@@ -88,7 +88,7 @@ items:
         value: "http://www.brispop.com/index.cfm?action=dsp_article&reviewID=213"
         extra: "Indie Label Profiles - Part 2: Rhythm Ace Records"
       - key: "Release"
-        value: "Goodness of the Girl"
+        value: "Goodness of the Girl (Intercooler single)"
       - key: "Release"
         value: "Core Sample '03 (Intercooler)"
       - key: "Release"
@@ -220,9 +220,26 @@ items:
     properties:
       - key: "Mention"
         value: "Intercooler"
+  - name: "Core Sample '03"
+    properties:
+      - key: "Track-band"
+        value: "Intercooler"
+        extra: "1"
+  - name: "Dance Of A Thousand Promises (Intercooler EP)"
+    properties:
+      - key: "Band"
+        value: "Intercooler"
   - name: "Elroy"
     properties:
       - key: "Mention"
+        value: "Intercooler"
+  - name: "Forever Or Whatever (Intercooler album)"
+    properties:
+      - key: "Band"
+        value: "Intercooler"
+  - name: "Goodness of the Girl (Intercooler single)"
+    properties:
+      - key: "Band"
         value: "Intercooler"
   - name: "Livid (2003)"
     properties:
@@ -232,7 +249,15 @@ items:
     properties:
       - key: "Mention"
         value: "Intercooler"
+  - name: "Old School Is The New School (Intercooler album)"
+    properties:
+      - key: "Band"
+        value: "Intercooler"
   - name: "semicolon"
     properties:
       - key: "Mention"
+        value: "Intercooler"
+  - name: "Time To Let Go (Intercooler album)"
+    properties:
+      - key: "Band"
         value: "Intercooler"

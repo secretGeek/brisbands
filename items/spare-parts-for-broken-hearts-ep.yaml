@@ -54,3 +54,7 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/music"
+  - name: "Biro/Small Fantasy"
+    properties:
+      - key: "Release"
+        value: "Spare Parts For Broken Hearts (EP)"

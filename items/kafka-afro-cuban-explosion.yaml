@@ -18,6 +18,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/live-at-the-press-club"
+      - key: "Release"
+        value: "Live At The Press Club"
   - name: "Live At The Press Club"
     properties:
       - key: "Band"

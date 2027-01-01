@@ -29,6 +29,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/strauss-thump"
+      - key: "Release"
+        value: "Strauss Thump"
   - name: "4ZZZ Market Day (27 October 1990)"
     properties:
       - key: "Band"

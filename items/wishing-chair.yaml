@@ -33,6 +33,12 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/pop-from-the-dark-side"
+      - key: "Release"
+        value: "Adore (Wishing Chair EP)"
+      - key: "Release"
+        value: "Had Our Cake And Ate It Too (Wishing Chair EP)"
+      - key: "Release"
+        value: "Pop From the Dark Side"
   - name: "4ZZZ Hot 100"
     properties:
       - key: "Poll-Winner"

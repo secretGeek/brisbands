@@ -41,3 +41,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/6d011ce0-57ef-42ee-9948-a5df84b33e41"
+  - name: "The Hekawis"
+    properties:
+      - key: "Release"
+        value: "Scalp Surfin' (The Hekawis EP)"

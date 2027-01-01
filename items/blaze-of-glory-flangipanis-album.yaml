@@ -63,3 +63,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/4fd6f044-72c1-418f-ab51-409498cbc42c"
+  - name: "Flangipanis"
+    properties:
+      - key: "Release"
+        value: "Blaze of Glory (Flangipanis album)"

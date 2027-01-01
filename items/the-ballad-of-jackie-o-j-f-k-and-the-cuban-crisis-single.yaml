@@ -36,3 +36,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/5802066-JFK-And-The-Cuban-Crisis-The-Ballad-Of-Jackie-O"
+  - name: "J.F.K. and the Cuban Crisis"
+    properties:
+      - key: "Release"
+        value: "The Ballad Of Jackie O (J.F.K. and the Cuban Crisis single)"

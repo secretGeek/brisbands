@@ -125,3 +125,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/cf924ea1-aec5-47a7-9e8f-8f2756602c4e"
+  - name: "Disrupt Youth"
+    properties:
+      - key: "Release"
+        value: "Lookin' for Answers (Disrupt Youth album)"

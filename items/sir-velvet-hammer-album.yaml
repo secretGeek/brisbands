@@ -49,3 +49,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/394d06f7-3b6e-44e6-9f8f-285dba20a164"
+  - name: "Velvet Hammer"
+    properties:
+      - key: "Release"
+        value: "Sir (Velvet Hammer album)"

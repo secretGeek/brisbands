@@ -67,3 +67,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/8638cd46-876e-4c0d-a1bf-13ca6acd8454"
+  - name: "Humans Minus Government"
+    properties:
+      - key: "Release"
+        value: "Revolution (Humans Minus Government album)"

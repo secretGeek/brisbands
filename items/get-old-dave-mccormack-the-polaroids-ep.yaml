@@ -71,3 +71,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/79378f58-b225-4064-94ba-02b8748149d1"
+  - name: "Dave McCormack & The Polaroids"
+    properties:
+      - key: "Release"
+        value: "Get Old (Dave McCormack & The Polaroids EP)"

@@ -28,7 +28,7 @@ items:
       - key: "Member"
         value: "Ashley Timms"
       - key: "Release"
-        value: "Eat Laser Scumbag 1 : Earth 0"
+        value: "Eat Laser Scumbag 1 : Earth 0 (Eat Laser Scumbag EP)"
       - key: "Release"
         value: "Chakras Aligned"
       - key: "Source"
@@ -51,3 +51,7 @@ items:
       - key: "Chart-Band"
         value: "Eat Laser Scumbag"
         extra: "10"
+  - name: "Eat Laser Scumbag 1 : Earth 0 (Eat Laser Scumbag EP)"
+    properties:
+      - key: "Band"
+        value: "Eat Laser Scumbag"

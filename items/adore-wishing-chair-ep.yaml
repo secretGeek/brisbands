@@ -53,3 +53,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/5166469-The-Wishing-Chair-Adore"
+  - name: "Wishing Chair"
+    properties:
+      - key: "Release"
+        value: "Adore (Wishing Chair EP)"

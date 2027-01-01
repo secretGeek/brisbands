@@ -71,6 +71,10 @@ items:
         value: "https://thebmg.bandcamp.com/album/tweedle-e-dee-single"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/listen-listen-single"
+      - key: "Release"
+        value: "Listen Listen (Single)"
+      - key: "Release"
+        value: "Tweedle-E-Dee (Single)"
   - name: "Listen Listen (Single)"
     properties:
       - key: "Band"

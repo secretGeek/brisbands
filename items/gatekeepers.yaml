@@ -23,6 +23,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/3299c524-bb24-4ed9-bc61-052233a00784"
+      - key: "Release"
+        value: "Queensland in Quarantine"
   - name: "Fuck The White Race"
     properties:
       - key: "Track-band"

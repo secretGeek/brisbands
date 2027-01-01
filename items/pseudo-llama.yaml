@@ -20,6 +20,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/51ecb3ce-cff2-4be9-b15b-33f14ea8a2e8"
+      - key: "Release"
+        value: "Softly Spoken Lies (Pseudo Llama EP)"
   - name: "Softly Spoken Lies (Pseudo Llama EP)"
     properties:
       - key: "Band"

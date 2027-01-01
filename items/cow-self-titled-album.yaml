@@ -60,3 +60,7 @@ items:
       - key: "Attachment-url"
         value: "https://www.discogs.com/master/3835518-COW-COW"
         extra: "Cow-self-titled.jpg"
+  - name: "Cow"
+    properties:
+      - key: "Release"
+        value: "COW (self-titled album)"

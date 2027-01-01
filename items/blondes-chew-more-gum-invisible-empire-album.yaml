@@ -65,3 +65,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/8825ee65-f5d2-4b51-b682-7dbf5ec4d833"
+  - name: "Invisible Empire"
+    properties:
+      - key: "Release"
+        value: "Blondes Chew More Gum (Invisible Empire album)"

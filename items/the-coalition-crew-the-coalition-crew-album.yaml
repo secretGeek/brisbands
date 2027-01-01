@@ -91,3 +91,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/1a26873c-ef41-48ad-bc7a-dd7fc76621e5"
+  - name: "The Coalition Crew"
+    properties:
+      - key: "Release"
+        value: "The Coalition Crew (The Coalition Crew album)"

@@ -140,3 +140,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "The Wishing Chair"
+  - name: "Wishing Chair"
+    properties:
+      - key: "Release"
+        value: "Pop From the Dark Side"

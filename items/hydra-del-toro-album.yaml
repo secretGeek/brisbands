@@ -101,3 +101,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/dd6fb8b8-4495-413e-94bd-d0f98f1debf8"
+  - name: "Del Toro"
+    properties:
+      - key: "Release"
+        value: "Hydra (Del Toro album)"

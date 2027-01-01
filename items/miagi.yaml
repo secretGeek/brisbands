@@ -33,6 +33,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/fat-n-chubby"
+      - key: "Release"
+        value: "Fat ’n’ Chubby"
   - name: "Fat ’n’ Chubby"
     properties:
       - key: "Band"

@@ -5,6 +5,8 @@ items:
         value: "Band"
       - key: "Release"
         value: "Vortex"
+      - key: "Release"
+        value: "Vortex (Release)"
   - name: "Vortex"
     properties:
       - key: "Band"

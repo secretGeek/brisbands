@@ -53,7 +53,7 @@ items:
       - key: "Brispop-url"
         value: "http://www.brispop.com/index.cfm?action=dsp_bio&artistID=212"
       - key: "Release"
-        value: "#1"
+        value: "#1 (EP)"
       - key: "Attachment-source"
         value: "Brispop"
       - key: "Source"

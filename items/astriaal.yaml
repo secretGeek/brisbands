@@ -32,9 +32,9 @@ items:
       - key: "Release"
         value: "Somnium Infinitus (Astriaal Archetype Anno MMI)"
       - key: "Release"
-        value: "Renascent Misanthropy"
+        value: "Renascent Misanthropy (Astriaal album)"
       - key: "Release"
-        value: "Anatomy Of The Infinite"
+        value: "Anatomy Of The Infinite (Astriaal album)"
       - key: "Facebook-url"
         value: "https://www.facebook.com/AstriaalMCMXCVIII"
       - key: "Website"
@@ -65,3 +65,11 @@ items:
       - key: "Source-revision-url"
         value: "https://en.wikipedia.org/w/index.php?title=Astriaal&oldid=1271742558"
         extra: "Wikipedia revision used"
+  - name: "Anatomy Of The Infinite (Astriaal album)"
+    properties:
+      - key: "Band"
+        value: "Astriaal"
+  - name: "Renascent Misanthropy (Astriaal album)"
+    properties:
+      - key: "Band"
+        value: "Astriaal"

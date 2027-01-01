@@ -40,3 +40,7 @@ items:
         value: "Single"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/music"
+  - name: "Toy Watches"
+    properties:
+      - key: "Release"
+        value: "Too Long (Single)"

@@ -102,3 +102,7 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/music"
+  - name: "The Pits"
+    properties:
+      - key: "Release"
+        value: "Pits For Premiers"

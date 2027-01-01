@@ -16,6 +16,12 @@ items:
         value: "Brisbane"
       - key: "Member"
         value: "Paul Bromley"
+      - key: "Release"
+        value: "Brisneyland"
+      - key: "Release"
+        value: "Volume 1"
+      - key: "Release"
+        value: "Volume 2: Pieces"
   - name: "Brisneyland"
     properties:
       - key: "Band"

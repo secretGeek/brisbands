@@ -50,6 +50,10 @@ items:
         value: "https://thebmg.bandcamp.com/album/welcome-to-wonderland"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/manic"
+      - key: "Release"
+        value: "Manic"
+      - key: "Release"
+        value: "Welcome to Wonderland"
   - name: "4ZZZ Hot 100 1990"
     properties:
       - key: "Chart-Band"

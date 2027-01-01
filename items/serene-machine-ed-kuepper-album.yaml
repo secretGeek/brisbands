@@ -97,3 +97,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/05f94ae3-5de4-424e-b3fb-a6d39d0e841b"
+  - name: "Ed Kuepper (solo)"
+    properties:
+      - key: "Release"
+        value: "Serene Machine (Ed Kuepper album)"

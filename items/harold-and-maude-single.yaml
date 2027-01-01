@@ -36,3 +36,7 @@ items:
         value: "Single"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/music"
+  - name: "Batswing Saloon"
+    properties:
+      - key: "Release"
+        value: "Harold And Maude (Single)"

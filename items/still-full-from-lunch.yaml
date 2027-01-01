@@ -18,6 +18,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/44dde55c-c1bf-4702-9bce-82fc98e4ee0c"
+      - key: "Release"
+        value: "Hills Hoist (Still Full From Lunch EP)"
   - name: "4ZZZ Market Day (24 October 2026) ZED51"
     properties:
       - key: "Band"

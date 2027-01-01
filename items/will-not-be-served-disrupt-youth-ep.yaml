@@ -37,3 +37,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/39dfdbf6-abe7-4b4c-b6fd-7b6e6d929fb4"
+  - name: "Disrupt Youth"
+    properties:
+      - key: "Release"
+        value: "Will Not Be Served (Disrupt Youth EP)"

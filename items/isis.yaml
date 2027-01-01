@@ -39,6 +39,8 @@ items:
       - key: "Wikipedia-url"
         value: "https://en.wikipedia.org/wiki/Isis_(Australian_band)"
         extra: "Source: Wikidata https://www.wikidata.org/wiki/Q6081177"
+      - key: "Release"
+        value: "Semper in Sound"
   - name: "4ZZZ Hot 100 1994"
     properties:
       - key: "Chart-Band"

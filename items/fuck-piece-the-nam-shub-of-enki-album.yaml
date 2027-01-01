@@ -77,3 +77,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/17607a30-2df0-47fd-ae13-72320cc409ef"
+  - name: "The Nam-Shub of Enki"
+    properties:
+      - key: "Release"
+        value: "Fuck Piece (The Nam-Shub of Enki album)"

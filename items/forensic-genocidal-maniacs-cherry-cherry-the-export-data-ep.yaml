@@ -56,3 +56,7 @@ items:
       - key: "Track-name"
         value: "Cowboy Eats Cactus"
         extra: "6"
+  - name: "Cherry Cherry & the Export Data"
+    properties:
+      - key: "Release"
+        value: "Forensic Genocidal Maniacs (Cherry Cherry & the Export Data EP)"

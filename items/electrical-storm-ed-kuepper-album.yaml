@@ -83,3 +83,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/e9c1c65c-3b15-4827-af97-de7f181d8296"
+  - name: "Ed Kuepper (solo)"
+    properties:
+      - key: "Release"
+        value: "Electrical Storm (Ed Kuepper album)"

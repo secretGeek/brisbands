@@ -111,3 +111,7 @@ items:
       - key: "Track-name"
         value: "Butter"
         extra: "17"
+  - name: "Minimum Chips"
+    properties:
+      - key: "Release"
+        value: "Portfolio (Minimum Chips album)"

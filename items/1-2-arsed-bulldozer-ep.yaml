@@ -47,3 +47,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/9358622-Bulldozer-12-Arsed"
+  - name: "Bulldozer"
+    properties:
+      - key: "Release"
+        value: "1/2 Arsed (Bulldozer EP)"

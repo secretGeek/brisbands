@@ -38,6 +38,12 @@ items:
         value: "https://thebmg.bandcamp.com/album/demos-rarities-1985-88"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/live-at-the-metronome"
+      - key: "Release"
+        value: "Demos & Rarities 1985-88"
+      - key: "Release"
+        value: "Is It Strange / J'ai Toujours Faim (Single)"
+      - key: "Release"
+        value: "Live At The Metronome"
   - name: "4ZZZ Hot 100 1986"
     properties:
       - key: "Chart-Band"

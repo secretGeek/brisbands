@@ -89,3 +89,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/024f96b8-051d-43b4-838e-79ab9606e6ac"
+  - name: "Low Key Operations"
+    properties:
+      - key: "Release"
+        value: "Architechtronic (Low Key Operations album)"

@@ -42,3 +42,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/310fe8fe-dcdc-4813-b614-4c8601429533"
+  - name: "Dave McCormack & The Polaroids"
+    properties:
+      - key: "Release"
+        value: "The Faith Healer (Dave McCormack & The Polaroids single)"

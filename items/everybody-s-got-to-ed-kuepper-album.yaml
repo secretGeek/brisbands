@@ -77,3 +77,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/3a3f501e-35a7-410d-8124-44ee402eb5dd"
+  - name: "Ed Kuepper (solo)"
+    properties:
+      - key: "Release"
+        value: "Everybody's Got To (Ed Kuepper album)"

@@ -75,3 +75,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/3e6ec12b-7d27-42f9-8c74-4ac2894cb743"
+  - name: "Fat"
+    properties:
+      - key: "Release"
+        value: "Greasy Times (Fat album)"

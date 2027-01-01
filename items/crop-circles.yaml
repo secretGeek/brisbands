@@ -38,6 +38,12 @@ items:
       - key: "Attachment-credit"
         value: "Drew Bowie"
         extra: "porcc_slicer_supporting_powderfinger.jpg"
+      - key: "Release"
+        value: "Crop Circles (EP)"
+      - key: "Release"
+        value: "High In The Sky (Crop Circles EP)"
+      - key: "Release"
+        value: "Spark"
   - name: "4ZZZ Hot 100 1995"
     properties:
       - key: "Chart-Band"

@@ -49,3 +49,7 @@ items:
       - key: "Attachment"
         value: "halfkast-turn-up-the-volume-back.jpg"
         extra: "Back of the CD"
+  - name: "Halfkast and the Cure for Everything"
+    properties:
+      - key: "Release"
+        value: "Turn Up the Volume (Halfkast and the Cure for Everything EP)"

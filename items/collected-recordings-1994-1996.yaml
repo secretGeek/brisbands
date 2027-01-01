@@ -116,3 +116,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Friends Of The Iguana"
+  - name: "Friends of the Iguana"
+    properties:
+      - key: "Release"
+        value: "Collected Recordings 1994-1996"

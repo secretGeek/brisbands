@@ -42,6 +42,8 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/fbdc26f9-3ac6-4fb1-a1e6-723235d7fe23"
+      - key: "Release"
+        value: "Cosmological Clock (Wondrous Fair album)"
   - name: "4ZZZ Market Day (18 February 1995)"
     properties:
       - key: "Band"

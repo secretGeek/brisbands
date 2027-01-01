@@ -7,6 +7,10 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/13080296-Wiseacre-Make-Those-Bodies-Sing"
+      - key: "Release"
+        value: "Make Those Bodies Sing! (Wiseacre mini-album)"
+      - key: "Release"
+        value: "Over-reaction (Wiseacre EP)"
   - name: "4ZZZ Hot 100 1997"
     properties:
       - key: "Chart-Band"

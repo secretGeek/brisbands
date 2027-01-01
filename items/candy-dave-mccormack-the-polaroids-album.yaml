@@ -97,3 +97,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/6d1990bb-0fe9-4a11-88d1-3f76c68fbc9d"
+  - name: "Dave McCormack & The Polaroids"
+    properties:
+      - key: "Release"
+        value: "Candy (Dave McCormack & The Polaroids album)"

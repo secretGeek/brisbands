@@ -84,3 +84,7 @@ items:
         value: "https://thebmg.bandcamp.com/music"
       - key: "Band"
         value: "Cervix"
+  - name: "Community Cervix"
+    properties:
+      - key: "Release"
+        value: "Ordinary Community"

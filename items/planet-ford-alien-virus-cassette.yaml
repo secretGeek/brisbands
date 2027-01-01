@@ -129,3 +129,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/8343970-Alien-Virus-Planet-Ford"
+  - name: "Alien Virus"
+    properties:
+      - key: "Release"
+        value: "Planet Ford (Alien Virus cassette)"

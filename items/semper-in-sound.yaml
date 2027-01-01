@@ -197,3 +197,27 @@ items:
         value: "Semper Floreat"
       - key: "Release-type"
         value: "Compilation"
+  - name: "Battered Fish"
+    properties:
+      - key: "Release"
+        value: "Semper in Sound"
+  - name: "Brilliant Creatures"
+    properties:
+      - key: "Release"
+        value: "Semper in Sound"
+  - name: "Emporium"
+    properties:
+      - key: "Release"
+        value: "Semper in Sound"
+  - name: "Isis"
+    properties:
+      - key: "Release"
+        value: "Semper in Sound"
+  - name: "Pleasure for the Sixth Sense"
+    properties:
+      - key: "Release"
+        value: "Semper in Sound"
+  - name: "Tulipan"
+    properties:
+      - key: "Release"
+        value: "Semper in Sound"

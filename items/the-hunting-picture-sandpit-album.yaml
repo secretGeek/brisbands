@@ -81,3 +81,7 @@ items:
       - key: "Track-name"
         value: "Mock Arizona"
         extra: "11"
+  - name: "Sandpit"
+    properties:
+      - key: "Release"
+        value: "The Hunting Picture (Sandpit album)"

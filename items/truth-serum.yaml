@@ -36,6 +36,8 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/truth-serum-ep"
+      - key: "Release"
+        value: "Truth Serum (EP)"
   - name: "Truth Serum (EP)"
     properties:
       - key: "Band"

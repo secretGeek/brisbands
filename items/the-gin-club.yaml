@@ -74,9 +74,9 @@ items:
       - key: "Release"
         value: "Virginibus Peurisque"
       - key: "Release"
-        value: "Gabriel + Drugflowers"
+        value: "Gabriel + Drugflowers (The Gin Club EP)"
       - key: "Release"
-        value: "Fear of the Sea"
+        value: "Fear of the Sea (The Gin Club album)"
       - key: "Attachment"
         value: "ginclub250.jpg"
       - key: "Attachment-url"
@@ -211,6 +211,14 @@ items:
   - name: "Chris Pickering (solo)"
     properties:
       - key: "Mention"
+        value: "The Gin Club"
+  - name: "Fear of the Sea (The Gin Club album)"
+    properties:
+      - key: "Band"
+        value: "The Gin Club"
+  - name: "Gabriel + Drugflowers (The Gin Club EP)"
+    properties:
+      - key: "Band"
         value: "The Gin Club"
   - name: "Gin Club at The Valley Fiesta (2008-09-13)"
     properties:

@@ -33,6 +33,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/z-seka-neurosis"
+      - key: "Release"
+        value: "Queensland in Quarantine"
+      - key: "Release"
+        value: "Z Seka Neurosis"
   - name: "BNE - The Definitive Archive (Compilation)"
     properties:
       - key: "Track-band"

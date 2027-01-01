@@ -55,6 +55,10 @@ items:
         value: "Brisbane Music Graveyard (Bandcamp)"
       - key: "Source-url"
         value: "https://thebmg.bandcamp.com/album/pockets-of-resistance"
+      - key: "Release"
+        value: "Escapegoat (Escape From Toytown album)"
+      - key: "Release"
+        value: "Pockets Of Resistance"
   - name: "4ZZZ Hot 100"
     properties:
       - key: "Poll-Winner"

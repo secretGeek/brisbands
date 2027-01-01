@@ -85,3 +85,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/f51c5279-946c-46a9-bb23-db43aeca6524"
+  - name: "Brothers Stoney"
+    properties:
+      - key: "Release"
+        value: "Stone Broke (Brothers Stoney album)"

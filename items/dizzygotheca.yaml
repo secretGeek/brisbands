@@ -88,6 +88,8 @@ items:
         value: "Ponyloaf"
       - key: "Mention"
         value: "The Rational Academy"
+      - key: "Release"
+        value: "A Little Closer To The Truth"
   - name: "4ZZZ Hot 100 2006"
     properties:
       - key: "Chart-Band"

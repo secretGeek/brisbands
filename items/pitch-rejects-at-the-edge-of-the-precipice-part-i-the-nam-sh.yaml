@@ -69,3 +69,7 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/release/d77c00e0-c3bc-448c-a135-d290174194f1"
+  - name: "The Nam-Shub of Enki"
+    properties:
+      - key: "Release"
+        value: "Pitch Rejects At The Edge Of The Precipice Part I (The Nam-Shub of Enki album)"

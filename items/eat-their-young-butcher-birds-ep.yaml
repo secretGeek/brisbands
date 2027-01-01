@@ -42,3 +42,7 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/5211254-Butcher-Birds-Eat-Their-Young"
+  - name: "Butcher Birds"
+    properties:
+      - key: "Release"
+        value: "Eat Their Young (Butcher Birds EP)"

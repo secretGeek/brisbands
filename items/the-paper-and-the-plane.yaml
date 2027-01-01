@@ -33,6 +33,10 @@ items:
         value: "MusicBrainz"
       - key: "Source-url"
         value: "https://musicbrainz.org/artist/e4e3a7e2-adc3-447d-a343-ebd9d55f7afe"
+      - key: "Release"
+        value: "a year, two months, sixteen days and counting (The Paper and the Plane EP)"
+      - key: "Release"
+        value: "An Introduction (The Paper and the Plane EP)"
   - name: "4ZZZ Market Day (21 October 2006)"
     properties:
       - key: "Band"
