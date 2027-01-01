@@ -57,6 +57,9 @@ items:
     properties:
       - key: "Poll-Winner"
         value: "Texas Tea"
+        extra: "4ZZZ Hot 100 2006"
+      - key: "Poll-Winner"
+        value: "Texas Tea"
         extra: "4ZZZ Hot 100 2007"
   - name: "4ZZZ Hot 100 2006"
     properties:

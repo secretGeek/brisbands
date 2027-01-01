@@ -5790,9 +5790,12 @@ function hm(e) {
   if (t === "help") return { page: "help", topic: r };
   if (t === "databases") return { page: "databases" };
   if (t === "acknowledgement") return { page: "acknowledgement" };
+  if (t === "cut-outs") return r ? { page: "cutouts", file: r } : { page: "cutOuts" };
+  if (t === "vibes") return { page: "vibes" };
+  if (t === "share-cards") return { page: "shareCards" };
   if (t === "stylotron") {
     const [l, i] = n.map(Nr).concat("", "");
-    return l === "cutouts" && i ? { page: "cutouts", file: i } : { page: "stylotron" };
+    return l === "cutouts" && i ? { page: "cutouts", file: i } : { page: "cutOuts" };
   }
   return t === "merge" ? r ? { page: "mergePair", primary: r, duplicate: o } : { page: "merge" } : t === "split" ? r ? { page: "split", name: r } : { page: "home" } : t === "keys" ? r ? { page: "keyPair", keep: r, old: o } : { page: "keys" } : { page: "home" };
 }
@@ -5853,9 +5856,11 @@ const gm = {
   databases: () => "#/databases",
   /** The full Acknowledgement of Country (linked from every page's footer). */
   acknowledgement: () => "#/acknowledgement",
-  stylotron: () => "#/stylotron",
-  /** One image's cut-outs (the Stylotron's Manage page). */
-  cutouts: (e) => `#/stylotron/cutouts/${le(e)}`
+  cutOuts: () => "#/cut-outs",
+  vibes: () => "#/vibes",
+  shareCards: () => "#/share-cards",
+  /** One image's cut-outs (the Manage page). */
+  cutouts: (e) => `#/cut-outs/${le(e)}`
 }, Zl = (e) => e ?? "#";
 function ym(e, t) {
   return {

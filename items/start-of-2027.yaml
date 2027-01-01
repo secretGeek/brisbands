@@ -6,8 +6,12 @@ items:
       Have shown a very small number of people.
 
       Improving the database. I'm looking at situations where we've mentioned a release, but haven't gathered track information.
+
+      The next [[4ZZZ Hot 100]] is on today!
     properties:
       - key: "Category"
         value: "Blogpost"
       - key: "Published"
         value: "2027-01-01"
+      - key: "Mention"
+        value: "4ZZZ Hot 100"

@@ -33,6 +33,38 @@ export const isPhotoKey = (key) => {
   return k === "attachment" || k.startsWith("attachment-");
 };
 
+/**
+ * What the site's own data says is normal (worked out when the boothlet is built, see
+ * `suggestionVocabulary` in boothletSuggestFiles.ts): `{ categories: [{ name, keys }], other: [keys] }`.
+ * No vocabulary (null, or no categories) means the form is free, as it always was.
+ */
+export const hasVocab = (vocab) => !!(vocab && Array.isArray(vocab.categories) && vocab.categories.length);
+
+const lower = (s) => one(s).toLowerCase();
+
+/** The vocabulary's category matching `name` (ignoring case), or undefined. */
+export const vocabCategory = (vocab, name) => (hasVocab(vocab) && lower(name) ? vocab.categories.find((c) => lower(c.name) === lower(name)) : undefined);
+
+/** The value of a draft's Category property (first live one), or "". */
+export const categoryOfProps = (props) => {
+  const p = props.find((x) => !x.deleted && lower(x.key) === "category" && one(x.value));
+  return p ? one(p.value) : "";
+};
+
+/**
+ * Which keys a new or changed property may use for an article in `category`:
+ * `{ keys, free }`, or null when anything goes (no vocabulary). An article in one of the site's main
+ * categories gets only the keys its category uses (`free` false); any other article gets every key the
+ * site uses, plus the chance to type its own (`free` true). With no category chosen yet, no keys.
+ */
+export function keyChoices(vocab, category) {
+  if (!hasVocab(vocab)) return null;
+  const cat = vocabCategory(vocab, category);
+  if (cat) return { keys: cat.keys, free: false };
+  if (!lower(category)) return { keys: [], free: false, pending: true };
+  return { keys: vocab.other || [], free: true };
+}
+
 export function isWebUrl(url) {
   return /^https?:\/\/[^\s\u0000-\u001f]+$/i.test(url) && url.length > 8;
 }
@@ -62,7 +94,7 @@ export const nextId = (prefix) => `${prefix}${++counter}`;
 // ---------- the draft: what the form holds ----------
 
 /** A blank draft for a mode: `edit` (with the item as the page has it), `new` or `message`. */
-export function newDraft(mode, item) {
+export function newDraft(mode, item, vocab) {
   const d = { mode, message: "", props: [], photos: [] };
   if (mode === "edit") {
     d.item = { name: item.name, extra: item.extra || "" };
@@ -78,6 +110,8 @@ export function newDraft(mode, item) {
   } else if (mode === "new") {
     d.name = "";
     d.extra = "";
+    // With a vocabulary, every new article starts with its Category, chosen from the main ones.
+    if (hasVocab(vocab)) d.props.push({ ...blankProp(), key: "Category", locked: true, open: true });
   }
   return d;
 }
@@ -88,7 +122,8 @@ export const blankProp = () => ({ id: nextId("pr"), orig: null, key: "", value: 
 /** Whether the property row has been changed from what the page shows (or is new). */
 export const propChanged = (p) => !p.orig || p.deleted || !same(p.key, p.orig.key) || !same(p.value, p.orig.value) || !same(p.extra, p.orig.extra);
 
-const keep = (p) => p.orig || (one(p.key) && !p.deleted);
+/** A property the draft really holds: not deleted, has a key, and isn't the forced Category still waiting for its answer. */
+const active = (p) => !p.deleted && one(p.key) && !(p.locked && !one(p.value));
 
 /**
  * The changes the draft asks for, in the format Review suggestions reads. A changed property makes
@@ -105,7 +140,7 @@ export function changesFor(d) {
       const c = { change: "item-create", item };
       if (multi(d.extra)) c.extra = multi(d.extra);
       out.push(c);
-      for (const p of d.props) if (!p.deleted && one(p.key)) out.push(propertyAdd(item, p));
+      for (const p of d.props) if (active(p)) out.push(propertyAdd(item, p));
       for (const u of uploads) out.push({ change: "attachment-add", item, file: u.upload.fileName });
     }
     return out;
@@ -169,7 +204,7 @@ export function changeCount(d) {
   if (d.mode === "new") {
     if (one(d.name)) n += 1;
     if (multi(d.extra)) n += 1;
-    n += d.props.filter((p) => !p.deleted && one(p.key)).length;
+    n += d.props.filter(active).length;
     n += d.photos.filter((p) => p.upload && !p.removed).length;
     return n;
   }
@@ -181,22 +216,25 @@ export function changeCount(d) {
 }
 
 /** Everything wrong with the draft and the "about you" answers, as messages (empty when it can be sent). */
-export function problems(d, you, sending) {
+export function problems(d, you, sending, vocab) {
   const out = [];
   const count = changeCount(d);
   if (sending && d.photos.filter((p) => p.upload && !p.removed).length > SEND_LIMITS.photos) out.push(`Please add at most ${SEND_LIMITS.photos} photos to one suggestion. Send the rest in another.`);
   if (d.mode === "new") {
     if (!one(d.name)) out.push("Give the new article a name.");
     else if (one(d.name).length > LIMITS.name) out.push("The name is too long.");
+    if (hasVocab(vocab) && !categoryOfProps(d.props)) out.push("Choose a category for the new article.");
   }
   if (d.mode === "message" && !multi(d.message)) out.push("Write your message.");
   if (d.mode === "edit" && count === 0 && !multi(d.message)) out.push("Change something, or write a message, so there is something to send.");
   if (count > LIMITS.changes) out.push(`That is too many changes for one suggestion (at most ${LIMITS.changes}). Send the rest in another.`);
   if (d.mode !== "message") {
     if (multi(d.extra).length > LIMITS.itemExtra) out.push("The text is too long.");
+    const choices = keyChoices(vocab, categoryOfProps(d.props));
     for (const p of d.props) {
       if (p.deleted) continue;
       const label = one(p.key) || "(no key)";
+      if (choices && !choices.free && !choices.pending && !p.locked && one(p.key) && (!p.orig || !same(p.key, p.orig.key)) && !choices.keys.some((k) => lower(k) === lower(p.key))) out.push(`“${label}” isn't one of the properties used for ${categoryOfProps(d.props)}. Pick one from the list.`);
       if (!p.orig && !one(p.key) && (one(p.value) || one(p.extra))) out.push("A new property needs a key.");
       if (p.orig && !one(p.key)) out.push(`The property “${one(p.orig.key)}” needs a key.`);
       if (p.key.includes("^")) out.push(`The key “${label}” can't use ^.`);
@@ -300,7 +338,7 @@ export async function mount(root, env) {
     }
   }
   const key = draftKey(env.base, mode, slug);
-  let draft = loadDraft(env.storage, key, mode, item);
+  let draft = loadDraft(env.storage, key, mode, item, env.vocab);
   const you = loadYou(env.storage, youKey(env.base));
   const blobs = new Map();
   let dirty = false;
@@ -386,6 +424,46 @@ export async function mount(root, env) {
     );
   };
 
+  /** A drop-down. `options` are [value, label]; `current` is shown selected (and added if missing). */
+  const select = (id, label, options, current, onPick, disabled) => {
+    const list = current && !options.some(([v]) => lower(v) === lower(current)) ? [[current, current], ...options] : options;
+    const el = h("select", { id, "aria-label": label, disabled }, h("option", { value: "" }, disabled ? "Choose a category first" : label), list.map(([v, t]) => h("option", { value: v, selected: !!current && lower(v) === lower(current) }, t)));
+    el.addEventListener("change", () => {
+      onPick(el.value);
+      touch();
+      rerender();
+    });
+    return el;
+  };
+  const selectField = (id, label, el) => h("div", { class: "sg-field" }, h("label", { for: id }, label), el);
+  const OTHER = "__other__";
+
+  /** The key box: a list of the keys this kind of article uses when the site has a vocabulary, else free text. */
+  const keyField = (p) => {
+    const id = `sg-${p.id}-k`;
+    if (p.locked) return h("div", { class: "sg-field" }, h("span", { class: "sg-label" }, "Key"), " ", h("strong", {}, p.key));
+    const choices = keyChoices(env.vocab, categoryOfProps(draft.props));
+    if (!choices || p.custom) return field(id, "Key", p.key, (v) => (p.key = v), { max: LIMITS.key, placeholder: "e.g. Born", hint: p.custom ? "Your own key. Please use one from the list if it fits." : undefined });
+    const options = choices.keys.map((k) => [k, k]);
+    if (choices.free) options.push([OTHER, "Other…"]);
+    const el = select(id, "Choose a key", options, one(p.key), (v) => {
+      if (v === OTHER) {
+        p.custom = true;
+        p.key = "";
+      } else p.key = v;
+    }, choices.pending);
+    return selectField(id, "Key", el);
+  };
+
+  /** The value box: for a Category, the site's main categories; otherwise free text. */
+  const valueField = (p) => {
+    const id = `sg-${p.id}-v`;
+    if (hasVocab(env.vocab) && lower(p.key) === "category") {
+      return selectField(id, "Value", select(id, "Choose a category", env.vocab.categories.map((c) => [c.name, c.name]), one(p.value), (v) => (p.value = v)));
+    }
+    return field(id, "Value", p.value, (v) => (p.value = v), { max: LIMITS.value });
+  };
+
   const propRow = (p) => {
     const changed = p.orig && propChanged(p);
     const cls = "sg-prop" + (p.deleted ? " sg-deleted" : "") + (!p.orig ? " sg-new" : changed ? " sg-edited" : "");
@@ -394,12 +472,14 @@ export async function mount(root, env) {
       { class: "sg-prop-summary" },
       h("span", { class: "sg-key" }, one(p.key) || "(no key)"),
       " ",
-      h("span", { class: "sg-value" }, one(p.value)),
+      h("span", { class: "sg-value" }, one(p.value) || (p.locked ? "(choose below)" : "")),
       one(p.extra) ? h("span", { class: "sg-extra" }, " (" + one(p.extra) + ")") : null,
-      p.deleted ? badge("Will be removed") : !p.orig ? badge("New") : changed ? badge("Edited") : null,
+      p.deleted ? badge("Will be removed") : !p.orig && !p.locked ? badge("New") : changed ? badge("Edited") : null,
     );
     const buttons = [];
-    if (p.deleted) buttons.push(undo("Undo", () => (p.deleted = false)));
+    if (p.locked) {
+      // the forced Category: always open, never removed
+    } else if (p.deleted) buttons.push(undo("Undo", () => (p.deleted = false)));
     else if (p.confirm) {
       buttons.push(
         h("span", { class: "sg-confirm", role: "alertdialog" }, "Remove this property? ", h("button", { type: "button", class: "sg-danger", onclick: () => { p.confirm = false; if (!p.orig) draft.props = draft.props.filter((x) => x !== p); else p.deleted = true; saveDraft(); rerender(); } }, "Yes, remove"), " ", h("button", { type: "button", onclick: () => { p.confirm = false; rerender(); } }, "Keep it")),
@@ -410,13 +490,13 @@ export async function mount(root, env) {
       if (changed && p.orig) buttons.push(undo("Undo changes", () => { p.key = p.orig.key; p.value = p.orig.value; p.extra = p.orig.extra; }));
     }
     const editor =
-      p.open && !p.deleted
+      (p.open || p.locked) && !p.deleted
         ? h(
             "div",
             { class: "sg-prop-edit" },
-            field(`sg-${p.id}-k`, "Key", p.key, (v) => (p.key = v), { max: LIMITS.key, placeholder: "e.g. Born" }),
-            field(`sg-${p.id}-v`, "Value", p.value, (v) => (p.value = v), { max: LIMITS.value }),
-            field(`sg-${p.id}-e`, "Note (optional)", p.extra, (v) => (p.extra = v), { max: LIMITS.propertyExtra }),
+            keyField(p),
+            valueField(p),
+            p.locked ? null : field(`sg-${p.id}-e`, "Note (optional)", p.extra, (v) => (p.extra = v), { max: LIMITS.propertyExtra }),
           )
         : null;
     return h("li", { class: cls }, summary, h("div", { class: "sg-prop-buttons" }, buttons), editor);
@@ -427,6 +507,7 @@ export async function mount(root, env) {
       "section",
       { class: "sg-section" },
       h("h2", {}, "Properties"),
+      hasVocab(env.vocab) ? h("p", { class: "sg-hint" }, (() => { const c = keyChoices(env.vocab, categoryOfProps(draft.props)); return !c || c.pending ? "Choose a category and the properties that suit it will be offered." : c.free ? "These are the properties used elsewhere on the site. If none fits, choose Other…." : `These are the properties used for ${categoryOfProps(draft.props)}. If something else needs saying, put it in the message at the end.`; })()) : null,
       draft.props.length ? h("ul", { class: "sg-props" }, draft.props.map(propRow)) : h("p", { class: "sg-hint" }, mode === "new" ? "Nothing here yet." : "This article has no properties yet."),
       h("button", { type: "button", class: "sg-add", onclick: () => { draft.props.push(blankProp()); saveDraft(); rerender(); const last = root.querySelector(`#sg-${draft.props[draft.props.length - 1].id}-k`); if (last) last.focus(); } }, "＋ Add a property"),
     );
@@ -498,7 +579,7 @@ export async function mount(root, env) {
   const refreshSummary = () => {
     const n = changeCount(draft);
     summaryBox.textContent = mode === "message" ? "" : n === 0 ? "You haven't changed anything yet." : `You have made ${n} ${n === 1 ? "change" : "changes"}.`;
-    const list = problems(draft, you, sending);
+    const list = problems(draft, you, sending, env.vocab);
     submitBtn.disabled = !you.agree || list.length > 0 || busy;
     submitBtn.title = list.length ? list[0] : "";
     errorBox.textContent = "";
@@ -573,7 +654,7 @@ export async function mount(root, env) {
     ev.preventDefault();
     if (busy) return;
     shown.errors = true;
-    const list = problems(draft, you, sending);
+    const list = problems(draft, you, sending, env.vocab);
     if (list.length) {
       refreshSummary();
       return;
@@ -620,7 +701,7 @@ export async function mount(root, env) {
   draw();
 }
 
-function loadDraft(storage, key, mode, item) {
+function loadDraft(storage, key, mode, item, vocab) {
   try {
     const saved = JSON.parse(storage.getItem(key) || "null");
     if (saved && saved.mode === mode && (mode !== "edit" || (saved.item && item && saved.item.name === item.name))) {
@@ -637,7 +718,7 @@ function loadDraft(storage, key, mode, item) {
   } catch {
     // unreadable: start afresh
   }
-  return newDraft(mode, item);
+  return newDraft(mode, item, vocab);
 }
 
 function loadYou(storage, key) {
@@ -676,6 +757,16 @@ export function idbPhotoStore(indexedDB) {
   };
 }
 
+/** The vocabulary the build wrote into `data-vocab`, or null when missing or unreadable (the form is then free). */
+export function readVocab(text) {
+  try {
+    const v = JSON.parse(text || "null");
+    return hasVocab(v) ? v : null;
+  } catch {
+    return null;
+  }
+}
+
 /** Starts the page: called once, when suggest.html has loaded this script. */
 export function start() {
   const root = document.getElementById("suggest-root");
@@ -690,6 +781,7 @@ export function start() {
     random: Math.random,
     wait: (ms) => new Promise((r) => setTimeout(r, ms)),
     sendUrl: root.getAttribute("data-send-url") || "",
+    vocab: readVocab(root.getAttribute("data-vocab")),
     send: async (url, payload) => {
       const ctl = new AbortController();
       const timer = setTimeout(() => ctl.abort(), 90000);

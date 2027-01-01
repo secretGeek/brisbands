@@ -359,7 +359,7 @@ td.handle-col, td.row-actions { max-width: none; }
 .facet .facet-presence { border-top: 1px dashed var(--line); margin-top: 0.3rem; padding-top: 0.2rem; }
 .facet-note { margin: 0.2rem 0 0; }
 .filter-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 0.5rem 0 0; }
-.chip { display: inline-flex; align-items: center; gap: 0.2rem; border: 1px solid var(--accent); border-radius: 999px; padding: 0 0.2rem 0 0.6rem; font-size: 0.9rem; line-height: 1.5rem; }
+.chip { display: inline-flex; align-items: center; gap: 0.2rem; padding: 0 0.2rem 0 0.6rem; font-size: 0.9rem; line-height: 1.5rem; }
 .chip-remove { border: none; background: transparent; padding: 0 0.3rem; line-height: 1.2rem; color: var(--muted); }
 .chip-remove:hover { color: var(--fg); }
 
@@ -727,7 +727,7 @@ button.primary:disabled { opacity: 0.6; cursor: default; }
 .external-glyph { display: inline-block; margin-left: 0.15em; font-size: 0.8em; text-decoration: none; opacity: 0.75; }
 /* A web address as a value (urlDisplay.ts, UrlValue): the open button is the prominent thing, the address beside it quiet. */
 .url-value { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.5rem; max-width: 100%; vertical-align: middle; }
-a.url-open { display: inline-flex; align-items: center; gap: 0.3rem; min-height: 1.75rem; padding: 0.1rem 0.7rem; border: 1px solid var(--accent); border-radius: 999px; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); font-weight: 600; font-size: 0.9rem; line-height: 1.3; text-decoration: none; max-width: 100%; }
+a.url-open { display: inline-flex; align-items: center; gap: 0.3rem; min-height: 1.75rem; padding: 0.1rem 0.7rem; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); font-weight: 600; font-size: 0.9rem; line-height: 1.3; text-decoration: none; max-width: 100%; }
 a.url-open:hover { background: color-mix(in srgb, var(--accent) 26%, transparent); text-decoration: none; }
 a.url-open:focus-visible, a.url-uses:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .url-open-site { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
@@ -1054,10 +1054,10 @@ button.swatch-button { background: none; border: none; padding: 0; cursor: point
 .attachment-missing { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; color: var(--muted); }
 .add-attachment { margin: 0.5rem 0; }
 
-.bulk-add { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid var(--border); }
+.bulk-add { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid var(--line); }
 .bulk-add input { flex: 1 1 8rem; min-width: 0; }
 
-/* Stylotron: cut-outs (boothby Pro) */
+/* Cut outs (boothby Pro) */
 .cutout-toolbar { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; align-items: center; margin: 0.75rem 0; }
 .generate-controls { display: inline-flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: center; }
 .generate-controls input[type="range"] { vertical-align: middle; width: 8rem; }
@@ -1202,7 +1202,7 @@ button.swatch-button { background: none; border: none; padding: 0; cursor: point
   @keyframes cover-fade { from { opacity: 0; } to { opacity: 1; } }
 }
 
-/* Stylotron vibes: the table, the editor and its preview (the vibe's own CSS is injected beside it) */
+/* Vibes: the table, the editor and its preview (the vibe's own CSS is injected beside it) */
 .vibes-table { border-collapse: collapse; margin: 0.5rem 0; }
 .vibes-table th, .vibes-table td { text-align: left; padding: 0.3rem 0.8rem 0.3rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
 .vibe-clone { margin: 0.75rem 0; padding: 0.6rem; border: 1px solid var(--line); border-radius: 6px; }
@@ -1223,7 +1223,7 @@ button.swatch-button { background: none; border: none; padding: 0; cursor: point
 
 .search-hint { margin: 0.5rem 0; }
 .item-list.pending { opacity: 0.6; }
-.bulk-edit { border: 1px solid var(--border); border-radius: 6px; padding: 0.75rem 1rem; margin: 0.5rem 0 1rem; }
+.bulk-edit { border: 1px solid var(--line); border-radius: 6px; padding: 0.75rem 1rem; margin: 0.5rem 0 1rem; }
 .bulk-edit-title, .bulk-edit-summary { font-weight: 600; }
 .bulk-edit-row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-bottom: 0.5rem; }
 .bulk-edit-row input { flex: 1 1 8rem; min-width: 0; }
@@ -1358,6 +1358,10 @@ button.swatch-button { background: none; border: none; padding: 0; cursor: point
 
 /* The cover picture opens in the image viewer. */
 img.item-cover-image { cursor: zoom-in; }
+/* App item page, borrowed picture: same row as an own small cover, caption link directly under the title. */
+.borrowed-cover-text { min-width: 0; }
+.borrowed-cover-text h1 { margin: 0; }
+.borrowed-cover-caption { margin: 0.2rem 0 0; font-size: 0.8rem; color: var(--muted); }
 
 .split-table input { width: 100%; box-sizing: border-box; }
 
@@ -1387,6 +1391,10 @@ img.item-cover-image { cursor: zoom-in; }
 .suggestion-credit { margin: 1rem 0; }
 .suggestion-credit-fields { margin-top: 0.4rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .suggestion-actions { margin: 1rem 0; }
+.share-samples { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+.share-sample { margin: 0; }
+.share-sample img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.share-sample figcaption { font-size: 0.9rem; margin-top: 0.25rem; }
 
 }
 /* What the app's stylesheet (wrapped to apply below .viz-root) expects of the page: its colour names. */
