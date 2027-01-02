@@ -82,6 +82,8 @@ items:
         value: "Discogs"
       - key: "Source-url"
         value: "https://www.discogs.com/release/6011279-The-Fred-Band-CRAP"
+      - key: "Also known as"
+        value: "thou art Country Rockers And Proud"
   - name: "The Fred Band"
     properties:
       - key: "Release"

@@ -25,6 +25,9 @@ items:
         value: "Renae Collett"
       - key: "Member"
         value: "Serinda Rogers"
+      - key: "Member"
+        value: "Elea Logan"
+        extra: "aka Eleanor"
       - key: "Release"
         value: "Gazoonga Attack (Gazoonga Attack single)"
       - key: "Release"
@@ -37,8 +40,6 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Origin"
         value: "Brisbane"
-      - key: "Member"
-        value: "Elea Logan"
   - name: "4ZZZ Hot 100"
     properties:
       - key: "Poll-Winner"

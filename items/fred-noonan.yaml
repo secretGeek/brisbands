@@ -61,3 +61,4 @@ items:
     properties:
       - key: "Member"
         value: "Fred Noonan"
+        extra: "aka Rocky Outcrop aka James Outcrop"

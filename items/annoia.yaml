@@ -16,7 +16,7 @@ items:
       - key: "Track-band"
         value: "Annoia"
         extra: "17"
-  - name: "Lots Of Brisbane Punk Bands"
+  - name: "Lots of Brisbane Punk Bands"
     properties:
       - key: "Track-band"
         value: "Annoia"

@@ -286,7 +286,7 @@ items:
       - key: "Band"
         value: "Blowhard"
         extra: "Loudmouth Stage · scheduled 11:35 am"
-  - name: "Lots Of Brisbane Punk Bands"
+  - name: "Lots of Brisbane Punk Bands"
     properties:
       - key: "Track-band"
         value: "Blowhard"

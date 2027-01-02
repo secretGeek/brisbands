@@ -1,5 +1,9 @@
 items:
   - name: "Scrumfeeder"
+    extra: |-
+      > Seminal Cherry Arse Punk Rock Warriors. Reigning from Brisbane's Southside. Scrumfeeder played locally and nationwide creating a loyal following for their energetic live shows, catchy songs and love for the South Sydney Rabbitohs.
+      >
+      > &mdash; [Scrumfeeder Bandcamp](https://scrumfeeder.bandcamp.com/)
     properties:
       - key: "YouTube-url"
         value: "https://www.youtube.com/watch?v=ZKHRklzQ4ck"
@@ -17,13 +21,15 @@ items:
       - key: "Member"
         value: "JJ Speedball"
       - key: "Member"
-        value: "Mungus"
+        value: "Mike Mungus"
       - key: "Member"
         value: "Brett"
       - key: "Member"
         value: "Dangerus (Kerry Cherry)"
       - key: "Member"
         value: "Dr Gaz"
+      - key: "Member"
+        value: "Dangerous Dave"
       - key: "Release"
         value: "Guts For Garters (Scrumfeeder EP)"
       - key: "Release"
@@ -49,11 +55,11 @@ items:
       - key: "Origin"
         value: "Brisbane"
       - key: "Member"
-        value: "Dangerous Dave"
-      - key: "Member"
         value: "Trent"
       - key: "Member"
         value: "Ben Jones"
+      - key: "Bandcamp-url"
+        value: "https://scrumfeeder.bandcamp.com/"
   - name: "4ZZZ Hot 100 1996"
     properties:
       - key: "Chart-Band"
@@ -114,7 +120,7 @@ items:
       - key: "Track-band"
         value: "Scrumfeeder"
         extra: "18"
-  - name: "Lots Of Brisbane Punk Bands"
+  - name: "Lots of Brisbane Punk Bands"
     properties:
       - key: "Track-band"
         value: "Scrumfeeder"

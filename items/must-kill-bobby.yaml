@@ -30,7 +30,7 @@ items:
       - key: "Track-band"
         value: "Must Kill Bobby"
         extra: "9"
-  - name: "Lots Of Brisbane Punk Bands"
+  - name: "Lots of Brisbane Punk Bands"
     properties:
       - key: "Track-band"
         value: "Must Kill Bobby"

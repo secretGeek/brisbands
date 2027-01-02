@@ -119,7 +119,7 @@ items:
       - key: "Track-band"
         value: "Escape From Toytown"
         extra: "31"
-  - name: "Lots Of Brisbane Punk Bands"
+  - name: "Lots of Brisbane Punk Bands"
     properties:
       - key: "Track-band"
         value: "Escape From Toytown"

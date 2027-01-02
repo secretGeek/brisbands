@@ -1,0 +1,18 @@
+items:
+  - name: "Zoooool"
+    extra: "It's a matter of local legend that \"Zoooool\" absolutely has to be spelt with 5 \"o\"'s at all times. The fate of all existence depends on it."
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Origin"
+        value: "Brisbane"
+      - key: "Member"
+        value: "Pete Snappa"
+      - key: "Member"
+        value: "Mike Mungus"
+      - key: "Member"
+        value: "Lindsay Beasley"
+      - key: "Member"
+        value: "Brendan McGendan"
+      - key: "Member"
+        value: "Gordeux"

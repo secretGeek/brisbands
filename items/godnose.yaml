@@ -152,7 +152,7 @@ items:
       - key: "Track-band"
         value: "Godnose"
         extra: "23"
-  - name: "Lots Of Brisbane Punk Bands"
+  - name: "Lots of Brisbane Punk Bands"
     properties:
       - key: "Track-band"
         value: "Godnose"

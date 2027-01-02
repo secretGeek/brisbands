@@ -1,6 +1,6 @@
 items:
   - name: "Rollo"
-    extra: "Rollo was the enigmatic, larger than life, irrepressible and legendary frontman of Blowhard."
+    extra: "Brentyn \"Rollo\" Rollason was the enigmatic, larger than life, irrepressible and legendary frontman of Blowhard."
     properties:
       - key: "Category"
         value: "Musician"
@@ -32,6 +32,10 @@ items:
       - key: "Mention"
         value: "Rollo"
   - name: "Blowhard"
+    properties:
+      - key: "Member"
+        value: "Rollo"
+  - name: "The Fred Band"
     properties:
       - key: "Member"
         value: "Rollo"

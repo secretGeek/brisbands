@@ -58,7 +58,7 @@ items:
     properties:
       - key: "Band"
         value: "Community Cervix"
-  - name: "Lots Of Brisbane Punk Bands"
+  - name: "Lots of Brisbane Punk Bands"
     properties:
       - key: "Track-band"
         value: "Community Cervix"

@@ -49,7 +49,7 @@ items:
     properties:
       - key: "Release"
         value: "Like It Or Not"
-  - name: "Lots Of Brisbane Punk Bands"
+  - name: "Lots of Brisbane Punk Bands"
     properties:
       - key: "Track-name"
         value: "Like It Or Not"

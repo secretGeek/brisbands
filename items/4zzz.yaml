@@ -397,7 +397,7 @@ items:
     properties:
       - key: "Organisation"
         value: "4ZZZ"
-  - name: "Lots Of Brisbane Punk Bands"
+  - name: "Lots of Brisbane Punk Bands"
     properties:
       - key: "Label"
         value: "4ZZZ"

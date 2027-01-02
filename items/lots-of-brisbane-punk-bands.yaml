@@ -1,5 +1,5 @@
 items:
-  - name: "Lots Of Brisbane Punk Bands"
+  - name: "Lots of Brisbane Punk Bands"
     properties:
       - key: "Category"
         value: "Release"

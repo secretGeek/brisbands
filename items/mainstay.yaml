@@ -26,7 +26,7 @@ items:
     properties:
       - key: "Band"
         value: "Mainstay"
-  - name: "Lots Of Brisbane Punk Bands"
+  - name: "Lots of Brisbane Punk Bands"
     properties:
       - key: "Track-band"
         value: "Mainstay"
