@@ -199,6 +199,11 @@ items:
     properties:
       - key: "Mention"
         value: "The Gin Club"
+  - name: "AIR Annual, Vol. 7: Independent Australian Music"
+    properties:
+      - key: "Track-band"
+        value: "The Gin Club"
+        extra: "1-5"
   - name: "Big Day Out (Gold Coast, 2008)"
     properties:
       - key: "Band"

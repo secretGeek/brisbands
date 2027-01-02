@@ -64,6 +64,11 @@ items:
     properties:
       - key: "Band"
         value: "Presidents 11"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Presidents 11"
+        extra: "1-15"
   - name: "Hold On (EP)"
     properties:
       - key: "Band"

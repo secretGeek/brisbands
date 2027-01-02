@@ -425,6 +425,11 @@ items:
       - key: "Track-band"
         value: "The Saints"
         extra: "1"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "The Saints"
+        extra: "1-1"
   - name: "Best Of The Saints (The Saints album)"
     properties:
       - key: "Band"

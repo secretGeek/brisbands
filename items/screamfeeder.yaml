@@ -437,6 +437,11 @@ items:
       - key: "Track-band"
         value: "Screamfeeder"
         extra: "37"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Screamfeeder"
+        extra: "2-15"
   - name: "Big Day Out (Adelaide, 1994)"
     properties:
       - key: "Band"

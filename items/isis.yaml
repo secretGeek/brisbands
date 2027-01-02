@@ -86,6 +86,11 @@ items:
       - key: "Track-band"
         value: "Isis"
         extra: "31"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Isis"
+        extra: "2-9"
   - name: "Livid (1995)"
     properties:
       - key: "Band"

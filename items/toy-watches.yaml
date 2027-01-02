@@ -62,6 +62,11 @@ items:
         extra: "24"
       - key: "Band"
         value: "Toy Watches"
+  - name: "Return to White Chairs Vol. 2"
+    properties:
+      - key: "Track-band"
+        value: "Toy Watches"
+        extra: "11"
   - name: "Too Long (Single)"
     properties:
       - key: "Band"

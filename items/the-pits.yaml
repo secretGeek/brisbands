@@ -64,6 +64,11 @@ items:
         extra: "23"
       - key: "Band"
         value: "The Pits"
+  - name: "Leaving Home for the Party on the Roof"
+    properties:
+      - key: "Track-band"
+        value: "The Pits"
+        extra: "7"
   - name: "Pits For Premiers"
     properties:
       - key: "Band"

@@ -72,9 +72,17 @@ items:
         extra: "Archived 2009-09-19"
       - key: "Source"
         value: "DF tree of Brisbane bands"
+  - name: "Call 'n' Response (Propane EP)"
+    properties:
+      - key: "Band"
+        value: "Propane"
   - name: "Glistentwine"
     properties:
       - key: "Mention"
+        value: "Propane"
+  - name: "Orbit to Leslie"
+    properties:
+      - key: "Band"
         value: "Propane"
   - name: "Toupee Records Histology"
     properties:

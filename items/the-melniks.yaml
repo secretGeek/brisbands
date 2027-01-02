@@ -152,6 +152,11 @@ items:
       - key: "Track-band"
         value: "The Melniks"
         extra: "36"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "The Melniks"
+        extra: "2-14"
   - name: "Behind The Tandoor (The Melniks album)"
     properties:
       - key: "Band"

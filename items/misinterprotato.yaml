@@ -114,6 +114,11 @@ items:
         value: "Brisbane"
       - key: "Mention"
         value: "4ZZZ"
+  - name: "AIR Annual, Vol. 7: Independent Australian Music"
+    properties:
+      - key: "Track-band"
+        value: "Misinterprotato"
+        extra: "4-6"
   - name: "In Is In (Misinterprotato album)"
     properties:
       - key: "Band"

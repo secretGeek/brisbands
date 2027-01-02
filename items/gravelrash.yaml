@@ -80,6 +80,11 @@ items:
       - key: "Track-band"
         value: "Gravelrash"
         extra: "28"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Gravelrash"
+        extra: "2-6"
   - name: "Blood Blister (Gravelrash album)"
     properties:
       - key: "Band"

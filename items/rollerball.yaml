@@ -102,6 +102,11 @@ items:
     properties:
       - key: "Band"
         value: "Rollerball"
+  - name: "AIR Annual, Vol. 7: Independent Australian Music"
+    properties:
+      - key: "Track-band"
+        value: "Rollerball"
+        extra: "3-4"
   - name: "Big Day Out (Gold Coast, 2002)"
     properties:
       - key: "Band"

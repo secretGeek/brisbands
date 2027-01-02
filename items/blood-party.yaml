@@ -44,6 +44,11 @@ items:
       - key: "Track-band"
         value: "Blood Party"
         extra: "35"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Blood Party"
+        extra: "2-13"
   - name: "BNE - The Definitive Archive: Brisbane Independent Electronic Music Production 1979-2014"
     properties:
       - key: "Band"

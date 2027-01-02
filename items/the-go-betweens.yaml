@@ -376,6 +376,11 @@ items:
       - key: "Track-band"
         value: "The Go-Betweens"
         extra: "2"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "The Go-Betweens"
+        extra: "1-2"
   - name: "Big Day Out (Adelaide, 2001)"
     properties:
       - key: "Band"

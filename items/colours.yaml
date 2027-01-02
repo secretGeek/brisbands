@@ -35,6 +35,11 @@ items:
         value: "https://thebmg.bandcamp.com/album/brisbane-bands-of-the-early-80s"
       - key: "Release"
         value: "Queensland in Quarantine"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Colours"
+        extra: "1-12"
   - name: "Brisbane Bands Of The Early 80s"
     properties:
       - key: "Track-band"

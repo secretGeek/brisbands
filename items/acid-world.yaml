@@ -88,6 +88,11 @@ items:
       - key: "Track-band"
         value: "Acid World"
         extra: "30"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Acid World"
+        extra: "2-8"
   - name: "Fuck The White Race"
     properties:
       - key: "Track-band"

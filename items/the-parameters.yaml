@@ -93,6 +93,11 @@ items:
       - key: "Track-band"
         value: "The Parameters"
         extra: "16"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "The Parameters"
+        extra: "1-16"
   - name: "Pig City"
     properties:
       - key: "Band"

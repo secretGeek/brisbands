@@ -54,6 +54,11 @@ items:
         value: "Red Letter"
       - key: "Release"
         value: "Solar Playground (EP)"
+  - name: "AIR Annual, Vol. 7: Independent Australian Music"
+    properties:
+      - key: "Track-band"
+        value: "Elation"
+        extra: "2-4"
   - name: "Red Letter"
     properties:
       - key: "Band"

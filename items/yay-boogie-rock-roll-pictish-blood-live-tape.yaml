@@ -1,0 +1,14 @@
+items:
+  - name: "Yay Boogie Rock & Roll (Pictish Blood live tape)"
+    extra: "Recorded live at Milton Hall on 18 March 1983. Both sides are untitled."
+    properties:
+      - key: "Category"
+        value: "Release"
+      - key: "Band"
+        value: "Pictish Blood"
+      - key: "Format"
+        value: "Cassette"
+      - key: "Source"
+        value: "Discogs"
+      - key: "Source-url"
+        value: "https://www.discogs.com/release/6084722"

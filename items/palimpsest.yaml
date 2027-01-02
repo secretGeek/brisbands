@@ -45,6 +45,11 @@ items:
         value: "Matthew Coleman"
       - key: "Member"
         value: "Eugene Romaniuk"
+  - name: "AIR Annual, Vol. 7: Independent Australian Music"
+    properties:
+      - key: "Track-band"
+        value: "Palimpsest"
+        extra: "4-1"
   - name: "Tyrone Noonan (solo)"
     properties:
       - key: "Mention"

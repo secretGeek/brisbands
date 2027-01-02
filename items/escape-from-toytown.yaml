@@ -110,6 +110,11 @@ items:
       - key: "Track-band"
         value: "Escape From Toytown"
         extra: "38"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Escape From Toytown"
+        extra: "2-16"
   - name: "Escapegoat (Escape From Toytown album)"
     properties:
       - key: "Band"

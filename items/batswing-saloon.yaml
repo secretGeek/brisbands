@@ -64,6 +64,11 @@ items:
       - key: "Track-band"
         value: "Batswing Saloon"
         extra: "23"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Batswing Saloon"
+        extra: "2-1"
   - name: "Harold And Maude (Single)"
     properties:
       - key: "Band"

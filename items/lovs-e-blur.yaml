@@ -33,6 +33,11 @@ items:
       - key: "Track-band"
         value: "Lovs É Blur"
         extra: "14"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Lovs é Blur"
+        extra: "1-14"
   - name: "Queensland in Quarantine"
     properties:
       - key: "Track-band"

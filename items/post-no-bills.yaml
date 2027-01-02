@@ -88,6 +88,11 @@ items:
       - key: "Track-band"
         value: "Post No Bills"
         extra: "18"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Post No Bills"
+        extra: "1-18"
   - name: "Post No Bills (self-titled album)"
     properties:
       - key: "Band"

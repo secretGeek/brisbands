@@ -337,6 +337,11 @@ items:
       - key: "Track-band"
         value: "Custard"
         extra: "32"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Custard"
+        extra: "2-10"
   - name: "Big Day Out (Gold Coast, 1994)"
     properties:
       - key: "Band"

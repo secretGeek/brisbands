@@ -68,6 +68,17 @@ items:
         extra: "27"
       - key: "Band"
         value: "The Skeletones"
+  - name: "Cooking With George"
+    properties:
+      - key: "Track-band"
+        value: "The Skeletones"
+        extra: "5"
+      - key: "Track-band"
+        value: "The Skeletones"
+        extra: "6"
+      - key: "Track-band"
+        value: "The Skeletones"
+        extra: "7"
   - name: "Dead At Amyl's Nightspace"
     properties:
       - key: "Band"

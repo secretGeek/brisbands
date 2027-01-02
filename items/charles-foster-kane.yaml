@@ -115,6 +115,11 @@ items:
         value: "Men and Women (EP)"
       - key: "Release"
         value: "Monuments"
+  - name: "AIR Annual, Vol. 7: Independent Australian Music"
+    properties:
+      - key: "Track-band"
+        value: "Charles Foster Kane"
+        extra: "3-12"
   - name: "Better Believe (EP)"
     properties:
       - key: "Band"

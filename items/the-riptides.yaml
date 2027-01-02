@@ -169,6 +169,11 @@ items:
       - key: "Track-band"
         value: "The Riptides"
         extra: "5"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "The Riptides"
+        extra: "1-5"
   - name: "Brisbane Bands (1988 music documentary)"
     properties:
       - key: "Mention"

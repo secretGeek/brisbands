@@ -47,3 +47,11 @@ items:
       - key: "Track-band"
         value: "Bad Ronald"
         extra: "17"
+  - name: "Who Owns the Chocolate Bar?"
+    properties:
+      - key: "Track-band"
+        value: "Bad Ronald"
+        extra: "27"
+      - key: "Track-band"
+        value: "Bad Ronald"
+        extra: "28"

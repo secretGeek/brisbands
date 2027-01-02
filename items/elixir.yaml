@@ -53,6 +53,11 @@ items:
     properties:
       - key: "Band"
         value: "Elixir"
+  - name: "AIR Annual, Vol. 7: Independent Australian Music"
+    properties:
+      - key: "Track-band"
+        value: "Elixir"
+        extra: "4-5"
   - name: "Livid (2003)"
     properties:
       - key: "Band"

@@ -49,6 +49,11 @@ items:
     properties:
       - key: "Band"
         value: "Pork"
+  - name: "Leaving Home for the Party on the Roof"
+    properties:
+      - key: "Track-band"
+        value: "Pork"
+        extra: "13"
   - name: "Queensland in Quarantine"
     properties:
       - key: "Track-band"

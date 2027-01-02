@@ -159,6 +159,11 @@ items:
       - key: "Track-band"
         value: "Not From There"
         extra: "40"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Not From There"
+        extra: "2-18"
   - name: "Big Day Out (Adelaide, 1999)"
     properties:
       - key: "Band"

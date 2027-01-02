@@ -60,6 +60,11 @@ items:
     properties:
       - key: "Band"
         value: "Kooii"
+  - name: "AIR Annual, Vol. 7: Independent Australian Music"
+    properties:
+      - key: "Track-band"
+        value: "Kooii"
+        extra: "4-4"
   - name: "Beads on a String (Kooii album)"
     properties:
       - key: "Band"

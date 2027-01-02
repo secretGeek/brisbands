@@ -178,6 +178,11 @@ items:
     properties:
       - key: "Band"
         value: "Brindle"
+  - name: "AIR Annual, Vol. 7: Independent Australian Music"
+    properties:
+      - key: "Track-band"
+        value: "Brindle"
+        extra: "3-5"
   - name: "Brindle (Brindle EP)"
     properties:
       - key: "Band"

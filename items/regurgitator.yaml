@@ -407,6 +407,11 @@ items:
       - key: "Track-band"
         value: "Regurgitator"
         extra: "41"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Regurgitator"
+        extra: "2-19"
   - name: "BEN ELY AND THE MUNGO FUNGO BAND - \"Zargon Oscillator Prose”` (Regurgitator album)"
     properties:
       - key: "Band"

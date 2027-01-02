@@ -102,6 +102,11 @@ items:
       - key: "Track-band"
         value: "Purple Avengers"
         extra: "24"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Purple Avengers"
+        extra: "2-2"
   - name: "The Unreleased Demos: 1989"
     properties:
       - key: "Band"

@@ -207,6 +207,14 @@ items:
       - key: "Track-band"
         value: "Dreamkillers"
         extra: "27"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-name"
+        value: "Dreamkillers"
+        extra: "2-5"
+      - key: "Track-band"
+        value: "Dreamkillers"
+        extra: "2-5"
   - name: "Big Day Out (Gold Coast, 1994)"
     properties:
       - key: "Band"

@@ -194,6 +194,11 @@ items:
       - key: "Track-band"
         value: "The Screaming Tribesmen"
         extra: "13"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "The Screaming Tribesmen"
+        extra: "1-13"
   - name: "Blood Lust (The Screaming Tribesmen album)"
     properties:
       - key: "Band"

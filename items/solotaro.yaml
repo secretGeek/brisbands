@@ -27,8 +27,3 @@ items:
     properties:
       - key: "Mention"
         value: "Solotaro"
-  - name: "Gizmo: A 4ZZZ Electronic Compilation"
-    properties:
-      - key: "Track-band"
-        value: "Solotaro"
-        extra: "13"

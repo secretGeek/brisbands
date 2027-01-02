@@ -83,6 +83,11 @@ items:
       - key: "Track-band"
         value: "Toothfaeries"
         extra: "34"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Toothfaeries"
+        extra: "2-12"
   - name: "High Heels Pumpin' (Toothfaeries EP)"
     properties:
       - key: "Band"

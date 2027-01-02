@@ -206,6 +206,11 @@ items:
     properties:
       - key: "Band"
         value: "Intercooler"
+  - name: "AIR Annual, Vol. 7: Independent Australian Music"
+    properties:
+      - key: "Track-band"
+        value: "Intercooler"
+        extra: "3-1"
   - name: "Big Day Out (Gold Coast, 2003)"
     properties:
       - key: "Band"

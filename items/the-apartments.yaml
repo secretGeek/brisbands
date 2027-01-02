@@ -170,6 +170,11 @@ items:
       - key: "Track-band"
         value: "The Apartments"
         extra: "6"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "The Apartments"
+        extra: "1-6"
   - name: "Black Ribbons (The Apartments single)"
     properties:
       - key: "Band"

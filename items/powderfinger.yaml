@@ -328,6 +328,11 @@ items:
       - key: "Track-band"
         value: "Powderfinger"
         extra: "39"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Powderfinger"
+        extra: "2-17"
   - name: "Bernard Fanning (solo)"
     properties:
       - key: "Mention"

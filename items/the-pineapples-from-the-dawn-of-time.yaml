@@ -108,6 +108,11 @@ items:
       - key: "Chart-Band"
         value: "The Pineapples From The Dawn of Time"
         extra: "61"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "The Pineapples from the Dawn of Time"
+        extra: "1-20"
   - name: "Music From the State of Corruption"
     properties:
       - key: "Track-band"

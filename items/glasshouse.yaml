@@ -73,6 +73,11 @@ items:
     properties:
       - key: "Band"
         value: "Glasshouse"
+  - name: "AIR Annual, Vol. 7: Independent Australian Music"
+    properties:
+      - key: "Track-band"
+        value: "Glasshouse"
+        extra: "3-2"
   - name: "Kristy London & The Other Halves"
     properties:
       - key: "Mention"

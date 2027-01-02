@@ -210,6 +210,11 @@ items:
       - key: "Track-band"
         value: "Blowhard"
         extra: "29"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Blowhard"
+        extra: "2-7"
   - name: "Big Day Out (Gold Coast, 1996)"
     properties:
       - key: "Band"

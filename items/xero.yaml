@@ -114,6 +114,11 @@ items:
       - key: "Track-band"
         value: "Xero"
         extra: "8"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Xero"
+        extra: "1-8"
   - name: "BNE - The Definitive Archive (Compilation)"
     properties:
       - key: "Track-band"
@@ -127,6 +132,11 @@ items:
     properties:
       - key: "Mention"
         value: "Xero"
+  - name: "Leaving Home for the Party on the Roof"
+    properties:
+      - key: "Track-band"
+        value: "Xero"
+        extra: "11"
   - name: "Livid (1990)"
     properties:
       - key: "Band"
@@ -139,3 +149,8 @@ items:
     properties:
       - key: "Mention"
         value: "Xero"
+  - name: "ZIP III"
+    properties:
+      - key: "Track-band"
+        value: "Xero"
+        extra: "1"

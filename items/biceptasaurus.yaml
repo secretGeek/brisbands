@@ -42,3 +42,7 @@ items:
       - key: "Track-band"
         value: "Biceptasaurus"
         extra: "13"
+  - name: "Southside (Johnny Johnny Dicktogs album)"
+    properties:
+      - key: "Mention"
+        value: "Biceptasaurus"

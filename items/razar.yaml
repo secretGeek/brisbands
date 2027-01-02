@@ -63,6 +63,11 @@ items:
       - key: "Chart-Band"
         value: "Razar"
         extra: "79"
+  - name: "At the Fuhrer's Request"
+    properties:
+      - key: "Track-band"
+        value: "Razar"
+        extra: "7"
   - name: "Bands and Brisbane Music Culture recollection 20"
     properties:
       - key: "Mention"
@@ -73,6 +78,11 @@ items:
       - key: "Track-band"
         value: "Razar"
         extra: "3"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Razar"
+        extra: "1-3"
   - name: "Brisbane Bands (1988 music documentary)"
     properties:
       - key: "Mention"
@@ -93,7 +103,20 @@ items:
     properties:
       - key: "Band"
         value: "Razar"
+  - name: "Return to White Chairs Vol. 2"
+    properties:
+      - key: "Track-band"
+        value: "Razar"
+        extra: "12"
+      - key: "Track-band"
+        value: "Razar"
+        extra: "13"
   - name: "Stamp Out Disco (Razar single)"
     properties:
       - key: "Band"
         value: "Razar"
+  - name: "Who Owns the Chocolate Bar?"
+    properties:
+      - key: "Track-band"
+        value: "Razar"
+        extra: "8"

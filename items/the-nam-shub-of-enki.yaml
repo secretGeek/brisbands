@@ -60,6 +60,11 @@ items:
     properties:
       - key: "Band"
         value: "The Nam-Shub of Enki"
+  - name: "Gizmo: A 4ZZZ Electronic Compilation"
+    properties:
+      - key: "Track-band"
+        value: "The Nam-Shub of Enki"
+        extra: "10"
   - name: "Pitch Rejects At The Edge Of The Precipice Part I (The Nam-Shub of Enki album)"
     properties:
       - key: "Band"

@@ -80,6 +80,11 @@ items:
     properties:
       - key: "Band"
         value: "Hot Rubber Glove"
+  - name: "AIR Annual, Vol. 7: Independent Australian Music"
+    properties:
+      - key: "Track-band"
+        value: "Hot Rubber Glove"
+        extra: "2-5"
   - name: "Inna Rubba Dub Manor"
     properties:
       - key: "Band"

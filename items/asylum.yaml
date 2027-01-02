@@ -38,3 +38,8 @@ items:
     properties:
       - key: "Band"
         value: "Asylum"
+  - name: "Who Owns the Chocolate Bar?"
+    properties:
+      - key: "Track-name"
+        value: "Asylum"
+        extra: "12"

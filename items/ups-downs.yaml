@@ -94,6 +94,11 @@ items:
       - key: "Chart-Band"
         value: "Ups & Downs"
         extra: "68"
+  - name: "Behind the Banana Curtain 1975-2000"
+    properties:
+      - key: "Track-band"
+        value: "Ups & Downs"
+        extra: "1-19"
   - name: "Brisbane Bands (1988 music documentary)"
     properties:
       - key: "Mention"
