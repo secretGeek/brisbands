@@ -8,6 +8,11 @@ items:
       - key: "YouTube-url"
         value: "https://www.youtube.com/watch?v=XVKpvu9BBC4"
         extra: "ABHORRENT LIVE 92 - Live at Metropolis Brisbane 14.8.1992"
+      - key: "Member"
+        value: "Mike Mungus"
+      - key: "Member"
+        value: "Lindsay Beasley"
+        extra: "Drums"
   - name: "4ZZZ Heapz Of Brisbane Punk Bands"
     properties:
       - key: "Track-band"

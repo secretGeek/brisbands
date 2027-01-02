@@ -267,3 +267,7 @@ items:
     properties:
       - key: "Band"
         value: "Frenzal Rhomb"
+  - name: "Snappahead"
+    properties:
+      - key: "Mention"
+        value: "Frenzal Rhomb"

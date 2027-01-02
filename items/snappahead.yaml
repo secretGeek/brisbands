@@ -1,12 +1,15 @@
 items:
   - name: "Snappahead"
+    extra: |-
+      ![2027-01-02-7bdac404-photo-1.jpg](attachment:2027-01-02-7bdac404-photo-1.jpg){.img}
+      Snappahead supporting NOFX at the Roxy, alongside [[Frenzal Rhomb]] and [[Blowhard]]
     properties:
       - key: "Category"
         value: "Band"
       - key: "Origin"
         value: "Brisbane"
       - key: "Member"
-        value: "Pete"
+        value: "Pete Snappa"
         extra: "(Team Dickhead, Zooool)"
       - key: "Member"
         value: "Jim Stanley"
@@ -20,12 +23,21 @@ items:
       - key: "Member"
         value: "Cameron Daley"
         extra: "aka Cam Snappa"
+      - key: "Contributor"
+        value: "Steve Smith"
+        extra: "drums"
       - key: "YouTube-url"
         value: "https://www.youtube.com/watch?v=_QS7W4NiwY0"
         extra: "SNAPPAHEAD Live at 4zzz Part1"
       - key: "YouTube-url"
         value: "https://www.youtube.com/watch?v=526egyzXfIY"
         extra: "SNAPPAHEAD Live at 4zzz Part2"
+      - key: "Attachment"
+        value: "2027-01-02-7bdac404-photo-1.jpg"
+      - key: "Mention"
+        value: "Frenzal Rhomb"
+      - key: "Mention"
+        value: "Blowhard"
   - name: "4ZZZ Hot 100 1997"
     properties:
       - key: "Chart-Band"

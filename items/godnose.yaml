@@ -70,6 +70,9 @@ items:
         value: "DF tree of Brisbane bands"
       - key: "Origin"
         value: "Brisbane"
+      - key: "Contributor"
+        value: "Dave Smith"
+        extra: "bass"
   - name: "1998-11-21 - Beerstock 5 - Railway Hotel"
     properties:
       - key: "Band"

@@ -67,7 +67,8 @@ items:
       - key: "Member"
         value: "Scott Melville"
       - key: "Member"
-        value: "Greg"
+        value: "Greg Jard"
+        extra: "Bass"
       - key: "Member"
         value: "Hap Hathaway"
       - key: "Member"
@@ -302,6 +303,10 @@ items:
   - name: "Snag (Blowhard EP)"
     properties:
       - key: "Band"
+        value: "Blowhard"
+  - name: "Snappahead"
+    properties:
+      - key: "Mention"
         value: "Blowhard"
   - name: "The Toxic Swing (Blowhard album)"
     properties:

@@ -1,0 +1,11 @@
+items:
+  - name: "Team Dickhead"
+    properties:
+      - key: "Category"
+        value: "Band"
+      - key: "Member"
+        value: "Pete Snappa"
+      - key: "Member"
+        value: "Steve Smith"
+      - key: "Member"
+        value: "Mike Mungus"

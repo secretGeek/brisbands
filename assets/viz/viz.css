@@ -727,7 +727,7 @@ button.primary:disabled { opacity: 0.6; cursor: default; }
 .external-glyph { display: inline-block; margin-left: 0.15em; font-size: 0.8em; text-decoration: none; opacity: 0.75; }
 /* A web address as a value (urlDisplay.ts, UrlValue): the open button is the prominent thing, the address beside it quiet. */
 .url-value { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.5rem; max-width: 100%; vertical-align: middle; }
-a.url-open { display: inline-flex; align-items: center; gap: 0.3rem; min-height: 1.75rem; padding: 0.1rem 0.7rem; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); font-weight: 600; font-size: 0.9rem; line-height: 1.3; text-decoration: none; max-width: 100%; }
+a.url-open { display: inline-flex; align-items: center; gap: 0.3rem; min-height: 1.75rem; padding: 0.1rem 0.7rem; border: 1px solid var(--accent); border-radius: 999px; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); font-weight: 600; font-size: 0.9rem; line-height: 1.3; text-decoration: none; max-width: 100%; }
 a.url-open:hover { background: color-mix(in srgb, var(--accent) 26%, transparent); text-decoration: none; }
 a.url-open:focus-visible, a.url-uses:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .url-open-site { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }

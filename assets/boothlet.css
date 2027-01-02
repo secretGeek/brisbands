@@ -100,6 +100,9 @@ h2{font-size:1.2rem;margin:1.6rem 0 .5rem}
 [hidden]{display:none!important}
 .bl-viz{display:inline-flex;vertical-align:middle;color:var(--muted);margin-left:.15rem}
 .bl-viz:hover{color:var(--accent)}
+.bl-pagelinks{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0 .2rem}
+.bl-pagelinks a{padding:.45rem 1rem;border:1px solid var(--accent);border-radius:8px;font-weight:600;text-decoration:none}
+.bl-pagelinks a:hover{background:var(--accent);color:var(--bg)}
 .bl-viz-mark{display:inline-flex;vertical-align:middle;color:var(--muted)}
 .bl-pages{display:flex;gap:1rem;align-items:center;margin:1rem 0}
 footer{max-width:60rem;margin:2rem auto;padding:0 1.2rem;color:var(--muted);font-size:.8rem;text-shadow:0 0 2px var(--bg),0 0 4px var(--bg),0 0 8px var(--bg),0 0 12px var(--bg)}footer[data-ack]{color:var(--fg);font-size:.9rem}.bl-data{font-size:.8rem;color:var(--muted)}
